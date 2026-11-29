@@ -1,0 +1,472 @@
+[
+  {
+    "id": "maths-2de-fonctions-generalites-0001",
+    "question": "Qu'est-ce que l'ensemble de définition d'une fonction <math><mi>f</mi></math>\u00a0?",
+    "right": "L’ensemble des nombres réels <math><mi>x</mi></math> pour lesquels la fonction <math><mi>f</mi></math> est définie, c’est-à-dire pour lesquels <math><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow></math> a un sens.",
+    "wrong": [
+      "L'ensemble de toutes les images obtenues par la fonction <math><mi>f</mi></math>",
+      "Uniquement l'ensemble des nombres réels positifs",
+      "La valeur de <math><mi>f</mi><mrow><mo>(</mo><mn>0</mn><mo>)</mo></mrow></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-generalites-0002",
+    "question": "Quel est l’ensemble de définition de la fonction <math><mi>f</mi></math> définie par <math><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><mfrac><mn>1</mn><mrow><mi>x</mi><mo>-</mo><mn>3</mn></mrow></mfrac></math>\u00a0?",
+    "right": "<math><mi>ℝ</mi><mo>∖</mo><mrow><mo>{</mo><mn>3</mn><mo>}</mo></mrow></math>",
+    "wrong": [
+      "<math><mi>ℝ</mi></math>",
+      "<math><mi>ℝ</mi><mo>∖</mo><mrow><mo>{</mo><mo>-</mo><mn>3</mn><mo>}</mo></mrow></math>",
+      "<math><mrow><mo>]</mo><mn>3</mn><mo> ;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></mrow></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-generalites-0003",
+    "question": "Quel est l'ensemble de définition de la fonction <math><mi>g</mi></math> définie par <math><mi>g</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><msqrt><mi>x</mi><mo>-</mo><mn>2</mn></msqrt></math>\u00a0?",
+    "right": "<math><mrow><mo>[</mo><mn>2</mn><mo>\u00a0;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></mrow></math>",
+    "wrong": [
+      "<math><mrow><mo>]</mo><mo>-</mo><mi>∞</mi><mo>\u00a0;</mo><mn>2</mn><mo>]</mo></mrow></math>",
+      "<math><mi>ℝ</mi><mo>∖</mo><mrow><mo>{</mo><mn>2</mn><mo>}</mo></mrow></math>",
+      "<math><mrow><mo>[</mo><mn>0</mn><mo>\u00a0;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></mrow></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-generalites-0004",
+    "question": "Vrai ou faux\u00a0? Un nombre réel <math><mi>x</mi></math> de l'ensemble de définition possède toujours une unique image par une fonction <math><mi>f</mi></math>.",
+    "right": "Vrai",
+    "wrong": ["Faux"]
+  },
+  {
+    "id": "maths-2de-fonctions-generalites-0005",
+    "question": "Vrai ou faux\u00a0? Un nombre réel <math><mi>y</mi></math> possède toujours un unique antécédent par une fonction <math><mi>f</mi></math>.",
+    "right": "Faux",
+    "wrong": ["Vrai"]
+  },
+  {
+    "id": "maths-2de-fonctions-generalites-0006",
+    "question": "Soit <math><mi>f</mi></math> la fonction définie sur <math><mi>ℝ</mi></math> par <math><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup><mo>-</mo><mn>3</mn><mi>x</mi><mo>+</mo><mn>1</mn></math>. Quelle est l'image de <math><mo>-</mo><mn>1</mn></math> par <math><mi>f</mi></math>\u00a0?",
+    "right": "<math><mn>6</mn></math>",
+    "wrong": [
+      "<math><mn>0</mn></math>",
+      "<math><mn>2</mn></math>",
+      "<math><mo>-</mo><mn>4</mn></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-generalites-0007",
+    "question": "Soit <math><mi>f</mi></math> la fonction définie sur <math><mi>ℝ</mi></math> par <math><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><mn>4</mn><mi>x</mi><mo>-</mo><mn>5</mn></math>. Quel est l'antécédent de <math><mn>7</mn></math> par <math><mi>f</mi></math>\u00a0?",
+    "right": "<math><mn>3</mn></math>",
+    "wrong": [
+      "<math><mn>23</mn></math>",
+      "<math><mn>0,5</mn></math>",
+      "<math><mo>-</mo><mn>3</mn></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-generalites-0008",
+    "question": "Comment est définie la courbe représentative <math><msub><mi>𝒞</mi><mi>f</mi></msub></math> d'une fonction <math><mi>f</mi></math> dans un repère\u00a0?",
+    "right": "C'est l'ensemble des points de coordonnées <math><mrow><mo>(</mo><mi>x</mi><mo>\u00a0;</mo><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>)</mo></mrow></math> pour <math><mi>x</mi></math> appartenant à l'ensemble de définition de <math><mi>f</mi></math>",
+    "wrong": [
+      "C'est l'ensemble des points de coordonnées <math><mrow><mo>(</mo><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>\u00a0;</mo><mi>x</mi><mo>)</mo></mrow></math>",
+      "C'est l'ensemble des points d'ordonnée nulle",
+      "C'est toujours une droite passant par l'origine"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-generalites-0009",
+    "question": "À quelle condition un point <math><mi>M</mi><mrow><mo>(</mo><mi>a</mi><mo>\u00a0;</mo><mi>b</mi><mo>)</mo></mrow></math> appartient-il à la courbe représentative d'équation <math><mi>y</mi><mo>=</mo><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow></math>\u00a0?",
+    "right": "Si et seulement si <math><mi>a</mi></math> est dans l'ensemble de définition de <math><mi>f</mi></math> et <math><mi>f</mi><mrow><mo>(</mo><mi>a</mi><mo>)</mo></mrow><mo>=</mo><mi>b</mi></math>",
+    "wrong": [
+      "Si et seulement si <math><mi>f</mi><mrow><mo>(</mo><mi>b</mi><mo>)</mo></mrow><mo>=</mo><mi>a</mi></math>",
+      "Si et seulement si <math><mi>a</mi><mo>+</mo><mi>b</mi><mo>=</mo><mn>0</mn></math>",
+      "Dès que <math><mi>b</mi><mo>&gt;</mo><mn>0</mn></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-generalites-0010",
+    "question": "Soit <math><mi>f</mi></math> définie sur <math><mi>ℝ</mi></math> par <math><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>-</mo><mn>1</mn></math>. Le point <math><mi>A</mi><mrow><mo>(</mo><mn>3</mn><mo>\u00a0;</mo><mn>8</mn><mo>)</mo></mrow></math> appartient-il à la courbe de <math><mi>f</mi></math>\u00a0?",
+    "right": "Oui, car <math><mi>f</mi><mrow><mo>(</mo><mn>3</mn><mo>)</mo></mrow><mo>=</mo><msup><mn>3</mn><mn>2</mn></msup><mo>-</mo><mn>1</mn><mo>=</mo><mn>8</mn></math>",
+    "wrong": [
+      "Non, car <math><mi>f</mi><mrow><mo>(</mo><mn>3</mn><mo>)</mo></mrow><mo>=</mo><mn>5</mn></math>",
+      "Non, car l'abscisse est différente de l'ordonnée",
+      "Oui, car <math><mi>f</mi><mrow><mo>(</mo><mn>8</mn><mo>)</mo></mrow><mo>=</mo><mn>3</mn></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-generalites-0011",
+    "question": "Graphiquement, comment lit-on l'image d'un nombre <math><mi>a</mi></math> par une fonction <math><mi>f</mi></math>\u00a0?",
+    "right": "On repère <math><mi>a</mi></math> sur l'axe des abscisses, on rejoint la courbe parallèlement à l'axe des ordonnées et on lit l'ordonnée du point d'intersection",
+    "wrong": [
+      "On repère <math><mi>a</mi></math> sur l'axe des ordonnées, on rejoint horizontalement la courbre et on lit l'abscisse du point d'intersection",
+      "On compte le nombre d'intersections de la courbe avec l'axe des abscisses",
+      "On lit la pente de la courbe en <math><mi>a</mi></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-generalites-0012",
+    "question": "Graphiquement, comment trouve-t-on les antécédents d'un nombre <math><mi>k</mi></math> par une fonction <math><mi>f</mi></math>\u00a0?",
+    "right": "On repère <math><mi>k</mi></math> sur l'axe des ordonnées et on lit les abscisses des points de la courbe d'ordonnée <math><mi>k</mi></math>",
+    "wrong": [
+      "On repère <math><mi>k</mi></math> sur l'axe des abscisses et on lit l'ordonnée correspondante",
+      "On calcule uniquement la valeur de <math><mi>f</mi><mrow><mo>(</mo><mi>k</mi><mo>)</mo></mrow></math>",
+      "On trace la droite verticale d'équation <math><mi>x</mi><mo>=</mo><mi>k</mi></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-generalites-0013",
+    "question": "Graphiquement, à quoi correspondent les solutions de l'équation <math><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><mi>k</mi></math>\u00a0?",
+    "right": "Aux abscisses des points d'intersection de la courbe de <math><mi>f</mi></math> avec la droite horizontale d'équation <math><mi>y</mi><mo>=</mo><mi>k</mi></math>",
+    "wrong": [
+      "Aux ordonnées des points d'intersection de la courbe avec l'axe des abscisses",
+      "Aux abscisses des points de la courbe situés au-dessus de <math><mi>y</mi><mo>=</mo><mi>k</mi></math>",
+      "À la valeur <math><mi>k</mi></math> elle-même"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-generalites-0014",
+    "question": "Graphiquement, à quoi correspondent les solutions de l'inéquation <math><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>&lt;</mo><mi>k</mi></math>\u00a0?",
+    "right": "Aux abscisses des points de la courbe de <math><mi>f</mi></math> situés strictement en dessous de la droite d'équation <math><mi>y</mi><mo>=</mo><mi>k</mi></math>",
+    "wrong": [
+      "Aux abscisses des points de la courbe situés strictement au-dessus de la droite d'équation <math><mi>y</mi><mo>=</mo><mi>k</mi></math>",
+      "Aux ordonnées des points situés à gauche de <math><mi>x</mi><mo>=</mo><mi>k</mi></math>",
+      "Aux points d'intersection avec la droite <math><mi>y</mi><mo>=</mo><mi>k</mi></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-generalites-0015",
+    "question": "Graphiquement, à quoi correspondent les solutions de l'équation <math><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><mi>g</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow></math>\u00a0?",
+    "right": "Aux abscisses des points d'intersection des courbes représentatives de <math><mi>f</mi></math> et de <math><mi>g</mi></math>",
+    "wrong": [
+      "Aux ordonnées des points d'intersection des deux courbes",
+      "Aux valeurs où l'une des courbes est au-dessus de l'autre",
+      "À la somme <math><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>+</mo><mi>g</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-generalites-0016",
+    "question": "Graphiquement, à quoi correspondent les solutions de l'inéquation <math><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>&gt;</mo><mi>g</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow></math>\u00a0?",
+    "right": "Aux abscisses des points de la courbe de <math><mi>f</mi></math> situés strictement au-dessus de la courbe de <math><mi>g</mi></math>",
+    "wrong": [
+      "Aux abscisses des points pour lesquels la courbe de <math><mi>f</mi></math> est en dessous de celle de <math><mi>g</mi></math>",
+      "Aux points d'intersection des deux courbes",
+      "Aux valeurs positives de <math><mi>x</mi></math> uniquement"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-generalites-0017",
+    "question": "Quel est le premier préalable indispensable pour étudier si une fonction <math><mi>f</mi></math> est paire ou impaire\u00a0?",
+    "right": "Vérifier que son ensemble de définition <math><mi>𝒟</mi></math> est symétrique par rapport à <math><mn>0</mn></math> (pour tout <math><mi>x</mi><mo>∈</mo><mi>𝒟</mi></math>, <math><mo>-</mo><mi>x</mi><mo>∈</mo><mi>𝒟</mi></math>)",
+    "wrong": [
+      "Vérifier que <math><mi>f</mi><mrow><mo>(</mo><mn>0</mn><mo>)</mo></mrow><mo>=</mo><mn>0</mn></math>",
+      "Vérifier que la fonction est croissante sur <math><mi>ℝ</mi></math>",
+      "Vérifier que l'ensemble de définition est <math><mrow><mo>[</mo><mn>0</mn><mo>\u00a0;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></mrow></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-generalites-0018",
+    "question": "Quelle égalité caractérise une fonction <math><mi>f</mi></math> paire sur un ensemble symétrique par rapport à <math><mn>0</mn></math>\u00a0?",
+    "right": "Pour tout <math><mi>x</mi></math> de l'ensemble de définition, <math><mi>f</mi><mrow><mo>(</mo><mo>-</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow></math>",
+    "wrong": [
+      "Pour tout <math><mi>x</mi></math> de l'ensemble de définition, <math><mi>f</mi><mrow><mo>(</mo><mo>-</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><mo>-</mo><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow></math>",
+      "Pour tout <math><mi>x</mi></math>, <math><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>&gt;</mo><mn>0</mn></math>",
+      "Pour tout <math><mi>x</mi></math>, <math><mi>f</mi><mrow><mo>(</mo><mo>-</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><mfrac><mn>1</mn><mrow><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow></mrow></mfrac></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-generalites-0019",
+    "question": "Quelle égalité caractérise une fonction <math><mi>f</mi></math> impaire sur un ensemble symétrique par rapport à <math><mn>0</mn></math>\u00a0?",
+    "right": "Pour tout <math><mi>x</mi></math> de l'ensemble de définition, <math><mi>f</mi><mrow><mo>(</mo><mo>-</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><mo>-</mo><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow></math>",
+    "wrong": [
+      "Pour tout <math><mi>x</mi></math> de l'ensemble de définition, <math><mi>f</mi><mrow><mo>(</mo><mo>-</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow></math>",
+      "Pour tout <math><mi>x</mi></math>, <math><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>&lt;</mo><mn>0</mn></math>",
+      "Pour tout <math><mi>x</mi></math>, <math><mi>f</mi><mrow><mo>(</mo><mo>-</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><mi>x</mi></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-generalites-0020",
+    "question": "Quelle est la traduction géométrique de la parité d'une fonction paire dans un repère orthogonal\u00a0?",
+    "right": "Sa courbe représentative est symétrique par rapport à l'axe des ordonnées",
+    "wrong": [
+      "Sa courbe représentative est symétrique par rapport à l'origine du repère",
+      "Sa courbe représentative est symétrique par rapport à l'axe des abscisses",
+      "Sa courbe est une droite"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-generalites-0021",
+    "question": "Quelle est la traduction géométrique de l'imparité d'une fonction impaire dans un repère orthogonal\u00a0?",
+    "right": "Sa courbe représentative est symétrique par rapport à l'origine du repère <math><mi>O</mi></math>",
+    "wrong": [
+      "Sa courbe représentative est symétrique par rapport à l'axe des ordonnées",
+      "Sa courbe représentative est symétrique par rapport à l'axe des abscisses",
+      "Sa courbe est entièrement située au-dessus de l'axe des abscisses"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-generalites-0022",
+    "question": "Si <math><mi>f</mi></math> est une fonction impaire définie en <math><mn>0</mn></math>, que vaut nécessairement <math><mi>f</mi><mrow><mo>(</mo><mn>0</mn><mo>)</mo></mrow></math>\u00a0?",
+    "right": "<math><mn>0</mn></math>",
+    "wrong": [
+      "<math><mn>1</mn></math>",
+      "<math><mo>-</mo><mn>1</mn></math>",
+      "On ne peut pas le savoir"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-generalites-0023",
+    "question": "Vrai ou faux\u00a0? Toute fonction définie sur <math><mi>ℝ</mi></math> est soit paire, soit impaire.",
+    "right": "Faux",
+    "wrong": ["Vrai"]
+  },
+  {
+    "id": "maths-2de-fonctions-generalites-0024",
+    "question": "Quelle est la parité de la fonction <math><mi>f</mi></math> définie sur <math><mi>ℝ</mi></math> par <math><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><mn>3</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>5</mn></math>\u00a0?",
+    "right": "Paire",
+    "wrong": ["Impaire", "Ni paire ni impaire", "Constante"]
+  },
+  {
+    "id": "maths-2de-fonctions-generalites-0025",
+    "question": "Quelle est la parité de la fonction <math><mi>f</mi></math> définie sur <math><mi>ℝ</mi></math> par <math><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mi>x</mi></math>\u00a0?",
+    "right": "Ni paire ni impaire",
+    "wrong": ["Paire", "Impaire", "Paire et impaire à la fois"]
+  },
+  {
+    "id": "maths-2de-fonctions-generalites-0026",
+    "question": "Si <math><mi>f</mi></math> est une fonction paire et que <math><mi>f</mi><mrow><mo>(</mo><mn>4</mn><mo>)</mo></mrow><mo>=</mo><mn>7</mn></math>, que vaut <math><mi>f</mi><mrow><mo>(</mo><mo>-</mo><mn>4</mn><mo>)</mo></mrow></math>\u00a0?",
+    "right": "<math><mn>7</mn></math>",
+    "wrong": [
+      "<math><mo>-</mo><mn>7</mn></math>",
+      "<math><mfrac><mn>1</mn><mn>7</mn></mfrac></math>",
+      "<math><mn>0</mn></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-generalites-0027",
+    "question": "Si <math><mi>f</mi></math> est une fonction impaire et que <math><mi>f</mi><mrow><mo>(</mo><mn>3</mn><mo>)</mo></mrow><mo>=</mo><mo>-</mo><mn>5</mn></math>, que vaut <math><mi>f</mi><mrow><mo>(</mo><mo>-</mo><mn>3</mn><mo>)</mo></mrow></math>\u00a0?",
+    "right": "<math><mn>5</mn></math>",
+    "wrong": [
+      "<math><mo>-</mo><mn>5</mn></math>",
+      "<math><mn>3</mn></math>",
+      "<math><mo>-</mo><mn>3</mn></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-generalites-0028",
+    "question": "À quoi sert un tableau de signes en seconde\u00a0?",
+    "right": "À déterminer le signe d'une expression (souvent factorisée ou un quotient) selon les valeurs de <math><mi>x</mi></math> pour résoudre des inéquations",
+    "wrong": [
+      "À calculer la dérivée d'une fonction",
+      "À déterminer les intervalles sur lesquels une fonction est croissante ou décroissante",
+      "À calculer la moyenne d'une série statistique"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-generalites-0029",
+    "question": "Dans un tableau de signes, quelle valeur place-t-on sur la ligne de <math><mi>x</mi></math> pour le facteur <math><mrow><mo>(</mo><mn>2</mn><mi>x</mi><mo>-</mo><mn>6</mn><mo>)</mo></mrow></math>\u00a0?",
+    "right": "<math><mn>3</mn></math>",
+    "wrong": [
+      "<math><mo>-</mo><mn>3</mn></math>",
+      "<math><mn>6</mn></math>",
+      "<math><mn>2</mn></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-generalites-0030",
+    "question": "Dans un tableau de signes, quel signe place-t-on à droite de la racine <math><mo>-</mo><mn>2</mn></math> pour l'expression <math><mi>x</mi><mo>+</mo><mn>2</mn></math>\u00a0?",
+    "right": "Le signe <math><mo>+</mo></math> (même signe que le coefficient de <math><mi>x</mi></math>, qui vaut <math><mn>1</mn><mo>&gt;</mo><mn>0</mn></math>)",
+    "wrong": [
+      "Le signe <math><mo>-</mo></math> (même signe que la racine, qui vaut -2 < 0)",
+      "Toujours le signe <math><mo>-</mo></math> quelle que soit la pente",
+      "Le signe <math><mn>0</mn></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-generalites-0031",
+    "question": "Dans un tableau de signes, quelle symbolique utilise-t-on généralement pour une valeur interdite (qui annule un dénominateur)\u00a0?",
+    "right": "Une double barre verticale <math><mo>‖</mo></math>",
+    "wrong": [
+      "Un zéro <math><mn>0</mn></math>",
+      "Une flèche horizontale",
+      "Un point d'interrogation"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-generalites-0032",
+    "question": "Quelles sont les solutions de l'équation produit <math><mrow><mo>(</mo><mi>x</mi><mo>-</mo><mn>1</mn><mo>)</mo></mrow><mrow><mo>(</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>6</mn><mo>)</mo></mrow><mo>=</mo><mn>0</mn></math>\u00a0?",
+    "right": "<math><mi>x</mi><mo>=</mo><mn>1</mn></math> et <math><mi>x</mi><mo>=</mo><mo>-</mo><mn>3</mn></math>",
+    "wrong": [
+      "<math><mi>x</mi><mo>=</mo><mo>-</mo><mn>1</mn></math> et <math><mi>x</mi><mo>=</mo><mn>3</mn></math>",
+      "<math><mi>x</mi><mo>=</mo><mn>1</mn></math> et <math><mi>x</mi><mo>=</mo><mn>3</mn></math>",
+      "<math><mi>x</mi><mo>=</mo><mo>-</mo><mn>1</mn></math> et <math><mi>x</mi><mo>=</mo><mo>-</mo><mn>3</mn></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-generalites-0033",
+    "question": "Pour quelle valeur de <math><mi>x</mi></math> le quotient <math><mfrac><mrow><mi>x</mi><mo>+</mo><mn>4</mn></mrow><mrow><mi>x</mi><mo>-</mo><mn>2</mn></mrow></mfrac></math> est-il nul\u00a0?",
+    "right": "Pour <math><mi>x</mi><mo>=</mo><mo>-</mo><mn>4</mn></math>",
+    "wrong": [
+      "Pour <math><mi>x</mi><mo>=</mo><mn>2</mn></math>",
+      "Pour <math><mi>x</mi><mo>=</mo><mo>-</mo><mn>4</mn></math> et <math><mi>x</mi><mo>=</mo><mn>2</mn></math>",
+      "Jamais"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-generalites-0034",
+    "question": "Quel est l'ensemble des solutions de l'inéquation <math><mrow><mo>(</mo><mi>x</mi><mo>-</mo><mn>2</mn><mo>)</mo></mrow><mrow><mo>(</mo><mi>x</mi><mo>-</mo><mn>5</mn><mo>)</mo></mrow><mo>&lt;</mo><mn>0</mn></math>\u00a0?",
+    "right": "<math><mrow><mo>]</mo><mn>2</mn><mo>\u00a0;</mo><mn>5</mn><mo>[</mo></mrow></math>",
+    "wrong": [
+      "<math><mrow><mo>]</mo><mo>-</mo><mi>∞</mi><mo>\u00a0;</mo><mn>2</mn><mo>[</mo></mrow><mo>∪</mo><mrow><mo>]</mo><mn>5</mn><mo>\u00a0;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></mrow></math>",
+      "<math><mrow><mo>[</mo><mn>2</mn><mo>\u00a0;</mo><mn>5</mn><mo>]</mo></mrow></math>",
+      "<math><mrow><mo>]</mo><mo>-</mo><mi>∞</mi><mo>\u00a0;</mo><mn>5</mn><mo>[</mo></mrow></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-generalites-0035",
+    "question": "Quelles sont les antécédents de <math><mn>0</mn></math> par la fonction <math><mi>f</mi></math> définie sur <math><mi>ℝ</mi></math> par <math><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>-</mo><mn>9</mn></math>\u00a0?",
+    "right": "<math><mn>3</mn></math> et <math><mo>-</mo><mn>3</mn></math>",
+    "wrong": [
+      "<math><mn>3</mn></math> uniquement",
+      "<math><mn>81</mn></math> et <math><mo>-</mo><mn>81</mn></math>",
+      "Il n'y en a aucun"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-generalites-0036",
+    "question": "Quelle est l'allure de la représentation graphique d'une fonction définie uniquement sur <math><mi>ℕ</mi></math>\u00a0?",
+    "right": "Un ensemble de points isolés",
+    "wrong": [
+      "Une courbe continue sans interruption",
+      "Une droite passant obligatoirement par l'origine",
+      "Un segment reliant deux points"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-generalites-0037",
+    "question": "Lorsqu'une fonction modélise un phénomène dépendant du temps, quelle lettre est couramment utilisée pour désigner la variable\u00a0?",
+    "right": "<math><mi>t</mi></math>",
+    "wrong": [
+      "<math><mi>n</mi></math> systématiquement",
+      "<math><mi>x</mi></math>",
+      "<math><mi>k</mi></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-generalites-0038",
+    "question": "Vrai ou faux\u00a0? Résoudre graphiquement <math><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><mi>g</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow></math> donne toujours une valeur exacte sans aucune lecture approchée.",
+    "right": "Faux",
+    "wrong": ["Vrai"]
+  },
+  {
+    "id": "maths-2de-fonctions-generalites-0039",
+    "question": "À quoi correspond l'intersection de la courbe d'une fonction <math><mi>f</mi></math> avec l'axe des ordonnées (lorsque <math><mn>0</mn></math> est dans le domaine de définition)\u00a0?",
+    "right": "Au point de coordonnées <math><mrow><mo>(</mo><mn>0</mn><mo>\u00a0;</mo><mi>f</mi><mrow><mo>(</mo><mn>0</mn><mo>)</mo></mrow><mo>)</mo></mrow></math>",
+    "wrong": [
+      "Au point de coordonnées <math><mrow><mo>(</mo><mi>f</mi><mrow><mo>(</mo><mn>0</mn><mo>)</mo></mrow><mo>\u00a0;</mo><mn>0</mn><mo>)</mo></mrow></math>",
+      "À la solution de <math><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><mn>0</mn></math>",
+      "À un point où la courbe s'arrête nécessairement"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-generalites-0040",
+    "question": "Comment se notent les abscisses des points d'intersection de la courbe de <math><mi>f</mi></math> avec l'axe des abscisses\u00a0?",
+    "right": "Ce sont les solutions de l'équation <math><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><mn>0</mn></math> (les antécédents de <math><mn>0</mn></math>)",
+    "wrong": [
+      "Ce sont les images de <math><mn>0</mn></math> par <math><mi>f</mi></math>",
+      "Ce sont les valeurs où <math><mi>x</mi><mo>=</mo><mn>0</mn></math>",
+      "Ce sont les maximums de <math><mi>f</mi></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-generalites-0041",
+    "question": "Quel mathématicien du XVIIIe siècle a popularisé l'écriture <math><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow></math> pour désigner l'image de <math><mi>x</mi></math> par une fonction\u00a0?",
+    "right": "Leonhard Euler",
+    "wrong": ["Thalès de Milet", "Pythagore de Samos", "Euclide d'Alexandrie"]
+  },
+  {
+    "id": "maths-2de-fonctions-generalites-0042",
+    "question": "Si l'on écrit <math><mi>x</mi><mo>∈</mo><mrow><mo>]</mo><mo>-</mo><mn>2</mn><mo>\u00a0;</mo><mn>4</mn><mo>]</mo></mrow></math>, quelle double inégalité cela traduit-il\u00a0?",
+    "right": "<math><mo>-</mo><mn>2</mn><mo>&lt;</mo><mi>x</mi><mo>≤</mo><mn>4</mn></math>",
+    "wrong": [
+      "<math><mo>-</mo><mn>2</mn><mo>≤</mo><mi>x</mi><mo>&lt;</mo><mn>4</mn></math>",
+      "<math><mo>-</mo><mn>2</mn><mo>&lt;</mo><mi>x</mi><mo>&lt;</mo><mn>4</mn></math>",
+      "<math><mi>x</mi><mo>=</mo><mo>-</mo><mn>2</mn></math> ou <math><mi>x</mi><mo>=</mo><mn>4</mn></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-generalites-0043",
+    "question": "Comment note-t-on la réunion de deux intervalles disjoints <math><mrow><mo>]</mo><mo>-</mo><mi>∞</mi><mo>\u00a0;</mo><mn>1</mn><mo>[</mo></mrow></math> et <math><mrow><mo>]</mo><mn>3</mn><mo>\u00a0;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></mrow></math>\u00a0?",
+    "right": "<math><mrow><mo>]</mo><mo>-</mo><mi>∞</mi><mo>\u00a0;</mo><mn>1</mn><mo>[</mo></mrow><mo>∪</mo><mrow><mo>]</mo><mn>3</mn><mo>\u00a0;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></mrow></math>",
+    "wrong": [
+      "<math><mrow><mo>]</mo><mo>-</mo><mi>∞</mi><mo>\u00a0;</mo><mn>1</mn><mo>[</mo></mrow><mo>∩</mo><mrow><mo>]</mo><mn>3</mn><mo>\u00a0;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></mrow></math>",
+      "<math><mrow><mo>]</mo><mn>1</mn><mo>\u00a0;</mo><mn>3</mn><mo>[</mo></mrow></math>",
+      "<math><mrow><mo>[</mo><mn>1</mn><mo>\u00a0;</mo><mn>3</mn><mo>]</mo></mrow></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-generalites-0044",
+    "question": "Quel est l'ensemble de définition de la fonction <math><mi>f</mi></math> définie sur <math><mi>ℝ</mi></math> par <math><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><msup><mi>x</mi><mn>3</mn></msup><mo>-</mo><mn>4</mn><mi>x</mi><mo>+</mo><mn>1</mn></math>\u00a0?",
+    "right": "<math><mi>ℝ</mi></math>",
+    "wrong": [
+      "<math><mrow><mo>[</mo><mn>0</mn><mo>\u00a0;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></mrow></math>",
+      "<math><mi>ℝ</mi><mo>∖</mo><mrow><mo>{</mo><mn>0</mn><mo>}</mo></mrow></math>",
+      "<math><mrow><mo>]</mo><mo>-</mo><mn>4</mn><mo>\u00a0;</mo><mn>1</mn><mo>[</mo></mrow></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-generalites-0045",
+    "question": "Dans un tableau de valeurs d'une fonction <math><mi>f</mi></math>, si la ligne du haut indique <math><mi>x</mi><mo>=</mo><mn>2</mn></math> et la ligne du bas indique <math><mo>-</mo><mn>5</mn></math>, quelle phrase est exacte\u00a0?",
+    "right": "<math><mi>f</mi><mrow><mo>(</mo><mn>2</mn><mo>)</mo></mrow><mo>=</mo><mo>-</mo><mn>5</mn></math> (l'image de <math><mn>2</mn></math> est <math><mo>-</mo><mn>5</mn></math>)",
+    "wrong": [
+      "L'antécédent de <math><mn>2</mn></math> est <math><mo>-</mo><mn>5</mn></math>",
+      "<math><mi>f</mi><mrow><mo>(</mo><mo>-</mo><mn>5</mn><mo>)</mo></mrow><mo>=</mo><mn>2</mn></math>",
+      "La fonction s'annule en <math><mn>2</mn></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-generalites-0046",
+    "question": "Vrai ou faux\u00a0? Si deux courbes représentatives se coupent en un point d'abscisse <math><mn>1</mn></math> et d'ordonnée <math><mn>4</mn></math>, alors <math><mn>4</mn></math> est solution de <math><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><mi>g</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow></math>.",
+    "right": "Faux",
+    "wrong": ["Vrai"]
+  },
+  {
+    "id": "maths-2de-fonctions-generalites-0047",
+    "question": "Soit <math><mi>f</mi></math> définie sur <math><mi>ℝ</mi></math> par <math><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><msup><mrow><mo>(</mo><mi>x</mi><mo>-</mo><mn>2</mn><mo>)</mo></mrow><mn>2</mn></msup></math>. Quelle est l'image de <math><mn>5</mn></math> par <math><mi>f</mi></math>\u00a0?",
+    "right": "<math><mn>9</mn></math>",
+    "wrong": [
+      "<math><mn>3</mn></math>",
+      "<math><mn>49</mn></math>",
+      "<math><mo>-</mo><mn>9</mn></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-generalites-0048",
+    "question": "Quelle est la parité de la fonction <math><mi>f</mi></math> définie sur <math><mi>ℝ</mi></math> par <math><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><msup><mi>x</mi><mn>3</mn></msup><mo>-</mo><mn>2</mn><mi>x</mi></math>\u00a0?",
+    "right": "Impaire",
+    "wrong": ["Paire", "Ni paire ni impaire", "Constante"]
+  },
+  {
+    "id": "maths-2de-fonctions-generalites-0049",
+    "question": "Pourquoi utiliser Python ou un tableur dans l'étude des fonctions en 2de\u00a0?",
+    "right": "Pour calculer des images, générer des tableaux de valeurs ou tester l'aspect programme de calcul d'une fonction",
+    "wrong": [
+      "Uniquement pour tracer des figures géométriques sans formule",
+      "Pour remplacer la définition mathématique d'une fonction",
+      "Uniquement pour résoudre des équations du troisième degré par formule exacte"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-generalites-0050",
+    "question": "Quel est l'ensemble de définition de la fonction <math><mi>h</mi></math> définie par <math><mi>h</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><mfrac><mn>1</mn><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>-</mo><mn>1</mn></mrow></mfrac></math>\u00a0?",
+    "right": "<math><mi>ℝ</mi><mo>∖</mo><mrow><mo>{</mo><mo>-</mo><mn>1</mn><mo>\u00a0;</mo><mn>1</mn><mo>}</mo></mrow></math>",
+    "wrong": [
+      "<math><mi>ℝ</mi><mo>∖</mo><mrow><mo>{</mo><mn>1</mn><mo>}</mo></mrow></math>",
+      "<math><mi>ℝ</mi></math>",
+      "<math><mrow><mo>]</mo><mo>-</mo><mn>1</mn><mo>\u00a0;</mo><mn>1</mn><mo>[</mo></mrow></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-generalites-0051",
+    "question": "Quel mathématicien du XIXe siècle a formulé la définition moderne d'une fonction comme une correspondance associant à chaque valeur de <math><mi>x</mi></math> une unique valeur <math><mi>y</mi></math>\u00a0?",
+    "right": "Johann Peter Gustav Lejeune Dirichlet",
+    "wrong": ["René Descartes", "Blaise Pascal", "Euclide"]
+  }
+]

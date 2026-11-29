@@ -1,0 +1,494 @@
+[
+  {
+    "id": "maths-2de-fonctions-reference-0001",
+    "question": "Quel est l'ensemble de définition de la fonction carré <math><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup></math>\u00a0?",
+    "right": "<math><mi>ℝ</mi></math>",
+    "wrong": [
+      "<math><mrow><mo>[</mo><mn>0</mn><mo>\u00a0;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></mrow></math>",
+      "<math><mi>ℝ</mi><mo>∖</mo><mrow><mo>{</mo><mn>0</mn><mo>}</mo></mrow></math>",
+      "<math><mrow><mo>]</mo><mn>0</mn><mo>\u00a0;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></mrow></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-reference-0002",
+    "question": "Comment appelle-t-on la courbe représentative de la fonction carré dans un repère orthogonal\u00a0?",
+    "right": "Une parabole",
+    "wrong": [
+      "Une hyperbole",
+      "Une droite",
+      "Une demi-parabole"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-reference-0003",
+    "question": "Quelle est la parité de la fonction carré <math><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup></math>\u00a0?",
+    "right": "Elle est paire, car pour tout réel <math><mi>x</mi></math>, <math><msup><mrow><mo>(</mo><mo>-</mo><mi>x</mi><mo>)</mo></mrow><mn>2</mn></msup><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup></math>",
+    "wrong": [
+      "Elle est impaire, car <math><msup><mrow><mo>(</mo><mo>-</mo><mi>x</mi><mo>)</mo></mrow><mn>2</mn></msup><mo>=</mo><mo>-</mo><msup><mi>x</mi><mn>2</mn></msup></math>",
+      "Elle n'est ni paire ni impaire",
+      "Elle est paire uniquement sur <math><mrow><mo>[</mo><mn>0</mn><mo>\u00a0;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></mrow></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-reference-0004",
+    "question": "Quel est le signe de <math><msup><mi>x</mi><mn>2</mn></msup></math> pour tout nombre réel <math><mi>x</mi></math>\u00a0?",
+    "right": "Toujours positif ou nul (<math><msup><mi>x</mi><mn>2</mn></msup><mo>≥</mo><mn>0</mn></math>)",
+    "wrong": [
+      "Strictement positif (<math><msup><mi>x</mi><mn>2</mn></msup><mo>&gt;</mo><mn>0</mn></math>) pour tout <math><mi>x</mi></math>",
+      "Négatif lorsque <math><mi>x</mi><mo>&lt;</mo><mn>0</mn></math>",
+      "Toujours négatif ou nul"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-reference-0005",
+    "question": "Si <math><mi>a</mi></math> et <math><mi>b</mi></math> sont deux nombres réels tels que <math><mn>0</mn><mo>≤</mo><mi>a</mi><mo>&lt;</mo><mi>b</mi></math>, comment compare-t-on <math><msup><mi>a</mi><mn>2</mn></msup></math> et <math><msup><mi>b</mi><mn>2</mn></msup></math>\u00a0?",
+    "right": "<math><msup><mi>a</mi><mn>2</mn></msup><mo>&lt;</mo><msup><mi>b</mi><mn>2</mn></msup></math> (l'ordre est conservé)",
+    "wrong": [
+      "<math><msup><mi>a</mi><mn>2</mn></msup><mo>&gt;</mo><msup><mi>b</mi><mn>2</mn></msup></math> (l'ordre est inversé)",
+      "<math><msup><mi>a</mi><mn>2</mn></msup><mo>=</mo><msup><mi>b</mi><mn>2</mn></msup></math>",
+      "On ne peut pas les comparer sans connaître leurs valeurs"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-reference-0006",
+    "question": "Si <math><mi>a</mi></math> et <math><mi>b</mi></math> sont deux nombres réels négatifs tels que <math><mi>a</mi><mo>&lt;</mo><mi>b</mi><mo>≤</mo><mn>0</mn></math>, comment compare-t-on <math><msup><mi>a</mi><mn>2</mn></msup></math> et <math><msup><mi>b</mi><mn>2</mn></msup></math>\u00a0?",
+    "right": "<math><msup><mi>a</mi><mn>2</mn></msup><mo>&gt;</mo><msup><mi>b</mi><mn>2</mn></msup></math> (l'ordre est inversé)",
+    "wrong": [
+      "<math><msup><mi>a</mi><mn>2</mn></msup><mo>&lt;</mo><msup><mi>b</mi><mn>2</mn></msup></math> (l'ordre est conservé)",
+      "<math><msup><mi>a</mi><mn>2</mn></msup><mo>&lt;</mo><mn>0</mn></math>",
+      "<math><msup><mi>a</mi><mn>2</mn></msup><mo>=</mo><msup><mi>b</mi><mn>2</mn></msup></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-reference-0007",
+    "question": "Sans calculatrice, comment compare-t-on <math><msup><mrow><mo>(</mo><mo>-</mo><mn>3,4</mn><mo>)</mo></mrow><mn>2</mn></msup></math> et <math><msup><mrow><mo>(</mo><mo>-</mo><mn>3,1</mn><mo>)</mo></mrow><mn>2</mn></msup></math>\u00a0?",
+    "right": "<math><msup><mrow><mo>(</mo><mo>-</mo><mn>3,4</mn><mo>)</mo></mrow><mn>2</mn></msup><mo>&gt;</mo><msup><mrow><mo>(</mo><mo>-</mo><mn>3,1</mn><mo>)</mo></mrow><mn>2</mn></msup></math>",
+    "wrong": [
+      "<math><msup><mrow><mo>(</mo><mo>-</mo><mn>3,4</mn><mo>)</mo></mrow><mn>2</mn></msup><mo>&lt;</mo><msup><mrow><mo>(</mo><mo>-</mo><mn>3,1</mn><mo>)</mo></mrow><mn>2</mn></msup></math>",
+      "<math><msup><mrow><mo>(</mo><mo>-</mo><mn>3,4</mn><mo>)</mo></mrow><mn>2</mn></msup><mo>=</mo><msup><mrow><mo>(</mo><mo>-</mo><mn>3,1</mn><mo>)</mo></mrow><mn>2</mn></msup></math>",
+      "Les deux carrés sont négatifs"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-reference-0008",
+    "question": "Quelles sont les solutions dans <math><mi>ℝ</mi></math> de l'équation <math><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>16</mn></math>\u00a0?",
+    "right": "<math><mn>4</mn></math> et <math><mo>-</mo><mn>4</mn></math>",
+    "wrong": [
+      "<math><mn>4</mn></math> uniquement",
+      "<math><mn>8</mn></math> et <math><mo>-</mo><mn>8</mn></math>",
+      "<math><mn>256</mn></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-reference-0009",
+    "question": "Combien de solutions possède l'équation <math><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mo>-</mo><mn>9</mn></math> dans <math><mi>ℝ</mi></math>\u00a0?",
+    "right": "<math><mn>0</mn></math> solution (un carré réel ne peut pas être négatif)",
+    "wrong": [
+      "<math><mn>1</mn></math> solution (<math><mo>-</mo><mn>3</mn></math>)",
+      "<math><mn>2</mn></math> solutions (<math><mn>3</mn></math> et <math><mo>-</mo><mn>3</mn></math>)",
+      "Une infinité de solutions"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-reference-0010",
+    "question": "Quel est l'ensemble des solutions dans <math><mi>ℝ</mi></math> de l'inéquation <math><msup><mi>x</mi><mn>2</mn></msup><mo>≤</mo><mn>9</mn></math>\u00a0?",
+    "right": "<math><mrow><mo>[</mo><mo>-</mo><mn>3</mn><mo>\u00a0;</mo><mn>3</mn><mo>]</mo></mrow></math>",
+    "wrong": [
+      "<math><mrow><mo>]</mo><mo>-</mo><mi>∞</mi><mo>\u00a0;</mo><mn>3</mn><mo>]</mo></mrow></math>",
+      "<math><mrow><mo>]</mo><mo>-</mo><mi>∞</mi><mo>\u00a0;</mo><mo>-</mo><mn>3</mn><mo>]</mo></mrow><mo>∪</mo><mrow><mo>[</mo><mn>3</mn><mo>\u00a0;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></mrow></math>",
+      "<math><mrow><mo>[</mo><mn>0</mn><mo>\u00a0;</mo><mn>3</mn><mo>]</mo></mrow></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-reference-0011",
+    "question": "Quel est l'ensemble des solutions dans <math><mi>ℝ</mi></math> de l'inéquation <math><msup><mi>x</mi><mn>2</mn></msup><mo>&gt;</mo><mn>4</mn></math>\u00a0?",
+    "right": "<math><mrow><mo>]</mo><mo>-</mo><mi>∞</mi><mo>\u00a0;</mo><mo>-</mo><mn>2</mn><mo>[</mo></mrow><mo>∪</mo><mrow><mo>]</mo><mn>2</mn><mo>\u00a0;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></mrow></math>",
+    "wrong": [
+      "<math><mrow><mo>]</mo><mn>2</mn><mo>\u00a0;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></mrow></math>",
+      "<math><mrow><mo>]</mo><mo>-</mo><mn>2</mn><mo>\u00a0;</mo><mn>2</mn><mo>[</mo></mrow></math>",
+      "<math><mrow><mo>]</mo><mn>16</mn><mo>\u00a0;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></mrow></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-reference-0012",
+    "question": "Si <math><mi>x</mi><mo>∈</mo><mrow><mo>[</mo><mo>-</mo><mn>2</mn><mo>\u00a0;</mo><mn>3</mn><mo>]</mo></mrow></math>, quel est le meilleur encadrement possible de <math><msup><mi>x</mi><mn>2</mn></msup></math>\u00a0?",
+    "right": "<math><mn>0</mn><mo>≤</mo><msup><mi>x</mi><mn>2</mn></msup><mo>≤</mo><mn>9</mn></math>",
+    "wrong": [
+      "<math><mn>4</mn><mo>≤</mo><msup><mi>x</mi><mn>2</mn></msup><mo>≤</mo><mn>9</mn></math>",
+      "<math><mo>-</mo><mn>4</mn><mo>≤</mo><msup><mi>x</mi><mn>2</mn></msup><mo>≤</mo><mn>9</mn></math>",
+      "<math><mn>0</mn><mo>≤</mo><msup><mi>x</mi><mn>2</mn></msup><mo>≤</mo><mn>4</mn></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-reference-0013",
+    "question": "Quel est l'ensemble de définition de la fonction inverse <math><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><mfrac><mn>1</mn><mi>x</mi></mfrac></math>\u00a0?",
+    "right": "<math><msup><mi>ℝ</mi><mo>*</mo></msup></math> (c'est-à-dire <math><mrow><mo>]</mo><mo>-</mo><mi>∞</mi><mo>\u00a0;</mo><mn>0</mn><mo>[</mo></mrow><mo>∪</mo><mrow><mo>]</mo><mn>0</mn><mo>\u00a0;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></mrow></math>)",
+    "wrong": [
+      "<math><mi>ℝ</mi></math>",
+      "<math><mrow><mo>]</mo><mn>0</mn><mo>\u00a0;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></mrow></math>",
+      "<math><mrow><mo>[</mo><mn>0</mn><mo>\u00a0;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></mrow></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-reference-0014",
+    "question": "Comment appelle-t-on la courbe représentative de la fonction inverse dans un repère orthogonal\u00a0?",
+    "right": "Une hyperbole",
+    "wrong": [
+      "Une parabole",
+      "Une droite",
+      "Une sinusoïde"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-reference-0015",
+    "question": "Quelle est la parité de la fonction inverse <math><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><mfrac><mn>1</mn><mi>x</mi></mfrac></math>\u00a0?",
+    "right": "Elle est impaire, car pour tout <math><mi>x</mi><mo>≠</mo><mn>0</mn></math>, <math><mfrac><mn>1</mn><mrow><mo>-</mo><mi>x</mi></mrow></mfrac><mo>=</mo><mo>-</mo><mfrac><mn>1</mn><mi>x</mi></mfrac></math>",
+    "wrong": [
+      "Elle est paire",
+      "Elle n'est ni paire ni impaire",
+      "Elle est définie en <math><mn>0</mn></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-reference-0016",
+    "question": "Vrai ou faux\u00a0? La fonction inverse est décroissante sur <math><msup><mi>ℝ</mi><mo>*</mo></msup></math> tout entier.",
+    "right": "Faux",
+    "wrong": [
+      "Vrai"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-reference-0017",
+    "question": "Si <math><mi>a</mi></math> et <math><mi>b</mi></math> sont deux réels strictement positifs tels que <math><mn>0</mn><mo>&lt;</mo><mi>a</mi><mo>&lt;</mo><mi>b</mi></math>, comment compare-t-on <math><mfrac><mn>1</mn><mi>a</mi></mfrac></math> et <math><mfrac><mn>1</mn><mi>b</mi></mfrac></math>\u00a0?",
+    "right": "<math><mfrac><mn>1</mn><mi>a</mi></mfrac><mo>&gt;</mo><mfrac><mn>1</mn><mi>b</mi></mfrac></math> (l'ordre est inversé)",
+    "wrong": [
+      "<math><mfrac><mn>1</mn><mi>a</mi></mfrac><mo>&lt;</mo><mfrac><mn>1</mn><mi>b</mi></mfrac></math> (l'ordre est conservé)",
+      "<math><mfrac><mn>1</mn><mi>a</mi></mfrac><mo>=</mo><mfrac><mn>1</mn><mi>b</mi></mfrac></math>",
+      "<math><mfrac><mn>1</mn><mi>a</mi></mfrac><mo>&lt;</mo><mn>0</mn></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-reference-0018",
+    "question": "Si <math><mi>a</mi></math> et <math><mi>b</mi></math> sont deux réels strictement négatifs tels que <math><mi>a</mi><mo>&lt;</mo><mi>b</mi><mo>&lt;</mo><mn>0</mn></math>, comment compare-t-on <math><mfrac><mn>1</mn><mi>a</mi></mfrac></math> et <math><mfrac><mn>1</mn><mi>b</mi></mfrac></math>\u00a0?",
+    "right": "<math><mfrac><mn>1</mn><mi>a</mi></mfrac><mo>&gt;</mo><mfrac><mn>1</mn><mi>b</mi></mfrac></math> (l'ordre est inversé)",
+    "wrong": [
+      "<math><mfrac><mn>1</mn><mi>a</mi></mfrac><mo>&lt;</mo><mfrac><mn>1</mn><mi>b</mi></mfrac></math>",
+      "<math><mfrac><mn>1</mn><mi>a</mi></mfrac><mo>&gt;</mo><mn>0</mn></math>",
+      "<math><mfrac><mn>1</mn><mi>a</mi></mfrac><mo>=</mo><mo>-</mo><mfrac><mn>1</mn><mi>b</mi></mfrac></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-reference-0019",
+    "question": "Quelle est la solution de l'équation <math><mfrac><mn>1</mn><mi>x</mi></mfrac><mo>=</mo><mn>5</mn></math>\u00a0?",
+    "right": "<math><mi>x</mi><mo>=</mo><mfrac><mn>1</mn><mn>5</mn></mfrac></math> (soit <math><mn>0,2</mn></math>)",
+    "wrong": [
+      "<math><mi>x</mi><mo>=</mo><mn>5</mn></math>",
+      "<math><mi>x</mi><mo>=</mo><mo>-</mo><mn>5</mn></math>",
+      "<math><mi>x</mi><mo>=</mo><mo>-</mo><mfrac><mn>1</mn><mn>5</mn></mfrac></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-reference-0020",
+    "question": "Quel est l'ensemble des solutions dans <math><msup><mi>ℝ</mi><mo>*</mo></msup></math> de l'inéquation <math><mfrac><mn>1</mn><mi>x</mi></mfrac><mo>≥</mo><mn>2</mn></math>\u00a0?",
+    "right": "<math><mrow><mo>]</mo><mn>0</mn><mo>\u00a0;</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mo>]</mo></mrow></math>",
+    "wrong": [
+      "<math><mrow><mo>]</mo><mo>-</mo><mi>∞</mi><mo>\u00a0;</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mo>]</mo></mrow></math>",
+      "<math><mrow><mo>[</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mo>\u00a0;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></mrow></math>",
+      "<math><mrow><mo>[</mo><mn>2</mn><mo>\u00a0;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></mrow></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-reference-0021",
+    "question": "Quel est l'ensemble des solutions dans <math><msup><mi>ℝ</mi><mo>*</mo></msup></math> de l'inéquation <math><mfrac><mn>1</mn><mi>x</mi></mfrac><mo>&lt;</mo><mn>3</mn></math>\u00a0?",
+    "right": "<math><mrow><mo>]</mo><mo>-</mo><mi>∞</mi><mo>\u00a0;</mo><mn>0</mn><mo>[</mo></mrow><mo>∪</mo><mrow><mo>]</mo><mfrac><mn>1</mn><mn>3</mn></mfrac><mo>\u00a0;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></mrow></math>",
+    "wrong": [
+      "<math><mrow><mo>]</mo><mo>-</mo><mi>∞</mi><mo>\u00a0;</mo><mfrac><mn>1</mn><mn>3</mn></mfrac><mo>[</mo></mrow></math>",
+      "<math><mrow><mo>]</mo><mn>0</mn><mo>\u00a0;</mo><mfrac><mn>1</mn><mn>3</mn></mfrac><mo>[</mo></mrow></math>",
+      "<math><mrow><mo>]</mo><mn>3</mn><mo>\u00a0;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></mrow></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-reference-0022",
+    "question": "Quel est l'ensemble de définition de la fonction racine carrée <math><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><msqrt><mi>x</mi></msqrt></math>\u00a0?",
+    "right": "<math><mrow><mo>[</mo><mn>0</mn><mo>\u00a0;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></mrow></math>",
+    "wrong": [
+      "<math><mi>ℝ</mi></math>",
+      "<math><mrow><mo>]</mo><mn>0</mn><mo>\u00a0;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></mrow></math>",
+      "<math><mi>ℝ</mi><mo>∖</mo><mrow><mo>{</mo><mn>0</mn><mo>}</mo></mrow></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-reference-0023",
+    "question": "Quelle est la parité de la fonction racine carrée <math><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><msqrt><mi>x</mi></msqrt></math>\u00a0?",
+    "right": "Elle n'est ni paire ni impaire, car son ensemble de définition <math><mrow><mo>[</mo><mn>0</mn><mo>\u00a0;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></mrow></math> n'est pas symétrique par rapport à <math><mn>0</mn></math>",
+    "wrong": [
+      "Elle est paire",
+      "Elle est impaire",
+      "Elle est paire et impaire"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-reference-0024",
+    "question": "Si <math><mi>a</mi></math> et <math><mi>b</mi></math> sont deux réels positifs tels que <math><mn>0</mn><mo>≤</mo><mi>a</mi><mo>&lt;</mo><mi>b</mi></math>, comment compare-t-on <math><msqrt><mi>a</mi></msqrt></math> et <math><msqrt><mi>b</mi></msqrt></math>\u00a0?",
+    "right": "<math><msqrt><mi>a</mi></msqrt><mo>&lt;</mo><msqrt><mi>b</mi></msqrt></math> (la fonction racine carrée est strictement croissante sur <math><mrow><mo>[</mo><mn>0</mn><mo>\u00a0;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></mrow></math>)",
+    "wrong": [
+      "<math><msqrt><mi>a</mi></msqrt><mo>&gt;</mo><msqrt><mi>b</mi></msqrt></math>",
+      "<math><msqrt><mi>a</mi></msqrt><mo>=</mo><msqrt><mi>b</mi></msqrt></math>",
+      "L'ordre s'inverse pour <math><mi>a</mi><mo>&gt;</mo><mn>1</mn></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-reference-0025",
+    "question": "Quelle est la solution de l'équation <math><msqrt><mi>x</mi></msqrt><mo>=</mo><mn>7</mn></math>\u00a0?",
+    "right": "<math><mi>x</mi><mo>=</mo><mn>49</mn></math>",
+    "wrong": [
+      "<math><mi>x</mi><mo>=</mo><mn>49</mn></math> et <math><mi>x</mi><mo>=</mo><mo>-</mo><mn>49</mn></math>",
+      "<math><mi>x</mi><mo>=</mo><msqrt><mn>7</mn></msqrt></math>",
+      "<math><mi>x</mi><mo>=</mo><mn>14</mn></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-reference-0026",
+    "question": "Combien de solutions possède l'équation <math><msqrt><mi>x</mi></msqrt><mo>=</mo><mo>-</mo><mn>4</mn></math>\u00a0?",
+    "right": "<math><mn>0</mn></math> solution (une racine carrée est toujours positive ou nulle)",
+    "wrong": [
+      "<math><mn>1</mn></math> solution (<math><mi>x</mi><mo>=</mo><mn>16</mn></math>)",
+      "<math><mn>1</mn></math> solution (<math><mi>x</mi><mo>=</mo><mo>-</mo><mn>16</mn></math>)",
+      "<math><mn>2</mn></math> solutions (<math><mn>16</mn></math> et <math><mo>-</mo><mn>16</mn></math>)"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-reference-0027",
+    "question": "Quel est l'ensemble des solutions de l'inéquation <math><msqrt><mi>x</mi></msqrt><mo>≤</mo><mn>3</mn></math>\u00a0?",
+    "right": "<math><mrow><mo>[</mo><mn>0</mn><mo>\u00a0;</mo><mn>9</mn><mo>]</mo></mrow></math>",
+    "wrong": [
+      "<math><mrow><mo>]</mo><mo>-</mo><mi>∞</mi><mo>\u00a0;</mo><mn>9</mn><mo>]</mo></mrow></math>",
+      "<math><mrow><mo>[</mo><mo>-</mo><mn>9</mn><mo>\u00a0;</mo><mn>9</mn><mo>]</mo></mrow></math>",
+      "<math><mrow><mo>[</mo><mn>0</mn><mo>\u00a0;</mo><msqrt><mn>3</mn></msqrt><mo>]</mo></mrow></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-reference-0028",
+    "question": "Dans un repère orthonormé, par quelle transformation géométrique passe-t-on de la courbe de la fonction carré sur <math><mrow><mo>[</mo><mn>0</mn><mo>\u00a0;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></mrow></math> à la courbe de la fonction racine carrée\u00a0?",
+    "right": "Par la symétrie axiale par rapport à la droite d'équation <math><mi>y</mi><mo>=</mo><mi>x</mi></math>",
+    "wrong": [
+      "Par la symétrie axiale par rapport à l'axe des abscisses",
+      "Par la symétrie centrale de centre <math><mi>O</mi></math>",
+      "Par une translation verticale de <math><mn>1</mn></math> unité"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-reference-0029",
+    "question": "Quel est l'ensemble de définition de la fonction cube <math><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><msup><mi>x</mi><mn>3</mn></msup></math>\u00a0?",
+    "right": "<math><mi>ℝ</mi></math>",
+    "wrong": [
+      "<math><mrow><mo>[</mo><mn>0</mn><mo>\u00a0;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></mrow></math>",
+      "<math><mi>ℝ</mi><mo>∖</mo><mrow><mo>{</mo><mn>0</mn><mo>}</mo></mrow></math>",
+      "<math><mrow><mo>]</mo><mo>-</mo><mn>1</mn><mo>\u00a0;</mo><mn>1</mn><mo>[</mo></mrow></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-reference-0030",
+    "question": "Quelle est la parité de la fonction cube <math><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><msup><mi>x</mi><mn>3</mn></msup></math>\u00a0?",
+    "right": "Elle est impaire, car pour tout réel <math><mi>x</mi></math>, <math><msup><mrow><mo>(</mo><mo>-</mo><mi>x</mi><mo>)</mo></mrow><mn>3</mn></msup><mo>=</mo><mo>-</mo><msup><mi>x</mi><mn>3</mn></msup></math>",
+    "wrong": [
+      "Elle est paire",
+      "Elle n'est ni paire ni impaire",
+      "Elle est toujours positive"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-reference-0031",
+    "question": "Quel est le sens de variation de la fonction cube sur <math><mi>ℝ</mi></math>\u00a0?",
+    "right": "Elle est strictement croissante sur <math><mi>ℝ</mi></math> tout entier",
+    "wrong": [
+      "Elle est décroissante sur <math><mrow><mo>]</mo><mo>-</mo><mi>∞</mi><mo>\u00a0;</mo><mn>0</mn><mo>]</mo></mrow></math> puis croissante sur <math><mrow><mo>[</mo><mn>0</mn><mo>\u00a0;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></mrow></math>",
+      "Elle est strictement décroissante sur <math><mi>ℝ</mi></math>",
+      "Elle est croissante uniquement sur <math><mrow><mo>[</mo><mn>0</mn><mo>\u00a0;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></mrow></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-reference-0032",
+    "question": "Quelle est la solution dans <math><mi>ℝ</mi></math> de l'équation <math><msup><mi>x</mi><mn>3</mn></msup><mo>=</mo><mo>-</mo><mn>8</mn></math>\u00a0?",
+    "right": "<math><mi>x</mi><mo>=</mo><mo>-</mo><mn>2</mn></math>",
+    "wrong": [
+      "Il n'y a pas de solution dans <math><mi>ℝ</mi></math>",
+      "<math><mi>x</mi><mo>=</mo><mo>-</mo><mn>2</mn></math> et <math><mi>x</mi><mo>=</mo><mn>2</mn></math>",
+      "<math><mi>x</mi><mo>=</mo><mo>-</mo><mfrac><mn>8</mn><mn>3</mn></mfrac></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-reference-0033",
+    "question": "Quel est l'ensemble des solutions dans <math><mi>ℝ</mi></math> de l'inéquation <math><msup><mi>x</mi><mn>3</mn></msup><mo>&lt;</mo><mn>27</mn></math>\u00a0?",
+    "right": "<math><mrow><mo>]</mo><mo>-</mo><mi>∞</mi><mo>\u00a0;</mo><mn>3</mn><mo>[</mo></mrow></math>",
+    "wrong": [
+      "<math><mrow><mo>]</mo><mo>-</mo><mn>3</mn><mo>\u00a0;</mo><mn>3</mn><mo>[</mo></mrow></math>",
+      "<math><mrow><mo>]</mo><mn>0</mn><mo>\u00a0;</mo><mn>3</mn><mo>[</mo></mrow></math>",
+      "<math><mrow><mo>]</mo><mn>3</mn><mo>\u00a0;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></mrow></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-reference-0034",
+    "question": "Pour <math><mn>0</mn><mo>&lt;</mo><mi>x</mi><mo>&lt;</mo><mn>1</mn></math>, dans quel ordre se rangent les nombres <math><mi>x</mi></math>, <math><msup><mi>x</mi><mn>2</mn></msup></math> et <math><msup><mi>x</mi><mn>3</mn></msup></math>\u00a0?",
+    "right": "<math><msup><mi>x</mi><mn>3</mn></msup><mo>&lt;</mo><msup><mi>x</mi><mn>2</mn></msup><mo>&lt;</mo><mi>x</mi></math>",
+    "wrong": [
+      "<math><mi>x</mi><mo>&lt;</mo><msup><mi>x</mi><mn>2</mn></msup><mo>&lt;</mo><msup><mi>x</mi><mn>3</mn></msup></math>",
+      "<math><msup><mi>x</mi><mn>2</mn></msup><mo>&lt;</mo><msup><mi>x</mi><mn>3</mn></msup><mo>&lt;</mo><mi>x</mi></math>",
+      "<math><mi>x</mi><mo>&lt;</mo><msup><mi>x</mi><mn>3</mn></msup><mo>&lt;</mo><msup><mi>x</mi><mn>2</mn></msup></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-reference-0035",
+    "question": "Pour <math><mi>x</mi><mo>&gt;</mo><mn>1</mn></math>, dans quel ordre se rangent les nombres <math><mi>x</mi></math>, <math><msup><mi>x</mi><mn>2</mn></msup></math> et <math><msup><mi>x</mi><mn>3</mn></msup></math>\u00a0?",
+    "right": "<math><mi>x</mi><mo>&lt;</mo><msup><mi>x</mi><mn>2</mn></msup><mo>&lt;</mo><msup><mi>x</mi><mn>3</mn></msup></math>",
+    "wrong": [
+      "<math><msup><mi>x</mi><mn>3</mn></msup><mo>&lt;</mo><msup><mi>x</mi><mn>2</mn></msup><mo>&lt;</mo><mi>x</mi></math>",
+      "<math><msup><mi>x</mi><mn>2</mn></msup><mo>&lt;</mo><mi>x</mi><mo>&lt;</mo><msup><mi>x</mi><mn>3</mn></msup></math>",
+      "Ils sont égaux"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-reference-0036",
+    "question": "Pour quelles valeurs de <math><mi>x</mi><mo>≥</mo><mn>0</mn></math> les trois courbes d'équation <math><mi>y</mi><mo>=</mo><mi>x</mi></math>, <math><mi>y</mi><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup></math> et <math><mi>y</mi><mo>=</mo><msup><mi>x</mi><mn>3</mn></msup></math> se coupent-elles\u00a0?",
+    "right": "Pour <math><mi>x</mi><mo>=</mo><mn>0</mn></math> et <math><mi>x</mi><mo>=</mo><mn>1</mn></math>",
+    "wrong": [
+      "Uniquement pour <math><mi>x</mi><mo>=</mo><mn>0</mn></math>",
+      "Uniquement pour <math><mi>x</mi><mo>=</mo><mn>1</mn></math>",
+      "Pour <math><mi>x</mi><mo>=</mo><mn>0</mn></math>, <math><mi>x</mi><mo>=</mo><mn>1</mn></math> et <math><mi>x</mi><mo>=</mo><mn>2</mn></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-reference-0037",
+    "question": "Sur l'intervalle <math><mrow><mo>]</mo><mn>0</mn><mo>\u00a0;</mo><mn>1</mn><mo>[</mo></mrow></math>, quelle est la position relative de la courbe de la fonction carré (<math><mi>y</mi><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup></math>) par rapport à la droite d'équation <math><mi>y</mi><mo>=</mo><mi>x</mi></math>\u00a0?",
+    "right": "La parabole <math><mi>y</mi><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup></math> est strictement en dessous de la droite <math><mi>y</mi><mo>=</mo><mi>x</mi></math>",
+    "wrong": [
+      "La parabole <math><mi>y</mi><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup></math> est strictement au-dessus de la droite <math><mi>y</mi><mo>=</mo><mi>x</mi></math>",
+      "Les deux courbes sont confondues",
+      "La parabole est en dessous de l'axe des abscisses"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-reference-0038",
+    "question": "Sans calculatrice, quel est le plus grand nombre entre <math><mn>0,7</mn></math>, <math><msup><mn>0,7</mn><mn>2</mn></msup></math> et <math><msup><mn>0,7</mn><mn>3</mn></msup></math>\u00a0?",
+    "right": "<math><mn>0,7</mn></math>",
+    "wrong": [
+      "<math><msup><mn>0,7</mn><mn>3</mn></msup></math>",
+      "<math><msup><mn>0,7</mn><mn>2</mn></msup></math>",
+      "Ils sont tous égaux"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-reference-0039",
+    "question": "Sans calculatrice, quel est le plus petit nombre entre <math><mn>1,3</mn></math>, <math><msup><mn>1,3</mn><mn>2</mn></msup></math> et <math><msup><mn>1,3</mn><mn>3</mn></msup></math>\u00a0?",
+    "right": "<math><mn>1,3</mn></math>",
+    "wrong": [
+      "<math><msup><mn>1,3</mn><mn>3</mn></msup></math>",
+      "<math><msup><mn>1,3</mn><mn>2</mn></msup></math>",
+      "<math><mn>0</mn></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-reference-0040",
+    "question": "Pour <math><mn>0</mn><mo>&lt;</mo><mi>x</mi><mo>&lt;</mo><mn>1</mn></math>, comment compare-t-on <math><msqrt><mi>x</mi></msqrt></math> et <math><mi>x</mi></math>\u00a0?",
+    "right": "<math><mi>x</mi><mo>&lt;</mo><msqrt><mi>x</mi></msqrt></math>",
+    "wrong": [
+      "<math><msqrt><mi>x</mi></msqrt><mo>&lt;</mo><mi>x</mi></math>",
+      "<math><msqrt><mi>x</mi></msqrt><mo>=</mo><mi>x</mi></math>",
+      "<math><msqrt><mi>x</mi></msqrt><mo>&gt;</mo><mn>1</mn></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-reference-0041",
+    "question": "Vrai ou faux\u00a0? Si <math><msup><mi>a</mi><mn>2</mn></msup><mo>=</mo><msup><mi>b</mi><mn>2</mn></msup></math>, alors on a nécessairement <math><mi>a</mi><mo>=</mo><mi>b</mi></math>.",
+    "right": "Faux",
+    "wrong": [
+      "Vrai"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-reference-0042",
+    "question": "Vrai ou faux\u00a0? Si <math><msup><mi>a</mi><mn>3</mn></msup><mo>=</mo><msup><mi>b</mi><mn>3</mn></msup></math> avec <math><mi>a</mi></math> et <math><mi>b</mi></math> réels, alors on a nécessairement <math><mi>a</mi><mo>=</mo><mi>b</mi></math>.",
+    "right": "Vrai",
+    "wrong": [
+      "Faux"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-reference-0043",
+    "question": "Quelle est la valeur de <math><msqrt><msup><mrow><mo>(</mo><mo>-</mo><mn>5</mn><mo>)</mo></mrow><mn>2</mn></msup></msqrt></math>\u00a0?",
+    "right": "<math><mn>5</mn></math>",
+    "wrong": [
+      "<math><mo>-</mo><mn>5</mn></math>",
+      "<math><mn>25</mn></math>",
+      "Ce nombre n'existe pas"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-reference-0044",
+    "question": "Quelles sont les solutions de l'équation <math><mfrac><mn>1</mn><mi>x</mi></mfrac><mo>=</mo><mi>x</mi></math> dans <math><msup><mi>ℝ</mi><mo>*</mo></msup></math>\u00a0?",
+    "right": "<math><mi>x</mi><mo>=</mo><mn>1</mn></math> et <math><mi>x</mi><mo>=</mo><mo>-</mo><mn>1</mn></math>",
+    "wrong": [
+      "<math><mi>x</mi><mo>=</mo><mn>1</mn></math> uniquement",
+      "<math><mi>x</mi><mo>=</mo><mn>0</mn></math>",
+      "Il n'y a aucune solution"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-reference-0045",
+    "question": "Quel est le point d'intersection de la parabole <math><mi>y</mi><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup></math> avec l'axe des ordonnées\u00a0?",
+    "right": "L'origine <math><mi>O</mi><mrow><mo>(</mo><mn>0</mn><mo>\u00a0;</mo><mn>0</mn><mo>)</mo></mrow></math> (qui est aussi le sommet de la parabole)",
+    "wrong": [
+      "Le point <math><mrow><mo>(</mo><mn>0</mn><mo>\u00a0;</mo><mn>1</mn><mo>)</mo></mrow></math>",
+      "Le point <math><mrow><mo>(</mo><mn>1</mn><mo>\u00a0;</mo><mn>0</mn><mo>)</mo></mrow></math>",
+      "Elle ne coupe pas l'axe des ordonnées"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-reference-0046",
+    "question": "L'hyperbole d'équation <math><mi>y</mi><mo>=</mo><mfrac><mn>1</mn><mi>x</mi></mfrac></math> coupe-t-elle l'axe des abscisses ou l'axe des ordonnées ?",
+    "right": "Non : l’axe des ordonnées correspond à <math><mi>x</mi><mo>=</mo><mn>0</mn></math>, valeur interdite dans <math><mi>y</mi><mo>=</mo><mfrac><mn>1</mn><mi>x</mi></mfrac></math> ; l’axe des abscisses correspond à <math><mi>y</mi><mo>=</mo><mn>0</mn></math>, ce qui imposerait <math><mfrac><mn>1</mn><mi>x</mi></mfrac><mo>=</mo><mn>0</mn></math>, équation sans solution.",
+    "wrong": [
+      "Oui, elle les coupe à l'origine <math><mi>O</mi><mrow><mo>(</mo><mn>0</mn><mo> ;</mo><mn>0</mn><mo>)</mo></mrow></math>",
+      "Elle coupe uniquement l'axe des abscisses en <math><mrow><mo>(</mo><mn>1</mn><mo> ;</mo><mn>0</mn><mo>)</mo></mrow></math>",
+      "Elle coupe uniquement l'axe des ordonnées en <math><mrow><mo>(</mo><mn>0</mn><mo> ;</mo><mn>1</mn><mo>)</mo></mrow></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-reference-0047",
+    "question": "Sans calculatrice, comment compare-t-on <math><msqrt><mn>7</mn></msqrt></math> et <math><msqrt><mn>11</mn></msqrt></math>\u00a0?",
+    "right": "<math><msqrt><mn>7</mn></msqrt><mo>&lt;</mo><msqrt><mn>11</mn></msqrt></math>",
+    "wrong": [
+      "<math><msqrt><mn>7</mn></msqrt><mo>&gt;</mo><msqrt><mn>11</mn></msqrt></math>",
+      "<math><msqrt><mn>7</mn></msqrt><mo>=</mo><msqrt><mn>11</mn></msqrt></math>",
+      "On ne peut pas le savoir sans décimales"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-reference-0048",
+    "question": "Si <math><mi>x</mi><mo>∈</mo><mrow><mo>[</mo><mn>2</mn><mo>\u00a0;</mo><mn>5</mn><mo>]</mo></mrow></math>, quel encadrement obtient-on pour <math><mfrac><mn>1</mn><mi>x</mi></mfrac></math>\u00a0?",
+    "right": "<math><mfrac><mn>1</mn><mn>5</mn></mfrac><mo>≤</mo><mfrac><mn>1</mn><mi>x</mi></mfrac><mo>≤</mo><mfrac><mn>1</mn><mn>2</mn></mfrac></math>",
+    "wrong": [
+      "<math><mfrac><mn>1</mn><mn>2</mn></mfrac><mo>≤</mo><mfrac><mn>1</mn><mi>x</mi></mfrac><mo>≤</mo><mfrac><mn>1</mn><mn>5</mn></mfrac></math>",
+      "<math><mn>2</mn><mo>≤</mo><mfrac><mn>1</mn><mi>x</mi></mfrac><mo>≤</mo><mn>5</mn></math>",
+      "<math><mo>-</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mo>≤</mo><mfrac><mn>1</mn><mi>x</mi></mfrac><mo>≤</mo><mo>-</mo><mfrac><mn>1</mn><mn>5</mn></mfrac></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-reference-0049",
+    "question": "Si <math><mi>x</mi><mo>∈</mo><mrow><mo>[</mo><mn>4</mn><mo>\u00a0;</mo><mn>25</mn><mo>]</mo></mrow></math>, quel encadrement obtient-on pour <math><msqrt><mi>x</mi></msqrt></math>\u00a0?",
+    "right": "<math><mn>2</mn><mo>≤</mo><msqrt><mi>x</mi></msqrt><mo>≤</mo><mn>5</mn></math>",
+    "wrong": [
+      "<math><mn>5</mn><mo>≤</mo><msqrt><mi>x</mi></msqrt><mo>≤</mo><mn>2</mn></math>",
+      "<math><mn>16</mn><mo>≤</mo><msqrt><mi>x</mi></msqrt><mo>≤</mo><mn>625</mn></math>",
+      "<math><mo>-</mo><mn>5</mn><mo>≤</mo><msqrt><mi>x</mi></msqrt><mo>≤</mo><mn>5</mn></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-reference-0050",
+    "question": "Vrai ou faux\u00a0? Sur <math><mrow><mo>]</mo><mo>-</mo><mi>∞</mi><mo>\u00a0;</mo><mn>0</mn><mo>[</mo></mrow></math>, les valeurs prises par la fonction cube <math><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><msup><mi>x</mi><mn>3</mn></msup></math> sont strictement négatives.",
+    "right": "Vrai",
+    "wrong": [
+      "Faux"
+    ]
+  }
+]

@@ -5,21 +5,54 @@ export const quizCatalog = [
         id: "maths-2de",
         label: "Mathématiques - 2de",
         topics: [
+            // Fonctions
+            {
+                id: "maths-2de-fonctions-generalites",
+                label: "Fonctions - Généralités et représentations",
+                file: dataFile("maths-2de/fonctions/fonctions-generalites.json")
+            },
+            {
+                id: "maths-2de-fonctions-reference",
+                label: "Fonctions - Fonctions de référence",
+                file: dataFile("maths-2de/fonctions/fonctions-reference.json")
+            },
+            {
+                id: "maths-2de-fonctions-variations",
+                label: "Fonctions - Variations et extremums",
+                file: dataFile("maths-2de/fonctions/fonctions-variations.json")
+            },
+            // Géométrie
+            {
+                id: "maths-2de-droites-plan",
+                label: "Géométrie - Droites du plan",
+                file: dataFile("maths-2de/geometrie/droites-plan.json")
+            },
+            {
+                id: "maths-2de-geometrie-plane",
+                label: "Géométrie - Configurations, repérage, projeté orthogonal et trigonométrie",
+                file: dataFile("maths-2de/geometrie/geometrie-plane.json")
+            },
+            {
+                id: "maths-2de-vecteurs",
+                label: "Géométrie - Vecteurs du plan",
+                file: dataFile("maths-2de/geometrie/vecteurs.json")
+            },
+            // Nombres et calculs
             {
                 id: "maths-2de-algebre",
-                label: "Algèbre",
+                label: "Nombres et calculs - Algèbre",
                 file: dataFile("maths-2de/nombres-et-calculs-algebre/algebre.json")
             },
             {
                 id: "maths-2de-arithmetique",
-                label: "Arithmétique",
+                label: "Nombres et calculs - Arithmétique",
                 file: dataFile("maths-2de/nombres-et-calculs-algebre/arithmetique.json")
             },
             {
                 id: "maths-2de-nombres-reels",
-                label: "Nombres réels",
+                label: "Nombres et calculs - Nombres réels",
                 file: dataFile("maths-2de/nombres-et-calculs-algebre/nombres-reels.json")
-            },
+            }
         ]
     },
     {

@@ -1,0 +1,492 @@
+[
+  {
+    "id": "maths-2de-droites-plan-0001",
+    "question": "Qu'est-ce qu'un vecteur directeur d'une droite <math><mi>d</mi></math>\u00a0?",
+    "right": "Un vecteur non nul qui a la même direction que la droite <math><mi>d</mi></math>",
+    "wrong": [
+      "Un vecteur perpendiculaire à la droite <math><mi>d</mi></math>",
+      "Un vecteur de norme égale à <math><mn>1</mn></math> parallèle à <math><mi>d</mi></math>",
+      "Un vecteur reliant l'origine du repère à la droite <math><mi>d</mi></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-droites-plan-0002",
+    "question": "Vrai ou faux\u00a0? Une droite possède une infinité de vecteurs directeurs, tous colinéaires entre eux.",
+    "right": "Vrai",
+    "wrong": [
+      "Faux"
+    ]
+  },
+  {
+    "id": "maths-2de-droites-plan-0003",
+    "question": "Dans un repère, quelle est la forme générale d'une équation cartésienne d'une droite <math><mi>d</mi></math>\u00a0?",
+    "right": "<math><mi>a</mi><mi>x</mi><mo>+</mo><mi>b</mi><mi>y</mi><mo>+</mo><mi>c</mi><mo>=</mo><mn>0</mn></math> avec <math><mrow><mo>(</mo><mi>a</mi><mo>\u00a0;</mo><mi>b</mi><mo>)</mo></mrow><mo>≠</mo><mrow><mo>(</mo><mn>0</mn><mo>\u00a0;</mo><mn>0</mn><mo>)</mo></mrow></math>",
+    "wrong": [
+      "<math><mi>y</mi><mo>=</mo><mi>a</mi><mi>x</mi><mo>+</mo><mi>b</mi></math> uniquement",
+      "<math><mi>a</mi><mi>x</mi><mo>+</mo><mi>b</mi><mi>y</mi><mo>=</mo><mn>1</mn></math> uniquement",
+      "<math><mi>a</mi><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mi>b</mi><mi>y</mi><mo>+</mo><mi>c</mi><mo>=</mo><mn>0</mn></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-droites-plan-0004",
+    "question": "Si une droite <math><mi>d</mi></math> a pour équation cartésienne <math><mi>a</mi><mi>x</mi><mo>+</mo><mi>b</mi><mi>y</mi><mo>+</mo><mi>c</mi><mo>=</mo><mn>0</mn></math>, quelles sont les coordonnées d'un vecteur directeur de <math><mi>d</mi></math>\u00a0?",
+    "right": "<math><mover><mi>u</mi><mo>→</mo></mover><mrow><mo>(</mo><mo>-</mo><mi>b</mi><mo>\u00a0;</mo><mi>a</mi><mo>)</mo></mrow></math>",
+    "wrong": [
+      "<math><mover><mi>u</mi><mo>→</mo></mover><mrow><mo>(</mo><mi>a</mi><mo>\u00a0;</mo><mi>b</mi><mo>)</mo></mrow></math>",
+      "<math><mover><mi>u</mi><mo>→</mo></mover><mrow><mo>(</mo><mi>b</mi><mo>\u00a0;</mo><mi>a</mi><mo>)</mo></mrow></math>",
+      "<math><mover><mi>u</mi><mo>→</mo></mover><mrow><mo>(</mo><mo>-</mo><mi>a</mi><mo>\u00a0;</mo><mi>b</mi><mo>)</mo></mrow></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-droites-plan-0005",
+    "question": "Soit la droite <math><mi>d</mi></math> d'équation <math><mn>3</mn><mi>x</mi><mo>-</mo><mn>2</mn><mi>y</mi><mo>+</mo><mn>5</mn><mo>=</mo><mn>0</mn></math>. Quelles sont les coordonnées d'un vecteur directeur de <math><mi>d</mi></math>\u00a0?",
+    "right": "<math><mrow><mo>(</mo><mn>2</mn><mo>\u00a0;</mo><mn>3</mn><mo>)</mo></mrow></math>",
+    "wrong": [
+      "<math><mrow><mo>(</mo><mn>3</mn><mo>\u00a0;</mo><mo>-</mo><mn>2</mn><mo>)</mo></mrow></math>",
+      "<math><mrow><mo>(</mo><mo>-</mo><mn>3</mn><mo>\u00a0;</mo><mo>-</mo><mn>2</mn><mo>)</mo></mrow></math>",
+      "<math><mrow><mo>(</mo><mn>3</mn><mo>\u00a0;</mo><mn>2</mn><mo>)</mo></mrow></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-droites-plan-0006",
+    "question": "Soit la droite <math><mi>d</mi></math> d'équation <math><mn>4</mn><mi>x</mi><mo>+</mo><mi>y</mi><mo>-</mo><mn>1</mn><mo>=</mo><mn>0</mn></math>. Quelles sont les coordonnées d'un vecteur directeur de <math><mi>d</mi></math>\u00a0?",
+    "right": "<math><mrow><mo>(</mo><mo>-</mo><mn>1</mn><mo>\u00a0;</mo><mn>4</mn><mo>)</mo></mrow></math>",
+    "wrong": [
+      "<math><mrow><mo>(</mo><mn>4</mn><mo>\u00a0;</mo><mn>1</mn><mo>)</mo></mrow></math>",
+      "<math><mrow><mo>(</mo><mn>1</mn><mo>\u00a0;</mo><mn>4</mn><mo>)</mo></mrow></math>",
+      "<math><mrow><mo>(</mo><mo>-</mo><mn>4</mn><mo>\u00a0;</mo><mn>1</mn><mo>)</mo></mrow></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-droites-plan-0007",
+    "question": "Quelle est l'équation réduite d'une droite non parallèle à l'axe des ordonnées\u00a0?",
+    "right": "<math><mi>y</mi><mo>=</mo><mi>m</mi><mi>x</mi><mo>+</mo><mi>p</mi></math>",
+    "wrong": [
+      "<math><mi>x</mi><mo>=</mo><mi>c</mi></math>",
+      "<math><mi>a</mi><mi>x</mi><mo>+</mo><mi>b</mi><mi>y</mi><mo>+</mo><mi>c</mi><mo>=</mo><mn>0</mn></math>",
+      "<math><mi>y</mi><mo>=</mo><mi>m</mi><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mi>p</mi></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-droites-plan-0008",
+    "question": "Dans l'équation réduite <math><mi>y</mi><mo>=</mo><mi>m</mi><mi>x</mi><mo>+</mo><mi>p</mi></math>, que représente le nombre <math><mi>m</mi></math>\u00a0?",
+    "right": "La pente (ou coefficient directeur) de la droite",
+    "wrong": [
+      "L'ordonnée à l'origine de la droite",
+      "L'abscisse à l'origine de la droite",
+      "La norme d'un vecteur directeur"
+    ]
+  },
+  {
+    "id": "maths-2de-droites-plan-0009",
+    "question": "Dans l'équation réduite <math><mi>y</mi><mo>=</mo><mi>m</mi><mi>x</mi><mo>+</mo><mi>p</mi></math>, que représente le nombre <math><mi>p</mi></math>\u00a0?",
+    "right": "L'ordonnée à l'origine (ordonnée du point d'abscisse <math><mn>0</mn></math>)",
+    "wrong": [
+      "La pente de la droite",
+      "L'abscisse du point d'intersection avec l'axe des abscisses",
+      "Le pas de graduation du repère"
+    ]
+  },
+  {
+    "id": "maths-2de-droites-plan-0010",
+    "question": "Quelle est la particularité d'une droite parallèle à l'axe des ordonnées\u00a0?",
+    "right": "Elle n'a pas d'équation réduite de la forme <math><mi>y</mi><mo>=</mo><mi>m</mi><mi>x</mi><mo>+</mo><mi>p</mi></math>, son équation est de la forme <math><mi>x</mi><mo>=</mo><mi>c</mi></math>",
+    "wrong": [
+      "Son équation réduite est <math><mi>y</mi><mo>=</mo><mi>c</mi></math>",
+      "Sa pente est égale à <math><mn>0</mn></math>",
+      "Elle n'a pas d'équation cartésienne"
+    ]
+  },
+  {
+    "id": "maths-2de-droites-plan-0011",
+    "question": "Quelle est l'équation réduite de la droite d'équation cartésienne <math><mn>2</mn><mi>x</mi><mo>+</mo><mi>y</mi><mo>-</mo><mn>3</mn><mo>=</mo><mn>0</mn></math>\u00a0?",
+    "right": "<math><mi>y</mi><mo>=</mo><mo>-</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>3</mn></math>",
+    "wrong": [
+      "<math><mi>y</mi><mo>=</mo><mn>2</mn><mi>x</mi><mo>-</mo><mn>3</mn></math>",
+      "<math><mi>y</mi><mo>=</mo><mo>-</mo><mn>2</mn><mi>x</mi><mo>-</mo><mn>3</mn></math>",
+      "<math><mi>y</mi><mo>=</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>x</mi><mo>+</mo><mn>3</mn></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-droites-plan-0012",
+    "question": "Quelle est la pente de la droite d'équation réduite <math><mi>y</mi><mo>=</mo><mo>-</mo><mn>4</mn><mi>x</mi><mo>+</mo><mn>7</mn></math>\u00a0?",
+    "right": "<math><mo>-</mo><mn>4</mn></math>",
+    "wrong": [
+      "<math><mn>7</mn></math>",
+      "<math><mn>4</mn></math>",
+      "<math><mo>-</mo><mn>7</mn></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-droites-plan-0013",
+    "question": "Si une droite a pour pente <math><mi>m</mi><mo>=</mo><mn>3</mn></math>, quelles sont les coordonnées d'un vecteur directeur de cette droite\u00a0?",
+    "right": "<math><mover><mi>u</mi><mo>→</mo></mover><mrow><mo>(</mo><mn>1</mn><mo>\u00a0;</mo><mn>3</mn><mo>)</mo></mrow></math>",
+    "wrong": [
+      "<math><mover><mi>u</mi><mo>→</mo></mover><mrow><mo>(</mo><mn>3</mn><mo>\u00a0;</mo><mn>1</mn><mo>)</mo></mrow></math>",
+      "<math><mover><mi>u</mi><mo>→</mo></mover><mrow><mo>(</mo><mo>-</mo><mn>3</mn><mo>\u00a0;</mo><mn>1</mn><mo>)</mo></mrow></math>",
+      "<math><mover><mi>u</mi><mo>→</mo></mover><mrow><mo>(</mo><mn>0</mn><mo>\u00a0;</mo><mn>3</mn><mo>)</mo></mrow></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-droites-plan-0014",
+    "question": "Soient deux points distincts <math><mi>A</mi><mrow><mo>(</mo><msub><mi>x</mi><mi>A</mi></msub><mo>\u00a0;</mo><msub><mi>y</mi><mi>A</mi></msub><mo>)</mo></mrow></math> et <math><mi>B</mi><mrow><mo>(</mo><msub><mi>x</mi><mi>B</mi></msub><mo>\u00a0;</mo><msub><mi>y</mi><mi>B</mi></msub><mo>)</mo></mrow></math> avec <math><msub><mi>x</mi><mi>A</mi></msub><mo>≠</mo><msub><mi>x</mi><mi>B</mi></msub></math>. Quelle est la formule de la pente de la droite <math><mrow><mo>(</mo><mi>AB</mi><mo>)</mo></mrow></math>\u00a0?",
+    "right": "<math><mi>m</mi><mo>=</mo><mfrac><mrow><msub><mi>y</mi><mi>B</mi></msub><mo>-</mo><msub><mi>y</mi><mi>A</mi></msub></mrow><mrow><msub><mi>x</mi><mi>B</mi></msub><mo>-</mo><msub><mi>x</mi><mi>A</mi></msub></mrow></mfrac></math>",
+    "wrong": [
+      "<math><mi>m</mi><mo>=</mo><mfrac><mrow><msub><mi>x</mi><mi>B</mi></msub><mo>-</mo><msub><mi>x</mi><mi>A</mi></msub></mrow><mrow><msub><mi>y</mi><mi>B</mi></msub><mo>-</mo><msub><mi>y</mi><mi>A</mi></msub></mrow></mfrac></math>",
+      "<math><mi>m</mi><mo>=</mo><mfrac><mrow><msub><mi>y</mi><mi>B</mi></msub><mo>+</mo><msub><mi>y</mi><mi>A</mi></msub></mrow><mrow><msub><mi>x</mi><mi>B</mi></msub><mo>+</mo><msub><mi>x</mi><mi>A</mi></msub></mrow></mfrac></math>",
+      "<math><mi>m</mi><mo>=</mo><mrow><mo>(</mo><msub><mi>y</mi><mi>B</mi></msub><mo>-</mo><msub><mi>y</mi><mi>A</mi></msub><mo>)</mo></mrow><mrow><mo>(</mo><msub><mi>x</mi><mi>B</mi></msub><mo>-</mo><msub><mi>x</mi><mi>A</mi></msub><mo>)</mo></mrow></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-droites-plan-0015",
+    "question": "On donne <math><mi>A</mi><mrow><mo>(</mo><mn>1</mn><mo>\u00a0;</mo><mn>2</mn><mo>)</mo></mrow></math> et <math><mi>B</mi><mrow><mo>(</mo><mn>3</mn><mo>\u00a0;</mo><mn>8</mn><mo>)</mo></mrow></math>. Quelle est la pente de la droite <math><mrow><mo>(</mo><mi>AB</mi><mo>)</mo></mrow></math>\u00a0?",
+    "right": "<math><mn>3</mn></math>",
+    "wrong": [
+      "<math><mfrac><mn>1</mn><mn>3</mn></mfrac></math>",
+      "<math><mn>5</mn></math>",
+      "<math><mo>-</mo><mn>3</mn></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-droites-plan-0016",
+    "question": "On donne <math><mi>C</mi><mrow><mo>(</mo><mo>-</mo><mn>2</mn><mo>\u00a0;</mo><mn>5</mn><mo>)</mo></mrow></math> et <math><mi>D</mi><mrow><mo>(</mo><mn>2</mn><mo>\u00a0;</mo><mo>-</mo><mn>3</mn><mo>)</mo></mrow></math>. Quelle est la pente de la droite <math><mrow><mo>(</mo><mi>CD</mi><mo>)</mo></mrow></math>\u00a0?",
+    "right": "<math><mo>-</mo><mn>2</mn></math>",
+    "wrong": [
+      "<math><mn>2</mn></math>",
+      "<math><mo>-</mo><mfrac><mn>1</mn><mn>2</mn></mfrac></math>",
+      "<math><mo>-</mo><mn>8</mn></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-droites-plan-0017",
+    "question": "Le point <math><mi>M</mi><mrow><mo>(</mo><mn>2</mn><mo>\u00a0;</mo><mn>1</mn><mo>)</mo></mrow></math> appartient-il à la droite <math><mi>d</mi></math> d'équation <math><mn>3</mn><mi>x</mi><mo>-</mo><mn>2</mn><mi>y</mi><mo>-</mo><mn>4</mn><mo>=</mo><mn>0</mn></math>\u00a0?",
+    "right": "Oui, car <math><mn>3</mn><mo>×</mo><mn>2</mn><mo>-</mo><mn>2</mn><mo>×</mo><mn>1</mn><mo>-</mo><mn>4</mn><mo>=</mo><mn>0</mn></math>",
+    "wrong": [
+      "Non, car le calcul donne <math><mn>8</mn></math>",
+      "Non, car l'abscisse est positive et l'ordonnée est inférieure",
+      "Oui, car <math><mn>3</mn><mo>×</mo><mn>1</mn><mo>-</mo><mn>2</mn><mo>×</mo><mn>2</mn><mo>-</mo><mn>4</mn><mo>=</mo><mn>0</mn></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-droites-plan-0018",
+    "question": "Le point <math><mi>P</mi><mrow><mo>(</mo><mn>1</mn><mo>\u00a0;</mo><mn>4</mn><mo>)</mo></mrow></math> appartient-il à la droite d'équation réduite <math><mi>y</mi><mo>=</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>1</mn></math>\u00a0?",
+    "right": "Non, car pour <math><mi>x</mi><mo>=</mo><mn>1</mn></math>, on obtient <math><mi>y</mi><mo>=</mo><mn>3</mn><mo>≠</mo><mn>4</mn></math>",
+    "wrong": [
+      "Oui, car <math><mn>2</mn><mo>+</mo><mn>1</mn><mo>=</mo><mn>3</mn></math> est proche de <math><mn>4</mn></math>",
+      "Oui, car <math><mi>x</mi><mo>=</mo><mn>1</mn></math> est positif",
+      "Non, car la pente est négative"
+    ]
+  },
+  {
+    "id": "maths-2de-droites-plan-0019",
+    "question": "Vrai ou faux ? Deux droites distinctes, non parallèles à l’axe des ordonnées, sont parallèles si et seulement si elles ont le même coefficient directeur.",
+    "right": "Vrai",
+    "wrong": [
+      "Faux"
+    ]
+  },
+  {
+    "id": "maths-2de-droites-plan-0020",
+    "question": "Les droites <math><msub><mi>d</mi><mn>1</mn></msub></math> d'équation <math><mi>y</mi><mo>=</mo><mn>3</mn><mi>x</mi><mo>-</mo><mn>2</mn></math> et <math><msub><mi>d</mi><mn>2</mn></msub></math> d'équation <math><mi>y</mi><mo>=</mo><mn>3</mn><mi>x</mi><mo>+</mo><mn>7</mn></math> sont-elles parallèles\u00a0?",
+    "right": "Oui, elles ont la même pente <math><mi>m</mi><mo>=</mo><mn>3</mn></math> et des ordonnées à l'origine distinctes",
+    "wrong": [
+      "Non, car leurs ordonnées à l'origine sont différentes",
+      "Non, elles sont perpendiculaires",
+      "Elles sont confondues"
+    ]
+  },
+  {
+    "id": "maths-2de-droites-plan-0021",
+    "question": "Soient deux droites distinctes de vecteurs directeurs respectifs <math><mover><mi>u</mi><mo>→</mo></mover></math> et <math><mover><mi>v</mi><mo>→</mo></mover></math>. À quelle condition sont-elles parallèles ?",
+    "right": "Lorsque <math><mover><mi>u</mi><mo>→</mo></mover></math> et <math><mover><mi>v</mi><mo>→</mo></mover></math> sont colinéaires",
+    "wrong": [
+      "Lorsque <math><mover><mi>u</mi><mo>→</mo></mover></math> et <math><mover><mi>v</mi><mo>→</mo></mover></math> ont la même norme",
+      "Lorsque <math><mover><mi>u</mi><mo>→</mo></mover><mo>=</mo><mo>-</mo><mover><mi>v</mi><mo>→</mo></mover></math> obligatoirement",
+      "Lorsque leur déterminant vaut <math><mn>1</mn></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-droites-plan-0022",
+    "question": "Les droites <math><msub><mi>d</mi><mn>1</mn></msub><mo>:</mo><mn>2</mn><mi>x</mi><mo>-</mo><mn>3</mn><mi>y</mi><mo>+</mo><mn>1</mn><mo>=</mo><mn>0</mn></math> et <math><msub><mi>d</mi><mn>2</mn></msub><mo>:</mo><mn>4</mn><mi>x</mi><mo>-</mo><mn>6</mn><mi>y</mi><mo>+</mo><mn>5</mn><mo>=</mo><mn>0</mn></math> sont-elles parallèles\u00a0?",
+    "right": "Oui, leurs vecteurs directeurs <math><mover><mi>u</mi><mo>→</mo></mover><mrow><mo>(</mo><mn>3</mn><mo>\u00a0;</mo><mn>2</mn><mo>)</mo></mrow></math> et <math><mover><mi>v</mi><mo>→</mo></mover><mrow><mo>(</mo><mn>6</mn><mo>\u00a0;</mo><mn>4</mn><mo>)</mo></mrow></math> sont colinéaires",
+    "wrong": [
+      "Non, car les constantes <math><mn>1</mn></math> et <math><mn>5</mn></math> sont différentes",
+      "Non, elles sont sécantes",
+      "Non, car <math><mn>2</mn></math> et <math><mn>4</mn></math> sont de même signe"
+    ]
+  },
+  {
+    "id": "maths-2de-droites-plan-0023",
+    "question": "Quelle est l'équation réduite de la droite passant par <math><mi>A</mi><mrow><mo>(</mo><mn>0</mn><mo>\u00a0;</mo><mo>-</mo><mn>2</mn><mo>)</mo></mrow></math> et de pente <math><mi>m</mi><mo>=</mo><mn>5</mn></math>\u00a0?",
+    "right": "<math><mi>y</mi><mo>=</mo><mn>5</mn><mi>x</mi><mo>-</mo><mn>2</mn></math>",
+    "wrong": [
+      "<math><mi>y</mi><mo>=</mo><mo>-</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>5</mn></math>",
+      "<math><mi>y</mi><mo>=</mo><mn>5</mn><mi>x</mi><mo>+</mo><mn>2</mn></math>",
+      "<math><mi>y</mi><mo>=</mo><mo>-</mo><mn>5</mn><mi>x</mi><mo>-</mo><mn>2</mn></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-droites-plan-0024",
+    "question": "Quelle est l'équation réduite de la droite passant par <math><mi>A</mi><mrow><mo>(</mo><mn>1</mn><mo>\u00a0;</mo><mn>4</mn><mo>)</mo></mrow></math> et de pente <math><mi>m</mi><mo>=</mo><mn>2</mn></math>\u00a0?",
+    "right": "<math><mi>y</mi><mo>=</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>2</mn></math>",
+    "wrong": [
+      "<math><mi>y</mi><mo>=</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>4</mn></math>",
+      "<math><mi>y</mi><mo>=</mo><mn>2</mn><mi>x</mi><mo>-</mo><mn>2</mn></math>",
+      "<math><mi>y</mi><mo>=</mo><mn>4</mn><mi>x</mi><mo>+</mo><mn>2</mn></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-droites-plan-0025",
+    "question": "Quelle est l'équation cartésienne de la droite passant par <math><mi>A</mi><mrow><mo>(</mo><mn>3</mn><mo>\u00a0;</mo><mn>1</mn><mo>)</mo></mrow></math> et parallèle à l'axe des ordonnées\u00a0?",
+    "right": "<math><mi>x</mi><mo>-</mo><mn>3</mn><mo>=</mo><mn>0</mn></math>",
+    "wrong": [
+      "<math><mi>y</mi><mo>-</mo><mn>1</mn><mo>=</mo><mn>0</mn></math>",
+      "<math><mi>x</mi><mo>+</mo><mi>y</mi><mo>-</mo><mn>4</mn><mo>=</mo><mn>0</mn></math>",
+      "<math><mi>x</mi><mo>-</mo><mn>1</mn><mo>=</mo><mn>0</mn></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-droites-plan-0026",
+    "question": "Quelle est l'équation réduite de la droite passant par <math><mi>A</mi><mrow><mo>(</mo><mn>2</mn><mo>\u00a0;</mo><mo>-</mo><mn>5</mn><mo>)</mo></mrow></math> et parallèle à l'axe des abscisses\u00a0?",
+    "right": "<math><mi>y</mi><mo>=</mo><mo>-</mo><mn>5</mn></math>",
+    "wrong": [
+      "<math><mi>x</mi><mo>=</mo><mn>2</mn></math>",
+      "<math><mi>y</mi><mo>=</mo><mn>2</mn><mi>x</mi><mo>-</mo><mn>5</mn></math>",
+      "<math><mi>y</mi><mo>=</mo><mo>-</mo><mn>5</mn><mi>x</mi><mo>+</mo><mn>2</mn></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-droites-plan-0027",
+    "question": "Vrai ou faux\u00a0? L'équation cartésienne d'une droite est unique.",
+    "right": "Faux",
+    "wrong": [
+      "Vrai"
+    ]
+  },
+  {
+    "id": "maths-2de-droites-plan-0028",
+    "question": "L'équation <math><mn>4</mn><mi>x</mi><mo>-</mo><mn>6</mn><mi>y</mi><mo>+</mo><mn>2</mn><mo>=</mo><mn>0</mn></math> représente-t-elle la même droite que <math><mn>2</mn><mi>x</mi><mo>-</mo><mn>3</mn><mi>y</mi><mo>+</mo><mn>1</mn><mo>=</mo><mn>0</mn></math>\u00a0?",
+    "right": "Oui, la première équation est obtenue en multipliant la seconde par <math><mn>2</mn></math>",
+    "wrong": [
+      "Non, car les coefficients ne sont pas identiques",
+      "Non, elles sont parallèles distinctes",
+      "Non, elles sont sécantes"
+    ]
+  },
+  {
+    "id": "maths-2de-droites-plan-0029",
+    "question": "Comment montre-t-on qu'un point <math><mi>M</mi><mrow><mo>(</mo><mi>x</mi><mo>\u00a0;</mo><mi>y</mi><mo>)</mo></mrow></math> appartient à la droite passant par <math><mi>A</mi></math> et de vecteur directeur <math><mover><mi>u</mi><mo>→</mo></mover></math>\u00a0?",
+    "right": "En montrant que les vecteurs <math><mover><mi>AM</mi><mo>→</mo></mover></math> et <math><mover><mi>u</mi><mo>→</mo></mover></math> sont colinéaires",
+    "wrong": [
+      "En montrant que <math><mover><mi>AM</mi><mo>→</mo></mover><mo>=</mo><mover><mi>u</mi><mo>→</mo></mover></math> obligatoirement",
+      "En montrant que <math><mrow><mo>‖</mo><mover><mi>AM</mi><mo>→</mo></mover><mo>‖</mo></mrow><mo>=</mo><mrow><mo>‖</mo><mover><mi>u</mi><mo>→</mo></mover><mo>‖</mo></mrow></math>",
+      "En montrant que la pente de <math><mrow><mo>(</mo><mi>AM</mi><mo>)</mo></mrow></math> est nulle"
+    ]
+  },
+  {
+    "id": "maths-2de-droites-plan-0030",
+    "question": "Quel est le point d'intersection de la droite <math><msub><mi>d</mi><mn>1</mn></msub></math> d'équation <math><mi>y</mi><mo>=</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>1</mn></math> et de la droite <math><msub><mi>d</mi><mn>2</mn></msub></math> d'équation <math><mi>y</mi><mo>=</mo><mo>-</mo><mi>x</mi><mo>+</mo><mn>7</mn></math>\u00a0?",
+    "right": "<math><mrow><mo>(</mo><mn>2</mn><mo>\u00a0;</mo><mn>5</mn><mo>)</mo></mrow></math>",
+    "wrong": [
+      "<math><mrow><mo>(</mo><mn>5</mn><mo>\u00a0;</mo><mn>2</mn><mo>)</mo></mrow></math>",
+      "<math><mrow><mo>(</mo><mn>3</mn><mo>\u00a0;</mo><mn>7</mn><mo>)</mo></mrow></math>",
+      "<math><mrow><mo>(</mo><mo>-</mo><mn>2</mn><mo>\u00a0;</mo><mo>-</mo><mn>3</mn><mo>)</mo></mrow></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-droites-plan-0031",
+    "question": "À quoi correspond géométriquement la résolution d'un système de deux équations linéaires à deux inconnues <math><mi>x</mi></math> et <math><mi>y</mi></math>\u00a0?",
+    "right": "À la recherche des coordonnées d'un éventuel point d'intersection de deux droites",
+    "wrong": [
+      "Au calcul de l'aire d'un triangle formé par deux droites",
+      "À la détermination de la pente d'une unique droite",
+      "Au calcul de la distance entre deux points"
+    ]
+  },
+  {
+    "id": "maths-2de-droites-plan-0032",
+    "question": "Combien de solutions possède un système de deux équations linéaires représentant deux droites strictement parallèles\u00a0?",
+    "right": "<math><mn>0</mn></math> solution (le système est impossible)",
+    "wrong": [
+      "<math><mn>1</mn></math> unique solution",
+      "<math><mn>2</mn></math> solutions distinctes",
+      "Une infinité de solutions"
+    ]
+  },
+  {
+    "id": "maths-2de-droites-plan-0033",
+    "question": "Combien de solutions possède un système de deux équations linéaires représentant deux droites confondues\u00a0?",
+    "right": "Une infinité de solutions",
+    "wrong": [
+      "<math><mn>0</mn></math> solution",
+      "<math><mn>1</mn></math> unique solution",
+      "<math><mn>2</mn></math> solutions"
+    ]
+  },
+  {
+    "id": "maths-2de-droites-plan-0034",
+    "question": "Quelle est la solution du système <math><mo>{</mo><mtable><mtr><mtd><mi>x</mi><mo>+</mo><mi>y</mi><mo>=</mo><mn>5</mn></mtd></mtr><mtr><mtd><mi>x</mi><mo>-</mo><mi>y</mi><mo>=</mo><mn>1</mn></mtd></mtr></mtable></math>\u00a0?",
+    "right": "<math><mi>x</mi><mo>=</mo><mn>3</mn></math> et <math><mi>y</mi><mo>=</mo><mn>2</mn></math>",
+    "wrong": [
+      "<math><mi>x</mi><mo>=</mo><mn>2</mn></math> et <math><mi>y</mi><mo>=</mo><mn>3</mn></math>",
+      "<math><mi>x</mi><mo>=</mo><mn>4</mn></math> et <math><mi>y</mi><mo>=</mo><mn>1</mn></math>",
+      "<math><mi>x</mi><mo>=</mo><mn>6</mn></math> et <math><mi>y</mi><mo>=</mo><mo>-</mo><mn>1</mn></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-droites-plan-0035",
+    "question": "Quelle est la solution du système <math><mo>{</mo><mtable><mtr><mtd><mn>2</mn><mi>x</mi><mo>+</mo><mi>y</mi><mo>=</mo><mn>7</mn></mtd></mtr><mtr><mtd><mi>y</mi><mo>=</mo><mn>3</mn></mtd></mtr></mtable></math>\u00a0?",
+    "right": "<math><mi>x</mi><mo>=</mo><mn>2</mn></math> et <math><mi>y</mi><mo>=</mo><mn>3</mn></math>",
+    "wrong": [
+      "<math><mi>x</mi><mo>=</mo><mn>3</mn></math> et <math><mi>y</mi><mo>=</mo><mn>2</mn></math>",
+      "<math><mi>x</mi><mo>=</mo><mn>5</mn></math> et <math><mi>y</mi><mo>=</mo><mn>3</mn></math>",
+      "<math><mi>x</mi><mo>=</mo><mn>4</mn></math> et <math><mi>y</mi><mo>=</mo><mn>3</mn></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-droites-plan-0036",
+    "question": "Soient les points <math><mi>A</mi><mrow><mo>(</mo><mn>0</mn><mo>\u00a0;</mo><mn>1</mn><mo>)</mo></mrow></math>, <math><mi>B</mi><mrow><mo>(</mo><mn>2</mn><mo>\u00a0;</mo><mn>5</mn><mo>)</mo></mrow></math> et <math><mi>C</mi><mrow><mo>(</mo><mn>3</mn><mo>\u00a0;</mo><mn>7</mn><mo>)</mo></mrow></math>. Sont-ils alignés\u00a0?",
+    "right": "Oui, la pente de <math><mrow><mo>(</mo><mi>AB</mi><mo>)</mo></mrow></math> vaut <math><mn>2</mn></math> et celle de <math><mrow><mo>(</mo><mi>AC</mi><mo>)</mo></mrow></math> vaut aussi <math><mn>2</mn></math>",
+    "wrong": [
+      "Non, car leurs abscisses sont consécutives",
+      "Non, car leurs ordonnées sont impaires",
+      "Oui, car <math><mn>0</mn><mo>+</mo><mn>2</mn><mo>+</mo><mn>3</mn><mo>=</mo><mn>5</mn></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-droites-plan-0037",
+    "question": "Quel est le sens de variation de la fonction affine représentée par la droite d'équation <math><mi>y</mi><mo>=</mo><mo>-</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>4</mn></math>\u00a0?",
+    "right": "Strictement décroissante sur <math><mi>ℝ</mi></math>, car sa pente est négative",
+    "wrong": [
+      "Strictement croissante sur <math><mi>ℝ</mi></math>",
+      "Constante sur <math><mi>ℝ</mi></math>",
+      "Croissante puis décroissante"
+    ]
+  },
+  {
+    "id": "maths-2de-droites-plan-0038",
+    "question": "Quel est le point d'intersection de la droite d'équation <math><mi>y</mi><mo>=</mo><mn>3</mn><mi>x</mi><mo>-</mo><mn>6</mn></math> avec l'axe des ordonnées\u00a0?",
+    "right": "<math><mrow><mo>(</mo><mn>0</mn><mo>\u00a0;</mo><mo>-</mo><mn>6</mn><mo>)</mo></mrow></math>",
+    "wrong": [
+      "<math><mrow><mo>(</mo><mo>-</mo><mn>6</mn><mo>\u00a0;</mo><mn>0</mn><mo>)</mo></mrow></math>",
+      "<math><mrow><mo>(</mo><mn>2</mn><mo>\u00a0;</mo><mn>0</mn><mo>)</mo></mrow></math>",
+      "<math><mrow><mo>(</mo><mn>0</mn><mo>\u00a0;</mo><mn>3</mn><mo>)</mo></mrow></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-droites-plan-0039",
+    "question": "Quel est le point d'intersection de la droite d'équation <math><mi>y</mi><mo>=</mo><mn>2</mn><mi>x</mi><mo>-</mo><mn>6</mn></math> avec l'axe des abscisses\u00a0?",
+    "right": "<math><mrow><mo>(</mo><mn>3</mn><mo>\u00a0;</mo><mn>0</mn><mo>)</mo></mrow></math>",
+    "wrong": [
+      "<math><mrow><mo>(</mo><mn>0</mn><mo>\u00a0;</mo><mo>-</mo><mn>6</mn><mo>)</mo></mrow></math>",
+      "<math><mrow><mo>(</mo><mo>-</mo><mn>3</mn><mo>\u00a0;</mo><mn>0</mn><mo>)</mo></mrow></math>",
+      "<math><mrow><mo>(</mo><mn>6</mn><mo>\u00a0;</mo><mn>0</mn><mo>)</mo></mrow></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-droites-plan-0040",
+    "question": "Vrai ou faux\u00a0? L'équation <math><mi>x</mi><mo>=</mo><mn>4</mn></math> est une équation cartésienne de droite.",
+    "right": "Vrai",
+    "wrong": [
+      "Faux"
+    ]
+  },
+  {
+    "id": "maths-2de-droites-plan-0041",
+    "question": "Quelles sont les coordonnées d'un vecteur directeur de la droite d'équation <math><mi>x</mi><mo>=</mo><mo>-</mo><mn>3</mn></math>\u00a0?",
+    "right": "<math><mover><mi>u</mi><mo>→</mo></mover><mrow><mo>(</mo><mn>0</mn><mo>\u00a0;</mo><mn>1</mn><mo>)</mo></mrow></math>",
+    "wrong": [
+      "<math><mover><mi>u</mi><mo>→</mo></mover><mrow><mo>(</mo><mn>1</mn><mo>\u00a0;</mo><mn>0</mn><mo>)</mo></mrow></math>",
+      "<math><mover><mi>u</mi><mo>→</mo></mover><mrow><mo>(</mo><mo>-</mo><mn>3</mn><mo>\u00a0;</mo><mn>0</mn><mo>)</mo></mrow></math>",
+      "<math><mover><mi>u</mi><mo>→</mo></mover><mrow><mo>(</mo><mo>-</mo><mn>3</mn><mo>\u00a0;</mo><mn>1</mn><mo>)</mo></mrow></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-droites-plan-0042",
+    "question": "Quelles sont les coordonnées d'un vecteur directeur de la droite d'équation <math><mi>y</mi><mo>=</mo><mn>5</mn></math>\u00a0?",
+    "right": "<math><mover><mi>u</mi><mo>→</mo></mover><mrow><mo>(</mo><mn>1</mn><mo>\u00a0;</mo><mn>0</mn><mo>)</mo></mrow></math>",
+    "wrong": [
+      "<math><mover><mi>u</mi><mo>→</mo></mover><mrow><mo>(</mo><mn>0</mn><mo>\u00a0;</mo><mn>1</mn><mo>)</mo></mrow></math>",
+      "<math><mover><mi>u</mi><mo>→</mo></mover><mrow><mo>(</mo><mn>0</mn><mo>\u00a0;</mo><mn>5</mn><mo>)</mo></mrow></math>",
+      "<math><mover><mi>u</mi><mo>→</mo></mover><mrow><mo>(</mo><mn>1</mn><mo>\u00a0;</mo><mn>5</mn><mo>)</mo></mrow></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-droites-plan-0043",
+    "question": "Quelle est l'équation réduite de la droite passant par l'origine <math><mi>O</mi><mrow><mo>(</mo><mn>0</mn><mo>\u00a0;</mo><mn>0</mn><mo>)</mo></mrow></math> et par <math><mi>A</mi><mrow><mo>(</mo><mn>2</mn><mo>\u00a0;</mo><mn>6</mn><mo>)</mo></mrow></math>\u00a0?",
+    "right": "<math><mi>y</mi><mo>=</mo><mn>3</mn><mi>x</mi></math>",
+    "wrong": [
+      "<math><mi>y</mi><mo>=</mo><mfrac><mn>1</mn><mn>3</mn></mfrac><mi>x</mi></math>",
+      "<math><mi>y</mi><mo>=</mo><mn>3</mn><mi>x</mi><mo>+</mo><mn>2</mn></math>",
+      "<math><mi>y</mi><mo>=</mo><mo>-</mo><mn>3</mn><mi>x</mi></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-droites-plan-0044",
+    "question": "Quel est le vecteur directeur de la droite d'équation <math><mi>y</mi><mo>=</mo><mfrac><mn>2</mn><mn>5</mn></mfrac><mi>x</mi><mo>-</mo><mn>1</mn></math> obtenu en évitant les fractions\u00a0?",
+    "right": "<math><mover><mi>u</mi><mo>→</mo></mover><mrow><mo>(</mo><mn>5</mn><mo>\u00a0;</mo><mn>2</mn><mo>)</mo></mrow></math>",
+    "wrong": [
+      "<math><mover><mi>u</mi><mo>→</mo></mover><mrow><mo>(</mo><mn>2</mn><mo>\u00a0;</mo><mn>5</mn><mo>)</mo></mrow></math>",
+      "<math><mover><mi>u</mi><mo>→</mo></mover><mrow><mo>(</mo><mn>5</mn><mo>\u00a0;</mo><mo>-</mo><mn>1</mn><mo>)</mo></mrow></math>",
+      "<math><mover><mi>u</mi><mo>→</mo></mover><mrow><mo>(</mo><mo>-</mo><mn>2</mn><mo>\u00a0;</mo><mn>5</mn><mo>)</mo></mrow></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-droites-plan-0045",
+    "question": "Si le vecteur <math><mover><mi>u</mi><mo>→</mo></mover><mrow><mo>(</mo><mn>3</mn><mo>\u00a0;</mo><mo>-</mo><mn>6</mn><mo>)</mo></mrow></math> est un vecteur directeur d'une droite <math><mi>d</mi></math>, quelle est la pente de <math><mi>d</mi></math>\u00a0?",
+    "right": "<math><mo>-</mo><mn>2</mn></math>",
+    "wrong": [
+      "<math><mn>2</mn></math>",
+      "<math><mo>-</mo><mfrac><mn>1</mn><mn>2</mn></mfrac></math>",
+      "<math><mn>3</mn></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-droites-plan-0046",
+    "question": "Si un vecteur directeur d'une droite a pour coordonnées <math><mover><mi>u</mi><mo>→</mo></mover><mrow><mo>(</mo><mn>0</mn><mo>\u00a0;</mo><mn>4</mn><mo>)</mo></mrow></math>, quelle est la position de la droite par rapport à l'axe des ordonnées\u00a0?",
+    "right": "Elle est parallèle à l'axe des ordonnées",
+    "wrong": [
+      "Elle est parallèle à l'axe des abscisses",
+      "Elle passe par l'origine",
+      "Elle a une pente égale à <math><mn>4</mn></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-droites-plan-0047",
+    "question": "Quel mathématicien du <math><mtext>XVII</mtext></math>e siècle a joué un rôle fondamental dans l'introduction des coordonnées et la géométrie repérée\u00a0?",
+    "right": "René Descartes",
+    "wrong": [
+      "Euclide",
+      "Archimède",
+      "Pythagore"
+    ]
+  },
+  {
+    "id": "maths-2de-droites-plan-0048",
+    "question": "Pour quelle valeur de <math><mi>k</mi></math> la droite d'équation <math><mi>k</mi><mi>x</mi><mo>+</mo><mn>3</mn><mi>y</mi><mo>-</mo><mn>1</mn><mo>=</mo><mn>0</mn></math> est-elle parallèle à la droite d'équation <math><mn>2</mn><mi>x</mi><mo>+</mo><mn>6</mn><mi>y</mi><mo>+</mo><mn>5</mn><mo>=</mo><mn>0</mn></math>\u00a0?",
+    "right": "<math><mi>k</mi><mo>=</mo><mn>1</mn></math>",
+    "wrong": [
+      "<math><mi>k</mi><mo>=</mo><mn>2</mn></math>",
+      "<math><mi>k</mi><mo>=</mo><mn>3</mn></math>",
+      "<math><mi>k</mi><mo>=</mo><mo>-</mo><mn>1</mn></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-droites-plan-0049",
+    "question": "Quelle est l'équation réduite de la droite passant par <math><mi>A</mi><mrow><mo>(</mo><mn>1</mn><mo>\u00a0;</mo><mn>3</mn><mo>)</mo></mrow></math> et <math><mi>B</mi><mrow><mo>(</mo><mn>3</mn><mo>\u00a0;</mo><mn>7</mn><mo>)</mo></mrow></math>\u00a0?",
+    "right": "<math><mi>y</mi><mo>=</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>1</mn></math>",
+    "wrong": [
+      "<math><mi>y</mi><mo>=</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>5</mn></math>",
+      "<math><mi>y</mi><mo>=</mo><mn>4</mn><mi>x</mi><mo>-</mo><mn>1</mn></math>",
+      "<math><mi>y</mi><mo>=</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>x</mi><mo>+</mo><mfrac><mn>5</mn><mn>2</mn></mfrac></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-droites-plan-0050",
+    "question": "Vrai ou faux\u00a0? Si une droite passe par <math><mi>A</mi><mrow><mo>(</mo><mn>2</mn><mo>\u00a0;</mo><mn>4</mn><mo>)</mo></mrow></math> et <math><mi>B</mi><mrow><mo>(</mo><mn>2</mn><mo>\u00a0;</mo><mo>-</mo><mn>1</mn><mo>)</mo></mrow></math>, alors elle a une pente bien définie.",
+    "right": "Faux",
+    "wrong": [
+      "Vrai"
+    ]
+  }
+]

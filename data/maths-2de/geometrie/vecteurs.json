@@ -1,0 +1,494 @@
+[
+  {
+    "id": "maths-2de-vecteurs-0001",
+    "question": "Quelles sont les trois caractéristiques qui définissent un vecteur non nul <math><mover><mi>AB</mi><mo>→</mo></mover></math> ?",
+    "right": "Sa direction, son sens et sa norme (longueur)",
+    "wrong": [
+      "Sa direction, son sens et son point d’application",
+      "Sa direction, sa norme et son origine",
+      "Son origine, son extrémité et sa norme"
+    ]
+  },
+  {
+    "id": "maths-2de-vecteurs-0002",
+    "question": "Que signifie l'égalité vectorielle <math><mover><mi>AB</mi><mo>→</mo></mover><mo>=</mo><mover><mi>CD</mi><mo>→</mo></mover></math> lorsque les points ne sont pas alignés\u00a0?",
+    "right": "Le quadrilatère <math><mi>ABDC</mi></math> est un parallélogramme",
+    "wrong": [
+      "Le quadrilatère <math><mi>ABCD</mi></math> est un parallélogramme",
+      "Les segments <math><mrow><mo>[</mo><mi>AB</mi><mo>]</mo></mrow></math> et <math><mrow><mo>[</mo><mi>CD</mi><mo>]</mo></mrow></math> sont perpendiculaires",
+      "Les points <math><mi>A</mi></math> et <math><mi>C</mi></math> sont confondus"
+    ]
+  },
+  {
+    "id": "maths-2de-vecteurs-0003",
+    "question": "Si <math><mi>I</mi></math> est le milieu du segment <math><mrow><mo>[</mo><mi>AB</mi><mo>]</mo></mrow></math>, quelle égalité vectorielle est vraie\u00a0?",
+    "right": "<math><mover><mi>AI</mi><mo>→</mo></mover><mo>=</mo><mover><mi>IB</mi><mo>→</mo></mover></math>",
+    "wrong": [
+      "<math><mover><mi>AI</mi><mo>→</mo></mover><mo>=</mo><mover><mi>BI</mi><mo>→</mo></mover></math>",
+      "<math><mover><mi>IA</mi><mo>→</mo></mover><mo>=</mo><mover><mi>IB</mi><mo>→</mo></mover></math>",
+      "<math><mover><mi>AB</mi><mo>→</mo></mover><mo>=</mo><mover><mi>AI</mi><mo>→</mo></mover></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-vecteurs-0004",
+    "question": "Vrai ou faux\u00a0? Deux vecteurs opposés ont la même direction, la même norme, mais des sens contraires.",
+    "right": "Vrai",
+    "wrong": [
+      "Faux"
+    ]
+  },
+  {
+    "id": "maths-2de-vecteurs-0005",
+    "question": "À quoi est égal le vecteur <math><mover><mi>AB</mi><mo>→</mo></mover><mo>+</mo><mover><mi>BA</mi><mo>→</mo></mover></math>\u00a0?",
+    "right": "Au vecteur nul <math><mover><mn>0</mn><mo>→</mo></mover></math>",
+    "wrong": [
+      "Au nombre <math><mn>0</mn></math>",
+      "Au vecteur <math><mn>2</mn><mover><mi>AB</mi><mo>→</mo></mover></math>",
+      "Au vecteur <math><mover><mi>AA</mi><mo>→</mo></mover></math> non nul"
+    ]
+  },
+  {
+    "id": "maths-2de-vecteurs-0006",
+    "question": "D'après la relation de Chasles, à quoi est égale la somme <math><mover><mi>AM</mi><mo>→</mo></mover><mo>+</mo><mover><mi>MB</mi><mo>→</mo></mover></math>\u00a0?",
+    "right": "<math><mover><mi>AB</mi><mo>→</mo></mover></math>",
+    "wrong": [
+      "<math><mover><mi>BA</mi><mo>→</mo></mover></math>",
+      "<math><mover><mi>MM</mi><mo>→</mo></mover></math>",
+      "<math><mn>2</mn><mover><mi>AB</mi><mo>→</mo></mover></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-vecteurs-0007",
+    "question": "À quoi est égale la somme simplifiée <math><mover><mi>BC</mi><mo>→</mo></mover><mo>+</mo><mover><mi>AB</mi><mo>→</mo></mover></math>\u00a0?",
+    "right": "<math><mover><mi>AC</mi><mo>→</mo></mover></math>",
+    "wrong": [
+      "<math><mover><mi>CA</mi><mo>→</mo></mover></math>",
+      "<math><mover><mi>BB</mi><mo>→</mo></mover></math>",
+      "On ne peut pas simplifier cette somme"
+    ]
+  },
+  {
+    "id": "maths-2de-vecteurs-0008",
+    "question": "Dans un parallélogramme <math><mi>ABCD</mi></math>, à quoi est égale la somme <math><mover><mi>AB</mi><mo>→</mo></mover><mo>+</mo><mover><mi>AD</mi><mo>→</mo></mover></math>\u00a0?",
+    "right": "<math><mover><mi>AC</mi><mo>→</mo></mover></math>",
+    "wrong": [
+      "<math><mover><mi>BD</mi><mo>→</mo></mover></math>",
+      "<math><mover><mi>DB</mi><mo>→</mo></mover></math>",
+      "<math><mover><mi>CA</mi><mo>→</mo></mover></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-vecteurs-0009",
+    "question": "À quoi est égale la différence vectorielle <math><mover><mi>AB</mi><mo>→</mo></mover><mo>-</mo><mover><mi>CB</mi><mo>→</mo></mover></math>\u00a0?",
+    "right": "<math><mover><mi>AC</mi><mo>→</mo></mover></math>",
+    "wrong": [
+      "<math><mover><mi>CA</mi><mo>→</mo></mover></math>",
+      "<math><mover><mn>0</mn><mo>→</mo></mover></math>",
+      "<math><mover><mi>AB</mi><mo>→</mo></mover><mo>+</mo><mover><mi>CB</mi><mo>→</mo></mover></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-vecteurs-0010",
+    "question": "À quoi est égale la somme <math><mover><mi>EF</mi><mo>→</mo></mover><mo>-</mo><mover><mi>GF</mi><mo>→</mo></mover><mo>+</mo><mover><mi>GH</mi><mo>→</mo></mover></math>\u00a0?",
+    "right": "<math><mover><mi>EH</mi><mo>→</mo></mover></math>",
+    "wrong": [
+      "<math><mover><mi>HE</mi><mo>→</mo></mover></math>",
+      "<math><mover><mn>0</mn><mo>→</mo></mover></math>",
+      "<math><mover><mi>EG</mi><mo>→</mo></mover></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-vecteurs-0011",
+    "question": "Dans une base <math><mrow><mo>(</mo><mover><mi>i</mi><mo>→</mo></mover><mo>\u00a0;</mo><mover><mi>j</mi><mo>→</mo></mover><mo>)</mo></mrow></math>, quelles sont les coordonnées du vecteur <math><mover><mi>u</mi><mo>→</mo></mover><mo>=</mo><mn>3</mn><mover><mi>i</mi><mo>→</mo></mover><mo>-</mo><mn>5</mn><mover><mi>j</mi><mo>→</mo></mover></math>\u00a0?",
+    "right": "<math><mrow><mo>(</mo><mn>3</mn><mo>\u00a0;</mo><mo>-</mo><mn>5</mn><mo>)</mo></mrow></math>",
+    "wrong": [
+      "<math><mrow><mo>(</mo><mo>-</mo><mn>5</mn><mo>\u00a0;</mo><mn>3</mn><mo>)</mo></mrow></math>",
+      "<math><mrow><mo>(</mo><mn>3</mn><mo>\u00a0;</mo><mn>5</mn><mo>)</mo></mrow></math>",
+      "<math><mo>-</mo><mn>2</mn></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-vecteurs-0012",
+    "question": "Dans une base <math><mrow><mo>(</mo><mover><mi>i</mi><mo>→</mo></mover><mo>\u00a0;</mo><mover><mi>j</mi><mo>→</mo></mover><mo>)</mo></mrow></math>, comment s'écrit le vecteur <math><mover><mi>v</mi><mo>→</mo></mover></math> de coordonnées <math><mrow><mo>(</mo><mn>0</mn><mo>\u00a0;</mo><mo>-</mo><mn>4</mn><mo>)</mo></mrow></math>\u00a0?",
+    "right": "<math><mover><mi>v</mi><mo>→</mo></mover><mo>=</mo><mo>-</mo><mn>4</mn><mover><mi>j</mi><mo>→</mo></mover></math>",
+    "wrong": [
+      "<math><mover><mi>v</mi><mo>→</mo></mover><mo>=</mo><mo>-</mo><mn>4</mn><mover><mi>i</mi><mo>→</mo></mover></math>",
+      "<math><mover><mi>v</mi><mo>→</mo></mover><mo>=</mo><mover><mi>i</mi><mo>→</mo></mover><mo>-</mo><mn>4</mn><mover><mi>j</mi><mo>→</mo></mover></math>",
+      "<math><mover><mi>v</mi><mo>→</mo></mover><mo>=</mo><mover><mn>0</mn><mo>→</mo></mover></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-vecteurs-0013",
+    "question": "Soient <math><mi>A</mi><mrow><mo>(</mo><msub><mi>x</mi><mi>A</mi></msub><mo>\u00a0;</mo><msub><mi>y</mi><mi>A</mi></msub><mo>)</mo></mrow></math> et <math><mi>B</mi><mrow><mo>(</mo><msub><mi>x</mi><mi>B</mi></msub><mo>\u00a0;</mo><msub><mi>y</mi><mi>B</mi></msub><mo>)</mo></mrow></math> deux points du plan. Quelles sont les coordonnées du vecteur <math><mover><mi>AB</mi><mo>→</mo></mover></math>\u00a0?",
+    "right": "<math><mrow><mo>(</mo><msub><mi>x</mi><mi>B</mi></msub><mo>-</mo><msub><mi>x</mi><mi>A</mi></msub><mo>\u00a0;</mo><msub><mi>y</mi><mi>B</mi></msub><mo>-</mo><msub><mi>y</mi><mi>A</mi></msub><mo>)</mo></mrow></math>",
+    "wrong": [
+      "<math><mrow><mo>(</mo><msub><mi>x</mi><mi>A</mi></msub><mo>-</mo><msub><mi>x</mi><mi>B</mi></msub><mo>\u00a0;</mo><msub><mi>y</mi><mi>A</mi></msub><mo>-</mo><msub><mi>y</mi><mi>B</mi></msub><mo>)</mo></mrow></math>",
+      "<math><mrow><mo>(</mo><msub><mi>x</mi><mi>A</mi></msub><mo>+</mo><msub><mi>x</mi><mi>B</mi></msub><mo>\u00a0;</mo><msub><mi>y</mi><mi>A</mi></msub><mo>+</mo><msub><mi>y</mi><mi>B</mi></msub><mo>)</mo></mrow></math>",
+      "<math><mrow><mo>(</mo><mfrac><mrow><msub><mi>x</mi><mi>A</mi></msub><mo>+</mo><msub><mi>x</mi><mi>B</mi></msub></mrow><mn>2</mn></mfrac><mo>\u00a0;</mo><mfrac><mrow><msub><mi>y</mi><mi>A</mi></msub><mo>+</mo><msub><mi>y</mi><mi>B</mi></msub></mrow><mn>2</mn></mfrac><mo>)</mo></mrow></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-vecteurs-0014",
+    "question": "On donne <math><mi>A</mi><mrow><mo>(</mo><mn>2</mn><mo>\u00a0;</mo><mn>5</mn><mo>)</mo></mrow></math> et <math><mi>B</mi><mrow><mo>(</mo><mn>7</mn><mo>\u00a0;</mo><mn>1</mn><mo>)</mo></mrow></math>. Quelles sont les coordonnées du vecteur <math><mover><mi>AB</mi><mo>→</mo></mover></math>\u00a0?",
+    "right": "<math><mrow><mo>(</mo><mn>5</mn><mo>\u00a0;</mo><mo>-</mo><mn>4</mn><mo>)</mo></mrow></math>",
+    "wrong": [
+      "<math><mrow><mo>(</mo><mo>-</mo><mn>5</mn><mo>\u00a0;</mo><mn>4</mn><mo>)</mo></mrow></math>",
+      "<math><mrow><mo>(</mo><mn>9</mn><mo>\u00a0;</mo><mn>6</mn><mo>)</mo></mrow></math>",
+      "<math><mrow><mo>(</mo><mn>5</mn><mo>\u00a0;</mo><mn>4</mn><mo>)</mo></mrow></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-vecteurs-0015",
+    "question": "On donne <math><mi>M</mi><mrow><mo>(</mo><mo>-</mo><mn>3</mn><mo>\u00a0;</mo><mn>4</mn><mo>)</mo></mrow></math> et <math><mi>N</mi><mrow><mo>(</mo><mn>2</mn><mo>\u00a0;</mo><mo>-</mo><mn>6</mn><mo>)</mo></mrow></math>. Quelles sont les coordonnées du vecteur <math><mover><mi>MN</mi><mo>→</mo></mover></math>\u00a0?",
+    "right": "<math><mrow><mo>(</mo><mn>5</mn><mo>\u00a0;</mo><mo>-</mo><mn>10</mn><mo>)</mo></mrow></math>",
+    "wrong": [
+      "<math><mrow><mo>(</mo><mo>-</mo><mn>1</mn><mo>\u00a0;</mo><mo>-</mo><mn>2</mn><mo>)</mo></mrow></math>",
+      "<math><mrow><mo>(</mo><mo>-</mo><mn>5</mn><mo>\u00a0;</mo><mn>10</mn><mo>)</mo></mrow></math>",
+      "<math><mrow><mo>(</mo><mn>1</mn><mo>\u00a0;</mo><mo>-</mo><mn>2</mn><mo>)</mo></mrow></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-vecteurs-0016",
+    "question": "Si le vecteur <math><mover><mi>AB</mi><mo>→</mo></mover></math> a pour coordonnées <math><mrow><mo>(</mo><mo>-</mo><mn>4</mn><mo>\u00a0;</mo><mn>7</mn><mo>)</mo></mrow></math>, quelles sont les coordonnées du vecteur <math><mover><mi>BA</mi><mo>→</mo></mover></math>\u00a0?",
+    "right": "<math><mrow><mo>(</mo><mn>4</mn><mo>\u00a0;</mo><mo>-</mo><mn>7</mn><mo>)</mo></mrow></math>",
+    "wrong": [
+      "<math><mrow><mo>(</mo><mo>-</mo><mn>4</mn><mo>\u00a0;</mo><mn>7</mn><mo>)</mo></mrow></math>",
+      "<math><mrow><mo>(</mo><mn>7</mn><mo>\u00a0;</mo><mo>-</mo><mn>4</mn><mo>)</mo></mrow></math>",
+      "<math><mrow><mo>(</mo><mo>-</mo><mn>7</mn><mo>\u00a0;</mo><mn>4</mn><mo>)</mo></mrow></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-vecteurs-0017",
+    "question": "On donne <math><mi>A</mi><mrow><mo>(</mo><mn>1</mn><mo>\u00a0;</mo><mo>-</mo><mn>2</mn><mo>)</mo></mrow></math> et <math><mover><mi>AB</mi><mo>→</mo></mover><mrow><mo>(</mo><mn>4</mn><mo>\u00a0;</mo><mn>6</mn><mo>)</mo></mrow></math>. Quelles sont les coordonnées du point <math><mi>B</mi></math>\u00a0?",
+    "right": "<math><mrow><mo>(</mo><mn>5</mn><mo>\u00a0;</mo><mn>4</mn><mo>)</mo></mrow></math>",
+    "wrong": [
+      "<math><mrow><mo>(</mo><mn>3</mn><mo>\u00a0;</mo><mn>8</mn><mo>)</mo></mrow></math>",
+      "<math><mrow><mo>(</mo><mo>-</mo><mn>3</mn><mo>\u00a0;</mo><mo>-</mo><mn>8</mn><mo>)</mo></mrow></math>",
+      "<math><mrow><mo>(</mo><mn>4</mn><mo>\u00a0;</mo><mo>-</mo><mn>12</mn><mo>)</mo></mrow></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-vecteurs-0018",
+    "question": "On donne <math><mi>B</mi><mrow><mo>(</mo><mn>3</mn><mo>\u00a0;</mo><mn>5</mn><mo>)</mo></mrow></math> et <math><mover><mi>AB</mi><mo>→</mo></mover><mrow><mo>(</mo><mo>-</mo><mn>2</mn><mo>\u00a0;</mo><mn>4</mn><mo>)</mo></mrow></math>. Quelles sont les coordonnées du point <math><mi>A</mi></math>\u00a0?",
+    "right": "<math><mrow><mo>(</mo><mn>5</mn><mo>\u00a0;</mo><mn>1</mn><mo>)</mo></mrow></math>",
+    "wrong": [
+      "<math><mrow><mo>(</mo><mn>1</mn><mo>\u00a0;</mo><mn>9</mn><mo>)</mo></mrow></math>",
+      "<math><mrow><mo>(</mo><mo>-</mo><mn>5</mn><mo>\u00a0;</mo><mo>-</mo><mn>1</mn><mo>)</mo></mrow></math>",
+      "<math><mrow><mo>(</mo><mo>-</mo><mn>1</mn><mo>\u00a0;</mo><mo>-</mo><mn>9</mn><mo>)</mo></mrow></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-vecteurs-0019",
+    "question": "Soient <math><mover><mi>u</mi><mo>→</mo></mover><mrow><mo>(</mo><mn>3</mn><mo>\u00a0;</mo><mo>-</mo><mn>2</mn><mo>)</mo></mrow></math> et <math><mover><mi>v</mi><mo>→</mo></mover><mrow><mo>(</mo><mo>-</mo><mn>5</mn><mo>\u00a0;</mo><mn>6</mn><mo>)</mo></mrow></math>. Quelles sont les coordonnées du vecteur <math><mover><mi>u</mi><mo>→</mo></mover><mo>+</mo><mover><mi>v</mi><mo>→</mo></mover></math>\u00a0?",
+    "right": "<math><mrow><mo>(</mo><mo>-</mo><mn>2</mn><mo>\u00a0;</mo><mn>4</mn><mo>)</mo></mrow></math>",
+    "wrong": [
+      "<math><mrow><mo>(</mo><mn>8</mn><mo>\u00a0;</mo><mo>-</mo><mn>8</mn><mo>)</mo></mrow></math>",
+      "<math><mrow><mo>(</mo><mo>-</mo><mn>15</mn><mo>\u00a0;</mo><mo>-</mo><mn>12</mn><mo>)</mo></mrow></math>",
+      "<math><mrow><mo>(</mo><mn>1</mn><mo>\u00a0;</mo><mn>1</mn><mo>)</mo></mrow></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-vecteurs-0020",
+    "question": "Soit le vecteur <math><mover><mi>u</mi><mo>→</mo></mover><mrow><mo>(</mo><mo>-</mo><mn>4</mn><mo>\u00a0;</mo><mn>3</mn><mo>)</mo></mrow></math>. Quelles sont les coordonnées du vecteur <math><mo>-</mo><mn>3</mn><mover><mi>u</mi><mo>→</mo></mover></math>\u00a0?",
+    "right": "<math><mrow><mo>(</mo><mn>12</mn><mo>\u00a0;</mo><mo>-</mo><mn>9</mn><mo>)</mo></mrow></math>",
+    "wrong": [
+      "<math><mrow><mo>(</mo><mo>-</mo><mn>12</mn><mo>\u00a0;</mo><mo>-</mo><mn>9</mn><mo>)</mo></mrow></math>",
+      "<math><mrow><mo>(</mo><mo>-</mo><mn>7</mn><mo>\u00a0;</mo><mn>0</mn><mo>)</mo></mrow></math>",
+      "<math><mrow><mo>(</mo><mn>12</mn><mo>\u00a0;</mo><mn>9</mn><mo>)</mo></mrow></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-vecteurs-0021",
+    "question": "Soient <math><mover><mi>u</mi><mo>→</mo></mover><mrow><mo>(</mo><mn>2</mn><mo>\u00a0;</mo><mo>-</mo><mn>1</mn><mo>)</mo></mrow></math> et <math><mover><mi>v</mi><mo>→</mo></mover><mrow><mo>(</mo><mn>1</mn><mo>\u00a0;</mo><mn>4</mn><mo>)</mo></mrow></math>. Quelles sont les coordonnées du vecteur <math><mn>2</mn><mover><mi>u</mi><mo>→</mo></mover><mo>-</mo><mn>3</mn><mover><mi>v</mi><mo>→</mo></mover></math>\u00a0?",
+    "right": "<math><mrow><mo>(</mo><mn>1</mn><mo>\u00a0;</mo><mo>-</mo><mn>14</mn><mo>)</mo></mrow></math>",
+    "wrong": [
+      "<math><mrow><mo>(</mo><mn>7</mn><mo>\u00a0;</mo><mn>10</mn><mo>)</mo></mrow></math>",
+      "<math><mrow><mo>(</mo><mn>1</mn><mo>\u00a0;</mo><mn>10</mn><mo>)</mo></mrow></math>",
+      "<math><mrow><mo>(</mo><mo>-</mo><mn>1</mn><mo>\u00a0;</mo><mo>-</mo><mn>14</mn><mo>)</mo></mrow></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-vecteurs-0022",
+    "question": "Dans une base orthonormée, quelle est la formule de la norme du vecteur <math><mover><mi>u</mi><mo>→</mo></mover><mrow><mo>(</mo><mi>x</mi><mo>\u00a0;</mo><mi>y</mi><mo>)</mo></mrow></math>\u00a0?",
+    "right": "<math><mrow><mo>‖</mo><mover><mi>u</mi><mo>→</mo></mover><mo>‖</mo></mrow><mo>=</mo><msqrt><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><msup><mi>y</mi><mn>2</mn></msup></msqrt></math>",
+    "wrong": [
+      "<math><mrow><mo>‖</mo><mover><mi>u</mi><mo>→</mo></mover><mo>‖</mo></mrow><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><msup><mi>y</mi><mn>2</mn></msup></math>",
+      "<math><mrow><mo>‖</mo><mover><mi>u</mi><mo>→</mo></mover><mo>‖</mo></mrow><mo>=</mo><mi>x</mi><mo>+</mo><mi>y</mi></math>",
+      "<math><mrow><mo>‖</mo><mover><mi>u</mi><mo>→</mo></mover><mo>‖</mo></mrow><mo>=</mo><msqrt><msup><mi>x</mi><mn>2</mn></msup><mo>-</mo><msup><mi>y</mi><mn>2</mn></msup></msqrt></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-vecteurs-0023",
+    "question": "Dans une base orthonormée, quelle est la norme du vecteur <math><mover><mi>u</mi><mo>→</mo></mover><mrow><mo>(</mo><mn>6</mn><mo>\u00a0;</mo><mo>-</mo><mn>8</mn><mo>)</mo></mrow></math>\u00a0?",
+    "right": "<math><mn>10</mn></math>",
+    "wrong": [
+      "<math><mo>-</mo><mn>2</mn></math>",
+      "<math><mn>100</mn></math>",
+      "<math><mn>14</mn></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-vecteurs-0024",
+    "question": "Dans une base orthonormée, quelle est la norme du vecteur <math><mover><mi>v</mi><mo>→</mo></mover><mrow><mo>(</mo><mo>-</mo><mn>5</mn><mo>\u00a0;</mo><mn>12</mn><mo>)</mo></mrow></math>\u00a0?",
+    "right": "<math><mn>13</mn></math>",
+    "wrong": [
+      "<math><mn>7</mn></math>",
+      "<math><mn>17</mn></math>",
+      "<math><mn>169</mn></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-vecteurs-0025",
+    "question": "Dans une base orthonormée, quelle est la norme du vecteur <math><mover><mi>w</mi><mo>→</mo></mover><mrow><mo>(</mo><mn>2</mn><mo>\u00a0;</mo><mn>3</mn><mo>)</mo></mrow></math>\u00a0?",
+    "right": "<math><msqrt><mn>13</mn></msqrt></math>",
+    "wrong": [
+      "<math><mn>5</mn></math>",
+      "<math><mn>13</mn></math>",
+      "<math><msqrt><mn>5</mn></msqrt></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-vecteurs-0026",
+    "question": "Vrai ou faux\u00a0? Si <math><mover><mi>v</mi><mo>→</mo></mover><mo>=</mo><mo>-</mo><mn>3</mn><mover><mi>u</mi><mo>→</mo></mover></math>, alors la norme de <math><mover><mi>v</mi><mo>→</mo></mover></math> est égale à <math><mo>-</mo><mn>3</mn><mrow><mo>‖</mo><mover><mi>u</mi><mo>→</mo></mover><mo>‖</mo></mrow></math>.",
+    "right": "Faux",
+    "wrong": [
+      "Vrai"
+    ]
+  },
+  {
+    "id": "maths-2de-vecteurs-0027",
+    "question": "Quand dit-on que deux vecteurs non nuls <math><mover><mi>u</mi><mo>→</mo></mover></math> et <math><mover><mi>v</mi><mo>→</mo></mover></math> sont colinéaires\u00a0?",
+    "right": "Lorsqu'il existe un nombre réel <math><mi>k</mi></math> tel que <math><mover><mi>v</mi><mo>→</mo></mover><mo>=</mo><mi>k</mi><mover><mi>u</mi><mo>→</mo></mover></math> (ils ont la même direction)",
+    "wrong": [
+      "Lorsqu'ils ont exactement la même norme et le même sens",
+      "Lorsqu'ils sont orthogonaux",
+      "Lorsque leur somme est égale au vecteur nul"
+    ]
+  },
+  {
+    "id": "maths-2de-vecteurs-0028",
+    "question": "Quelle est l'expression du déterminant de deux vecteurs <math><mover><mi>u</mi><mo>→</mo></mover><mrow><mo>(</mo><mi>x</mi><mo>\u00a0;</mo><mi>y</mi><mo>)</mo></mrow></math> et <math><mover><mi>v</mi><mo>→</mo></mover><mrow><mo>(</mo><mi>x'</mi><mo>\u00a0;</mo><mi>y'</mi><mo>)</mo></mrow></math>\u00a0?",
+    "right": "<math><mi>x</mi><mi>y'</mi><mo>-</mo><mi>y</mi><mi>x'</mi></math>",
+    "wrong": [
+      "<math><mi>x</mi><mi>x'</mi><mo>+</mo><mi>y</mi><mi>y'</mi></math>",
+      "<math><mi>x</mi><mi>y</mi><mo>-</mo><mi>x'</mi><mi>y'</mi></math>",
+      "<math><mi>x</mi><mi>y'</mi><mo>+</mo><mi>y</mi><mi>x'</mi></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-vecteurs-0029",
+    "question": "Quel est le critère de colinéarité de deux vecteurs <math><mover><mi>u</mi><mo>→</mo></mover></math> et <math><mover><mi>v</mi><mo>→</mo></mover></math> à l'aide de leur déterminant\u00a0?",
+    "right": "<math><mi>det</mi><mrow><mo>(</mo><mover><mi>u</mi><mo>→</mo></mover><mo>\u00a0;</mo><mover><mi>v</mi><mo>→</mo></mover><mo>)</mo></mrow><mo>=</mo><mn>0</mn></math>",
+    "wrong": [
+      "<math><mi>det</mi><mrow><mo>(</mo><mover><mi>u</mi><mo>→</mo></mover><mo>\u00a0;</mo><mover><mi>v</mi><mo>→</mo></mover><mo>)</mo></mrow><mo>=</mo><mn>1</mn></math>",
+      "<math><mi>det</mi><mrow><mo>(</mo><mover><mi>u</mi><mo>→</mo></mover><mo>\u00a0;</mo><mover><mi>v</mi><mo>→</mo></mover><mo>)</mo></mrow><mo>&gt;</mo><mn>0</mn></math>",
+      "<math><mi>det</mi><mrow><mo>(</mo><mover><mi>u</mi><mo>→</mo></mover><mo>\u00a0;</mo><mover><mi>v</mi><mo>→</mo></mover><mo>)</mo></mrow><mo>≠</mo><mn>0</mn></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-vecteurs-0030",
+    "question": "Quel est le déterminant des vecteurs <math><mover><mi>u</mi><mo>→</mo></mover><mrow><mo>(</mo><mn>4</mn><mo>\u00a0;</mo><mn>3</mn><mo>)</mo></mrow></math> et <math><mover><mi>v</mi><mo>→</mo></mover><mrow><mo>(</mo><mn>2</mn><mo>\u00a0;</mo><mn>5</mn><mo>)</mo></mrow></math>\u00a0?",
+    "right": "<math><mn>14</mn></math>",
+    "wrong": [
+      "<math><mn>26</mn></math>",
+      "<math><mn>23</mn></math>",
+      "<math><mn>2</mn></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-vecteurs-0031",
+    "question": "Quel est le déterminant des vecteurs <math><mover><mi>u</mi><mo>→</mo></mover><mrow><mo>(</mo><mo>-</mo><mn>2</mn><mo>\u00a0;</mo><mn>5</mn><mo>)</mo></mrow></math> et <math><mover><mi>v</mi><mo>→</mo></mover><mrow><mo>(</mo><mn>4</mn><mo>\u00a0;</mo><mo>-</mo><mn>3</mn><mo>)</mo></mrow></math>\u00a0?",
+    "right": "<math><mo>-</mo><mn>14</mn></math>",
+    "wrong": [
+      "<math><mn>26</mn></math>",
+      "<math><mo>-</mo><mn>26</mn></math>",
+      "<math><mo>-</mo><mn>23</mn></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-vecteurs-0032",
+    "question": "Les vecteurs <math><mover><mi>u</mi><mo>→</mo></mover><mrow><mo>(</mo><mn>6</mn><mo>\u00a0;</mo><mo>-</mo><mn>9</mn><mo>)</mo></mrow></math> et <math><mover><mi>v</mi><mo>→</mo></mover><mrow><mo>(</mo><mo>-</mo><mn>4</mn><mo>\u00a0;</mo><mn>6</mn><mo>)</mo></mrow></math> sont-ils colinéaires\u00a0?",
+    "right": "Oui, car leur déterminant vaut <math><mn>0</mn></math>",
+    "wrong": [
+      "Non, car leurs signes sont opposés",
+      "Non, car leur déterminant vaut <math><mo>-</mo><mn>72</mn></math>",
+      "Non, car <math><mo>-</mo><mn>4</mn></math> n'est pas un multiple entier de <math><mn>6</mn></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-vecteurs-0033",
+    "question": "Pour quelle valeur du réel <math><mi>m</mi></math> les vecteurs <math><mover><mi>u</mi><mo>→</mo></mover><mrow><mo>(</mo><mn>3</mn><mo>\u00a0;</mo><mn>4</mn><mo>)</mo></mrow></math> et <math><mover><mi>v</mi><mo>→</mo></mover><mrow><mo>(</mo><mn>6</mn><mo>\u00a0;</mo><mi>m</mi><mo>)</mo></mrow></math> sont-ils colinéaires\u00a0?",
+    "right": "<math><mi>m</mi><mo>=</mo><mn>8</mn></math>",
+    "wrong": [
+      "<math><mi>m</mi><mo>=</mo><mn>4,5</mn></math>",
+      "<math><mi>m</mi><mo>=</mo><mn>7</mn></math>",
+      "<math><mi>m</mi><mo>=</mo><mo>-</mo><mn>8</mn></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-vecteurs-0034",
+    "question": "Pour quelle valeur du réel <math><mi>x</mi></math> les vecteurs <math><mover><mi>u</mi><mo>→</mo></mover><mrow><mo>(</mo><mi>x</mi><mo>\u00a0;</mo><mn>5</mn><mo>)</mo></mrow></math> et <math><mover><mi>v</mi><mo>→</mo></mover><mrow><mo>(</mo><mo>-</mo><mn>6</mn><mo>\u00a0;</mo><mn>15</mn><mo>)</mo></mrow></math> sont-ils colinéaires\u00a0?",
+    "right": "<math><mi>x</mi><mo>=</mo><mo>-</mo><mn>2</mn></math>",
+    "wrong": [
+      "<math><mi>x</mi><mo>=</mo><mn>2</mn></math>",
+      "<math><mi>x</mi><mo>=</mo><mo>-</mo><mn>18</mn></math>",
+      "<math><mi>x</mi><mo>=</mo><mo>-</mo><mn>16</mn></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-vecteurs-0035",
+    "question": "Comment démontre-t-on à l'aide des vecteurs que trois points distincts <math><mi>A</mi></math>, <math><mi>B</mi></math> et <math><mi>C</mi></math> sont alignés\u00a0?",
+    "right": "En montrant que les vecteurs <math><mover><mi>AB</mi><mo>→</mo></mover></math> et <math><mover><mi>AC</mi><mo>→</mo></mover></math> sont colinéaires",
+    "wrong": [
+      "En montrant que <math><mover><mi>AB</mi><mo>→</mo></mover><mo>=</mo><mover><mi>AC</mi><mo>→</mo></mover></math>",
+      "En montrant que <math><mrow><mo>‖</mo><mover><mi>AB</mi><mo>→</mo></mover><mo>‖</mo></mrow><mo>=</mo><mrow><mo>‖</mo><mover><mi>AC</mi><mo>→</mo></mover><mo>‖</mo></mrow></math>",
+      "En montrant que <math><mi>det</mi><mrow><mo>(</mo><mover><mi>AB</mi><mo>→</mo></mover><mo>\u00a0;</mo><mover><mi>AC</mi><mo>→</mo></mover><mo>)</mo></mrow><mo>=</mo><mn>1</mn></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-vecteurs-0036",
+    "question": "Les points <math><mi>A</mi><mrow><mo>(</mo><mn>1</mn><mo>\u00a0;</mo><mn>2</mn><mo>)</mo></mrow></math>, <math><mi>B</mi><mrow><mo>(</mo><mn>3</mn><mo>\u00a0;</mo><mn>6</mn><mo>)</mo></mrow></math> et <math><mi>C</mi><mrow><mo>(</mo><mn>5</mn><mo>\u00a0;</mo><mn>10</mn><mo>)</mo></mrow></math> sont-ils alignés\u00a0?",
+    "right": "Oui, car <math><mover><mi>AC</mi><mo>→</mo></mover><mo>=</mo><mn>2</mn><mover><mi>AB</mi><mo>→</mo></mover></math>",
+    "wrong": [
+      "Non, car les distances <math><mi>AB</mi></math> et <math><mi>AC</mi></math> sont différentes",
+      "Non, car <math><mi>det</mi><mrow><mo>(</mo><mover><mi>AB</mi><mo>→</mo></mover><mo>\u00a0;</mo><mover><mi>AC</mi><mo>→</mo></mover><mo>)</mo></mrow><mo>=</mo><mn>8</mn></math>",
+      "Oui, car <math><mover><mi>AB</mi><mo>→</mo></mover><mo>+</mo><mover><mi>AC</mi><mo>→</mo></mover><mo>=</mo><mover><mn>0</mn><mo>→</mo></mover></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-vecteurs-0037",
+    "question": "Comment démontre-t-on à l'aide des vecteurs que deux droites <math><mrow><mo>(</mo><mi>AB</mi><mo>)</mo></mrow></math> et <math><mrow><mo>(</mo><mi>CD</mi><mo>)</mo></mrow></math> sont parallèles\u00a0?",
+    "right": "En montrant que les vecteurs <math><mover><mi>AB</mi><mo>→</mo></mover></math> et <math><mover><mi>CD</mi><mo>→</mo></mover></math> sont colinéaires",
+    "wrong": [
+      "En montrant que <math><mover><mi>AB</mi><mo>→</mo></mover><mo>=</mo><mover><mi>CD</mi><mo>→</mo></mover></math> obligatoirement",
+      "En montrant que <math><mover><mi>AB</mi><mo>→</mo></mover><mo>+</mo><mover><mi>CD</mi><mo>→</mo></mover><mo>=</mo><mover><mn>0</mn><mo>→</mo></mover></math> obligatoirement",
+      "En montrant que <math><mrow><mo>‖</mo><mover><mi>AB</mi><mo>→</mo></mover><mo>‖</mo></mrow><mo>=</mo><mrow><mo>‖</mo><mover><mi>CD</mi><mo>→</mo></mover><mo>‖</mo></mrow></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-vecteurs-0038",
+    "question": "Si <math><mover><mi>EF</mi><mo>→</mo></mover><mo>=</mo><mo>-</mo><mfrac><mn>2</mn><mn>3</mn></mfrac><mover><mi>GH</mi><mo>→</mo></mover></math>, que peut-on en déduire pour les droites <math><mrow><mo>(</mo><mi>EF</mi><mo>)</mo></mrow></math> et <math><mrow><mo>(</mo><mi>GH</mi><mo>)</mo></mrow></math>\u00a0?",
+    "right": "Elles sont parallèles",
+    "wrong": [
+      "Elles sont perpendiculaires",
+      "Elles sont sécantes en un point unique",
+      "Elles forment un angle de <math><mn>60</mn><mtext>\u00a0</mtext><mo>°</mo></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-vecteurs-0039",
+    "question": "Vrai ou faux\u00a0? Le vecteur nul <math><mover><mn>0</mn><mo>→</mo></mover></math> est colinéaire à tout vecteur du plan.",
+    "right": "Vrai",
+    "wrong": [
+      "Faux"
+    ]
+  },
+  {
+    "id": "maths-2de-vecteurs-0040",
+    "question": "Si <math><mi>ABCD</mi></math> est un parallélogramme, quelle égalité vectorielle est vraie\u00a0?",
+    "right": "<math><mover><mi>AB</mi><mo>→</mo></mover><mo>=</mo><mover><mi>DC</mi><mo>→</mo></mover></math>",
+    "wrong": [
+      "<math><mover><mi>AB</mi><mo>→</mo></mover><mo>=</mo><mover><mi>CD</mi><mo>→</mo></mover></math>",
+      "<math><mover><mi>AC</mi><mo>→</mo></mover><mo>=</mo><mover><mi>BD</mi><mo>→</mo></mover></math>",
+      "<math><mover><mi>AD</mi><mo>→</mo></mover><mo>=</mo><mover><mi>CB</mi><mo>→</mo></mover></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-vecteurs-0041",
+    "question": "On donne <math><mi>A</mi><mrow><mo>(</mo><mn>1</mn><mo>\u00a0;</mo><mn>1</mn><mo>)</mo></mrow></math>, <math><mi>B</mi><mrow><mo>(</mo><mn>4</mn><mo>\u00a0;</mo><mn>2</mn><mo>)</mo></mrow></math> et <math><mi>C</mi><mrow><mo>(</mo><mn>5</mn><mo>\u00a0;</mo><mn>5</mn><mo>)</mo></mrow></math>. Quelles sont les coordonnées du point <math><mi>D</mi></math> tel que <math><mi>ABCD</mi></math> soit un parallélogramme\u00a0?",
+    "right": "<math><mrow><mo>(</mo><mn>2</mn><mo>\u00a0;</mo><mn>4</mn><mo>)</mo></mrow></math>",
+    "wrong": [
+      "<math><mrow><mo>(</mo><mn>8</mn><mo>\u00a0;</mo><mn>6</mn><mo>)</mo></mrow></math>",
+      "<math><mrow><mo>(</mo><mn>0</mn><mo>\u00a0;</mo><mo>-</mo><mn>2</mn><mo>)</mo></mrow></math>",
+      "<math><mrow><mo>(</mo><mn>4</mn><mo>\u00a0;</mo><mn>2</mn><mo>)</mo></mrow></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-vecteurs-0042",
+    "question": "Si un point <math><mi>M</mi></math> vérifie <math><mover><mi>AM</mi><mo>→</mo></mover><mo>=</mo><mfrac><mn>1</mn><mn>3</mn></mfrac><mover><mi>AB</mi><mo>→</mo></mover></math>, où se situe le point <math><mi>M</mi></math>\u00a0?",
+    "right": "Sur le segment <math><mrow><mo>[</mo><mi>AB</mi><mo>]</mo></mrow></math>, au tiers de la longueur en partant de <math><mi>A</mi></math>",
+    "wrong": [
+      "Sur le segment <math><mrow><mo>[</mo><mi>AB</mi><mo>]</mo></mrow></math>, au tiers de la longueur en partant de <math><mi>B</mi></math>",
+      "À l'extérieur du segment <math><mrow><mo>[</mo><mi>AB</mi><mo>]</mo></mrow></math>, du côté de <math><mi>A</mi></math>",
+      "À l'extérieur du segment <math><mrow><mo>[</mo><mi>AB</mi><mo>]</mo></mrow></math>, du côté de <math><mi>B</mi></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-vecteurs-0043",
+    "question": "Si <math><mover><mi>AM</mi><mo>→</mo></mover><mo>=</mo><mo>-</mo><mn>2</mn><mover><mi>AB</mi><mo>→</mo></mover></math>, quelle relation lie les vecteurs <math><mover><mi>MB</mi><mo>→</mo></mover></math> et <math><mover><mi>AB</mi><mo>→</mo></mover></math>\u00a0?",
+    "right": "<math><mover><mi>MB</mi><mo>→</mo></mover><mo>=</mo><mn>3</mn><mover><mi>AB</mi><mo>→</mo></mover></math>",
+    "wrong": [
+      "<math><mover><mi>MB</mi><mo>→</mo></mover><mo>=</mo><mo>-</mo><mover><mi>AB</mi><mo>→</mo></mover></math>",
+      "<math><mover><mi>MB</mi><mo>→</mo></mover><mo>=</mo><mo>-</mo><mn>3</mn><mover><mi>AB</mi><mo>→</mo></mover></math>",
+      "<math><mover><mi>MB</mi><mo>→</mo></mover><mo>=</mo><mover><mi>AB</mi><mo>→</mo></mover></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-vecteurs-0044",
+    "question": "À quoi est égale l'expression simplifiée <math><mn>3</mn><mover><mi>u</mi><mo>→</mo></mover><mo>-</mo><mn>2</mn><mrow><mo>(</mo><mover><mi>u</mi><mo>→</mo></mover><mo>-</mo><mn>4</mn><mover><mi>v</mi><mo>→</mo></mover><mo>)</mo></mrow></math>\u00a0?",
+    "right": "<math><mover><mi>u</mi><mo>→</mo></mover><mo>+</mo><mn>8</mn><mover><mi>v</mi><mo>→</mo></mover></math>",
+    "wrong": [
+      "<math><mover><mi>u</mi><mo>→</mo></mover><mo>-</mo><mn>8</mn><mover><mi>v</mi><mo>→</mo></mover></math>",
+      "<math><mover><mi>u</mi><mo>→</mo></mover><mo>-</mo><mn>4</mn><mover><mi>v</mi><mo>→</mo></mover></math>",
+      "<math><mn>5</mn><mover><mi>u</mi><mo>→</mo></mover><mo>+</mo><mn>8</mn><mover><mi>v</mi><mo>→</mo></mover></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-vecteurs-0045",
+    "question": "En physique, quelle grandeur est modélisée par un vecteur\u00a0?",
+    "right": "Une force (ou un vecteur vitesse)",
+    "wrong": [
+      "Une masse en kilogrammes",
+      "Une température en degrés Celsius",
+      "Une durée en secondes"
+    ]
+  },
+  {
+    "id": "maths-2de-vecteurs-0046",
+    "question": "Un point <math><mi>M</mi></math> subit la translation de vecteur <math><mover><mi>u</mi><mo>→</mo></mover></math> suivie de la translation de vecteur <math><mover><mi>v</mi><mo>→</mo></mover></math>. Par quelle translation unique passe-t-on directement du point de départ au point d'arrivée\u00a0?",
+    "right": "La translation de vecteur <math><mover><mi>u</mi><mo>→</mo></mover><mo>+</mo><mover><mi>v</mi><mo>→</mo></mover></math>",
+    "wrong": [
+      "La translation de vecteur <math><mover><mi>u</mi><mo>→</mo></mover><mo>-</mo><mover><mi>v</mi><mo>→</mo></mover></math>",
+      "La translation de vecteur nul",
+      "Une rotation d'angle <math><mn>90</mn><mtext>\u00a0</mtext><mo>°</mo></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-vecteurs-0047",
+    "question": "Dans une base orthonormée <math><mrow><mo>(</mo><mover><mi>i</mi><mo>→</mo></mover><mo>\u00a0;</mo><mover><mi>j</mi><mo>→</mo></mover><mo>)</mo></mrow></math>, que valent les normes <math><mrow><mo>‖</mo><mover><mi>i</mi><mo>→</mo></mover><mo>‖</mo></mrow></math> et <math><mrow><mo>‖</mo><mover><mi>j</mi><mo>→</mo></mover><mo>‖</mo></mrow></math>\u00a0?",
+    "right": "<math><mrow><mo>‖</mo><mover><mi>i</mi><mo>→</mo></mover><mo>‖</mo></mrow><mo>=</mo><mn>1</mn></math> et <math><mrow><mo>‖</mo><mover><mi>j</mi><mo>→</mo></mover><mo>‖</mo></mrow><mo>=</mo><mn>1</mn></math>",
+    "wrong": [
+      "<math><mrow><mo>‖</mo><mover><mi>i</mi><mo>→</mo></mover><mo>‖</mo></mrow><mo>=</mo><mn>0</mn></math> et <math><mrow><mo>‖</mo><mover><mi>j</mi><mo>→</mo></mover><mo>‖</mo></mrow><mo>=</mo><mn>0</mn></math>",
+      "<math><mrow><mo>‖</mo><mover><mi>i</mi><mo>→</mo></mover><mo>‖</mo></mrow><mo>=</mo><mn>1</mn></math> et <math><mrow><mo>‖</mo><mover><mi>j</mi><mo>→</mo></mover><mo>‖</mo></mrow><mo>=</mo><mn>2</mn></math>",
+      "Elles peuvent prendre n'importe quelle valeur"
+    ]
+  },
+  {
+    "id": "maths-2de-vecteurs-0048",
+    "question": "Vrai ou faux\u00a0? Si <math><mrow><mo>‖</mo><mover><mi>AB</mi><mo>→</mo></mover><mo>‖</mo></mrow><mo>=</mo><mrow><mo>‖</mo><mover><mi>CD</mi><mo>→</mo></mover><mo>‖</mo></mrow></math>, alors on a nécessairement <math><mover><mi>AB</mi><mo>→</mo></mover><mo>=</mo><mover><mi>CD</mi><mo>→</mo></mover></math>.",
+    "right": "Faux",
+    "wrong": [
+      "Vrai"
+    ]
+  },
+  {
+    "id": "maths-2de-vecteurs-0049",
+    "question": "Si <math><mi>I</mi></math> est le milieu de <math><mrow><mo>[</mo><mi>AB</mi><mo>]</mo></mrow></math> et <math><mi>M</mi></math> est un point quelconque du plan, à quoi est égale la somme <math><mover><mi>MA</mi><mo>→</mo></mover><mo>+</mo><mover><mi>MB</mi><mo>→</mo></mover></math>\u00a0?",
+    "right": "<math><mn>2</mn><mover><mi>MI</mi><mo>→</mo></mover></math>",
+    "wrong": [
+      "<math><mover><mn>0</mn><mo>→</mo></mover></math>",
+      "<math><mover><mi>AB</mi><mo>→</mo></mover></math>",
+      "<math><mfrac><mn>1</mn><mn>2</mn></mfrac><mover><mi>MI</mi><mo>→</mo></mover></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-vecteurs-0050",
+    "question": "Quelle égalité vectorielle traduit qu'un point <math><mi>M'</mi></math> est l'image d'un point <math><mi>M</mi></math> par l'homothétie de centre <math><mi>O</mi></math> et de rapport <math><mi>k</mi></math>\u00a0?",
+    "right": "<math><mover><mi>OM'</mi><mo>→</mo></mover><mo>=</mo><mi>k</mi><mover><mi>OM</mi><mo>→</mo></mover></math>",
+    "wrong": [
+      "<math><mover><mi>MM'</mi><mo>→</mo></mover><mo>=</mo><mi>k</mi><mover><mi>OM</mi><mo>→</mo></mover></math>",
+      "<math><mover><mi>OM</mi><mo>→</mo></mover><mo>=</mo><mi>k</mi><mover><mi>OM'</mi><mo>→</mo></mover></math>",
+      "<math><mover><mi>OM'</mi><mo>→</mo></mover><mo>=</mo><mover><mi>OM</mi><mo>→</mo></mover><mo>+</mo><mi>k</mi></math>"
+    ]
+  }
+]

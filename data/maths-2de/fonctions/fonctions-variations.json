@@ -1,0 +1,488 @@
+[
+  {
+    "id": "maths-2de-fonctions-variations-0001",
+    "question": "Quand dit-on qu'une fonction <math><mi>f</mi></math> est croissante sur un intervalle <math><mi>I</mi></math>\u00a0?",
+    "right": "Lorsque pour tous réels <math><mi>a</mi></math> et <math><mi>b</mi></math> de <math><mi>I</mi></math> tels que <math><mi>a</mi><mo>≤</mo><mi>b</mi></math>, on a <math><mi>f</mi><mrow><mo>(</mo><mi>a</mi><mo>)</mo></mrow><mo>≤</mo><mi>f</mi><mrow><mo>(</mo><mi>b</mi><mo>)</mo></mrow></math>",
+    "wrong": [
+      "Lorsque pour tous réels <math><mi>a</mi></math> et <math><mi>b</mi></math> de <math><mi>I</mi></math> tels que <math><mi>a</mi><mo>≤</mo><mi>b</mi></math>, on a <math><mi>f</mi><mrow><mo>(</mo><mi>a</mi><mo>)</mo></mrow><mo>≥</mo><mi>f</mi><mrow><mo>(</mo><mi>b</mi><mo>)</mo></mrow></math>",
+      "Lorsque <math><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>≥</mo><mn>0</mn></math> pour tout <math><mi>x</mi></math> de <math><mi>I</mi></math>",
+      "Lorsque sa courbe représentative est située au-dessus de l'axe des abscisses"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-variations-0002",
+    "question": "Quand dit-on qu'une fonction <math><mi>f</mi></math> est décroissante sur un intervalle <math><mi>I</mi></math>\u00a0?",
+    "right": "Lorsque pour tous réels <math><mi>a</mi></math> et <math><mi>b</mi></math> de <math><mi>I</mi></math> tels que <math><mi>a</mi><mo>≤</mo><mi>b</mi></math>, on a <math><mi>f</mi><mrow><mo>(</mo><mi>a</mi><mo>)</mo></mrow><mo>≥</mo><mi>f</mi><mrow><mo>(</mo><mi>b</mi><mo>)</mo></mrow></math>",
+    "wrong": [
+      "Lorsque pour tous réels <math><mi>a</mi></math> et <math><mi>b</mi></math> de <math><mi>I</mi></math> tels que <math><mi>a</mi><mo>≤</mo><mi>b</mi></math>, on a <math><mi>f</mi><mrow><mo>(</mo><mi>a</mi><mo>)</mo></mrow><mo>≤</mo><mi>f</mi><mrow><mo>(</mo><mi>b</mi><mo>)</mo></mrow></math>",
+      "Lorsque <math><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>≤</mo><mn>0</mn></math> pour tout <math><mi>x</mi></math> de <math><mi>I</mi></math>",
+      "Lorsque la fonction s'annule sur <math><mi>I</mi></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-variations-0003",
+    "question": "Que signifie le terme «\u00a0monotone\u00a0» pour une fonction définie sur un intervalle <math><mi>I</mi></math>\u00a0?",
+    "right": "La fonction conserve le même sens de variation sur tout l'intervalle <math><mi>I</mi></math> (elle est soit croissante, soit décroissante, soit constante)",
+    "wrong": [
+      "La fonction est constante sur tout l'intervalle <math><mi>I</mi></math>",
+      "La fonction admet un minimum sur <math><mi>I</mi></math>",
+      "La fonction est paire sur <math><mi>I</mi></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-variations-0004",
+    "question": "Vrai ou faux\u00a0? Une fonction positive sur un intervalle est nécessairement croissante sur cet intervalle.",
+    "right": "Faux",
+    "wrong": [
+      "Vrai"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-variations-0005",
+    "question": "Vrai ou faux\u00a0? Si une fonction <math><mi>f</mi></math> est décroissante sur <math><mrow><mo>[</mo><mo>-</mo><mn>3</mn><mo>\u00a0;</mo><mn>4</mn><mo>]</mo></mrow></math>, alors <math><mi>f</mi><mrow><mo>(</mo><mo>-</mo><mn>1</mn><mo>)</mo></mrow><mo>≥</mo><mi>f</mi><mrow><mo>(</mo><mn>2</mn><mo>)</mo></mrow></math>.",
+    "right": "Vrai",
+    "wrong": [
+      "Faux"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-variations-0006",
+    "question": "Qu'est-ce que le maximum d'une fonction <math><mi>f</mi></math> sur un intervalle <math><mi>I</mi></math>\u00a0?",
+    "right": "La plus grande valeur prise par <math><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow></math> lorsque <math><mi>x</mi></math> parcourt <math><mi>I</mi></math> (s'il existe un <math><msub><mi>x</mi><mn>0</mn></msub><mo>∈</mo><mi>I</mi></math> tel que <math><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>≤</mo><mi>f</mi><mrow><mo>(</mo><msub><mi>x</mi><mn>0</mn></msub><mo>)</mo></mrow></math> pour tout <math><mi>x</mi><mo>∈</mo><mi>I</mi></math>)",
+    "wrong": [
+      "La valeur de <math><mi>x</mi></math> pour laquelle <math><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow></math> est la plus grande",
+      "La longueur de l'intervalle <math><mi>I</mi></math>",
+      "La valeur de <math><mi>f</mi><mrow><mo>(</mo><mn>0</mn><mo>)</mo></mrow></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-variations-0007",
+    "question": "Qu'est-ce que le minimum d'une fonction <math><mi>f</mi></math> sur un intervalle <math><mi>I</mi></math>\u00a0?",
+    "right": "La plus petite valeur prise par <math><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow></math> lorsque <math><mi>x</mi></math> parcourt <math><mi>I</mi></math> (s'il existe un <math><msub><mi>x</mi><mn>0</mn></msub><mo>∈</mo><mi>I</mi></math> tel que <math><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>≥</mo><mi>f</mi><mrow><mo>(</mo><msub><mi>x</mi><mn>0</mn></msub><mo>)</mo></mrow></math> pour tout <math><mi>x</mi><mo>∈</mo><mi>I</mi></math>)",
+    "wrong": [
+      "L'abscisse <math><msub><mi>x</mi><mn>0</mn></msub></math> où la fonction est minimale",
+      "Toujours égal à <math><mn>0</mn></math>",
+      "La valeur la plus petite de <math><mi>x</mi></math> dans l'intervalle <math><mi>I</mi></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-variations-0008",
+    "question": "Quel est le minimum de la fonction carré <math><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup></math> sur <math><mi>ℝ</mi></math>, et en quelle valeur est-il atteint\u00a0?",
+    "right": "Le minimum vaut <math><mn>0</mn></math> et est atteint en <math><mi>x</mi><mo>=</mo><mn>0</mn></math>",
+    "wrong": [
+      "Le minimum vaut <math><mn>0</mn></math> et est atteint en <math><mi>x</mi><mo>=</mo><mn>1</mn></math>",
+      "La fonction carré n'admet pas de minimum sur <math><mi>ℝ</mi></math>",
+      "Le minimum vaut <math><mo>-</mo><mi>∞</mi></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-variations-0009",
+    "question": "La fonction carré <math><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup></math> admet-elle un maximum sur <math><mi>ℝ</mi></math>\u00a0?",
+    "right": "Non, car <math><msup><mi>x</mi><mn>2</mn></msup></math> peut devenir arbitrairement grand lorsque <math><mi>x</mi></math> croît",
+    "wrong": [
+      "Oui, il vaut <math><mn>1</mn></math>",
+      "Oui, il vaut <math><mn>0</mn></math>",
+      "Oui, il vaut <math><mn>100</mn></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-variations-0010",
+    "question": "Quel est le sens de variation de la fonction carré <math><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup></math> sur l'intervalle <math><mrow><mo>]</mo><mo>-</mo><mi>∞</mi><mo>\u00a0;</mo><mn>0</mn><mo>]</mo></mrow></math>\u00a0?",
+    "right": "Strictement décroissante",
+    "wrong": [
+      "Strictement croissante",
+      "Constante",
+      "Croissante puis décroissante"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-variations-0011",
+    "question": "Quel est le sens de variation de la fonction carré <math><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup></math> sur l'intervalle <math><mrow><mo>[</mo><mn>0</mn><mo>\u00a0;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></mrow></math>\u00a0?",
+    "right": "Strictement croissante",
+    "wrong": [
+      "Strictement décroissante",
+      "Constante",
+      "Décroissante puis croissante"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-variations-0012",
+    "question": "Quel est le sens de variation de la fonction inverse <math><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><mfrac><mn>1</mn><mi>x</mi></mfrac></math> sur <math><mrow><mo>]</mo><mn>0</mn><mo>\u00a0;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></mrow></math>\u00a0?",
+    "right": "Strictement décroissante",
+    "wrong": [
+      "Strictement croissante",
+      "Constante",
+      "Croissante sur <math><mrow><mo>]</mo><mn>0</mn><mo>\u00a0;</mo><mn>1</mn><mo>]</mo></mrow></math> puis décroissante"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-variations-0013",
+    "question": "Quel est le sens de variation de la fonction inverse <math><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><mfrac><mn>1</mn><mi>x</mi></mfrac></math> sur <math><mrow><mo>]</mo><mo>-</mo><mi>∞</mi><mo>\u00a0;</mo><mn>0</mn><mo>[</mo></mrow></math>\u00a0?",
+    "right": "Strictement décroissante",
+    "wrong": [
+      "Strictement croissante",
+      "Constante",
+      "Décroissante puis croissante"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-variations-0014",
+    "question": "Quel est le sens de variation de la fonction racine carrée <math><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><msqrt><mi>x</mi></msqrt></math> sur <math><mrow><mo>[</mo><mn>0</mn><mo>\u00a0;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></mrow></math>\u00a0?",
+    "right": "Strictement croissante",
+    "wrong": [
+      "Strictement décroissante",
+      "Constante",
+      "Croissante puis décroissante"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-variations-0015",
+    "question": "Quel est le sens de variation de la fonction cube <math><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><msup><mi>x</mi><mn>3</mn></msup></math> sur <math><mi>ℝ</mi></math>\u00a0?",
+    "right": "Strictement croissante sur <math><mi>ℝ</mi></math>",
+    "wrong": [
+      "Strictement décroissante sur <math><mi>ℝ</mi></math>",
+      "Décroissante sur <math><mrow><mo>]</mo><mo>-</mo><mi>∞</mi><mo>\u00a0;</mo><mn>0</mn><mo>]</mo></mrow></math> et croissante sur <math><mrow><mo>[</mo><mn>0</mn><mo>\u00a0;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></mrow></math>",
+      "Constante"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-variations-0016",
+    "question": "Pour une fonction affine <math><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><mi>m</mi><mi>x</mi><mo>+</mo><mi>p</mi></math>, quel est le taux d'accroissement entre deux nombres distincts <math><mi>a</mi></math> et <math><mi>b</mi></math>\u00a0?",
+    "right": "<math><mfrac><mrow><mi>f</mi><mrow><mo>(</mo><mi>b</mi><mo>)</mo></mrow><mo>-</mo><mi>f</mi><mrow><mo>(</mo><mi>a</mi><mo>)</mo></mrow></mrow><mrow><mi>b</mi><mo>-</mo><mi>a</mi></mrow></mfrac><mo>=</mo><mi>m</mi></math> (il est constant)",
+    "wrong": [
+      "Il vaut toujours <math><mi>p</mi></math>",
+      "Il vaut <math><mi>f</mi><mrow><mo>(</mo><mi>b</mi><mo>)</mo></mrow><mo>-</mo><mi>f</mi><mrow><mo>(</mo><mi>a</mi><mo>)</mo></mrow></math>",
+      "Il dépend de <math><mi>a</mi></math> et <math><mi>b</mi></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-variations-0017",
+    "question": "Comment varient les variations d'une fonction affine <math><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><mi>m</mi><mi>x</mi><mo>+</mo><mi>p</mi></math> selon le signe de <math><mi>m</mi></math>\u00a0?",
+    "right": "Croissante si <math><mi>m</mi><mo>&gt;</mo><mn>0</mn></math>, décroissante si <math><mi>m</mi><mo>&lt;</mo><mn>0</mn></math>, constante si <math><mi>m</mi><mo>=</mo><mn>0</mn></math>",
+    "wrong": [
+      "Décroissante si <math><mi>m</mi><mo>&gt;</mo><mn>0</mn></math>, croissante si <math><mi>m</mi><mo>&lt;</mo><mn>0</mn></math>",
+      "Toujours croissante quel que soit le signe de <math><mi>m</mi></math>",
+      "Dépend du signe de <math><mi>p</mi></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-variations-0018",
+    "question": "Quel est le sens de variation de la fonction affine <math><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><mo>-</mo><mn>3</mn><mi>x</mi><mo>+</mo><mn>2</mn></math> sur <math><mi>ℝ</mi></math>\u00a0?",
+    "right": "Strictement décroissante sur <math><mi>ℝ</mi></math> (car <math><mi>m</mi><mo>=</mo><mo>-</mo><mn>3</mn><mo>&lt;</mo><mn>0</mn></math>)",
+    "wrong": [
+      "Strictement croissante sur <math><mi>ℝ</mi></math>",
+      "Constante sur <math><mi>ℝ</mi></math>",
+      "Croissante puis décroissante"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-variations-0019",
+    "question": "Pour la fonction affine croissante <math><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><mn>2</mn><mi>x</mi><mo>-</mo><mn>6</mn></math>, pour quelles valeurs de <math><mi>x</mi></math> a-t-on <math><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>≥</mo><mn>0</mn></math>\u00a0?",
+    "right": "Pour <math><mi>x</mi><mo>≥</mo><mn>3</mn></math>",
+    "wrong": [
+      "Pour <math><mi>x</mi><mo>≤</mo><mn>3</mn></math>",
+      "Pour <math><mi>x</mi><mo>≥</mo><mo>-</mo><mn>6</mn></math>",
+      "Pour tout réel <math><mi>x</mi></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-variations-0020",
+    "question": "Dans un tableau de variations, que représente une flèche qui monte de la gauche vers la droite\u00a0?",
+    "right": "Que la fonction est croissante sur l'intervalle correspondant",
+    "wrong": [
+      "Que la fonction est décroissante sur l'intervalle correspondant",
+      "Que la fonction est positive sur l'intervalle correspondant",
+      "Que la courbe est située au-dessus de l'axe des abscisses"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-variations-0021",
+    "question": "Dans un tableau de variations, que représente une flèche qui descend de la gauche vers la droite\u00a0?",
+    "right": "Que la fonction est décroissante sur l'intervalle correspondant",
+    "wrong": [
+      "Que la fonction est croissante sur l'intervalle correspondant",
+      "Que la fonction est négative sur l'intervalle correspondant",
+      "Que la pente de la courbe est positive"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-variations-0022",
+    "question": "Vrai ou faux\u00a0? Un tableau de variations donne directement le signe exact de <math><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow></math> pour chaque valeur de <math><mi>x</mi></math>.",
+    "right": "Faux",
+    "wrong": [
+      "Vrai"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-variations-0023",
+    "question": "Si une fonction <math><mi>f</mi></math> est croissante sur <math><mrow><mo>[</mo><mn>1</mn><mo>\u00a0;</mo><mn>5</mn><mo>]</mo></mrow></math>, quels sont son minimum et son maximum sur cet intervalle\u00a0?",
+    "right": "Minimum <math><mi>f</mi><mrow><mo>(</mo><mn>1</mn><mo>)</mo></mrow></math> et maximum <math><mi>f</mi><mrow><mo>(</mo><mn>5</mn><mo>)</mo></mrow></math>",
+    "wrong": [
+      "Minimum <math><mi>f</mi><mrow><mo>(</mo><mn>5</mn><mo>)</mo></mrow></math> et maximum <math><mi>f</mi><mrow><mo>(</mo><mn>1</mn><mo>)</mo></mrow></math>",
+      "Minimum <math><mn>1</mn></math> et maximum <math><mn>5</mn></math>",
+      "Minimum <math><mi>f</mi><mrow><mo>(</mo><mn>3</mn><mo>)</mo></mrow></math> et maximum <math><mi>f</mi><mrow><mo>(</mo><mn>5</mn><mo>)</mo></mrow></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-variations-0024",
+    "question": "Si une fonction <math><mi>f</mi></math> est décroissante sur <math><mrow><mo>[</mo><mo>-</mo><mn>2</mn><mo>\u00a0;</mo><mn>3</mn><mo>]</mo></mrow></math>, quels sont son maximum et son minimum sur cet intervalle\u00a0?",
+    "right": "Maximum <math><mi>f</mi><mrow><mo>(</mo><mo>-</mo><mn>2</mn><mo>)</mo></mrow></math> et minimum <math><mi>f</mi><mrow><mo>(</mo><mn>3</mn><mo>)</mo></mrow></math>",
+    "wrong": [
+      "Maximum <math><mi>f</mi><mrow><mo>(</mo><mn>3</mn><mo>)</mo></mrow></math> et minimum <math><mi>f</mi><mrow><mo>(</mo><mo>-</mo><mn>2</mn><mo>)</mo></mrow></math>",
+      "Maximum <math><mn>3</mn></math> et minimum <math><mo>-</mo><mn>2</mn></math>",
+      "Il n'y a ni maximum ni minimum"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-variations-0025",
+    "question": "Soit une fonction <math><mi>f</mi></math> décroissante sur <math><mrow><mo>[</mo><mo>-</mo><mn>4</mn><mo>\u00a0;</mo><mn>1</mn><mo>]</mo></mrow></math> puis croissante sur <math><mrow><mo>[</mo><mn>1</mn><mo>\u00a0;</mo><mn>6</mn><mo>]</mo></mrow></math>. Quel est le minimum de <math><mi>f</mi></math> sur <math><mrow><mo>[</mo><mo>-</mo><mn>4</mn><mo>\u00a0;</mo><mn>6</mn><mo>]</mo></mrow></math>\u00a0?",
+    "right": "<math><mi>f</mi><mrow><mo>(</mo><mn>1</mn><mo>)</mo></mrow></math>",
+    "wrong": [
+      "<math><mi>f</mi><mrow><mo>(</mo><mo>-</mo><mn>4</mn><mo>)</mo></mrow></math>",
+      "<math><mi>f</mi><mrow><mo>(</mo><mn>6</mn><mo>)</mo></mrow></math>",
+      "<math><mn>1</mn></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-variations-0026",
+    "question": "Dans la situation précédente (<math><mi>f</mi></math> décroissante sur <math><mrow><mo>[</mo><mo>-</mo><mn>4</mn><mo>\u00a0;</mo><mn>1</mn><mo>]</mo></mrow></math> puis croissante sur <math><mrow><mo>[</mo><mn>1</mn><mo>\u00a0;</mo><mn>6</mn><mo>]</mo></mrow></math>), où peut se trouver le maximum de <math><mi>f</mi></math> sur <math><mrow><mo>[</mo><mo>-</mo><mn>4</mn><mo>\u00a0;</mo><mn>6</mn><mo>]</mo></mrow></math>\u00a0?",
+    "right": "C'est la plus grande des deux valeurs <math><mi>f</mi><mrow><mo>(</mo><mo>-</mo><mn>4</mn><mo>)</mo></mrow></math> et <math><mi>f</mi><mrow><mo>(</mo><mn>6</mn><mo>)</mo></mrow></math>",
+    "wrong": [
+      "Toujours en <math><mi>x</mi><mo>=</mo><mn>1</mn></math>",
+      "Toujours en <math><mi>x</mi><mo>=</mo><mo>-</mo><mn>4</mn></math>",
+      "Toujours en <math><mi>x</mi><mo>=</mo><mn>6</mn></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-variations-0027",
+    "question": "En quoi consiste la méthode de balayage pour approcher numériquement un extremum sur un intervalle\u00a0?",
+    "right": "À tester systématiquement des valeurs de <math><mi>x</mi></math> avec un pas donné (par exemple <math><mn>0,1</mn></math> ou <math><mn>0,01</mn></math>) pour repérer la plus grande ou la plus petite valeur observée",
+    "wrong": [
+      "À diviser l'intervalle en deux à chaque étape comme dans un dictionnaire",
+      "À tracer la courbe à main levée sans calcul",
+      "À remplacer la fonction par une droite horizontale"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-variations-0028",
+    "question": "On suppose que <math><mi>f</mi></math> est continue sur <math><mrow><mo>[</mo><mi>a</mi><mo> ;</mo><mi>b</mi><mo>]</mo></mrow></math> et que <math><mi>f</mi><mrow><mo>(</mo><mi>a</mi><mo>)</mo></mrow></math> et <math><mi>f</mi><mrow><mo>(</mo><mi>b</mi><mo>)</mo></mrow></math> sont de signes contraires. En quoi consiste la méthode de dichotomie pour approcher une solution de <math><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><mn>0</mn></math> sur cet intervalle ?",
+    "right": "À calculer le milieu <math><mi>m</mi><mo>=</mo><mfrac><mrow><mi>a</mi><mo>+</mo><mi>b</mi></mrow><mn>2</mn></mfrac></math>. Si <math><mi>f</mi><mrow><mo>(</mo><mi>m</mi><mo>)</mo></mrow><mo>=</mo><mn>0</mn></math>, la solution est trouvée ; sinon, on conserve la moitié de l’intervalle dont les valeurs aux bornes sont de signes contraires, puis on recommence jusqu’à obtenir la précision souhaitée.",
+    "wrong": [
+      "À tester des valeurs régulièrement espacées de gauche à droite avec un pas constant",
+      "À conserver systématiquement la moitié gauche de l’intervalle, quel que soit le signe des images",
+      "À calculer uniquement la moyenne des images aux deux bornes de l’intervalle"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-variations-0029",
+    "question": "Si on applique la dichotomie à un intervalle de longueur <math><mn>8</mn></math>, quelle est la longueur de l'intervalle après <math><mn>3</mn></math> étapes\u00a0?",
+    "right": "<math><mn>1</mn></math> (car <math><mfrac><mn>8</mn><msup><mn>2</mn><mn>3</mn></msup></mfrac><mo>=</mo><mfrac><mn>8</mn><mn>8</mn></mfrac><mo>=</mo><mn>1</mn></math>)",
+    "wrong": [
+      "<math><mn>2</mn></math>",
+      "<math><mn>4</mn></math>",
+      "<math><mn>0,5</mn></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-variations-0030",
+    "question": "Vrai ou faux ? Dans un tableau de variations, les valeurs inscrites au-dessus ou au-dessous des flèches indiquent les images des abscisses correspondantes lorsque celles-ci appartiennent à l’ensemble de définition de la fonction.",
+    "right": "Vrai",
+    "wrong": [
+      "Faux"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-variations-0031",
+    "question": "Si <math><mi>f</mi></math> est une fonction strictement croissante sur <math><mrow><mo>[</mo><mn>2</mn><mo>\u00a0;</mo><mn>7</mn><mo>]</mo></mrow></math>, et que <math><mn>3</mn><mo>&lt;</mo><mn>5</mn></math>, quelle inégalité est vraie\u00a0?",
+    "right": "<math><mi>f</mi><mrow><mo>(</mo><mn>3</mn><mo>)</mo></mrow><mo>&lt;</mo><mi>f</mi><mrow><mo>(</mo><mn>5</mn><mo>)</mo></mrow></math>",
+    "wrong": [
+      "<math><mi>f</mi><mrow><mo>(</mo><mn>3</mn><mo>)</mo></mrow><mo>&gt;</mo><mi>f</mi><mrow><mo>(</mo><mn>5</mn><mo>)</mo></mrow></math>",
+      "<math><mi>f</mi><mrow><mo>(</mo><mn>3</mn><mo>)</mo></mrow><mo>=</mo><mi>f</mi><mrow><mo>(</mo><mn>5</mn><mo>)</mo></mrow></math>",
+      "<math><mi>f</mi><mrow><mo>(</mo><mn>3</mn><mo>)</mo></mrow><mo>&lt;</mo><mn>0</mn></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-variations-0032",
+    "question": "Si <math><mi>f</mi></math> est une fonction strictement décroissante sur <math><mrow><mo>[</mo><mn>0</mn><mo>\u00a0;</mo><mn>10</mn><mo>]</mo></mrow></math>, et que <math><mi>f</mi><mrow><mo>(</mo><mi>a</mi><mo>)</mo></mrow><mo>&lt;</mo><mi>f</mi><mrow><mo>(</mo><mi>b</mi><mo>)</mo></mrow></math> avec <math><mi>a</mi><mo>,</mo><mi>b</mi><mo>∈</mo><mrow><mo>[</mo><mn>0</mn><mo>\u00a0;</mo><mn>10</mn><mo>]</mo></mrow></math>, que peut-on dire de <math><mi>a</mi></math> et <math><mi>b</mi></math>\u00a0?",
+    "right": "<math><mi>a</mi><mo>&gt;</mo><mi>b</mi></math>",
+    "wrong": [
+      "<math><mi>a</mi><mo>&lt;</mo><mi>b</mi></math>",
+      "<math><mi>a</mi><mo>=</mo><mi>b</mi></math>",
+      "<math><mi>a</mi><mo>+</mo><mi>b</mi><mo>=</mo><mn>10</mn></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-variations-0033",
+    "question": "Quelle est la variation de la fonction <math><mi>f</mi></math> définie sur <math><mi>ℝ</mi></math> par <math><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><mn>5</mn><msup><mi>x</mi><mn>2</mn></msup></math> sur <math><mrow><mo>[</mo><mn>0</mn><mo>\u00a0;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></mrow></math>\u00a0?",
+    "right": "Strictement croissante sur <math><mrow><mo>[</mo><mn>0</mn><mo>\u00a0;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></mrow></math>",
+    "wrong": [
+      "Strictement décroissante sur <math><mrow><mo>[</mo><mn>0</mn><mo>\u00a0;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></mrow></math>",
+      "Constante sur <math><mrow><mo>[</mo><mn>0</mn><mo>\u00a0;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></mrow></math>",
+      "Décroissante sur <math><mrow><mo>[</mo><mn>0</mn><mo>\u00a0;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></mrow></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-variations-0034",
+    "question": "Quel est le sens de variation de la fonction <math><mi>g</mi></math> définie sur <math><mi>ℝ</mi></math> par <math><mi>g</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><mo>-</mo><msup><mi>x</mi><mn>2</mn></msup></math> sur <math><mrow><mo>[</mo><mn>0</mn><mo>\u00a0;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></mrow></math>\u00a0?",
+    "right": "Strictement décroissante sur <math><mrow><mo>[</mo><mn>0</mn><mo>\u00a0;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></mrow></math>",
+    "wrong": [
+      "Strictement croissante sur <math><mrow><mo>[</mo><mn>0</mn><mo>\u00a0;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></mrow></math>",
+      "Constante sur <math><mrow><mo>[</mo><mn>0</mn><mo>\u00a0;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></mrow></math>",
+      "Strictement décroissante sur <math><mrow><mo>]</mo><mo>-</mo><mi>∞</mi><mo>\u00a0;</mo><mn>0</mn><mo>]</mo></mrow></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-variations-0035",
+    "question": "Quel est le maximum de la fonction <math><mi>g</mi></math> définie sur <math><mi>ℝ</mi></math> par <math><mi>g</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><mo>-</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>4</mn></math> sur <math><mi>ℝ</mi></math>\u00a0?",
+    "right": "<math><mn>4</mn></math> (atteint en <math><mi>x</mi><mo>=</mo><mn>0</mn></math>)",
+    "wrong": [
+      "<math><mn>0</mn></math> (atteint en <math><mi>x</mi><mo>=</mo><mn>2</mn></math>)",
+      "<math><mo>-</mo><mn>4</mn></math>",
+      "Il n'y a pas de maximum"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-variations-0036",
+    "question": "Quel est le taux d'accroissement de la fonction carré <math><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup></math> entre <math><mn>2</mn></math> et <math><mn>5</mn></math>\u00a0?",
+    "right": "<math><mn>7</mn></math> (car <math><mfrac><mrow><msup><mn>5</mn><mn>2</mn></msup><mo>-</mo><msup><mn>2</mn><mn>2</mn></msup></mrow><mrow><mn>5</mn><mo>-</mo><mn>2</mn></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>25</mn><mo>-</mo><mn>4</mn></mrow><mn>3</mn></mfrac><mo>=</mo><mfrac><mn>21</mn><mn>3</mn></mfrac><mo>=</mo><mn>7</mn></math>)",
+    "wrong": [
+      "<math><mn>21</mn></math>",
+      "<math><mfrac><mn>3</mn><mn>21</mn></mfrac></math>",
+      "<math><mn>3</mn></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-variations-0037",
+    "question": "Vrai ou faux\u00a0? Le taux d'accroissement d'une fonction quelconque est le même entre n'importe quels deux points.",
+    "right": "Faux",
+    "wrong": [
+      "Vrai"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-variations-0038",
+    "question": "Si une fonction <math><mi>f</mi></math> est croissante sur <math><mrow><mo>[</mo><mi>a</mi><mo>\u00a0;</mo><mi>b</mi><mo>]</mo></mrow></math>, quel est le signe de son taux d'accroissement entre deux réels distincts quelconques de <math><mrow><mo>[</mo><mi>a</mi><mo>\u00a0;</mo><mi>b</mi><mo>]</mo></mrow></math>\u00a0?",
+    "right": "Positif ou nul (<math><mo>≥</mo><mn>0</mn></math>)",
+    "wrong": [
+      "Négatif ou nul (<math><mo>≤</mo><mn>0</mn></math>)",
+      "Toujours égal à <math><mn>1</mn></math>",
+      "Toujours nul"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-variations-0039",
+    "question": "Si une fonction <math><mi>f</mi></math> est décroissante sur <math><mrow><mo>[</mo><mi>a</mi><mo>\u00a0;</mo><mi>b</mi><mo>]</mo></mrow></math>, quel est le signe de son taux d'accroissement entre deux réels distincts quelconques de <math><mrow><mo>[</mo><mi>a</mi><mo>\u00a0;</mo><mi>b</mi><mo>]</mo></mrow></math>\u00a0?",
+    "right": "Négatif ou nul (<math><mo>≤</mo><mn>0</mn></math>)",
+    "wrong": [
+      "Positif ou nul (<math><mo>≥</mo><mn>0</mn></math>)",
+      "Toujours strictement positif",
+      "Toujours nul"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-variations-0040",
+    "question": "Quelle est la variation de la fonction <math><mi>f</mi></math> définie sur <math><mrow><mo>[</mo><mn>0</mn><mo>\u00a0;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></mrow></math> par <math><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><mn>3</mn><msqrt><mi>x</mi></msqrt></math>\u00a0?",
+    "right": "Strictement croissante sur <math><mrow><mo>[</mo><mn>0</mn><mo>\u00a0;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></mrow></math>",
+    "wrong": [
+      "Strictement décroissante sur <math><mrow><mo>[</mo><mn>0</mn><mo>\u00a0;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></mrow></math>",
+      "Constante sur <math><mrow><mo>[</mo><mn>0</mn><mo>\u00a0;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></mrow></math>",
+      "Décroissante sur <math><mrow><mo>[</mo><mn>0</mn><mo>\u00a0;</mo><mn>1</mn><mo>]</mo></mrow></math> puis croissante"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-variations-0041",
+    "question": "Quel est le sens de variation de la fonction <math><mi>h</mi></math> définie sur <math><mrow><mo>]</mo><mn>0</mn><mo>\u00a0;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></mrow></math> par <math><mi>h</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><mfrac><mn>4</mn><mi>x</mi></mfrac></math>\u00a0?",
+    "right": "Strictement décroissante sur <math><mrow><mo>]</mo><mn>0</mn><mo>\u00a0;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></mrow></math>",
+    "wrong": [
+      "Strictement croissante sur <math><mrow><mo>]</mo><mn>0</mn><mo>\u00a0;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></mrow></math>",
+      "Constante sur <math><mrow><mo>]</mo><mn>0</mn><mo>\u00a0;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></mrow></math>",
+      "Croissante puis décroissante"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-variations-0042",
+    "question": "Si <math><mi>f</mi></math> est une fonction croissante sur <math><mrow><mo>[</mo><mo>-</mo><mn>5</mn><mo>\u00a0;</mo><mn>2</mn><mo>]</mo></mrow></math> avec <math><mi>f</mi><mrow><mo>(</mo><mo>-</mo><mn>5</mn><mo>)</mo></mrow><mo>=</mo><mo>-</mo><mn>3</mn></math> et <math><mi>f</mi><mrow><mo>(</mo><mn>2</mn><mo>)</mo></mrow><mo>=</mo><mn>8</mn></math>, quel encadrement a-t-on pour <math><mi>x</mi><mo>∈</mo><mrow><mo>[</mo><mo>-</mo><mn>5</mn><mo>\u00a0;</mo><mn>2</mn><mo>]</mo></mrow></math>\u00a0?",
+    "right": "<math><mo>-</mo><mn>3</mn><mo>≤</mo><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>≤</mo><mn>8</mn></math>",
+    "wrong": [
+      "<math><mo>-</mo><mn>5</mn><mo>≤</mo><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>≤</mo><mn>2</mn></math>",
+      "<math><mn>8</mn><mo>≤</mo><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>≤</mo><mo>-</mo><mn>3</mn></math>",
+      "<math><mn>0</mn><mo>≤</mo><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>≤</mo><mn>11</mn></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-variations-0043",
+    "question": "Si <math><mi>f</mi></math> est une fonction décroissante sur <math><mrow><mo>[</mo><mn>1</mn><mo>\u00a0;</mo><mn>4</mn><mo>]</mo></mrow></math> avec <math><mi>f</mi><mrow><mo>(</mo><mn>1</mn><mo>)</mo></mrow><mo>=</mo><mn>10</mn></math> et <math><mi>f</mi><mrow><mo>(</mo><mn>4</mn><mo>)</mo></mrow><mo>=</mo><mn>1</mn></math>, quel encadrement a-t-on pour <math><mi>x</mi><mo>∈</mo><mrow><mo>[</mo><mn>1</mn><mo>\u00a0;</mo><mn>4</mn><mo>]</mo></mrow></math>\u00a0?",
+    "right": "<math><mn>1</mn><mo>≤</mo><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>≤</mo><mn>10</mn></math>",
+    "wrong": [
+      "<math><mn>10</mn><mo>≤</mo><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>≤</mo><mn>1</mn></math>",
+      "<math><mn>1</mn><mo>≤</mo><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>≤</mo><mn>4</mn></math>",
+      "<math><mo>-</mo><mn>9</mn><mo>≤</mo><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>≤</mo><mn>0</mn></math>"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-variations-0044",
+    "question": "Quel est le rôle des expressions « pour tout » et « il existe » dans la définition d’un extremum ou d’une variation ?",
+    "right": "Préciser si une propriété vaut pour tous les réels d’un ensemble ou seulement pour au moins un réel particulier",
+    "wrong": [
+      "Calculer la valeur numérique d'une intégrale",
+      "Transformer une courbe en droite",
+      "Remplacer le signe égal par une multiplication"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-variations-0045",
+    "question": "Vrai ou faux\u00a0? Si une fonction <math><mi>f</mi></math> est croissante sur <math><mrow><mo>[</mo><mn>0</mn><mo>\u00a0;</mo><mn>2</mn><mo>]</mo></mrow></math> et croissante sur <math><mrow><mo>[</mo><mn>2</mn><mo>\u00a0;</mo><mn>5</mn><mo>]</mo></mrow></math>, alors elle est croissante sur <math><mrow><mo>[</mo><mn>0</mn><mo>\u00a0;</mo><mn>5</mn><mo>]</mo></mrow></math>.",
+    "right": "Vrai",
+    "wrong": [
+      "Faux"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-variations-0046",
+    "question": "Vrai ou faux ? Savoir qu’une fonction est croissante sur <math><mrow><mo>[</mo><mn>0</mn><mo> ;</mo><mn>2</mn><mo>]</mo></mrow></math> puis décroissante sur <math><mrow><mo>[</mo><mn>2</mn><mo> ;</mo><mn>5</mn><mo>]</mo></mrow></math> suffit à garantir qu’elle est croissante sur <math><mrow><mo>[</mo><mn>0</mn><mo> ;</mo><mn>5</mn><mo>]</mo></mrow></math>.",
+    "right": "Faux",
+    "wrong": [
+      "Vrai"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-variations-0047",
+    "question": "Dans un problème d'optimisation modélisé par une fonction <math><mi>f</mi></math> sur un intervalle <math><mrow><mo>[</mo><mn>0</mn><mo>\u00a0;</mo><mn>10</mn><mo>]</mo></mrow></math>, à quoi correspond la recherche de la valeur maximale d'une aire\u00a0?",
+    "right": "À la recherche du maximum de la fonction <math><mi>f</mi></math> sur l'intervalle <math><mrow><mo>[</mo><mn>0</mn><mo>\u00a0;</mo><mn>10</mn><mo>]</mo></mrow></math>",
+    "wrong": [
+      "À la résolution de l'équation <math><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><mn>0</mn></math>",
+      "Au calcul de l'image de <math><mn>0</mn></math> uniquement",
+      "À la détermination d'une asymptote verticale"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-variations-0048",
+    "question": "Comment l'ajout d'une constante positive <math><mi>c</mi></math> à une fonction <math><mi>f</mi></math> (fonction <math><mi>x</mi><mo>↦</mo><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>+</mo><mi>c</mi></math>) affecte-t-il ses variations sur un intervalle\u00a0?",
+    "right": "Elle conserve exactement le même sens de variation que <math><mi>f</mi></math> sur l'intervalle",
+    "wrong": [
+      "Elle inverse systématiquement le sens de variation",
+      "Elle rend la fonction constante",
+      "Elle annule les extremums"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-variations-0049",
+    "question": "Comment la multiplication d'une fonction <math><mi>f</mi></math> par un nombre strictement négatif <math><mi>k</mi></math> (fonction <math><mi>x</mi><mo>↦</mo><mi>k</mi><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow></math>) affecte-t-elle ses variations sur un intervalle ?",
+    "right": "Si <math><mi>f</mi></math> est croissante, alors <math><mi>k</mi><mi>f</mi></math> est décroissante ; si <math><mi>f</mi></math> est décroissante, alors <math><mi>k</mi><mi>f</mi></math> est croissante. Si <math><mi>f</mi></math> est constante, <math><mi>k</mi><mi>f</mi></math> reste constante.",
+    "wrong": [
+      "Elle conserve exactement le même sens de variation",
+      "Elle rend la fonction paire",
+      "Elle ne modifie jamais les extremums"
+    ]
+  },
+  {
+    "id": "maths-2de-fonctions-variations-0050",
+    "question": "Quel outil numérique est particulièrement adapté pour observer l'effet d'un paramètre (comme un curseur) sur la courbe et les variations d'une fonction\u00a0?",
+    "right": "Un logiciel de géométrie dynamique (ou une calculatrice graphique / Python)",
+    "wrong": [
+      "Un tableur utilisé uniquement comme traitement de texte",
+      "Un compas",
+      "Une équerre"
+    ]
+  }
+]
