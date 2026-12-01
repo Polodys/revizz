@@ -1,0 +1,320 @@
+[
+  {
+    "id": "pc-2de-capteurs-0001",
+    "question": "Quel est le rôle d'un capteur dans une chaîne de mesure\u00a0?",
+    "right": "Prélever une grandeur physique ou chimique et fournir un signal exploitable (souvent électrique)",
+    "wrong": [
+      "Fournir l'énergie thermique nécessaire au chauffage d'un local",
+      "Remplacer le générateur de tension continue",
+      "Afficher directement des lettres sans circuit"
+    ]
+  },
+  {
+    "id": "pc-2de-capteurs-0002",
+    "question": "Qu'est-ce qu'un capteur électrique résistif\u00a0?",
+    "right": "Un dipôle dont la résistance électrique varie en fonction d'une grandeur physique (température, éclairement, déformation, etc.)",
+    "wrong": [
+      "Un dipôle dont la résistance est toujours nulle",
+      "Un dipôle qui produit du courant continu sans source d'énergie",
+      "Un appareil qui mesure uniquement la masse"
+    ]
+  },
+  {
+    "id": "pc-2de-capteurs-0003",
+    "question": "Comment varie en général la résistance d'une photorésistance (LDR) lorsque l'éclairement lumineux augmente\u00a0?",
+    "right": "Sa résistance diminue",
+    "wrong": [
+      "Sa résistance augmente toujours",
+      "Sa résistance reste strictement constante",
+      "Elle devient infinie"
+    ]
+  },
+  {
+    "id": "pc-2de-capteurs-0004",
+    "question": "Qu'est-ce qu'une courbe d'étalonnage pour un capteur résistif\u00a0?",
+    "right": "La courbe reliant la résistance du capteur à la grandeur physique mesurée",
+    "wrong": [
+      "La courbe de la tension en fonction du temps sur un secteur",
+      "La caractéristique intensité-tension d'un conducteur ohmique",
+      "La courbe d'évolution de la température d'un circuit au cours du temps"
+    ]
+  },
+  {
+    "id": "pc-2de-capteurs-0005",
+    "question": "Vrai ou faux\u00a0? La courbe d'étalonnage d'un capteur résistif est nécessairement une droite passant par l'origine.",
+    "right": "Faux",
+    "wrong": ["Vrai"]
+  },
+  {
+    "id": "pc-2de-capteurs-0006",
+    "question": "Quelle est l'unité légale de la résistance électrique <math><mi>R</mi></math>\u00a0?",
+    "right": "L'ohm, noté <math><mtext>Ω</mtext></math>",
+    "wrong": [
+      "Le volt, noté <math><mtext>V</mtext></math>",
+      "L'ampère, noté <math><mtext>A</mtext></math>",
+      "Le watt, noté <math><mtext>W</mtext></math>"
+    ]
+  },
+  {
+    "id": "pc-2de-capteurs-0007",
+    "question": "Quelle relation traduit la loi d'Ohm pour un conducteur ohmique de résistance <math><mi>R</mi></math> (en <math><mtext>Ω</mtext></math>) traversé par un courant d'intensité <math><mi>I</mi></math> (en <math><mtext>A</mtext></math>) et soumis à une tension <math><mi>U</mi></math> (en <math><mtext>V</mtext></math>)\u00a0?",
+    "right": "<math><mi>U</mi><mo>=</mo><mi>R</mi><mo>×</mo><mi>I</mi></math>",
+    "wrong": [
+      "<math><mi>U</mi><mo>=</mo><mfrac><mi>I</mi><mi>R</mi></mfrac></math>",
+      "<math><mi>U</mi><mo>=</mo><mi>R</mi><mo>+</mo><mi>I</mi></math>",
+      "<math><mi>P</mi><mo>=</mo><mi>U</mi><mo>×</mo><mi>I</mi></math>"
+    ]
+  },
+  {
+    "id": "pc-2de-capteurs-0008",
+    "question": "Quelle est l'allure de la caractéristique tension-courant <math><mi>U</mi><mo>=</mo><mi>f</mi><mrow><mo>(</mo><mi>I</mi><mo>)</mo></mrow></math> d'un conducteur ohmique\u00a0?",
+    "right": "Une droite passant par l'origine du repère",
+    "wrong": [
+      "Une parabole",
+      "Un cercle",
+      "Une courbe décroissante ne passant jamais par zéro"
+    ]
+  },
+  {
+    "id": "pc-2de-capteurs-0009",
+    "question": "Un conducteur ohmique de résistance <math><mi>R</mi><mo>=</mo><mn>220</mn><mtext>\u00a0Ω</mtext></math> est traversé par un courant d'intensité <math><mi>I</mi><mo>=</mo><mn>50</mn><mtext>\u00a0mA</mtext></math>. Quelle est la tension <math><mi>U</mi></math> à ses bornes\u00a0?",
+    "right": "<math><mn>11</mn><mtext>\u00a0V</mtext></math>",
+    "wrong": [
+      "<math><mn>11\u00a0000</mn><mtext>\u00a0V</mtext></math>",
+      "<math><mn>4,4</mn><mtext>\u00a0V</mtext></math>",
+      "<math><mn>270</mn><mtext>\u00a0V</mtext></math>"
+    ]
+  },
+  {
+    "id": "pc-2de-capteurs-0010",
+    "question": "Quelle est la tension <math><mi>U</mi></math> aux bornes d'une résistance de <math><mn>1\u00a0000</mn><mtext>\u00a0Ω</mtext></math> parcourue par un courant de <math><mn>0,012</mn><mtext>\u00a0A</mtext></math>\u00a0?",
+    "right": "<math><mn>12</mn><mtext>\u00a0V</mtext></math>",
+    "wrong": [
+      "<math><mn>1\u00a0012</mn><mtext>\u00a0V</mtext></math>",
+      "<math><mn>120</mn><mtext>\u00a0V</mtext></math>",
+      "<math><mn>0,012</mn><mtext>\u00a0V</mtext></math>"
+    ]
+  },
+  {
+    "id": "pc-2de-capteurs-0011",
+    "question": "Qu'appelle-t-on le point de fonctionnement d'un circuit associant un générateur et un dipôle récepteur\u00a0?",
+    "right": "Le couple <math><mrow><mo>(</mo><mi>I</mi><mo>\u00a0;</mo><mi>U</mi><mo>)</mo></mrow></math> commun aux deux dipôles (intersection de leurs caractéristiques)",
+    "wrong": [
+      "La résistance maximale du générateur",
+      "La valeur de la tension à vide uniquement",
+      "La longueur des fils de connexion"
+    ]
+  },
+  {
+    "id": "pc-2de-capteurs-0012",
+    "question": "Comment branche-t-on un ampèremètre dans un circuit pour mesurer l'intensité du courant traversant un dipôle\u00a0?",
+    "right": "En série dans la branche concernée",
+    "wrong": [
+      "En dérivation aux bornes du dipôle",
+      "En parallèle sur le générateur uniquement",
+      "Entre deux circuits non reliés"
+    ]
+  },
+  {
+    "id": "pc-2de-capteurs-0013",
+    "question": "Comment branche-t-on un voltmètre pour mesurer la tension aux bornes d'un dipôle\u00a0?",
+    "right": "En dérivation (en parallèle) aux bornes de ce dipôle",
+    "wrong": [
+      "En série dans la branche",
+      "Uniquement sur une seule borne",
+      "En court-circuitant le générateur"
+    ]
+  },
+  {
+    "id": "pc-2de-capteurs-0014",
+    "question": "Quel est l'énoncé de la loi des nœuds\u00a0?",
+    "right": "La somme des intensités des courants qui arrivent à un nœud est égale à la somme des intensités des courants qui en repartent",
+    "wrong": [
+      "La somme des tensions le long d'une branche est toujours nulle",
+      "L'intensité est toujours identique dans toutes les branches d'un circuit en dérivation",
+      "La tension aux bornes d'un nœud vaut toujours <math><mn>0</mn><mtext>\u00a0V</mtext></math>"
+    ]
+  },
+  {
+    "id": "pc-2de-capteurs-0015",
+    "question": "À un nœud, trois courants convergent : <math><msub><mi>I</mi><mn>1</mn></msub><mo>=</mo><mn>0,45</mn><mtext>\u00a0A</mtext></math> entre, <math><msub><mi>I</mi><mn>2</mn></msub><mo>=</mo><mn>0,20</mn><mtext>\u00a0A</mtext></math> sort et <math><msub><mi>I</mi><mn>3</mn></msub></math> sort. Quelle est l'intensité <math><msub><mi>I</mi><mn>3</mn></msub></math>\u00a0?",
+    "right": "<math><mn>0,25</mn><mtext>\u00a0A</mtext></math>",
+    "wrong": [
+      "<math><mn>0,65</mn><mtext>\u00a0A</mtext></math>",
+      "<math><mn>0,45</mn><mtext>\u00a0A</mtext></math>",
+      "<math><mn>2,25</mn><mtext>\u00a0A</mtext></math>"
+    ]
+  },
+  {
+    "id": "pc-2de-capteurs-0016",
+    "question": "Quel est l'énoncé de la loi des mailles\u00a0?",
+    "right": "Dans une maille orientée, la somme algébrique des tensions (en tenant compte de leur sens) est nulle",
+    "wrong": [
+      "La somme des intensités dans une maille est toujours nulle",
+      "Toutes les tensions d'une maille sont égales entre elles",
+      "La tension d'un générateur est toujours supérieure à <math><mn>12</mn><mtext>\u00a0V</mtext></math>"
+    ]
+  },
+  {
+    "id": "pc-2de-capteurs-0017",
+    "question": "Dans un circuit comportant un générateur de tension <math><msub><mi>U</mi><mi>G</mi></msub><mo>=</mo><mn>9,0</mn><mtext>\u00a0V</mtext></math> en série avec deux dipôles de tensions respectives <math><msub><mi>U</mi><mn>1</mn></msub><mo>=</mo><mn>3,5</mn><mtext>\u00a0V</mtext></math> et <math><msub><mi>U</mi><mn>2</mn></msub></math>, que vaut <math><msub><mi>U</mi><mn>2</mn></msub></math>\u00a0?",
+    "right": "<math><mn>5,5</mn><mtext>\u00a0V</mtext></math>",
+    "wrong": [
+      "<math><mn>12,5</mn><mtext>\u00a0V</mtext></math>",
+      "<math><mn>3,5</mn><mtext>\u00a0V</mtext></math>",
+      "<math><mn>9,0</mn><mtext>\u00a0V</mtext></math>"
+    ]
+  },
+  {
+    "id": "pc-2de-capteurs-0018",
+    "question": "Vrai ou faux\u00a0? Deux dipôles branchés en dérivation aux bornes d'un même générateur idéal de tension ont la même tension à leurs bornes.",
+    "right": "Vrai",
+    "wrong": ["Faux"]
+  },
+  {
+    "id": "pc-2de-capteurs-0019",
+    "question": "Qu'est-ce qu'un nœud dans un circuit électrique\u00a0?",
+    "right": "Un point de connexion reliant au moins trois conducteurs (branches)",
+    "wrong": [
+      "Une boucle fermée sans générateur",
+      "Un interrupteur ouvert",
+      "Un fil de résistance infinie"
+    ]
+  },
+  {
+    "id": "pc-2de-capteurs-0020",
+    "question": "Qu'est-ce qu'une maille dans un circuit électrique\u00a0?",
+    "right": "Un chemin fermé formé de branches du circuit",
+    "wrong": [
+      "Un seul dipôle isolé",
+      "Un point de connexion entre deux fils",
+      "L'écran d'un multimètre"
+    ]
+  },
+  {
+    "id": "pc-2de-capteurs-0021",
+    "question": "Comment convertit-on <math><mn>150</mn><mtext>\u00a0mA</mtext></math> en ampères (<math><mtext>A</mtext></math>)\u00a0?",
+    "right": "<math><mn>0,150</mn><mtext>\u00a0A</mtext></math>",
+    "wrong": [
+      "<math><mn>150\u00a0000</mn><mtext>\u00a0A</mtext></math>",
+      "<math><mn>1,50</mn><mtext>\u00a0A</mtext></math>",
+      "<math><mn>0,015</mn><mtext>\u00a0A</mtext></math>"
+    ]
+  },
+  {
+    "id": "pc-2de-capteurs-0022",
+    "question": "Comment convertit-on <math><mn>2,5</mn><mtext>\u00a0kΩ</mtext></math> en ohms (<math><mtext>Ω</mtext></math>)\u00a0?",
+    "right": "<math><mn>2\u00a0500</mn><mtext>\u00a0Ω</mtext></math>",
+    "wrong": [
+      "<math><mn>250</mn><mtext>\u00a0Ω</mtext></math>",
+      "<math><mn>0,0025</mn><mtext>\u00a0Ω</mtext></math>",
+      "<math><mn>25\u00a0000</mn><mtext>\u00a0Ω</mtext></math>"
+    ]
+  },
+  {
+    "id": "pc-2de-capteurs-0023",
+    "question": "Pourquoi évite-t-on de réaliser un court-circuit direct aux bornes d'un générateur\u00a0?",
+    "right": "Parce que l'intensité du courant devient très élevée et peut provoquer un échauffement dangereux ou détériorer le matériel",
+    "wrong": [
+      "Parce que la tension devient infinie sans danger",
+      "Parce que le courant s'inverse automatiquement",
+      "Parce que la résistance totale devient infinie"
+    ]
+  },
+  {
+    "id": "pc-2de-capteurs-0024",
+    "question": "Quel capteur permet de mesurer une température dans un système électronique\u00a0?",
+    "right": "Une thermistance",
+    "wrong": ["Une photorésistance", "Un microphone", "Un voltmètre"]
+  },
+  {
+    "id": "pc-2de-capteurs-0025",
+    "question": "Quel capteur trouve-t-on couramment dans un smartphone ou une station météo pour mesurer l'éclairement lumineux\u00a0?",
+    "right": "Une photorésistance (ou photodiode)",
+    "wrong": ["Un capteur de pression", "Un microphone", "Une thermistance"]
+  },
+  {
+    "id": "pc-2de-capteurs-0026",
+    "question": "Dans un montage diviseur de tension à deux résistances en série <math><msub><mi>R</mi><mn>1</mn></msub></math> et <math><msub><mi>R</mi><mn>2</mn></msub></math> alimenté par une tension <math><msub><mi>U</mi><mtext>tot</mtext></msub></math>, quelle relation donne la tension <math><msub><mi>U</mi><mn>2</mn></msub></math> aux bornes de <math><msub><mi>R</mi><mn>2</mn></msub></math>\u00a0?",
+    "right": "<math><msub><mi>U</mi><mn>2</mn></msub><mo>=</mo><msub><mi>U</mi><mtext>tot</mtext></msub><mo>×</mo><mfrac><msub><mi>R</mi><mn>2</mn></msub><mrow><msub><mi>R</mi><mn>1</mn></msub><mo>+</mo><msub><mi>R</mi><mn>2</mn></msub></mrow></mfrac></math>",
+    "wrong": [
+      "<math><msub><mi>U</mi><mn>2</mn></msub><mo>=</mo><msub><mi>U</mi><mtext>tot</mtext></msub><mo>×</mo><mfrac><msub><mi>R</mi><mn>1</mn></msub><msub><mi>R</mi><mn>2</mn></msub></mfrac></math>",
+      "<math><msub><mi>U</mi><mn>2</mn></msub><mo>=</mo><msub><mi>U</mi><mtext>tot</mtext></msub><mo>+</mo><msub><mi>R</mi><mn>2</mn></msub></math>",
+      "<math><msub><mi>U</mi><mn>2</mn></msub><mo>=</mo><mfrac><msub><mi>U</mi><mtext>tot</mtext></msub><mrow><msub><mi>R</mi><mn>1</mn></msub><mo>+</mo><msub><mi>R</mi><mn>2</mn></msub></mrow></mfrac></math>"
+    ]
+  },
+  {
+    "id": "pc-2de-capteurs-0027",
+    "question": "Vrai ou faux\u00a0? Si la tension <math><mi>U</mi></math> aux bornes d'un dipôle est proportionnelle à l'intensité <math><mi>I</mi></math> qui le traverse, ce dipôle a un comportement ohmique.",
+    "right": "Vrai",
+    "wrong": ["Faux"]
+  },
+  {
+    "id": "pc-2de-capteurs-0028",
+    "question": "À quoi sert un langage de programmation (comme Python) lors de l'exploitation d'une série de mesures tension-courant <math><mrow><mo>(</mo><mi>I</mi><mo>\u00a0;</mo><mi>U</mi><mo>)</mo></mrow></math>\u00a0?",
+    "right": "À tracer le nuage de points et modéliser la caractéristique du dipôle",
+    "wrong": [
+      "À supprimer les unités de mesure",
+      "À remplacer le câblage réel du circuit",
+      "À convertir automatiquement les volts en ampères"
+    ]
+  },
+  {
+    "id": "pc-2de-capteurs-0029",
+    "question": "Quelle borne d'un multimètre utilise-t-on généralement comme borne commune (référence) lors d'une mesure\u00a0?",
+    "right": "La borne <math><mtext>COM</mtext></math>",
+    "wrong": [
+      "La borne <math><mn>10</mn><mtext>\u00a0A</mtext></math> systématiquement pour toute mesure",
+      "La borne de terre de la prise murale",
+      "La borne positive du générateur"
+    ]
+  },
+  {
+    "id": "pc-2de-capteurs-0030",
+    "question": "Si l'on mesure <math><mi>U</mi><mo>=</mo><mn>6,0</mn><mtext>\u00a0V</mtext></math> aux bornes d'un conducteur ohmique traversé par <math><mi>I</mi><mo>=</mo><mn>0,30</mn><mtext>\u00a0A</mtext></math>, quelle est sa résistance <math><mi>R</mi></math>\u00a0?",
+    "right": "<math><mn>20</mn><mtext>\u00a0Ω</mtext></math>",
+    "wrong": [
+      "<math><mn>1,8</mn><mtext>\u00a0Ω</mtext></math>",
+      "<math><mn>0,05</mn><mtext>\u00a0Ω</mtext></math>",
+      "<math><mn>6,3</mn><mtext>\u00a0Ω</mtext></math>"
+    ]
+  },
+  {
+    "id": "pc-2de-capteurs-0031",
+    "question": "Quelle est la relation entre la puissance électrique <math><mi>P</mi></math> (en <math><mtext>W</mtext></math>), la tension <math><mi>U</mi></math> (en <math><mtext>V</mtext></math>) et l'intensité <math><mi>I</mi></math> (en <math><mtext>A</mtext></math>) en courant continu\u00a0?",
+    "right": "<math><mi>P</mi><mo>=</mo><mi>U</mi><mo>×</mo><mi>I</mi></math>",
+    "wrong": [
+      "<math><mi>P</mi><mo>=</mo><mfrac><mi>U</mi><mi>I</mi></mfrac></math>",
+      "<math><mi>P</mi><mo>=</mo><mi>U</mi><mo>+</mo><mi>I</mi></math>",
+      "<math><mi>P</mi><mo>=</mo><mi>R</mi><mo>×</mo><mi>I</mi></math>"
+    ]
+  },
+  {
+    "id": "pc-2de-capteurs-0032",
+    "question": "Un dipôle consomme une puissance électrique <math><mi>P</mi><mo>=</mo><mn>2,4</mn><mtext>\u00a0W</mtext></math> sous une tension <math><mi>U</mi><mo>=</mo><mn>12</mn><mtext>\u00a0V</mtext></math>. Quelle est l'intensité <math><mi>I</mi></math> du courant\u00a0?",
+    "right": "<math><mn>0,20</mn><mtext>\u00a0A</mtext></math>",
+    "wrong": [
+      "<math><mn>28,8</mn><mtext>\u00a0A</mtext></math>",
+      "<math><mn>5,0</mn><mtext>\u00a0A</mtext></math>",
+      "<math><mn>14,4</mn><mtext>\u00a0A</mtext></math>"
+    ]
+  },
+  {
+    "id": "pc-2de-capteurs-0033",
+    "question": "Quel appareil permet d'observer l'évolution d'une tension électrique au cours du temps\u00a0?",
+    "right": "Un oscilloscope (ou un dispositif d'acquisition relié à un logiciel)",
+    "wrong": ["Un ampèremètre", "Un ohmmètre", "Un générateur basse fréquence (GBF"]
+  },
+  {
+    "id": "pc-2de-capteurs-0034",
+    "question": "Vrai ou faux\u00a0? Un capteur associé à un microcontrôleur permet d'automatiser la lecture d'une grandeur physique et de déclencher une action.",
+    "right": "Vrai",
+    "wrong": ["Faux"]
+  },
+  {
+    "id": "pc-2de-capteurs-0035",
+    "question": "Dans un circuit électrique, quelle loi permet de relier les intensités des courants qui arrivent à un nœud et de ceux qui en repartent ?",
+    "right": "La loi des nœuds",
+    "wrong": ["La loi des mailles", "La loi d'Ohm", "La loi de Snell-Descartes"]
+  }
+]

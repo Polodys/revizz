@@ -1,0 +1,332 @@
+[
+  {
+    "id": "pc-2de-vision-0001",
+    "question": "Dans quel type de milieu la lumière se propage-t-elle en ligne droite\u00a0?",
+    "right": "Dans un milieu transparent et homogène",
+    "wrong": [
+      "Uniquement dans un milieu opaque",
+      "Uniquement à la surface d'un miroir",
+      "Uniquement dans le verre"
+    ]
+  },
+  {
+    "id": "pc-2de-vision-0002",
+    "question": "Quelle est la valeur approchée de la vitesse de la lumière dans le vide ou dans l'air\u00a0?",
+    "right": "<math><mn>3,00</mn><mo>×</mo><msup><mn>10</mn><mn>8</mn></msup><mtext>\u00a0m/s</mtext></math>",
+    "wrong": [
+      "<math><mn>340</mn><mtext>\u00a0m/s</mtext></math>",
+      "<math><mn>3,00</mn><mo>×</mo><msup><mn>10</mn><mn>5</mn></msup><mtext>\u00a0m/s</mtext></math>",
+      "<math><mn>1,50</mn><mo>×</mo><msup><mn>10</mn><mn>8</mn></msup><mtext>\u00a0km/s</mtext></math>"
+    ]
+  },
+  {
+    "id": "pc-2de-vision-0003",
+    "question": "Qu'est-ce qu'un rayonnement lumineux monochromatique\u00a0?",
+    "right": "Un rayonnement caractérisé par une seule longueur d'onde (une seule couleur spectrale)",
+    "wrong": [
+      "Un rayonnement composé de toutes les couleurs de l'arc-en-ciel",
+      "Un rayonnement invisible dans le vide",
+      "Un rayonnement réfléchi par une surface matte"
+    ]
+  },
+  {
+    "id": "pc-2de-vision-0004",
+    "question": "Quel est approximativement le domaine de longueurs d'onde dans le vide ou dans l'air de la lumière visible par l'œil humain (du violet au rouge)\u00a0?",
+    "right": "De <math><mn>400</mn><mtext>\u00a0nm</mtext></math> à <math><mn>800</mn><mtext>\u00a0nm</mtext></math>",
+    "wrong": [
+      "De <math><mn>1</mn><mtext>\u00a0nm</mtext></math> à <math><mn>10</mn><mtext>\u00a0nm</mtext></math>",
+      "De <math><mn>1</mn><mtext>\u00a0mm</mtext></math> à <math><mn>1</mn><mtext>\u00a0m</mtext></math>",
+      "De <math><mn>800</mn><mtext>\u00a0nm</mtext></math> à <math><mn>2\u00a0000</mn><mtext>\u00a0nm</mtext></math>"
+    ]
+  },
+  {
+    "id": "pc-2de-vision-0005",
+    "question": "Quel type de spectre émet un corps chaud (comme le filament d'une lampe à incandescence)\u00a0?",
+    "right": "Un spectre d'émission continu d'origine thermique",
+    "wrong": [
+      "Un spectre uniquement composé de raies d'émission",
+      "Un spectre uniquement composé de raies d'absorption",
+      "Un spectre formé d'une seule raie fine"
+    ]
+  },
+  {
+    "id": "pc-2de-vision-0006",
+    "question": "Comment évolue le spectre d'émission thermique d'un corps chaud lorsque sa température augmente\u00a0?",
+    "right": "Il se déplace vers les courtes longueurs d'onde et l'intensité du rayonnement émis augmente",
+    "wrong": [
+      "Il se déplace vers les grandes longueurs d'onde et l'intensité du rayonnement émis augmente",
+      "Il devient un spectre de raies",
+      "Il se déplace vers les grandes longueurs d'onde et l'intensité du rayonnement émis diminue"
+    ]
+  },
+  {
+    "id": "pc-2de-vision-0007",
+    "question": "Qu'est-ce qu'un spectre de raies d'émission\u00a0?",
+    "right": "Un spectre constitué de raies colorées discontinues sur fond sombre, caractéristique d'éléments chimiques",
+    "wrong": [
+      "Un dégradé continu de toutes les couleurs visibles",
+      "Un spectre obtenu uniquement avec la lumière du Soleil",
+      "Un spectre sans longueur d'onde définie"
+    ]
+  },
+  {
+    "id": "pc-2de-vision-0008",
+    "question": "Vrai ou faux\u00a0? Deux éléments chimiques différents émettent exactement le même spectre de raies d'émission.",
+    "right": "Faux",
+    "wrong": ["Vrai"]
+  },
+  {
+    "id": "pc-2de-vision-0009",
+    "question": "En optique géométrique, par rapport à quelle droite mesure-t-on l'angle d'incidence <math><msub><mi>i</mi><mn>1</mn></msub></math> et l'angle de réfraction <math><msub><mi>i</mi><mn>2</mn></msub></math>\u00a0?",
+    "right": "Par rapport à la normale à la surface de séparation au point d'incidence",
+    "wrong": [
+      "Par rapport à la surface de séparation elle-même",
+      "Par rapport à l'axe optique d'une lentille",
+      "Par rapport au rayon réfléchi uniquement"
+    ]
+  },
+  {
+    "id": "pc-2de-vision-0010",
+    "question": "Quelles propriétés caractérisent la réflexion d'un rayon lumineux sur une surface\u00a0?",
+    "right": "Les rayons incident et réfléchi sont dans le plan d'incidence, avec un angle de réflexion égal à l'angle d'incidence",
+    "wrong": [
+      "Les rayons incident et réfléchi sont perpendiculaires entre eux, quel que soit l'angle d'incidence",
+      "Les rayons incident et réfléchi sont dans deux plans perpendiculaires, avec des angles opposés",
+      "Les rayons incident et réfléchi sont dans le plan d'incidence, avec un angle de réflexion toujours égal à 90\u00a0°"
+    ]
+  },
+  {
+    "id": "pc-2de-vision-0011",
+    "question": "Quelle est la relation mathématique de la loi de Snell-Descartes pour la réfraction entre deux milieux d'indices <math><msub><mi>n</mi><mn>1</mn></msub></math> et <math><msub><mi>n</mi><mn>2</mn></msub></math>\u00a0?",
+    "right": "<math><msub><mi>n</mi><mn>1</mn></msub><mo>×</mo><mi>sin</mi><mrow><mo>(</mo><msub><mi>i</mi><mn>1</mn></msub><mo>)</mo></mrow><mo>=</mo><msub><mi>n</mi><mn>2</mn></msub><mo>×</mo><mi>sin</mi><mrow><mo>(</mo><msub><mi>i</mi><mn>2</mn></msub><mo>)</mo></mrow></math>",
+    "wrong": [
+      "<math><msub><mi>n</mi><mn>1</mn></msub><mo>×</mo><msub><mi>i</mi><mn>1</mn></msub><mo>=</mo><msub><mi>n</mi><mn>2</mn></msub><mo>×</mo><msub><mi>i</mi><mn>2</mn></msub></math>",
+      "<math><msub><mi>n</mi><mn>1</mn></msub><mo>×</mo><mi>cos</mi><mrow><mo>(</mo><msub><mi>i</mi><mn>1</mn></msub><mo>)</mo></mrow><mo>=</mo><msub><mi>n</mi><mn>2</mn></msub><mo>×</mo><mi>cos</mi><mrow><mo>(</mo><msub><mi>i</mi><mn>2</mn></msub><mo>)</mo></mrow></math>",
+      "<math><mfrac><msub><mi>n</mi><mn>1</mn></msub><mrow><mi>sin</mi><mrow><mo>(</mo><msub><mi>i</mi><mn>1</mn></msub><mo>)</mo></mrow></mrow></mfrac><mo>=</mo><msub><mi>n</mi><mn>2</mn></msub><mo>×</mo><mi>sin</mi><mrow><mo>(</mo><msub><mi>i</mi><mn>2</mn></msub><mo>)</mo></mrow></math>"
+    ]
+  },
+  {
+    "id": "pc-2de-vision-0012",
+    "question": "Quelle est la valeur approchée de l'indice de réfraction de l'air (ou du vide)\u00a0?",
+    "right": "<math><mi>n</mi><mo>≈</mo><mn>1,00</mn></math>",
+    "wrong": [
+      "<math><mi>n</mi><mo>≈</mo><mn>0,00</mn></math>",
+      "<math><mi>n</mi><mo>≈</mo><mn>1,50</mn></math>",
+      "<math><mi>n</mi><mo>≈</mo><mn>3,00</mn></math>"
+    ]
+  },
+  {
+    "id": "pc-2de-vision-0013",
+    "question": "Vrai ou faux\u00a0? Dans les milieux transparents usuels étudiés en optique dans le domaine visible (air, eau, verre), l'indice de réfraction est supérieur ou égal à 1.",
+    "right": "Vrai",
+    "wrong": ["Faux"]
+  },
+  {
+    "id": "pc-2de-vision-0014",
+    "question": "Lorsqu'un rayon lumineux passe de l'air (<math><msub><mi>n</mi><mn>1</mn></msub><mo>=</mo><mn>1,00</mn></math>) dans le verre (<math><msub><mi>n</mi><mn>2</mn></msub><mo>=</mo><mn>1,50</mn></math>) avec <math><msub><mi>i</mi><mn>1</mn></msub><mo>&gt;</mo><mn>0</mn></math>, comment se compare <math><msub><mi>i</mi><mn>2</mn></msub></math> à <math><msub><mi>i</mi><mn>1</mn></msub></math>\u00a0?",
+    "right": "<math><msub><mi>i</mi><mn>2</mn></msub><mo>&lt;</mo><msub><mi>i</mi><mn>1</mn></msub></math> (le rayon se rapproche de la normale)",
+    "wrong": [
+      "<math><msub><mi>i</mi><mn>2</mn></msub><mo>&gt;</mo><msub><mi>i</mi><mn>1</mn></msub></math> (le rayon s'écarte de la normale)",
+      "<math><msub><mi>i</mi><mn>2</mn></msub><mo>=</mo><msub><mi>i</mi><mn>1</mn></msub></math>",
+      "<math><msub><mi>i</mi><mn>2</mn></msub><mo>=</mo><mn>0</mn><mtext>\u00a0°</mtext></math>"
+    ]
+  },
+  {
+    "id": "pc-2de-vision-0015",
+    "question": "Qu'est-ce que le phénomène de dispersion de la lumière blanche par un prisme\u00a0?",
+    "right": "La décomposition de la lumière blanche en ses différentes composantes colorées car l'indice du verre dépend de la longueur d'onde",
+    "wrong": [
+      "L'absorption totale de toutes les couleurs sauf le vert",
+      "La réflexion spéculaire sur une face plane",
+      "L'augmentation de la vitesse de la lumière dans le verre"
+    ]
+  },
+  {
+    "id": "pc-2de-vision-0016",
+    "question": "Dans un prisme en verre dispersif, quelle radiation est généralement la plus déviée parmi la lumière rouge et la lumière bleue\u00a0?",
+    "right": "La lumière bleue",
+    "wrong": [
+      "La lumière rouge",
+      "Elles sont déviées exactement du même angle",
+      "Aucune des deux n'est déviée"
+    ]
+  },
+  {
+    "id": "pc-2de-vision-0017",
+    "question": "Comment reconnaît-on schématiquement une lentille mince convergente\u00a0?",
+    "right": "Par un trait vertical muni de deux flèches pointant vers l'extérieur (vers le haut et vers le bas)",
+    "wrong": [
+      "Par un trait vertical muni de deux pointes de flèches dirigées vers le centre",
+      "Par un trait vertical terminé par deux cercles pleins",
+      "Par deux traits verticaux parallèles en pointillés"
+    ]
+  },
+  {
+    "id": "pc-2de-vision-0018",
+    "question": "Comment se nomme le point d'intersection de l'axe optique et du plan d'une lentille mince\u00a0?",
+    "right": "Le centre optique, noté <math><mi>O</mi></math>",
+    "wrong": [
+      "Le foyer image, noté <math><mi>F'</mi></math>",
+      "Le foyer objet, noté <math><mi>F</mi></math>",
+      "La distance focale"
+    ]
+  },
+  {
+    "id": "pc-2de-vision-0019",
+    "question": "Quel trajet suit un rayon lumineux incident passant par le centre optique <math><mi>O</mi></math> d'une lentille mince convergente\u00a0?",
+    "right": "Il n'est pas dévié (il poursuit en ligne droite)",
+    "wrong": [
+      "Il passe par le foyer image <math><mi>F'</mi></math>",
+      "Il ressort parallèle à l'axe optique",
+      "Il est réfléchi vers la source"
+    ]
+  },
+  {
+    "id": "pc-2de-vision-0020",
+    "question": "Quel trajet suit un rayon lumineux incident parallèle à l'axe optique arrivant sur une lentille mince convergente\u00a0?",
+    "right": "Il émerge en passant par le foyer image <math><mi>F'</mi></math>",
+    "wrong": [
+      "Il passe par le foyer objet <math><mi>F</mi></math> après la lentille",
+      "Il n'est pas dévié",
+      "Il ressort perpendiculaire à l'axe optique"
+    ]
+  },
+  {
+    "id": "pc-2de-vision-0021",
+    "question": "Quel trajet suit un rayon lumineux incident passant par le foyer objet <math><mi>F</mi></math> d'une lentille mince convergente\u00a0?",
+    "right": "Il émerge parallèlement à l'axe optique",
+    "wrong": [
+      "Il n'est pas dévié",
+      "Il passe par le foyer image <math><mi>F'</mi></math>",
+      "Il est renvoyé vers <math><mi>F</mi></math>"
+    ]
+  },
+  {
+    "id": "pc-2de-vision-0022",
+    "question": "Qu'est-ce que la distance focale <math><msup><mi>f</mi><mo>'</mo></msup></math> d'une lentille mince convergente\u00a0?",
+    "right": "La distance <math><mi>O</mi><msup><mi>F</mi><mo>'</mo></msup></math> entre le centre optique et le foyer image",
+    "wrong": [
+      "La hauteur de l'image formée sur l'écran",
+      "Le diamètre de la lentille",
+      "La distance entre l'objet et l'écran"
+    ]
+  },
+  {
+    "id": "pc-2de-vision-0023",
+    "question": "Quelle est la définition du grandissement <math><mi>γ</mi></math> d'un objet <math><mi>AB</mi></math> donnant une image <math><mi>A'B'</mi></math> à travers une lentille\u00a0?",
+    "right": "<math><mi>γ</mi><mo>=</mo><mfrac><mover><msup><mi>A'B'</mi><mo>¯</mo></mover></math><mover><msup><mi>AB</mi><mo>¯</mo></mover></math></math> (ou en valeur absolue <math><mfrac><mrow><mi>A'B'</mi></mrow><mrow><mi>AB</mi></mrow></mfrac></math>)",
+    "wrong": [
+      "<math><mi>γ</mi><mo>=</mo><mover><msup><mi>A'B'</mi><mo>¯</mo></mover></math><mo>-</mo><mover><msup><mi>AB</mi><mo>¯</mo></mover></math></math>",
+      "<math><mi>γ</mi><mo>=</mo><mover><msup><mi>OA'</mi><mo>¯</mo></mover></math><mo>+</mo><mover><msup><mi>OA</mi><mo>¯</mo></mover></math></math>",
+      "<math><mi>γ</mi><mo>=</mo><mfrac><mover><msup><mi>AB</mi><mo>¯</mo></mover></math><mover><msup><mi>A'B'</mi><mo>¯</mo></mover></math></math>"
+    ]
+  },
+  {
+    "id": "pc-2de-vision-0024",
+    "question": "Comment exprime-t-on le grandissement <math><mi>γ</mi></math> d'une image réelle <math><msup><mi>A</mi><mo>'</mo></msup><msup><mi>B</mi><mo>'</mo></msup></math> obtenue à partir d'un objet <math><mi>A</mi><mi>B</mi></math> à travers une lentille mince convergente\u00a0?",
+    "right": "<math><mi>γ</mi><mo>=</mo><mfrac><mrow><msup><mi>A</mi><mo>'</mo></msup><msup><mi>B</mi><mo>'</mo></msup></mrow><mrow><mi>A</mi><mi>B</mi></mrow></mfrac></math>",
+    "wrong": [
+      "<math><mi>γ</mi><mo>=</mo><mfrac><mrow><mi>A</mi><mi>B</mi></mrow><mrow><msup><mi>A</mi><mo>'</mo></msup><msup><mi>B</mi><mo>'</mo></msup></mrow></mfrac></math>",
+      "<math><mi>γ</mi><mo>=</mo><msup><mi>A</mi><mo>'</mo></msup><msup><mi>B</mi><mo>'</mo></msup><mo>×</mo><mi>A</mi><mi>B</mi></math>",
+      "<math><mi>γ</mi><mo>=</mo><msup><mi>A</mi><mo>'</mo></msup><msup><mi>B</mi><mo>'</mo></msup><mo>−</mo><mi>A</mi><mi>B</mi></math>"
+    ]
+  },
+  {
+    "id": "pc-2de-vision-0025",
+    "question": "Comment modélise-t-on simplement l'œil normal (modèle de l'œil réduit) en classe de 2de\u00a0?",
+    "right": "Par une lentille convergente (le cristallin) et un écran (la rétine) situés à distance fixe",
+    "wrong": [
+      "Par un miroir plan et un prisme",
+      "Par une lentille divergente sans écran",
+      "Par un simple filtre coloré"
+    ]
+  },
+  {
+    "id": "pc-2de-vision-0026",
+    "question": "Dans le modèle de l'œil réduit, où se forme l'image nette d'un objet observé sans défaut visuel\u00a0?",
+    "right": "Sur la rétine (l'écran)",
+    "wrong": [
+      "Devant la rétine systématiquement",
+      "Derrière la rétine systématiquement",
+      "Au niveau de l'iris"
+    ]
+  },
+  {
+    "id": "pc-2de-vision-0027",
+    "question": "Vrai ou faux\u00a0? On peut recueillir une image réelle sur un écran.",
+    "right": "Vrai",
+    "wrong": ["Faux"]
+  },
+  {
+    "id": "pc-2de-vision-0028",
+    "question": "Quel théorème mathématique est couramment utilisé en optique pour relier les longueurs et les positions dans les triangles formés avec une lentille\u00a0?",
+    "right": "Le théorème de Thalès",
+    "wrong": [
+      "Le théorème de Pythagore uniquement",
+      "La relation de Chasles",
+      "Le théorème d'Al-Kashi"
+    ]
+  },
+  {
+    "id": "pc-2de-vision-0029",
+    "question": "Dans un problème de réfraction air-eau (<math><msub><mi>n</mi><mtext>air</mtext></msub><mo>≈</mo><mn>1,00</mn></math>, <math><msub><mi>n</mi><mtext>eau</mtext></msub><mo>≈</mo><mn>1,33</mn></math>), si <math><msub><mi>i</mi><mn>1</mn></msub><mo>=</mo><mn>0</mn><mtext>\u00a0°</mtext></math>, que vaut l'angle de réfraction <math><msub><mi>i</mi><mn>2</mn></msub></math>\u00a0?",
+    "right": "<math><mn>0</mn><mtext>\u00a0°</mtext></math>",
+    "wrong": [
+      "<math><mn>33</mn><mtext>\u00a0°</mtext></math>",
+      "<math><mn>90</mn><mtext>\u00a0°</mtext></math>",
+      "<math><mn>45</mn><mtext>\u00a0°</mtext></math>"
+    ]
+  },
+  {
+    "id": "pc-2de-vision-0030",
+    "question": "Dans un problème de réfraction, un rayon lumineux passe de l'air (n₁ = 1,00) dans un milieu d'indice n₂ = 1,50. Si sin(i₂) = 0,40, que vaut sin(i₁) ?",
+    "right": "<math><mn>0,60</mn></math>",
+    "wrong": [
+      "<math><mn>0,27</mn></math>",
+      "<math><mn>1,90</mn></math>",
+      "<math><mn>0,15</mn></math>"
+    ]
+  },
+  {
+    "id": "pc-2de-vision-0031",
+    "question": "Quel dispositif optique, en plus du prisme, permet de décomposer une lumière polychromatique en ses différentes radiations ?",
+    "right": "Un réseau",
+    "wrong": ["Une lentille convergente", "Un miroir plan", "Un diaphragme"]
+  },
+  {
+    "id": "pc-2de-vision-0032",
+    "question": "Quelle est l'unité du nanomètre (<math><mtext>nm</mtext></math>) utilisée pour les longueurs d'onde de la lumière visible\u00a0?",
+    "right": "<math><mn>1</mn><mtext>\u00a0nm</mtext><mo>=</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>9</mn></mrow></msup><mtext>\u00a0m</mtext></math>",
+    "wrong": [
+      "<math><mn>1</mn><mtext>\u00a0nm</mtext><mo>=</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>3</mn></mrow></msup><mtext>\u00a0m</mtext></math>",
+      "<math><mn>1</mn><mtext>\u00a0nm</mtext><mo>=</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>6</mn></mrow></msup><mtext>\u00a0m</mtext></math>",
+      "<math><mn>1</mn><mtext>\u00a0nm</mtext><mo>=</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>12</mn></mrow></msup><mtext>\u00a0m</mtext></math>"
+    ]
+  },
+  {
+    "id": "pc-2de-vision-0033",
+    "question": "Vrai ou faux\u00a0? La lumière blanche est un rayonnement monochromatique.",
+    "right": "Faux",
+    "wrong": ["Vrai"]
+  },
+  {
+    "id": "pc-2de-vision-0034",
+    "question": "Si un objet <math><mi>AB</mi></math> mesure <math><mn>2,0</mn><mtext>\u00a0cm</mtext></math> et son image réelle <math><mi>A'B'</mi></math> mesure <math><mn>6,0</mn><mtext>\u00a0cm</mtext></math> en étant renversée, quelle est la valeur du grandissement <math><mi>γ</mi></math>\u00a0?",
+    "right": "<math><mo>-</mo><mn>3,0</mn></math>",
+    "wrong": [
+      "<math><mo>+</mo><mn>3,0</mn></math>",
+      "<math><mo>-</mo><mfrac><mn>1</mn><mn>3</mn></mfrac></math>",
+      "<math><mn>4,0</mn></math>"
+    ]
+  },
+  {
+    "id": "pc-2de-vision-0035",
+    "question": "Comment se compare la vitesse de la lumière dans le vide à sa vitesse dans un milieu matériel transparent d'indice <math><mi>n</mi><mo>&gt;</mo><mn>1</mn></math>\u00a0?",
+    "right": "La lumière se propage moins vite dans le milieu transparent que dans le vide (<math><mi>v</mi><mo>=</mo><mfrac><mi>c</mi><mi>n</mi></mfrac></math>)",
+    "wrong": [
+      "La lumière se propage plus vite dans le milieu transparent que dans le vide",
+      "La vitesse est identique dans tous les milieux transparents",
+      "La lumière s'arrête totalement dès qu'elle entre dans le milieu"
+    ]
+  }
+]

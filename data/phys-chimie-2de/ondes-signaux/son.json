@@ -1,0 +1,328 @@
+[
+  {
+    "id": "pc-2de-son-0001",
+    "question": "Quelle est l'origine physique de l'émission d'un signal sonore\u00a0?",
+    "right": "La mise en vibration d'un objet (source sonore)",
+    "wrong": [
+      "Le déplacement d'électrons libres dans l'air",
+      "L'émission de photons infrarouges",
+      "Une variation locale de champ magnétique"
+    ]
+  },
+  {
+    "id": "pc-2de-son-0002",
+    "question": "Quel est l'intérêt principal de la présence d'une caisse de résonance sur un instrument de musique\u00a0?",
+    "right": "Amplifier le son en mettant en vibration un volume d'air plus important et une surface plus grande",
+    "wrong": [
+      "Augmenter la vitesse de propagation du son dans l'air",
+      "Transformer un ultrason en son audible",
+      "Supprimer totalement les harmoniques du son"
+    ]
+  },
+  {
+    "id": "pc-2de-son-0003",
+    "question": "Vrai ou faux\u00a0? Un signal sonore peut se propager dans le vide.",
+    "right": "Faux",
+    "wrong": ["Vrai"]
+  },
+  {
+    "id": "pc-2de-son-0004",
+    "question": "Quel rôle joue le milieu matériel lors de la propagation d'un son\u00a0?",
+    "right": "Il transmet la vibration de proche en proche (sans transport global de matière)",
+    "wrong": [
+      "Il transporte les molécules d'air de la source jusqu'à l'oreille",
+      "Il convertit l'onde sonore en onde électromagnétique",
+      "Il permet au son de se propager à la même vitesse partout"
+    ]
+  },
+  {
+    "id": "pc-2de-son-0005",
+    "question": "Quelle est une valeur approchée de la vitesse de propagation du son dans l'air à température ambiante (<math><mn>20</mn><mtext>\u00a0°C</mtext></math>)\u00a0?",
+    "right": "<math><mn>340</mn><mtext>\u00a0m/s</mtext></math>",
+    "wrong": [
+      "<math><mn>3,0</mn><mo>×</mo><msup><mn>10</mn><mn>8</mn></msup><mtext>\u00a0m/s</mtext></math>",
+      "<math><mn>34</mn><mtext>\u00a0m/s</mtext></math>",
+      "<math><mn>1\u00a0500</mn><mtext>\u00a0m/s</mtext></math>"
+    ]
+  },
+  {
+    "id": "pc-2de-son-0006",
+    "question": "Comment se compare la vitesse du son dans l'air (<math><mn>340</mn><mtext>\u00a0m/s</mtext></math>) à celle dans l'eau liquide (environ <math><mn>1\u00a0500</mn><mtext>\u00a0m/s</mtext></math>)\u00a0?",
+    "right": "Le son se propage plus vite dans l'eau que dans l'air",
+    "wrong": [
+      "Le son se propage plus lentement dans l'eau que dans l'air",
+      "La vitesse est identique dans l'air et dans l'eau",
+      "Le son ne se propage pas dans l'eau"
+    ]
+  },
+  {
+    "id": "pc-2de-son-0007",
+    "question": "Quelle relation relie la fréquence <math><mi>f</mi></math> (en hertz <math><mtext>Hz</mtext></math>) et la période <math><mi>T</mi></math> (en secondes <math><mtext>s</mtext></math>) d'un signal périodique\u00a0?",
+    "right": "<math><mi>f</mi><mo>=</mo><mfrac><mn>1</mn><mi>T</mi></mfrac></math>",
+    "wrong": [
+      "<math><mi>f</mi><mo>=</mo><mi>T</mi></math>",
+      "<math><mi>f</mi><mo>=</mo><mfrac><mi>v</mi><mi>T</mi></mfrac></math>",
+      "<math><mi>f</mi><mo>=</mo><msup><mi>T</mi><mn>2</mn></msup></math>"
+    ]
+  },
+  {
+    "id": "pc-2de-son-0008",
+    "question": "Un signal sonore périodique a une période <math><mi>T</mi><mo>=</mo><mn>2,5</mn><mtext>\u00a0ms</mtext></math>. Quelle est sa fréquence <math><mi>f</mi></math>\u00a0?",
+    "right": "<math><mn>400</mn><mtext>\u00a0Hz</mtext></math>",
+    "wrong": [
+      "<math><mn>0,4</mn><mtext>\u00a0Hz</mtext></math>",
+      "<math><mn>2\u00a0500</mn><mtext>\u00a0Hz</mtext></math>",
+      "<math><mn>25</mn><mtext>\u00a0Hz</mtext></math>"
+    ]
+  },
+  {
+    "id": "pc-2de-son-0009",
+    "question": "Un diapason vibre à la fréquence <math><mi>f</mi><mo>=</mo><mn>440</mn><mtext>\u00a0Hz</mtext></math>. Quelle est sa période <math><mi>T</mi></math> arrondie au millième de milliseconde\u00a0?",
+    "right": "<math><mn>2,273</mn><mtext>\u00a0ms</mtext></math>",
+    "wrong": [
+      "<math><mn>440</mn><mtext>\u00a0ms</mtext></math>",
+      "<math><mn>0,443</mn><mtext>\u00a0ms</mtext></math>",
+      "<math><mn>22,7</mn><mtext>\u00a0ms</mtext></math>"
+    ]
+  },
+  {
+    "id": "pc-2de-son-0010",
+    "question": "Qu'est-ce que la période <math><mi>T</mi></math> d'un signal périodique\u00a0?",
+    "right": "La durée du plus petit motif temporel qui se répète identiquement à lui-même",
+    "wrong": [
+      "La durée totale d'enregistrement du signal",
+      "L'amplitude maximale de la tension mesurée",
+      "Le nombre d'oscillations par seconde"
+    ]
+  },
+  {
+    "id": "pc-2de-son-0011",
+    "question": "Quel est approximativement le domaine de fréquences des sons audibles par l'oreille humaine\u00a0?",
+    "right": "De <math><mn>20</mn><mtext>\u00a0Hz</mtext></math> à <math><mn>20\u00a0000</mn><mtext>\u00a0Hz</mtext></math> (soit <math><mn>20</mn><mtext>\u00a0kHz</mtext></math>)",
+    "wrong": [
+      "De <math><mn>0</mn><mtext>\u00a0Hz</mtext></math> à <math><mn>20</mn><mtext>\u00a0Hz</mtext></math>",
+      "Au-delà de <math><mn>20\u00a0000</mn><mtext>\u00a0Hz</mtext></math>",
+      "De <math><mn>100</mn><mtext>\u00a0Hz</mtext></math> à <math><mn>1\u00a0000</mn><mtext>\u00a0Hz</mtext></math>"
+    ]
+  },
+  {
+    "id": "pc-2de-son-0012",
+    "question": "Comment appelle-t-on une onde sonore dont la fréquence est supérieure à <math><mn>20</mn><mtext>\u00a0kHz</mtext></math>\u00a0?",
+    "right": "Un ultrason",
+    "wrong": ["Un infrason", "Un son grave", "Une onde radio"]
+  },
+  {
+    "id": "pc-2de-son-0013",
+    "question": "Comment appelle-t-on une onde sonore dont la fréquence est inférieure à <math><mn>20</mn><mtext>\u00a0Hz</mtext></math>\u00a0?",
+    "right": "Un infrason",
+    "wrong": ["Un ultrason", "Un son aigu", "Une onde lumineuse"]
+  },
+  {
+    "id": "pc-2de-son-0014",
+    "question": "Quel est le lien qualitatif entre la fréquence d'un son audible et sa hauteur\u00a0?",
+    "right": "Plus la fréquence est élevée, plus le son est aigu (plus elle est basse, plus il est grave)",
+    "wrong": [
+      "Plus la fréquence est élevée, plus le son est grave",
+      "La hauteur ne dépend que de l'amplitude du signal",
+      "Plus la fréquence est élevée, plus le son est fort en décibels"
+    ]
+  },
+  {
+    "id": "pc-2de-son-0015",
+    "question": "Vrai ou faux\u00a0? Deux notes jouées à la même fréquence ont nécessairement le même timbre.",
+    "right": "Faux",
+    "wrong": ["Vrai"]
+  },
+  {
+    "id": "pc-2de-son-0016",
+    "question": "À quelle grandeur du signal sonore est relié le timbre d'un son\u00a0?",
+    "right": "À la forme du signal périodique (composition en fréquences / harmoniques)",
+    "wrong": [
+      "Uniquement à sa période fondamentale",
+      "Uniquement à la distance entre la source et le micro",
+      "À l'amplitude maximale du signal"
+    ]
+  },
+  {
+    "id": "pc-2de-son-0017",
+    "question": "Quel lien qualitatif existe entre l'amplitude d'un signal sonore et l'intensité sonore\u00a0?",
+    "right": "Plus l'amplitude est grande, plus l'intensité sonore est élevée",
+    "wrong": [
+      "Plus l'amplitude est grande, plus l'intensité sonore diminue",
+      "L'amplitude ne modifie que la hauteur du son",
+      "L'amplitude est inversement proportionnelle au niveau d'intensité sonore"
+    ]
+  },
+  {
+    "id": "pc-2de-son-0018",
+    "question": "Quelle est l'unité du niveau d'intensité sonore\u00a0?",
+    "right": "Le décibel (<math><mtext>dB</mtext></math>)",
+    "wrong": [
+      "Le hertz (<math><mtext>Hz</mtext></math>)",
+      "Le newton (<math><mtext>N</mtext></math>)",
+      "Le watt par mètre carré (<math><mtext>W</mtext><mo>⋅</mo><msup><mtext>m</mtext><mn>-2</mn></msup></math>)"
+    ]
+  },
+  {
+    "id": "pc-2de-son-0019",
+    "question": "Vrai ou faux\u00a0? L'échelle des niveaux d'intensité sonore en décibels est une échelle linéaire.",
+    "right": "Faux",
+    "wrong": ["Vrai"]
+  },
+  {
+    "id": "pc-2de-son-0020",
+    "question": "Au même endroit, deux sources sonores identiques et indépendantes produisent chacune un niveau sonore de <math><mn>80</mn><mtext> dB</mtext></math>. Quel est approximativement le niveau sonore total ?",
+    "right": "<math><mn>83</mn><mtext> dB</mtext></math>",
+    "wrong": [
+      "<math><mn>160</mn><mtext> dB</mtext></math>",
+      "<math><mn>40</mn><mtext> dB</mtext></math>",
+      "<math><mn>80</mn><mtext> dB</mtext></math>"
+    ]
+  },
+  {
+    "id": "pc-2de-son-0021",
+    "question": "À partir de quel niveau sonore environ une exposition prolongée présente-t-elle un risque pour l'audition\u00a0?",
+    "right": "À partir d'environ <math><mn>85</mn><mtext>\u00a0dB</mtext></math>",
+    "wrong": [
+      "À partir d'environ <math><mn>30</mn><mtext>\u00a0dB</mtext></math>",
+      "À partir d'environ <math><mn>60</mn><mtext>\u00a0dB</mtext></math>",
+      "À partir d'environ <math><mn>120</mn><mtext>\u00a0dB</mtext></math>"
+    ]
+  },
+  {
+    "id": "pc-2de-son-0022",
+    "question": "Quels sont deux facteurs déterminants pour le risque auditif lié à une exposition sonore\u00a0?",
+    "right": "Le niveau sonore (en <math><mtext>dB</mtext></math>) et la durée d'exposition",
+    "wrong": [
+      "La couleur de l'appareil et la température de la pièce",
+      "La vitesse de la lumière et la masse de l'air",
+      "La pression atmosphérique uniquement"
+    ]
+  },
+  {
+    "id": "pc-2de-son-0023",
+    "question": "Quel danger auditif peut apparaître après une exposition à un son très intense\u00a0?",
+    "right": "Des acouphènes, une hyperacousie ou une baisse de l'audition (parfois irréversible)",
+    "wrong": [
+    "Une augmentation durable de la sensibilité aux sons très faibles",
+    "Une accélération permanente du rythme cardiaque au repos",
+    "Une déformation du pavillon de l'oreille externe"
+  ]
+  },
+  {
+    "id": "pc-2de-son-0024",
+    "question": "Quel capteur permet d'enregistrer un signal sonore sous forme de signal électrique\u00a0?",
+    "right": "Un microphone",
+    "wrong": [
+      "Une photorésistance",
+      "Un thermomètre à mercure",
+      "Un prisme en verre"
+    ]
+  },
+  {
+    "id": "pc-2de-son-0025",
+    "question": "Quel principe utilise un sonar pour mesurer une distance sous l'eau\u00a0?",
+    "right": "La propagation et la réflexion d'ondes sonores / ultrasonores (mesure de la durée d'aller-retour)",
+    "wrong": [
+      "La réfraction d'un faisceau laser dans le vide",
+      "La mesure d'une résistance électrique",
+      "La diffraction de rayons X"
+    ]
+  },
+  {
+    "id": "pc-2de-son-0026",
+    "question": "Si un écho ultrasonore revient au récepteur <math><mn>0,20</mn><mtext>\u00a0s</mtext></math> après l'émission dans l'eau où la célérité vaut <math><mn>1\u00a0500</mn><mtext>\u00a0m/s</mtext></math>, quelle est la distance à l'obstacle\u00a0?",
+    "right": "<math><mn>150</mn><mtext>\u00a0m</mtext></math>",
+    "wrong": [
+      "<math><mn>300</mn><mtext>\u00a0m</mtext></math>",
+      "<math><mn>7\u00a0500</mn><mtext>\u00a0m</mtext></math>",
+      "<math><mn>75</mn><mtext>\u00a0m</mtext></math>"
+    ]
+  },
+  {
+    "id": "pc-2de-son-0027",
+    "question": "Comment se compare la vitesse du son dans l'air (<math><mn>340</mn><mtext>\u00a0m/s</mtext></math>) à celle de la lumière dans l'air (<math><mn>3,0</mn><mo>×</mo><msup><mn>10</mn><mn>8</mn></msup><mtext>\u00a0m/s</mtext></math>)\u00a0?",
+    "right": "La lumière est environ un million de fois plus rapide que le son dans l'air",
+    "wrong": [
+      "Le son est plus rapide que la lumière dans l'air",
+      "Elles ont le même ordre de grandeur",
+      "La lumière est environ <math><mn>100</mn></math> fois plus rapide que le son"
+    ]
+  },
+  {
+    "id": "pc-2de-son-0028",
+    "question": "Pourquoi entend-on le tonnerre après avoir vu l'éclair lors d'un orage\u00a0?",
+    "right": "Parce que la lumière se propage beaucoup plus vite que le son dans l'air",
+    "wrong": [
+      "Parce que le son est émis plusieurs secondes après l'éclair",
+      "Parce que l'air bloque le son près des nuages",
+      "Parce que la fréquence du son ralentit l'onde"
+    ]
+  },
+  {
+    "id": "pc-2de-son-0029",
+    "question": "Vrai ou faux\u00a0? Sur un oscillogramme, si la période <math><mi>T</mi></math> d'un son pur diminue, la fréquence <math><mi>f</mi></math> augmente et le son devient plus aigu.",
+    "right": "Vrai",
+    "wrong": ["Faux"]
+  },
+  {
+    "id": "pc-2de-son-0030",
+    "question": "Quelle grandeur lit-on sur l'axe horizontal d'un oscillogramme (enregistrement d'un signal sonore)\u00a0?",
+    "right": "Le temps (ou la durée, par exemple en <math><mtext>ms</mtext></math> ou <math><mtext>s</mtext></math>)",
+    "wrong": [
+      "La fréquence en <math><mtext>Hz</mtext></math>",
+      "Le niveau sonore en <math><mtext>dB</mtext></math>",
+      "La distance en <math><mtext>m</mtext></math>"
+    ]
+  },
+  {
+    "id": "pc-2de-son-0031",
+    "question": "Quelle grandeur lit-on sur l'axe vertical d'un oscillogramme associé à un microphone\u00a0?",
+    "right": "Une tension électrique (en <math><mtext>V</mtext></math> ou <math><mtext>mV</mtext></math>)",
+    "wrong": [
+      "Une fréquence en <math><mtext>Hz</mtext></math>",
+      "Une masse en <math><mtext>kg</mtext></math>",
+      "Une longueur d'onde en <math><mtext>nm</mtext></math>"
+    ]
+  },
+  {
+    "id": "pc-2de-son-0032",
+    "question": "Si une fonction mathématique <math><mi>s</mi><mrow><mo>(</mo><mi>t</mi><mo>)</mo></mrow></math> est périodique de période <math><mi>T</mi></math>, quelle égalité vérifie-t-elle pour tout <math><mi>t</mi></math>\u00a0?",
+    "right": "<math><mi>s</mi><mrow><mo>(</mo><mi>t</mi><mo>+</mo><mi>T</mi><mo>)</mo></mrow><mo>=</mo><mi>s</mi><mrow><mo>(</mo><mi>t</mi><mo>)</mo></mrow></math>",
+    "wrong": [
+      "<math><mi>s</mi><mrow><mo>(</mo><mi>t</mi><mo>+</mo><mi>T</mi><mo>)</mo></mrow><mo>=</mo><mn>0</mn></math>",
+      "<math><mi>s</mi><mrow><mo>(</mo><mi>t</mi><mo>+</mo><mi>T</mi><mo>)</mo></mrow><mo>=</mo><mo>-</mo><mi>s</mi><mrow><mo>(</mo><mi>t</mi><mo>)</mo></mrow></math>",
+      "<math><mi>s</mi><mrow><mo>(</mo><mi>T</mi><mo>)</mo></mrow><mo>=</mo><mi>t</mi></math>"
+    ]
+  },
+  {
+    "id": "pc-2de-son-0033",
+    "question": "À quoi sert un microcontrôleur associé à un buzzer ou à un haut-parleur dans une activité sur les sons en 2de\u00a0?",
+    "right": "À générer un signal sonore, éventuellement de fréquence réglable",
+    "wrong": [
+      "À capter et enregistrer les vibrations sonores de l'air",
+      "À mesurer le niveau d'intensité sonore en décibels",
+      "À mesurer directement la vitesse de propagation du son sans capteur"
+    ]
+  },
+  {
+    "id": "pc-2de-son-0034",
+    "question": "Si un motif élémentaire dure <math><mn>5,0</mn><mtext>\u00a0ms</mtext></math> et que l'on observe <math><mn>4</mn></math> motifs complets sur un écran, quelle est la durée totale occupée par ces <math><mn>4</mn></math> motifs\u00a0?",
+    "right": "<math><mn>20</mn><mtext>\u00a0ms</mtext></math>",
+    "wrong": [
+      "<math><mn>1,25</mn><mtext>\u00a0ms</mtext></math>",
+      "<math><mn>5,0</mn><mtext>\u00a0ms</mtext></math>",
+      "<math><mn>200</mn><mtext>\u00a0ms</mtext></math>"
+    ]
+  },
+  {
+    "id": "pc-2de-son-0035",
+    "question": "Dans quel domaine médical utilise-t-on couramment des ultrasons\u00a0?",
+    "right": "L'échographie",
+    "wrong": [
+      "La radiographie par rayons X",
+      "La thermométrie infrarouge",
+      "La spectrophotométrie UV-visible"
+    ]
+  }
+]

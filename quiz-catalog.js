@@ -92,6 +92,27 @@ export const quizCatalog = [
         ]
     },
     {
+        id: "phys-chimie-2de",
+        label: "Physique-Chimie - 2de",
+        topics: [
+            {
+                id: "pc-2de-ondes-signaux-son",
+                label: "Ondes et signaux - Son",
+                file: dataFile("phys-chimie-2de/ondes-signaux/son.json")
+            },
+            {
+                id: "pc-2de-ondes-vision-image",
+                label: "Ondes et signaux - Vision et image",
+                file: dataFile("phys-chimie-2de/ondes-signaux/vision.json")
+            },
+            {
+                id: "pc-2de-ondes-signaux-capteurs",
+                label: "Ondes et signaux - Signaux et capteurs",
+                file: dataFile("phys-chimie-2de/ondes-signaux/capteurs.json")
+            }
+        ]
+    },
+    {
         id: "phys-chimie-3e",
         label: "Physique-Chimie - 3e",
         topics: [
