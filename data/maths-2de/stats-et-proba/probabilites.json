@@ -1,0 +1,438 @@
+[
+  {
+    "id": "maths-2de-stat-0001",
+    "question": "Un élève obtient les notes suivantes : <math><mn>12</mn></math> (coefficient <math><mn>2</mn></math>), <math><mn>15</mn></math> (coefficient <math><mn>3</mn></math>) et <math><mn>9</mn></math> (coefficient <math><mn>1</mn></math>). Quelle est sa moyenne pondérée ?",
+    "right": "<math><mn>13</mn></math>",
+    "wrong": [
+      "<math><mn>12</mn></math>",
+      "<math><mn>13,5</mn></math>",
+      "<math><mn>12,5</mn></math>"
+    ],
+    "comment": "(12×2 + 15×3 + 9×1) / (2 + 3 + 1) = 78 / 6 = 13."
+  },
+  {
+    "id": "maths-2de-stat-0002",
+    "question": "Dans une série statistique de <math><mn>20</mn></math> valeurs, la moyenne vaut <math><mn>14</mn></math>. Quelle est la somme de toutes les valeurs de cette série ?",
+    "right": "<math><mn>280</mn></math>",
+    "wrong": [
+      "<math><mn>34</mn></math>",
+      "<math><mn>140</mn></math>",
+      "<math><mn>260</mn></math>"
+    ],
+    "comment": "Somme = moyenne × effectif total = 14 × 20 = 280."
+  },
+  {
+    "id": "maths-2de-stat-0003",
+    "question": "Un groupe de <math><mn>10</mn></math> filles a une moyenne de <math><mn>15</mn></math> à un devoir, et un groupe de <math><mn>15</mn></math> garçons a une moyenne de <math><mn>10</mn></math>. Quelle est la moyenne globale de la classe ?",
+    "right": "<math><mn>12</mn></math>",
+    "wrong": [
+      "<math><mn>12,5</mn></math>",
+      "<math><mn>13</mn></math>",
+      "<math><mn>11,5</mn></math>"
+    ],
+    "comment": "(10×15 + 15×10) / (10 + 15) = 300 / 25 = 12."
+  },
+  {
+    "id": "maths-2de-stat-0004",
+    "question": "La moyenne d'une série de notes est <math><mn>11,5</mn></math>. Le professeur décide d'ajouter <math><mn>1,5</mn><mtext>&#160;point</mtext></math> à chaque élève. Quelle est la nouvelle moyenne ?",
+    "right": "<math><mn>13</mn></math>",
+    "wrong": [
+      "<math><mn>11,5</mn></math>",
+      "<math><mn>17,25</mn></math>",
+      "<math><mn>12,25</mn></math>"
+    ],
+    "comment": "Par linéarité de la moyenne, ajouter b à toutes les valeurs ajoute b à la moyenne."
+  },
+  {
+    "id": "maths-2de-stat-0005",
+    "question": "La moyenne des salaires d'une entreprise est de <math><mn>2&#160;000</mn><mtext>&#160;€</mtext></math>. Tous les salaires sont augmentés de <math><mn>5</mn><mtext>&#160;%</mtext></math>. Quel est le nouveau salaire moyen ?",
+    "right": "<math><mn>2&#160;100</mn><mtext>&#160;€</mtext></math>",
+    "wrong": [
+      "<math><mn>2&#160;005</mn><mtext>&#160;€</mtext></math>",
+      "<math><mn>2&#160;050</mn><mtext>&#160;€</mtext></math>",
+      "<math><mn>2&#160;200</mn><mtext>&#160;€</mtext></math>"
+    ],
+    "comment": "Multiplier toutes les valeurs par 1,05 multiplie la moyenne par 1,05."
+  },
+  {
+    "id": "maths-2de-stat-0006",
+    "question": "Une série de données a une moyenne <math><mover><mi>x</mi><mo>¯</mo></mover><mo>=</mo><mn>10</mn></math>. Si on transforme chaque valeur <math><msub><mi>x</mi><mi>i</mi></msub></math> en <math><mn>3</mn><msub><mi>x</mi><mi>i</mi></msub><mo>-</mo><mn>4</mn></math>, quelle est la nouvelle moyenne ?",
+    "right": "<math><mn>26</mn></math>",
+    "wrong": [
+      "<math><mn>30</mn></math>",
+      "<math><mn>18</mn></math>",
+      "<math><mn>6</mn></math>"
+    ],
+    "comment": "Par linéarité : 3 × 10 - 4 = 26."
+  },
+  {
+    "id": "maths-2de-stat-0007",
+    "question": "Quelle est la médiane de la série ordonnée suivante : <math><mn>4</mn><mo>&#160;;&#160;</mo><mn>7</mn><mo>&#160;;&#160;</mo><mn>9</mn><mo>&#160;;&#160;</mo><mn>12</mn><mo>&#160;;&#160;</mo><mn>15</mn><mo>&#160;;&#160;</mo><mn>18</mn><mo>&#160;;&#160;</mo><mn>25</mn></math> ?",
+    "right": "<math><mn>12</mn></math>",
+    "wrong": [
+      "<math><mn>12,86</mn></math>",
+      "<math><mn>9</mn></math>",
+      "<math><mn>13,5</mn></math>"
+    ],
+    "comment": "Pour 7 valeurs ordonnées, la médiane est la 4e valeur, soit 12."
+  },
+  {
+    "id": "maths-2de-stat-0008",
+    "question": "Quelle est la médiane de la série ordonnée : <math><mn>2</mn><mo>&#160;;&#160;</mo><mn>5</mn><mo>&#160;;&#160;</mo><mn>8</mn><mo>&#160;;&#160;</mo><mn>10</mn><mo>&#160;;&#160;</mo><mn>14</mn><mo>&#160;;&#160;</mo><mn>20</mn></math> ?",
+    "right": "<math><mn>9</mn></math>",
+    "wrong": [
+      "<math><mn>8</mn></math>",
+      "<math><mn>10</mn></math>",
+      "<math><mn>9,8</mn></math>"
+    ],
+    "comment": "Pour 6 valeurs ordonnées, on fait la demi-somme des 3e et 4e valeurs : (8 + 10) / 2 = 9."
+  },
+  {
+    "id": "maths-2de-stat-0009",
+    "question": "Comment définit-on le premier quartile <math><msub><mi>Q</mi><mn>1</mn></msub></math> d'une série statistique ordonnée ?",
+    "right": "La plus petite valeur telle qu'au moins <math><mn>25</mn><mtext>&#160;%</mtext></math> des valeurs lui soient inférieures ou égales",
+    "wrong": [
+      "La valeur obtenue en divisant l'étendue de la série par quatre",
+      "La moyenne du quart des plus petites valeurs de la série",
+      "La plus grande valeur telle qu'au moins <math><mn>75</mn><mtext>&#160;%</mtext></math> des valeurs lui soient inférieures"
+    ],
+    "comment": "Q1 correspond au rang immédiatement supérieur ou égal à N / 4."
+  },
+  {
+    "id": "maths-2de-stat-0010",
+    "question": "Une série ordonnée comporte <math><mn>32</mn></math> valeurs. Quel est le rang du troisième quartile <math><msub><mi>Q</mi><mn>3</mn></msub></math> ?",
+    "right": "La <math><mn>24</mn><mtext>e</mtext></math> valeur",
+    "wrong": [
+      "La <math><mn>25</mn><mtext>e</mtext></math> valeur",
+      "La <math><mn>8</mn><mtext>e</mtext></math> valeur",
+      "La moyenne des <math><mn>24</mn><mtext>e</mtext></math> et <math><mn>25</mn><mtext>e</mtext></math> valeurs"
+    ],
+    "comment": "32 × 3 / 4 = 24, qui est un entier : Q3 est donc la 24e valeur."
+  },
+  {
+    "id": "maths-2de-stat-0011",
+    "question": "Une série ordonnée comporte <math><mn>18</mn></math> valeurs. Quel est le rang du premier quartile <math><msub><mi>Q</mi><mn>1</mn></msub></math> ?",
+    "right": "La <math><mn>5</mn><mtext>e</mtext></math> valeur",
+    "wrong": [
+      "La <math><mn>4</mn><mtext>e</mtext></math> valeur",
+      "La moyenne des <math><mn>4</mn><mtext>e</mtext></math> et <math><mn>5</mn><mtext>e</mtext></math> valeurs",
+      "La <math><mn>6</mn><mtext>e</mtext></math> valeur"
+    ],
+    "comment": "18 / 4 = 4,5 : on prend l'entier immédiatement supérieur, soit le rang 5."
+  },
+  {
+    "id": "maths-2de-stat-0012",
+    "question": "Pour une série statistique, on a <math><msub><mi>Q</mi><mn>1</mn></msub><mo>=</mo><mn>8</mn></math>, la médiane <math><mi>M</mi><mo>=</mo><mn>11</mn></math> et <math><msub><mi>Q</mi><mn>3</mn></msub><mo>=</mo><mn>15</mn></math>. Quel est l'écart interquartile ?",
+    "right": "<math><mn>7</mn></math>",
+    "wrong": [
+      "<math><mn>3</mn></math>",
+      "<math><mn>4</mn></math>",
+      "<math><mn>23</mn></math>"
+    ],
+    "comment": "L'écart interquartile vaut Q3 - Q1 = 15 - 8 = 7."
+  },
+  {
+    "id": "maths-2de-stat-0013",
+    "question": "Quel pourcentage minimum des valeurs d'une série statistique est compris dans l'intervalle interquartile <math><mfenced open=\"[\" close=\"]\"><msub><mi>Q</mi><mn>1</mn></msub><msub><mi>Q</mi><mn>3</mn></msub></mfenced></math> ?",
+    "right": "Au moins <math><mn>50</mn><mtext>&#160;%</mtext></math>",
+    "wrong": [
+      "Au moins <math><mn>75</mn><mtext>&#160;%</mtext></math>",
+      "Exactement <math><mn>25</mn><mtext>&#160;%</mtext></math>",
+      "Au moins <math><mn>95</mn><mtext>&#160;%</mtext></math>"
+    ],
+    "comment": "Entre 25 % et 75 % de l'effectif cumulé se trouvent au moins 50 % des données."
+  },
+  {
+    "id": "maths-2de-stat-0014",
+    "question": "L'écart interquartile et l'écart type sont deux indicateurs de tendance centrale. Vrai ou faux ?",
+    "right": "Faux",
+    "wrong": [
+      "Vrai"
+    ],
+    "comment": "Ce sont des indicateurs de dispersion ; la moyenne et la médiane sont des indicateurs de position."
+  },
+  {
+    "id": "maths-2de-stat-0015",
+    "question": "Quel couple d'indicateurs associe-t-on généralement pour résumer une série de manière robuste (peu sensible aux valeurs extrêmes) ?",
+    "right": "La médiane et l'écart interquartile",
+    "wrong": [
+      "La moyenne et l'étendue",
+      "La moyenne et l'écart type",
+      "La médiane et l'étendue"
+    ],
+    "comment": "Contrairement à la moyenne et à l'étendue, la médiane et les quartiles ne sont pas affectés par les valeurs aberrantes."
+  },
+  {
+    "id": "maths-2de-stat-0016",
+    "question": "Que mesure l'écart type <math><mi>s</mi></math> d'une série statistique ?",
+    "right": "La dispersion des valeurs autour de la moyenne",
+    "wrong": [
+      "L'écart entre la plus grande et la plus petite valeur",
+      "La différence entre le troisième et le premier quartile",
+      "La valeur centrale qui partage la série en deux groupes égaux"
+    ],
+    "comment": "Plus les valeurs sont éloignées de la moyenne, plus l'écart type est élevé."
+  },
+  {
+    "id": "maths-2de-stat-0017",
+    "question": "Si toutes les valeurs d'une série statistique sont égales à <math><mn>12</mn></math>, combien vaut son écart type ?",
+    "right": "<math><mn>0</mn></math>",
+    "wrong": [
+      "<math><mn>12</mn></math>",
+      "<math><mn>1</mn></math>",
+      "<math><mn>6</mn></math>"
+    ],
+    "comment": "Il n'y a aucune dispersion autour de la moyenne : tous les écarts sont nuls."
+  },
+  {
+    "id": "maths-2de-stat-0018",
+    "question": "Un écart type peut-il être un nombre strictement négatif ?",
+    "right": "Non, il est toujours positif ou nul",
+    "wrong": [
+      "Oui, lorsque toutes les valeurs sont négatives",
+      "Oui, lorsque la série est décroissante",
+      "Oui, si la moyenne est inférieure à la médiane"
+    ],
+    "comment": "L'écart type est la racine carrée d'une somme de carrés pondérés, donc toujours positif ou nul."
+  },
+  {
+    "id": "maths-2de-stat-0019",
+    "question": "On ajoute <math><mn>5</mn></math> à toutes les valeurs d'une série statistique. Comment évolue son écart type <math><mi>s</mi></math> ?",
+    "right": "Il reste inchangé",
+    "wrong": [
+      "Il augmente de <math><mn>5</mn></math>",
+      "Il est multiplié par <math><mn>5</mn></math>",
+      "Il augmente de <math><mn>25</mn></math>"
+    ],
+    "comment": "Translater toutes les valeurs ne change pas leur écart à la moyenne."
+  },
+  {
+    "id": "maths-2de-stat-0020",
+    "question": "On multiplie toutes les valeurs d'une série statistique par <math><mn>3</mn></math>. Comment évolue son écart type <math><mi>s</mi></math> ?",
+    "right": "Il est multiplié par <math><mn>3</mn></math>",
+    "wrong": [
+      "Il reste inchangé",
+      "Il est multiplié par <math><mn>9</mn></math>",
+      "Il augmente de <math><mn>3</mn></math>"
+    ],
+    "comment": "Les écarts à la moyenne sont tous multipliés par 3, donc l'écart type est multiplié par 3."
+  },
+  {
+    "id": "maths-2de-stat-0021",
+    "question": "Quelle est l'étendue de la série suivante : <math><mn>14</mn><mo>&#160;;&#160;</mo><mn>8</mn><mo>&#160;;&#160;</mo><mn>23</mn><mo>&#160;;&#160;</mo><mn>11</mn><mo>&#160;;&#160;</mo><mn>19</mn></math> ?",
+    "right": "<math><mn>15</mn></math>",
+    "wrong": [
+      "<math><mn>5</mn></math>",
+      "<math><mn>14</mn></math>",
+      "<math><mn>31</mn></math>"
+    ],
+    "comment": "Étendue = valeur maximale - valeur minimale = 23 - 8 = 15."
+  },
+  {
+    "id": "maths-2de-stat-0022",
+    "question": "Deux classes A et B ont la même moyenne de <math><mn>12</mn></math> au bac blanc. L'écart type de la classe A est <math><mn>1,4</mn></math> et celui de la classe B est <math><mn>3,8</mn></math>. Quelle affirmation est exacte ?",
+    "right": "Les résultats de la classe A sont plus homogènes que ceux de la classe B",
+    "wrong": [
+      "Les élèves de la classe B ont globalement mieux réussi que ceux de la classe A",
+      "La médiane de la classe B est forcément supérieure à celle de la classe A",
+      "La classe A compte plus d'élèves ayant obtenu une note supérieure à 15"
+    ],
+    "comment": "Un écart type plus faible traduit des notes plus regroupées autour de la moyenne."
+  },
+  {
+    "id": "maths-2de-stat-0023",
+    "question": "Sur un diagramme en boîte (boîte à moustaches), que représente la longueur du rectangle central ?",
+    "right": "L'écart interquartile <math><msub><mi>Q</mi><mn>3</mn></msub><mo>-</mo><msub><mi>Q</mi><mn>1</mn></msub></math>",
+    "wrong": [
+      "L'étendue de la série statistique",
+      "L'écart type autour de la moyenne",
+      "La différence entre le maximum et la médiane"
+    ],
+    "comment": "Les extrémités de la boîte correspondent au premier et au troisième quartile."
+  },
+  {
+    "id": "maths-2de-stat-0024",
+    "question": "Dans une série statistique de moyenne <math><mi>m</mi><mo>=</mo><mn>50</mn></math> et d'écart type <math><mi>s</mi><mo>=</mo><mn>4</mn></math>, quel est l'intervalle <math><mfenced open=\"[\" close=\"]\"><mrow><mi>m</mi><mo>-</mo><mn>2</mn><mi>s</mi></mrow><mrow><mi>m</mi><mo>+</mo><mn>2</mn><mi>s</mi></mrow></mfenced></math> ?",
+    "right": "<math><mfenced open=\"[\" close=\"]\"><mn>42</mn><mn>58</mn></mfenced></math>",
+    "wrong": [
+      "<math><mfenced open=\"[\" close=\"]\"><mn>46</mn><mn>54</mn></mfenced></math>",
+      "<math><mfenced open=\"[\" close=\"]\"><mn>48</mn><mn>52</mn></mfenced></math>",
+      "<math><mfenced open=\"[\" close=\"]\"><mn>34</mn><mn>66</mn></mfenced></math>"
+    ],
+    "comment": "50 - 2×4 = 42 et 50 + 2×4 = 58."
+  },
+  {
+    "id": "maths-2de-stat-0025",
+    "question": "Pour des données réelles courantes, quelle proportion des valeurs appartient généralement à l'intervalle <math><mfenced open=\"[\" close=\"]\"><mrow><mi>m</mi><mo>-</mo><mn>2</mn><mi>s</mi></mrow><mrow><mi>m</mi><mo>+</mo><mn>2</mn><mi>s</mi></mrow></mfenced></math> ?",
+    "right": "Environ <math><mn>95</mn><mtext>&#160;%</mtext></math>",
+    "wrong": [
+      "Environ <math><mn>50</mn><mtext>&#160;%</mtext></math>",
+      "Environ <math><mn>68</mn><mtext>&#160;%</mtext></math>",
+      "Toujours <math><mn>100</mn><mtext>&#160;%</mtext></math>"
+    ],
+    "comment": "L'intervalle [m - 2s ; m + 2s] regroupe la grande majorité des observations (souvent autour de 95 %)."
+  },
+  {
+    "id": "maths-2de-stat-0026",
+    "question": "En Python, si `L` est une liste non vide de nombres, que calcule l'expression `sum(L) / len(L)` ?",
+    "right": "La moyenne arithmétique de la liste `L`",
+    "wrong": [
+      "La médiane des éléments de la liste `L`",
+      "L'étendue des valeurs de la liste `L`",
+      "La fréquence de la valeur maximale de `L`"
+    ],
+    "comment": "sum(L) calcule la somme des éléments et len(L) leur effectif total."
+  },
+  {
+    "id": "maths-2de-stat-0027",
+    "question": "En Python, on dispose de la moyenne `m`, de l'écart type `s` et d'une liste `L`. Que teste la condition `m - 2*s <= x <= m + 2*s` dans une boucle sur `x` ?",
+    "right": "Si l'élément `x` appartient à l'intervalle <math><mfenced open=\"[\" close=\"]\"><mrow><mi>m</mi><mo>-</mo><mn>2</mn><mi>s</mi></mrow><mrow><mi>m</mi><mo>+</mo><mn>2</mn><mi>s</mi></mrow></mfenced></math>",
+    "wrong": [
+      "Si l'élément `x` est strictement compris entre le premier et le troisième quartile",
+      "Si la différence entre `x` et la médiane est inférieure à deux unités",
+      "Si l'élément `x` est une valeur aberrante située hors de la série"
+    ],
+    "comment": "Cet encadrement permet de compter les valeurs situées à moins de deux écarts types de la moyenne."
+  },
+  {
+    "id": "maths-2de-stat-0028",
+    "question": "Quelle est la variance <math><mi>V</mi></math> d'une série dont l'écart type vaut <math><mi>s</mi><mo>=</mo><mn>3</mn></math> ?",
+    "right": "<math><mn>9</mn></math>",
+    "wrong": [
+      "<math><mn>1,73</mn></math>",
+      "<math><mn>6</mn></math>",
+      "<math><mn>1,5</mn></math>"
+    ],
+    "comment": "La variance est le carré de l'écart type : V = s² = 3² = 9."
+  },
+  {
+    "id": "maths-2de-stat-0029",
+    "question": "Si la variance d'une série statistique vaut <math><mn>16</mn></math>, combien vaut son écart type ?",
+    "right": "<math><mn>4</mn></math>",
+    "wrong": [
+      "<math><mn>256</mn></math>",
+      "<math><mn>8</mn></math>",
+      "<math><mn>32</mn></math>"
+    ],
+    "comment": "L'écart type est la racine carrée de la variance : s = √16 = 4."
+  },
+  {
+    "id": "maths-2de-stat-0030",
+    "question": "Calculez l'écart type de la série composée uniquement des deux valeurs <math><mn>6</mn></math> et <math><mn>10</mn></math>.",
+    "right": "<math><mn>2</mn></math>",
+    "wrong": [
+      "<math><mn>4</mn></math>",
+      "<math><mn>8</mn></math>",
+      "<math><mn>1</mn></math>"
+    ],
+    "comment": "La moyenne est 8 ; les écarts à 8 sont -2 et +2, donc s = √(((6-8)² + (10-8)²)/2) = √4 = 2."
+  },
+  {
+    "id": "maths-2de-stat-0031",
+    "question": "Dans un tableau d'effectifs, la somme des fréquences de toutes les valeurs est toujours égale à :",
+    "right": "<math><mn>1</mn></math> (ou <math><mn>100</mn><mtext>&#160;%</mtext></math>)",
+    "wrong": [
+      "L'effectif total <math><mi>N</mi></math>",
+      "La moyenne de la série",
+      "<math><mn>0,5</mn></math> (ou <math><mn>50</mn><mtext>&#160;%</mtext></math>)"
+    ],
+    "comment": "Chaque fréquence vaut n_i / N, et la somme des n_i vaut N, donc N / N = 1."
+  },
+  {
+    "id": "maths-2de-stat-0032",
+    "question": "Dans une entreprise, le salaire médian est de <math><mn>1&#160;850</mn><mtext>&#160;€</mtext></math> et le salaire moyen est de <math><mn>2&#160;400</mn><mtext>&#160;€</mtext></math>. Quelle conclusion est correcte ?",
+    "right": "Au moins la moitié des salariés gagnent <math><mn>1&#160;850</mn><mtext>&#160;€</mtext></math> ou moins",
+    "wrong": [
+      "La majorité des salariés gagnent plus de <math><mn>2&#160;400</mn><mtext>&#160;€</mtext></math>",
+      "Il y a autant de salariés qui gagnent moins de <math><mn>2&#160;400</mn><mtext>&#160;€</mtext></math> que plus",
+      "Aucun salarié ne gagne exactement <math><mn>1&#160;850</mn><mtext>&#160;€</mtext></math>"
+    ],
+    "comment": "La médiane partage l'effectif en deux ; les très hauts salaires tirent la moyenne vers le haut."
+  },
+  {
+    "id": "maths-2de-stat-0033",
+    "question": "Une série ordonnée de <math><mn>40</mn></math> valeurs a pour quartiles <math><msub><mi>Q</mi><mn>1</mn></msub><mo>=</mo><mn>12</mn></math> et <math><msub><mi>Q</mi><mn>3</mn></msub><mo>=</mo><mn>20</mn></math>. Combien de valeurs au minimum sont inférieures ou égales à <math><mn>20</mn></math> ?",
+    "right": "<math><mn>30</mn></math> valeurs",
+    "wrong": [
+      "<math><mn>20</mn></math> valeurs",
+      "<math><mn>10</mn></math> valeurs",
+      "<math><mn>35</mn></math> valeurs"
+    ],
+    "comment": "Au moins 75 % des 40 valeurs sont inférieures ou égales à Q3, soit 40 × 0,75 = 30."
+  },
+  {
+    "id": "maths-2de-stat-0034",
+    "question": "Si on remplace la valeur maximale d'une série de <math><mn>15</mn></math> nombres distincts par un nombre encore plus grand, que devient la médiane ?",
+    "right": "Elle reste identique",
+    "wrong": [
+      "Elle augmente légèrement",
+      "Elle devient égale à la moyenne",
+      "Elle diminue d'un rang"
+    ],
+    "comment": "La 8e valeur ordonnée ne change pas si seule la 15e valeur augmente."
+  },
+  {
+    "id": "maths-2de-stat-0035",
+    "question": "Calculez la moyenne pondérée des valeurs <math><mn>0</mn><mo>&#160;;&#160;</mo><mn>1</mn><mo>&#160;;&#160;</mo><mn>2</mn></math> associées respectivement aux fréquences <math><mn>0,2</mn><mo>&#160;;&#160;</mo><mn>0,5</mn><mo>&#160;;&#160;</mo><mn>0,3</mn></math>.",
+    "right": "<math><mn>1,1</mn></math>",
+    "wrong": [
+      "<math><mn>1</mn></math>",
+      "<math><mn>1,3</mn></math>",
+      "<math><mn>0,9</mn></math>"
+    ],
+    "comment": "0 × 0,2 + 1 × 0,5 + 2 × 0,3 = 0 + 0,5 + 0,6 = 1,1."
+  },
+  {
+    "id": "maths-2de-stat-0036",
+    "question": "Pour comparer deux séries de tailles très différentes (par exemple <math><mn>25</mn></math> élèves contre <math><mn>400</mn></math> élèves), quel outil graphique est le plus pertinent ?",
+    "right": "L'histogramme des fréquences ou le diagramme en boîte",
+    "wrong": [
+      "Le diagramme en bâtons des effectifs bruts",
+      "Le nuage de points des effectifs cumulés croissants",
+      "La courbe des sommes partielles non normalisées"
+    ],
+    "comment": "Les fréquences et les quartiles normalisent les effectifs et permettent une comparaison directe."
+  },
+  {
+    "id": "maths-2de-stat-0037",
+    "question": "La médiane d'une série est toujours égale à l'une des valeurs observées dans la série. Vrai ou faux ?",
+    "right": "Faux",
+    "wrong": [
+      "Vrai"
+    ],
+    "comment": "Lorsque l'effectif total est pair, la médiane est la moyenne des deux valeurs centrales, qui peut ne pas figurer dans la série."
+  },
+  {
+    "id": "maths-2de-stat-0038",
+    "question": "Dans une série de <math><mn>100</mn></math> valeurs, la moyenne vaut <math><mn>15</mn></math> et l'écart type vaut <math><mn>2,5</mn></math>. Si <math><mn>94</mn></math> valeurs sont dans <math><mfenced open=\"[\" close=\"]\"><mn>10</mn><mn>20</mn></mfenced></math>, quelle est la proportion d'éléments dans <math><mfenced open=\"[\" close=\"]\"><mrow><mi>m</mi><mo>-</mo><mn>2</mn><mi>s</mi></mrow><mrow><mi>m</mi><mo>+</mo><mn>2</mn><mi>s</mi></mrow></mfenced></math> ?",
+    "right": "<math><mn>0,94</mn></math> (soit <math><mn>94</mn><mtext>&#160;%</mtext></math>)",
+    "wrong": [
+      "<math><mn>0,95</mn></math> (soit <math><mn>95</mn><mtext>&#160;%</mtext></math>)",
+      "<math><mn>0,06</mn></math> (soit <math><mn>6</mn><mtext>&#160;%</mtext></math>)",
+      "<math><mn>0,88</mn></math> (soit <math><mn>88</mn><mtext>&#160;%</mtext></math>)"
+    ],
+    "comment": "Ici m - 2s = 10 et m + 2s = 20 ; la proportion observée est donc 94 / 100 = 0,94."
+  },
+  {
+    "id": "maths-2de-stat-0039",
+    "question": "Que renvoie une fonction Python qui compte le nombre d'éléments `x` d'une liste `L` vérifiant `abs(x - m) <= 2 * s`, puis divise ce compteur par `len(L)` ?",
+    "right": "La proportion d'éléments appartenant à <math><mfenced open=\"[\" close=\"]\"><mrow><mi>m</mi><mo>-</mo><mn>2</mn><mi>s</mi></mrow><mrow><mi>m</mi><mo>+</mo><mn>2</mn><mi>s</mi></mrow></mfenced></math>",
+    "wrong": [
+      "La valeur de l'écart type corrigé de la liste `L`",
+      "L'effectif des valeurs situées à l'extérieur de l'intervalle interquartile",
+      "La moyenne des écarts absolus à la médiane"
+    ],
+    "comment": "|x - m| ≤ 2s équivaut exactement à m - 2s ≤ x ≤ m + 2s."
+  },
+  {
+    "id": "maths-2de-stat-0040",
+    "question": "On dispose d'une série de <math><mn>50</mn></math> mesures. L'étendue vaut <math><mn>30</mn></math> et l'écart interquartile vaut <math><mn>4</mn></math>. Que peut-on en déduire ?",
+    "right": "Les valeurs centrales sont très regroupées, mais il existe au moins une valeur extrême éloignée",
+    "wrong": [
+      "La moyenne de la série est forcément supérieure à <math><mn>30</mn></math>",
+      "Toutes les valeurs de la série sont comprises entre <math><mn>4</mn></math> et <math><mn>30</mn></math>",
+      "L'écart type est égal à la différence entre <math><mn>30</mn></math> et <math><mn>4</mn></math>"
+    ],
+    "comment": "Un faible écart interquartile indique une forte concentration des 50 % centraux malgré une grande étendue."
+  }
+]
