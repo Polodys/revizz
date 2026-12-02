@@ -96,6 +96,31 @@ export const quizCatalog = [
         label: "Physique-Chimie - 2de",
         topics: [
             {
+                id: "pc-2de-matiere-macro-micro",
+                label: "Matière - Constitution aux échelles macro et microscopiques",
+                file: dataFile("phys-chimie-2de/matiere/matiere-macro-micro.json")
+            },
+            {
+                id: "pc-2de-matiere-transfo-energie",
+                label: "Matière - Transformations et transfert d'énergie",
+                file: dataFile("phys-chimie-2de/matiere/transfo-energie.json")
+            },
+            {
+                id: "pc-2de-mvt-action",
+                label: "Mouvement et interactions - Modéliser une action sur un système",
+                file: dataFile("phys-chimie-2de/mvt-interactions/mvt-action.json")
+            },
+            {
+                id: "pc-2de-mvt-decrire",
+                label: "Mouvement et interactions - Décrire un mouvement",
+                file: dataFile("phys-chimie-2de/mvt-interactions/mvt-decrire.json")
+            },
+            {
+                id: "pc-2de-mvt-inertie",
+                label: "Mouvement et interactions - Principe d'inertie",
+                file: dataFile("phys-chimie-2de/mvt-interactions/mvt-inertie.json")
+            },
+            {
                 id: "pc-2de-ondes-signaux-son",
                 label: "Ondes et signaux - Son",
                 file: dataFile("phys-chimie-2de/ondes-signaux/son.json")
