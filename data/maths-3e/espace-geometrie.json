@@ -1,0 +1,762 @@
+[
+  {
+    "id": "maths-3e-espace-geometrie-0001",
+    "question": "Sur un globe terrestre, quelle coordonnée indique la position au nord ou au sud de l'équateur\u00a0?",
+    "right": "La latitude",
+    "wrong": ["La longitude", "L'altitude", "L'abscisse"],
+    "comment": "La latitude se mesure en degrés vers le nord ou le sud à partir de l'équateur (qui est à <math><mn>0</mn><mo>°</mo></math>)."
+  },
+  {
+    "id": "maths-3e-espace-geometrie-0002",
+    "question": "Sur un globe terrestre, quelle coordonnée indique la position à l'est ou à l'ouest du méridien de Greenwich\u00a0?",
+    "right": "La longitude",
+    "wrong": ["La latitude", "L'ordonnée", "L'altitude"],
+    "comment": "La longitude indique la position vers l'est ou l'ouest par rapport au méridien de référence de Greenwich (<math><mn>0</mn><mo>°</mo></math>)."
+  },
+  {
+    "id": "maths-3e-espace-geometrie-0003",
+    "question": "Quel est le rayon d'un grand cercle tracé sur une sphère de rayon <math><mn>6\u00a0371</mn><mtext>\u00a0km</mtext></math>\u00a0?",
+    "right": "<math><mn>6\u00a0371</mn><mtext>\u00a0km</mtext></math>",
+    "wrong": [
+      "<math><mn>3\u00a0185,5</mn><mtext>\u00a0km</mtext></math>",
+      "<math><mn>12\u00a0742</mn><mtext>\u00a0km</mtext></math>",
+      "Il dépend de la latitude du parallèle"
+    ],
+    "comment": "Un grand cercle a le même centre et le même rayon que la sphère."
+  },
+  {
+    "id": "maths-3e-espace-geometrie-0004",
+    "question": "Vrai ou faux\u00a0? Tous les parallèles (autre que l'équateur) sont de grands cercles de la sphère terrestre.",
+    "right": "Faux",
+    "wrong": ["Vrai"],
+    "comment": "Seul l'équateur est un grand cercle ; les autres parallèles ont un rayon plus petit."
+  },
+  {
+    "id": "maths-3e-espace-geometrie-0005",
+    "question": "Quelle est la nature de la section d'une sphère par un plan\u00a0?",
+    "right": "Un cercle (ou un point si le plan est tangent)",
+    "wrong": [
+      "Un rectangle",
+      "Une ellipse toujours allongée",
+      "Un disque d'aire constante"
+    ],
+    "comment": "Couper une sphère par un plan donne un cercle, ou un unique point lorsque le plan effleure la sphère."
+  },
+  {
+    "id": "maths-3e-espace-geometrie-0006",
+    "question": "Quelle est la nature de la section d'un cylindre de révolution par un plan parallèle à son axe\u00a0?",
+    "right": "Un rectangle",
+    "wrong": ["Un cercle", "Un triangle isocèle", "Un trapèze"],
+    "comment": "La section d'un cylindre parallèlement à son axe est toujours un rectangle."
+  },
+  {
+    "id": "maths-3e-espace-geometrie-0007",
+    "question": "Quelle est la nature de la section d'un cylindre de révolution par un plan perpendiculaire à son axe\u00a0?",
+    "right": "Un disque de même rayon que la base",
+    "wrong": ["Un rectangle", "Un triangle", "Un carré"],
+    "comment": "Un plan perpendiculaire à l'axe coupe le cylindre selon un disque identique à ses bases."
+  },
+  {
+    "id": "maths-3e-espace-geometrie-0008",
+    "question": "Quelle est la nature de la section d'une pyramide par un plan parallèle à sa base\u00a0?",
+    "right": "Un polygone de même nature que la base (réduction de la base)",
+    "wrong": ["Toujours un triangle", "Toujours un rectangle", "Un cercle"],
+    "comment": "La section obtenue est une réduction de la base : elle garde la même nature géométrique."
+  },
+  {
+    "id": "maths-3e-espace-geometrie-0009",
+    "question": "Quelle est la nature de la section d'un cône de révolution par un plan parallèle à sa base\u00a0?",
+    "right": "Un disque (réduction du disque de base)",
+    "wrong": ["Un triangle", "Un cylindre", "Un rectangle"],
+    "comment": "Comme la base est un disque, une section parallèle à la base est une réduction de ce disque."
+  },
+  {
+    "id": "maths-3e-espace-geometrie-0010",
+    "question": "Quelle est la nature de la section d'un pavé droit par un plan parallèle à une face\u00a0?",
+    "right": "Un rectangle identique à cette face",
+    "wrong": ["Un triangle rectangle", "Un cercle", "Un losange"],
+    "comment": "Un plan parallèle à une face d'un pavé droit produit un rectangle de mêmes dimensions que cette face."
+  },
+  {
+    "id": "maths-3e-espace-geometrie-0011",
+    "question": "Dans un repère de l'espace (pavé droit), combien faut-il de coordonnées pour repérer un point\u00a0?",
+    "right": "<math><mn>3</mn></math> coordonnées",
+    "wrong": [
+      "<math><mn>2</mn></math> coordonnées",
+      "<math><mn>1</mn></math> coordonnée",
+      "<math><mn>4</mn></math> coordonnées"
+    ],
+    "comment": "En 3D, un point est repéré par trois coordonnées : abscisse, ordonnée et altitude (ou cote)."
+  },
+  {
+    "id": "maths-3e-espace-geometrie-0012",
+    "question": "Vrai ou faux\u00a0? En perspective cavalière, deux arêtes parallèles et de même longueur dans la réalité sont représentées par deux segments parallèles et de même longueur.",
+    "right": "Vrai",
+    "wrong": ["Faux"],
+    "comment": "La perspective cavalière conserve le parallélisme et les longueurs des segments parallèles au plan de face."
+  },
+  {
+    "id": "maths-3e-espace-geometrie-0013",
+    "question": "Quelle est la somme des mesures des trois angles d'un triangle dans le plan\u00a0?",
+    "right": "<math><mn>180</mn><mtext>\u00a0</mtext><mo>°</mo></math>",
+    "wrong": [
+      "<math><mn>90</mn><mtext>\u00a0</mtext><mo>°</mo></math>",
+      "<math><mn>360</mn><mtext>\u00a0</mtext><mo>°</mo></math>",
+      "<math><mn>270</mn><mtext>\u00a0</mtext><mo>°</mo></math>"
+    ],
+    "comment": "Dans tout triangle du plan, la somme des trois angles vaut toujours <math><mn>180</mn><mo>°</mo></math>."
+  },
+  {
+    "id": "maths-3e-espace-geometrie-0014",
+    "question": "Dans un triangle <math><mi>ABC</mi></math>, <math><mover><mi>A</mi><mo>^</mo></mover><mo>=</mo><mn>52</mn><mtext>\u00a0</mtext><mo>°</mo></math> et <math><mover><mi>B</mi><mo>^</mo></mover><mo>=</mo><mn>73</mn><mtext>\u00a0</mtext><mo>°</mo></math>. Quelle est la mesure de l'angle <math><mover><mi>C</mi><mo>^</mo></mover></math>\u00a0?",
+    "right": "<math><mn>55</mn><mtext>\u00a0</mtext><mo>°</mo></math>",
+    "wrong": [
+      "<math><mn>125</mn><mtext>\u00a0</mtext><mo>°</mo></math>",
+      "<math><mn>65</mn><mtext>\u00a0</mtext><mo>°</mo></math>",
+      "<math><mn>45</mn><mtext>\u00a0</mtext><mo>°</mo></math>"
+    ],
+    "comment": "On calcule <math><mn>180</mn><mo>-</mo><mo>(</mo><mn>52</mn><mo>+</mo><mn>73</mn><mo>)</mo><mo>=</mo><mn>180</mn><mo>-</mo><mn>125</mn><mo>=</mo><mn>55</mn><mo>°</mo></math>."
+  },
+  {
+    "id": "maths-3e-espace-geometrie-0015",
+    "question": "Deux droites parallèles coupées par une sécante forment des angles alternes-internes\u00a0:",
+    "right": "De même mesure",
+    "wrong": [
+      "Complémentaires (somme égale à <math><mn>90</mn><mtext>\u00a0</mtext><mo>°</mo></math>)",
+      "Toujours droits",
+      "Opposement supplémentaires sans égalité"
+    ],
+    "comment": "Lorsque deux droites sont parallèles, les angles alternes-internes formés avec une sécante sont égaux."
+  },
+  {
+    "id": "maths-3e-espace-geometrie-0016",
+    "question": "Vrai ou faux\u00a0? Si deux droites coupées par une sécante forment deux angles correspondants de même mesure, alors ces deux droites sont parallèles.",
+    "right": "Vrai",
+    "wrong": ["Faux"],
+    "comment": "L'égalité d'angles correspondants formés par une sécante permet de prouver que les deux droites sont parallèles."
+  },
+  {
+    "id": "maths-3e-espace-geometrie-0017",
+    "question": "Quelle droite remarquable d'un triangle est perpendiculaire à un côté en son milieu\u00a0?",
+    "right": "La médiatrice de ce côté",
+    "wrong": [
+      "La hauteur issue du sommet opposé",
+      "La médiane",
+      "La bissectrice"
+    ],
+    "comment": "Par définition, la médiatrice d'un segment est la droite perpendiculaire à ce segment en son milieu."
+  },
+  {
+    "id": "maths-3e-espace-geometrie-0018",
+    "question": "Quelle droite remarquable d'un triangle passe par un sommet et est perpendiculaire au côté opposé\u00a0?",
+    "right": "Une hauteur du triangle",
+    "wrong": ["La médiatrice du côté opposé", "Une diagonale", "Une sécante"],
+    "comment": "Une hauteur d'un triangle part d'un sommet et arrive perpendiculairement sur le côté opposé."
+  },
+  {
+    "id": "maths-3e-espace-geometrie-0019",
+    "question": "Parmi ces triplets de longueurs, lequel permet de construire un triangle\u00a0?",
+    "right": "<math><mn>4</mn><mtext>\u00a0cm</mtext></math>, <math><mn>6</mn><mtext>\u00a0cm</mtext></math> et <math><mn>9</mn><mtext>\u00a0cm</mtext></math>",
+    "wrong": [
+      "<math><mn>3</mn><mtext>\u00a0cm</mtext></math>, <math><mn>4</mn><mtext>\u00a0cm</mtext></math> et <math><mn>8</mn><mtext>\u00a0cm</mtext></math>",
+      "<math><mn>2</mn><mtext>\u00a0cm</mtext></math>, <math><mn>5</mn><mtext>\u00a0cm</mtext></math> et <math><mn>7</mn><mtext>\u00a0cm</mtext></math> (points alignés)",
+      "<math><mn>1</mn><mtext>\u00a0cm</mtext></math>, <math><mn>2</mn><mtext>\u00a0cm</mtext></math> et <math><mn>10</mn><mtext>\u00a0cm</mtext></math>"
+    ],
+    "comment": "La somme des deux plus petits côtés doit être strictement supérieure au plus grand : <math><mn>4</mn><mo>+</mo><mn>6</mn><mo>=</mo><mn>10</mn><mo>&gt;</mo><mn>9</mn></math>."
+  },
+  {
+    "id": "maths-3e-espace-geometrie-0020",
+    "question": "Comment appelle-t-on deux triangles qui ont des angles deux à deux de même mesure\u00a0?",
+    "right": "Des triangles semblables",
+    "wrong": [
+      "Des triangles symétriques",
+      "Des triangles isocèles",
+      "Des triangles équilatéraux"
+    ],
+    "comment": "Deux triangles ayant des angles deux à deux égaux sont dits semblables."
+  },
+  {
+    "id": "maths-3e-espace-geometrie-0021",
+    "question": "Vrai ou faux\u00a0? Deux triangles semblables ont nécessairement des côtés de mêmes longueurs.",
+    "right": "Faux",
+    "wrong": ["Vrai"],
+    "comment": "Leurs côtés sont proportionnels (agrandissement ou réduction), pas forcément égaux."
+  },
+  {
+    "id": "maths-3e-espace-geometrie-0022",
+    "question": "Deux triangles semblables ont des longueurs de côtés proportionnelles. Si les côtés du petit triangle mesurent <math><mn>3</mn><mtext>\u00a0cm</mtext></math>, <math><mn>4</mn><mtext>\u00a0cm</mtext></math> et <math><mn>5</mn><mtext>\u00a0cm</mtext></math> et que le plus grand côté du second mesure <math><mn>15</mn><mtext>\u00a0cm</mtext></math>, quel est le coefficient d'agrandissement\u00a0?",
+    "right": "<math><mn>3</mn></math>",
+    "wrong": [
+      "<math><mn>10</mn></math>",
+      "<math><mn>5</mn></math>",
+      "<math><mfrac><mn>1</mn><mn>3</mn></mfrac></math>"
+    ],
+    "comment": "On passe de <math><mn>5</mn></math> à <math><mn>15</mn></math> en multipliant par <math><mn>3</mn></math> (<math><mn>15</mn><mo>÷</mo><mn>5</mn><mo>=</mo><mn>3</mn></math>)."
+  },
+  {
+    "id": "maths-3e-espace-geometrie-0023",
+    "question": "Quel quadrilatère a ses diagonales qui se coupent en leur milieu\u00a0?",
+    "right": "Un parallélogramme",
+    "wrong": [
+      "Un trapèze quelconque",
+      "Un cerf-volant quelconque",
+      "Tout quadrilatère convexe"
+    ],
+    "comment": "Avoir des diagonales qui se coupent en leur milieu est une propriété caractéristique du parallélogramme."
+  },
+  {
+    "id": "maths-3e-espace-geometrie-0024",
+    "question": "Dans la configuration de Thalès où <math><mrow><mo>(</mo><mi>MN</mi><mo>)</mo></mrow></math> et <math><mrow><mo>(</mo><mi>BC</mi><mo>)</mo></mrow></math> sont parallèles avec <math><mi>M</mi><mo>∈</mo><mrow><mo>[</mo><mi>AB</mi><mo>]</mo></mrow></math> et <math><mi>N</mi><mo>∈</mo><mrow><mo>[</mo><mi>AC</mi><mo>]</mo></mrow></math>, quelle égalité de quotients est vraie\u00a0?",
+    "right": "<math><mfrac><mi>AM</mi><mi>AB</mi></mfrac><mo>=</mo><mfrac><mi>AN</mi><mi>AC</mi></mfrac><mo>=</mo><mfrac><mi>MN</mi><mi>BC</mi></mfrac></math>",
+    "wrong": [
+      "<math><mfrac><mi>AB</mi><mi>AM</mi></mfrac><mo>=</mo><mfrac><mi>AN</mi><mi>AC</mi></mfrac><mo>=</mo><mfrac><mi>MN</mi><mi>BC</mi></mfrac></math>",
+      "<math><mfrac><mi>AM</mi><mi>MB</mi></mfrac><mo>=</mo><mfrac><mi>AN</mi><mi>NC</mi></mfrac><mo>=</mo><mfrac><mi>MN</mi><mi>BC</mi></mfrac></math>",
+      "<math><mfrac><mi>AM</mi><mi>AB</mi></mfrac><mo>=</mo><mfrac><mi>AC</mi><mi>AN</mi></mfrac><mo>=</mo><mfrac><mi>BC</mi><mi>MN</mi></mfrac></math>"
+    ],
+    "comment": "Les longueurs du petit triangle (<math><mi>AM</mi></math>, <math><mi>AN</mi></math>, <math><mi>MN</mi></math>) sont proportionnelles à celles du grand triangle (<math><mi>AB</mi></math>, <math><mi>AC</mi></math>, <math><mi>BC</mi></math>)."
+  },
+  {
+    "id": "maths-3e-espace-geometrie-0025",
+    "question": "Dans une configuration de Thalès, on a <math><mfrac><mi>OA</mi><mi>OB</mi></mfrac><mo>=</mo><mfrac><mn>3</mn><mn>5</mn></mfrac></math> et <math><mi>OA</mi><mo>=</mo><mn>6</mn><mtext>\u00a0cm</mtext></math>. Quelle est la longueur <math><mi>OB</mi></math>\u00a0?",
+    "right": "<math><mn>10</mn><mtext>\u00a0cm</mtext></math>",
+    "wrong": [
+      "<math><mn>3,6</mn><mtext>\u00a0cm</mtext></math>",
+      "<math><mn>8</mn><mtext>\u00a0cm</mtext></math>",
+      "<math><mn>18</mn><mtext>\u00a0cm</mtext></math>"
+    ],
+    "comment": "Comme <math><mi>OA</mi><mo>=</mo><mn>6</mn></math> correspond à <math><mn>3</mn></math> parts (multiplié par <math><mn>2</mn></math>), <math><mi>OB</mi></math> vaut <math><mn>5</mn><mo>×</mo><mn>2</mn><mo>=</mo><mn>10</mn><mtext>\u00a0cm</mtext></math>."
+  },
+  {
+    "id": "maths-3e-espace-geometrie-0026",
+    "question": "À quoi sert la réciproque du théorème de Thalès\u00a0?",
+    "right": "À démontrer que deux droites sont parallèles",
+    "wrong": [
+      "À calculer la longueur d'une hypoténuse",
+      "À démontrer qu'un triangle est rectangle",
+      "À calculer l'aire d'un disque"
+    ],
+    "comment": "La réciproque de Thalès permet de prouver le parallélisme de deux droites à partir de quotients égaux."
+  },
+  {
+    "id": "maths-3e-espace-geometrie-0027",
+    "question": "Vrai ou faux\u00a0? Dans une configuration «\u00a0papillon\u00a0», l'égalité <math><mfrac><mi>OA</mi><mi>OM</mi></mfrac><mo>=</mo><mfrac><mi>OB</mi><mi>ON</mi></mfrac></math> suffit toujours pour conclure au parallélisme sans vérifier l'ordre des points.",
+    "right": "Faux",
+    "wrong": ["Vrai"],
+    "comment": "Il faut que les points soient alignés dans le même ordre sur les deux droites sécantes."
+  },
+  {
+    "id": "maths-3e-espace-geometrie-0028",
+    "question": "Dans un triangle <math><mi>RST</mi></math> rectangle en <math><mi>S</mi></math>, quel est le côté le plus long\u00a0?",
+    "right": "L'hypoténuse <math><mrow><mo>[</mo><mi>RT</mi><mo>]</mo></mrow></math>",
+    "wrong": [
+      "Le côté <math><mrow><mo>[</mo><mi>RS</mi><mo>]</mo></mrow></math>",
+      "Le côté <math><mrow><mo>[</mo><mi>ST</mi><mo>]</mo></mrow></math>",
+      "Les trois côtés ont la même longueur"
+    ],
+    "comment": "L'hypoténuse est le côté opposé à l'angle droit ; c'est toujours le plus long côté d'un triangle rectangle."
+  },
+  {
+    "id": "maths-3e-espace-geometrie-0029",
+    "question": "Dans un triangle <math><mi>ABC</mi></math> rectangle en <math><mi>A</mi></math> avec <math><mi>AB</mi><mo>=</mo><mn>6</mn><mtext>\u00a0cm</mtext></math> et <math><mi>AC</mi><mo>=</mo><mn>8</mn><mtext>\u00a0cm</mtext></math>, quelle est la longueur <math><mi>BC</mi></math>\u00a0?",
+    "right": "<math><mn>10</mn><mtext>\u00a0cm</mtext></math>",
+    "wrong": [
+      "<math><mn>14</mn><mtext>\u00a0cm</mtext></math>",
+      "<math><mn>100</mn><mtext>\u00a0cm</mtext></math>",
+      "<math><msqrt><mn>28</mn></msqrt><mtext>\u00a0cm</mtext></math>"
+    ],
+    "comment": "D'après Pythagore : <math><msup><mi>BC</mi><mn>2</mn></msup><mo>=</mo><msup><mn>6</mn><mn>2</mn></msup><mo>+</mo><msup><mn>8</mn><mn>2</mn></msup><mo>=</mo><mn>36</mn><mo>+</mo><mn>64</mn><mo>=</mo><mn>100</mn></math>, donc <math><mi>BC</mi><mo>=</mo><mn>10</mn><mtext>\u00a0cm</mtext></math>."
+  },
+  {
+    "id": "maths-3e-espace-geometrie-0030",
+    "question": "Dans un triangle <math><mi>DEF</mi></math> rectangle en <math><mi>E</mi></math> avec <math><mi>DF</mi><mo>=</mo><mn>13</mn><mtext>\u00a0cm</mtext></math> et <math><mi>EF</mi><mo>=</mo><mn>5</mn><mtext>\u00a0cm</mtext></math>, quelle est la longueur <math><mi>DE</mi></math>\u00a0?",
+    "right": "<math><mn>12</mn><mtext>\u00a0cm</mtext></math>",
+    "wrong": [
+      "<math><mn>8</mn><mtext>\u00a0cm</mtext></math>",
+      "<math><msqrt><mn>194</mn></msqrt><mtext>\u00a0cm</mtext></math>",
+      "<math><mn>18</mn><mtext>\u00a0cm</mtext></math>"
+    ],
+    "comment": "Ici l'hypoténuse est <math><mo>[</mo><mi>DF</mi><mo>]</mo></math> : <math><msup><mi>DE</mi><mn>2</mn></msup><mo>=</mo><msup><mn>13</mn><mn>2</mn></msup><mo>-</mo><msup><mn>5</mn><mn>2</mn></msup><mo>=</mo><mn>169</mn><mo>-</mo><mn>25</mn><mo>=</mo><mn>144</mn></math>, donc <math><mi>DE</mi><mo>=</mo><mn>12</mn><mtext>\u00a0cm</mtext></math>."
+  },
+  {
+    "id": "maths-3e-espace-geometrie-0031",
+    "question": "Un triangle a pour côtés <math><mn>5</mn><mtext>\u00a0cm</mtext></math>, <math><mn>12</mn><mtext>\u00a0cm</mtext></math> et <math><mn>13</mn><mtext>\u00a0cm</mtext></math>. Quelle est sa nature\u00a0?",
+    "right": "Un triangle rectangle",
+    "wrong": [
+      "Un triangle équilatéral",
+      "Un triangle isocèle non rectangle",
+      "Ce triangle n'existe pas"
+    ],
+    "comment": "On a <math><msup><mn>5</mn><mn>2</mn></msup><mo>+</mo><msup><mn>12</mn><mn>2</mn></msup><mo>=</mo><mn>25</mn><mo>+</mo><mn>144</mn><mo>=</mo><mn>169</mn><mo>=</mo><msup><mn>13</mn><mn>2</mn></msup></math> : c'est un triangle rectangle (triplet pythagoricien)."
+  },
+  {
+    "id": "maths-3e-espace-geometrie-0032",
+    "question": "À quoi sert la réciproque du théorème de Pythagore\u00a0?",
+    "right": "À démontrer qu'un triangle est rectangle",
+    "wrong": [
+      "À démontrer que deux droites sont parallèles",
+      "À calculer la mesure d'un angle aigu",
+      "À calculer l'aire d'un triangle"
+    ],
+    "comment": "La réciproque de Pythagore permet de vérifier si un triangle possède un angle droit à partir des longueurs de ses côtés."
+  },
+  {
+    "id": "maths-3e-espace-geometrie-0033",
+    "question": "Vrai ou faux\u00a0? Dans un triangle <math><mi>ABC</mi></math> où <math><msup><mi>BC</mi><mn>2</mn></msup><mo>≠</mo><msup><mi>AB</mi><mn>2</mn></msup><mo>+</mo><msup><mi>AC</mi><mn>2</mn></msup></math>, on utilise le théorème de Thalès pour conclure.",
+    "right": "Faux",
+    "wrong": ["Vrai"],
+    "comment": "On utilise la contraposée du théorème de Pythagore pour conclure que le triangle n'est pas rectangle."
+  },
+  {
+    "id": "maths-3e-espace-geometrie-0034",
+    "question": "Dans un triangle rectangle, quel quotient définit le cosinus d'un angle aigu\u00a0?",
+    "right": "<math><mfrac><mtext>côté adjacent</mtext><mtext>hypoténuse</mtext></mfrac></math>",
+    "wrong": [
+      "<math><mfrac><mtext>côté opposé</mtext><mtext>hypoténuse</mtext></mfrac></math>",
+      "<math><mfrac><mtext>côté opposé</mtext><mtext>côté adjacent</mtext></mfrac></math>",
+      "<math><mfrac><mtext>hypoténuse</mtext><mtext>côté adjacent</mtext></mfrac></math>"
+    ],
+    "comment": "Moyen mémo : CAH (<math><mi>Cos</mi><mo>=</mo><mi>Adjacent</mi><mo>÷</mo><mi>Hypoténuse</mi></math>)."
+  },
+  {
+    "id": "maths-3e-espace-geometrie-0035",
+    "question": "Dans un triangle rectangle, quel quotient définit le sinus d'un angle aigu\u00a0?",
+    "right": "<math><mfrac><mtext>côté opposé</mtext><mtext>hypoténuse</mtext></mfrac></math>",
+    "wrong": [
+      "<math><mfrac><mtext>côté adjacent</mtext><mtext>hypoténuse</mtext></mfrac></math>",
+      "<math><mfrac><mtext>côté adjacent</mtext><mtext>côté opposé</mtext></mfrac></math>",
+      "<math><mfrac><mtext>hypoténuse</mtext><mtext>côté opposé</mtext></mfrac></math>"
+    ],
+    "comment": "Moyen mémo : SOH (<math><mi>Sin</mi><mo>=</mo><mi>Opposé</mi><mo>÷</mo><mi>Hypoténuse</mi></math>)."
+  },
+  {
+    "id": "maths-3e-espace-geometrie-0036",
+    "question": "Dans un triangle rectangle, quel quotient définit la tangente d'un angle aigu\u00a0?",
+    "right": "<math><mfrac><mtext>côté opposé</mtext><mtext>côté adjacent</mtext></mfrac></math>",
+    "wrong": [
+      "<math><mfrac><mtext>côté adjacent</mtext><mtext>hypoténuse</mtext></mfrac></math>",
+      "<math><mfrac><mtext>côté opposé</mtext><mtext>hypoténuse</mtext></mfrac></math>",
+      "<math><mfrac><mtext>côté adjacent</mtext><mtext>côté opposé</mtext></mfrac></math>"
+    ],
+    "comment": "Moyen mémo : TOA (<math><mi>Tan</mi><mo>=</mo><mi>Opposé</mi><mo>÷</mo><mi>Adjacent</mi></math>)."
+  },
+  {
+    "id": "maths-3e-espace-geometrie-0037",
+    "question": "Dans un triangle <math><mi>ABC</mi></math> rectangle en <math><mi>A</mi></math>, à quoi est égal <math><mi>cos</mi><mrow><mo>(</mo><mover><mi>B</mi><mo>^</mo></mover><mo>)</mo></mrow></math>\u00a0?",
+    "right": "<math><mfrac><mi>AB</mi><mi>BC</mi></mfrac></math>",
+    "wrong": [
+      "<math><mfrac><mi>AC</mi><mi>BC</mi></mfrac></math>",
+      "<math><mfrac><mi>AC</mi><mi>AB</mi></mfrac></math>",
+      "<math><mfrac><mi>BC</mi><mi>AB</mi></mfrac></math>"
+    ],
+    "comment": "Pour l'angle <math><mover><mi>B</mi><mo>^</mo></mover></math>, le côté adjacent est <math><mo>[</mo><mi>AB</mi><mo>]</mo></math> et l'hypoténuse est <math><mo>[</mo><mi>BC</mi><mo>]</mo></math>."
+  },
+  {
+    "id": "maths-3e-espace-geometrie-0038",
+    "question": "Dans un triangle <math><mi>ABC</mi></math> rectangle en <math><mi>A</mi></math>, à quoi est égal <math><mi>tan</mi><mrow><mo>(</mo><mover><mi>C</mi><mo>^</mo></mover><mo>)</mo></mrow></math>\u00a0?",
+    "right": "<math><mfrac><mi>AB</mi><mi>AC</mi></mfrac></math>",
+    "wrong": [
+      "<math><mfrac><mi>AC</mi><mi>AB</mi></mfrac></math>",
+      "<math><mfrac><mi>AB</mi><mi>BC</mi></mfrac></math>",
+      "<math><mfrac><mi>AC</mi><mi>BC</mi></mfrac></math>"
+    ],
+    "comment": "Pour l'angle <math><mover><mi>C</mi><mo>^</mo></mover></math>, le côté opposé est <math><mo>[</mo><mi>AB</mi><mo>]</mo></math> et le côté adjacent est <math><mo>[</mo><mi>AC</mi><mo>]</mo></math>."
+  },
+  {
+    "id": "maths-3e-espace-geometrie-0039",
+    "question": "Pour un angle aigu <math><mi>α</mi></math> dans un triangle rectangle, entre quelles valeurs est compris <math><mi>sin</mi><mrow><mo>(</mo><mi>α</mi><mo>)</mo></mrow></math>\u00a0?",
+    "right": "Entre <math><mn>0</mn></math> et <math><mn>1</mn></math>",
+    "wrong": [
+      "Entre <math><mo>-</mo><mn>1</mn></math> et <math><mn>1</mn></math>",
+      "Supérieur ou égal à <math><mn>1</mn></math>",
+      "Toujours inférieur à <math><mn>0</mn></math>"
+    ],
+    "comment": "Le côté opposé est positif et plus court que l'hypoténuse, donc le sinus est compris entre <math><mn>0</mn></math> et <math><mn>1</mn></math>."
+  },
+  {
+    "id": "maths-3e-espace-geometrie-0040",
+    "question": "Vrai ou faux\u00a0? La tangente d'un angle aigu peut être supérieure à <math><mn>1</mn></math>.",
+    "right": "Vrai",
+    "wrong": ["Faux"],
+    "comment": "Le côté opposé peut être plus grand que le côté adjacent (par exemple pour un angle de <math><mn>60</mn><mo>°</mo></math>)."
+  },
+  {
+    "id": "maths-3e-espace-geometrie-0041",
+    "question": "Dans un triangle rectangle, on connaît le côté adjacent (<math><mn>5</mn><mtext>\u00a0cm</mtext></math>) à un angle de <math><mn>40</mn><mtext>\u00a0</mtext><mo>°</mo></math> et on cherche l'hypoténuse. Quelle ligne trigonométrique utilise-t-on\u00a0?",
+    "right": "Le cosinus",
+    "wrong": ["Le sinus", "La tangente", "Aucune, on utilise Thalès"],
+    "comment": "On relie côté adjacent et hypoténuse : c'est la définition du cosinus."
+  },
+  {
+    "id": "maths-3e-espace-geometrie-0042",
+    "question": "Dans un triangle rectangle, on connaît le côté opposé (<math><mn>7</mn><mtext>\u00a0cm</mtext></math>) à un angle de <math><mn>35</mn><mtext>\u00a0</mtext><mo>°</mo></math> et on cherche le côté adjacent. Quelle ligne trigonométrique utilise-t-on\u00a0?",
+    "right": "La tangente",
+    "wrong": ["Le cosinus", "Le sinus", "La réciproque de Pythagore"],
+    "comment": "On relie côté opposé et côté adjacent sans faire intervenir l'hypoténuse : on utilise la tangente."
+  },
+  {
+    "id": "maths-3e-espace-geometrie-0043",
+    "question": "Quelle transformation géométrique fait «\u00a0glisser\u00a0» une figure sans la faire tourner ni la retourner\u00a0?",
+    "right": "La translation",
+    "wrong": [
+      "La symétrie axiale",
+      "La rotation",
+      "L'homothétie de rapport négatif"
+    ],
+    "comment": "Une translation déplace tous les points d'une même distance dans une même direction et un même sens."
+  },
+  {
+    "id": "maths-3e-espace-geometrie-0044",
+    "question": "Quelle transformation géométrique est définie par un centre, un angle et un sens de rotation\u00a0?",
+    "right": "La rotation",
+    "wrong": ["La translation", "La symétrie axiale", "L'homothétie"],
+    "comment": "Une rotation fait tourner une figure autour d'un centre, selon un angle et un sens (horaire ou antihoraire)."
+  },
+  {
+    "id": "maths-3e-espace-geometrie-0045",
+    "question": "Quelle transformation géométrique est définie par un centre et un rapport <math><mi>k</mi></math> non nul\u00a0?",
+    "right": "L'homothétie",
+    "wrong": ["La translation", "La symétrie centrale", "La rotation"],
+    "comment": "Une homothétie agrandit ou réduit une figure à partir d'un centre selon un rapport <math><mi>k</mi><mo>≠</mo><mn>0</mn></math>."
+  },
+  {
+    "id": "maths-3e-espace-geometrie-0046",
+    "question": "Vrai ou faux\u00a0? Une homothétie de rapport <math><mi>k</mi><mo>=</mo><mo>-</mo><mn>1</mn></math> équivaut à une symétrie centrale.",
+    "right": "Vrai",
+    "wrong": ["Faux"],
+    "comment": "Avec <math><mi>k</mi><mo>=</mo><mo>-</mo><mn>1</mn></math>, l'image est placée de l'autre côté du centre à la même distance : c'est la symétrie centrale."
+  },
+  {
+    "id": "maths-3e-espace-geometrie-0047",
+    "question": "Vrai ou faux\u00a0? Une homothétie de rapport <math><mi>k</mi><mo>=</mo><mn>1</mn></math> laisse chaque point de la figure inchangé.",
+    "right": "Vrai",
+    "wrong": ["Faux"],
+    "comment": "Multiplier les distances par <math><mn>1</mn></math> dans le même sens laisse chaque point à sa place."
+  },
+  {
+    "id": "maths-3e-espace-geometrie-0048",
+    "question": "Dans une rosace régulière à <math><mn>6</mn></math> pétales identiques centrée en <math><mi>O</mi></math>, quel est l'angle de la rotation de centre <math><mi>O</mi></math> qui permet de passer d'un pétale au pétale suivant\u00a0?",
+    "right": "<math><mn>60</mn><mtext>\u00a0</mtext><mo>°</mo></math>",
+    "wrong": [
+      "<math><mn>30</mn><mtext>\u00a0</mtext><mo>°</mo></math>",
+      "<math><mn>90</mn><mtext>\u00a0</mtext><mo>°</mo></math>",
+      "<math><mn>120</mn><mtext>\u00a0</mtext><mo>°</mo></math>"
+    ],
+    "comment": "Un tour complet mesure <math><mn>360</mn><mo>°</mo></math> ; divisé par <math><mn>6</mn></math> pétales, on obtient <math><mn>360</mn><mo>÷</mo><mn>6</mn><mo>=</mo><mn>60</mn><mo>°</mo></math>."
+  },
+  {
+    "id": "maths-3e-espace-geometrie-0049",
+    "question": "Dans une frise obtenue par répétition régulière d'un motif le long d'une droite, quelle transformation permet de passer d'un motif au suivant sans retournement\u00a0?",
+    "right": "Une translation",
+    "wrong": [
+      "Une homothétie de rapport <math><mn>2</mn></math>",
+      "Une symétrie axiale",
+      "Une rotation de <math><mn>90</mn><mtext>\u00a0</mtext><mo>°</mo></math>"
+    ],
+    "comment": "Répéter un motif identique le long d'une droite sans le retourner correspond à une translation."
+  },
+  {
+    "id": "maths-3e-espace-geometrie-0050",
+    "question": "Quelle propriété est commune à toutes les transformations étudiées en 3e (symétries, translation, rotation, homothétie)\u00a0?",
+    "right": "Elles conservent l'alignement, les mesures d'angles et le parallélisme",
+    "wrong": [
+      "Elles conservent toujours les longueurs",
+      "Elles conservent toujours les aires",
+      "Elles transforment toujours une droite en un cercle"
+    ],
+    "comment": "L'homothétie modifie les longueurs et les aires (sauf si <math><mo>|</mo><mi>k</mi><mo>|</mo><mo>=</mo><mn>1</mn></math>), mais conserve l'alignement, les angles et le parallélisme."
+  },
+  {
+    "id": "maths-3e-espace-geometrie-0051",
+    "question": "Dans quel cas peut-on affirmer avec certitude que deux triangles sont égaux\u00a0?",
+    "right": "S'ils ont un angle de même mesure compris entre deux côtés deux à deux de même longueur",
+    "wrong": [
+      "S'ils ont leurs trois angles deux à deux de même mesure",
+      "S'ils ont deux côtés deux à deux de même longueur et un angle quelconque de même mesure",
+      "S'ils ont un côté de même longueur et un angle de même mesure"
+    ],
+    "comment": "Deux triangles sont égaux s'ils ont deux côtés égaux et l'angle compris entre ces deux côtés de même mesure."
+  },
+  {
+    "id": "maths-3e-espace-geometrie-0052",
+    "question": "Vrai ou faux\u00a0? Deux triangles qui ont des longueurs de côtés proportionnelles sont semblables.",
+    "right": "Vrai",
+    "wrong": ["Faux"],
+    "comment": "Avoir des longueurs de côtés proportionnelles est l'un des critères qui garantissent que deux triangles sont semblables."
+  },
+  {
+    "id": "maths-3e-espace-geometrie-0053",
+    "question": "Quel solide possède deux bases circulaires parallèles et superposables et une surface latérale courbe\u00a0?",
+    "right": "Un cylindre de révolution",
+    "wrong": ["Un cône de révolution", "Une pyramide", "Une boule"],
+    "comment": "Un cylindre de révolution est délimité par deux disques parallèles identiques reliés par une surface courbe."
+  },
+  {
+    "id": "maths-3e-espace-geometrie-0054",
+    "question": "Quel solide possède une base polygonale et des faces latérales triangulaires ayant un sommet commun\u00a0?",
+    "right": "Une pyramide",
+    "wrong": ["Un prisme droit", "Un cylindre", "Un pavé droit"],
+    "comment": "Les faces latérales d'une pyramide sont des triangles qui se rejoignent au sommet principal."
+  },
+  {
+    "id": "maths-3e-espace-geometrie-0055",
+    "question": "Quel solide possède deux bases polygonales parallèles et superposables et des faces latérales rectangulaires\u00a0?",
+    "right": "Un prisme droit",
+    "wrong": ["Une pyramide", "Un cône de révolution", "Une sphère"],
+    "comment": "Un prisme droit a deux bases polygonales identiques et parallèles, et des faces latérales rectangulaires."
+  },
+  {
+    "id": "maths-3e-espace-geometrie-0056",
+    "question": "Sur une sphère de centre <math><mi>O</mi></math> et de rayon <math><mn>10</mn><mtext>\u00a0cm</mtext></math>, un plan coupe la sphère selon un cercle de centre <math><mi>H</mi></math> tel que <math><mi>OH</mi><mo>=</mo><mn>6</mn><mtext>\u00a0cm</mtext></math>. Quel est le rayon de ce cercle section\u00a0?",
+    "right": "<math><mn>8</mn><mtext>\u00a0cm</mtext></math>",
+    "wrong": [
+      "<math><mn>4</mn><mtext>\u00a0cm</mtext></math>",
+      "<math><mn>16</mn><mtext>\u00a0cm</mtext></math>",
+      "<math><msqrt><mn>136</mn></msqrt><mtext>\u00a0cm</mtext></math>"
+    ],
+    "comment": "Le triangle <math><mi>OHM</mi></math> (avec <math><mi>M</mi></math> sur le cercle) est rectangle en <math><mi>H</mi></math> : <math><msup><mi>HM</mi><mn>2</mn></msup><mo>=</mo><msup><mn>10</mn><mn>2</mn></msup><mo>-</mo><msup><mn>6</mn><mn>2</mn></msup><mo>=</mo><mn>64</mn></math>, soit <math><mn>8</mn><mtext>\u00a0cm</mtext></math>."
+  },
+  {
+    "id": "maths-3e-espace-geometrie-0057",
+    "question": "Une échelle de <math><mn>5</mn><mtext>\u00a0m</mtext></math> est appuyée contre un mur vertical perpendiculaire au sol horizontal. Le pied de l'échelle est à <math><mn>3</mn><mtext>\u00a0m</mtext></math> du mur. À quelle hauteur le haut de l'échelle touche-t-il le mur\u00a0?",
+    "right": "<math><mn>4</mn><mtext>\u00a0m</mtext></math>",
+    "wrong": [
+      "<math><mn>8</mn><mtext>\u00a0m</mtext></math>",
+      "<math><mn>2</mn><mtext>\u00a0m</mtext></math>",
+      "<math><msqrt><mn>34</mn></msqrt><mtext>\u00a0m</mtext></math>"
+    ],
+    "comment": "L'échelle est l'hypoténuse (<math><mn>5</mn><mtext>\u00a0m</mtext></math>) d'un triangle rectangle : <math><msup><mi>h</mi><mn>2</mn></msup><mo>=</mo><msup><mn>5</mn><mn>2</mn></msup><mo>-</mo><msup><mn>3</mn><mn>2</mn></msup><mo>=</mo><mn>25</mn><mo>-</mo><mn>9</mn><mo>=</mo><mn>16</mn></math>, donc <math><mi>h</mi><mo>=</mo><mn>4</mn><mtext>\u00a0m</mtext></math>."
+  },
+  {
+    "id": "maths-3e-espace-geometrie-0058",
+    "question": "Dans un triangle <math><mi>ABC</mi></math> rectangle en <math><mi>B</mi></math>, on sait que <math><mi>BC</mi><mo>=</mo><mn>6</mn><mtext>\u00a0cm</mtext></math> et <math><mover><mi>A</mi><mo>^</mo></mover><mo>=</mo><mn>30</mn><mtext>\u00a0</mtext><mo>°</mo></math>. Quelle est la longueur de l'hypoténuse <math><mi>AC</mi></math>\u00a0?",
+    "right": "<math><mn>12</mn><mtext>\u00a0cm</mtext></math>",
+    "wrong": [
+      "<math><mn>3</mn><mtext>\u00a0cm</mtext></math>",
+      "<math><mn>6</mn><mtext>\u00a0cm</mtext></math>",
+      "<math><mn>9</mn><mtext>\u00a0cm</mtext></math>"
+    ],
+    "comment": "<math><mi>sin</mi><mo>(</mo><mn>30</mn><mo>°</mo><mo>)</mo><mo>=</mo><mn>0,5</mn><mo>=</mo><mfrac><mi>BC</mi><mi>AC</mi></mfrac><mo>=</mo><mfrac><mn>6</mn><mi>AC</mi></mfrac></math>, d'où <math><mi>AC</mi><mo>=</mo><mn>12</mn><mtext>\u00a0cm</mtext></math>."
+  },
+  {
+    "id": "maths-3e-espace-geometrie-0059",
+    "question": "Vrai ou faux\u00a0? Dans un triangle rectangle, la somme des deux angles aigus est égale à <math><mn>90</mn><mtext>\u00a0</mtext><mo>°</mo></math>.",
+    "right": "Vrai",
+    "wrong": ["Faux"],
+    "comment": "Comme un angle mesure <math><mn>90</mn><mo>°</mo></math> et que la somme fait <math><mn>180</mn><mo>°</mo></math>, les deux angles aigus sont complémentaires (<math><mn>90</mn><mo>°</mo></math>)."
+  },
+  {
+    "id": "maths-3e-espace-geometrie-0060",
+    "question": "Si <math><mi>sin</mi><mrow><mo>(</mo><mover><mi>B</mi><mo>^</mo></mover><mo>)</mo></mrow><mo>=</mo><mn>0,6</mn></math> dans un triangle rectangle avec une hypoténuse de <math><mn>10</mn><mtext>\u00a0cm</mtext></math>, quelle est la longueur du côté opposé à l'angle <math><mover><mi>B</mi><mo>^</mo></mover></math>\u00a0?",
+    "right": "<math><mn>6</mn><mtext>\u00a0cm</mtext></math>",
+    "wrong": [
+      "<math><mn>0,6</mn><mtext>\u00a0cm</mtext></math>",
+      "<math><mn>16,7</mn><mtext>\u00a0cm</mtext></math>",
+      "<math><mn>8</mn><mtext>\u00a0cm</mtext></math>"
+    ],
+    "comment": "Le côté opposé vaut <math><mi>hypoténuse</mi><mo>×</mo><mi>sin</mi><mo>(</mo><mover><mi>B</mi><mo>^</mo></mover><mo>)</mo><mo>=</mo><mn>10</mn><mo>×</mo><mn>0,6</mn><mo>=</mo><mn>6</mn><mtext>\u00a0cm</mtext></math>."
+  },
+  {
+    "id": "maths-3e-espace-geometrie-0061",
+    "question": "Si <math><mi>cos</mi><mrow><mo>(</mo><mover><mi>C</mi><mo>^</mo></mover><mo>)</mo></mrow><mo>=</mo><mn>0,8</mn></math> dans un triangle rectangle avec une hypoténuse de <math><mn>15</mn><mtext>\u00a0cm</mtext></math>, quelle est la longueur du côté adjacent à l'angle <math><mover><mi>C</mi><mo>^</mo></mover></math>\u00a0?",
+    "right": "<math><mn>12</mn><mtext>\u00a0cm</mtext></math>",
+    "wrong": [
+      "<math><mn>9</mn><mtext>\u00a0cm</mtext></math>",
+      "<math><mn>18,75</mn><mtext>\u00a0cm</mtext></math>",
+      "<math><mn>0,8</mn><mtext>\u00a0cm</mtext></math>"
+    ],
+    "comment": "Le côté adjacent vaut <math><mi>hypoténuse</mi><mo>×</mo><mi>cos</mi><mo>(</mo><mover><mi>C</mi><mo>^</mo></mover><mo>)</mo><mo>=</mo><mn>15</mn><mo>×</mo><mn>0,8</mn><mo>=</mo><mn>12</mn><mtext>\u00a0cm</mtext></math>."
+  },
+  {
+    "id": "maths-3e-espace-geometrie-0062",
+    "question": "Quelle est la mesure d'un angle dans un triangle équilatéral\u00a0?",
+    "right": "<math><mn>60</mn><mtext>\u00a0</mtext><mo>°</mo></math>",
+    "wrong": [
+      "<math><mn>45</mn><mtext>\u00a0</mtext><mo>°</mo></math>",
+      "<math><mn>90</mn><mtext>\u00a0</mtext><mo>°</mo></math>",
+      "<math><mn>30</mn><mtext>\u00a0</mtext><mo>°</mo></math>"
+    ],
+    "comment": "Les trois angles d'un triangle équilatéral sont égaux : <math><mn>180</mn><mo>°</mo><mo>÷</mo><mn>3</mn><mo>=</mo><mn>60</mn><mo>°</mo></math>."
+  },
+  {
+    "id": "maths-3e-espace-geometrie-0063",
+    "question": "Dans un triangle <math><mi>ABC</mi></math> isocèle en <math><mi>A</mi></math>, si <math><mover><mi>A</mi><mo>^</mo></mover><mo>=</mo><mn>40</mn><mtext>\u00a0</mtext><mo>°</mo></math>, quelle est la mesure de l'angle <math><mover><mi>B</mi><mo>^</mo></mover></math>\u00a0?",
+    "right": "<math><mn>70</mn><mtext>\u00a0</mtext><mo>°</mo></math>",
+    "wrong": [
+      "<math><mn>40</mn><mtext>\u00a0</mtext><mo>°</mo></math>",
+      "<math><mn>140</mn><mtext>\u00a0</mtext><mo>°</mo></math>",
+      "<math><mn>50</mn><mtext>\u00a0</mtext><mo>°</mo></math>"
+    ],
+    "comment": "Les deux angles à la base sont égaux : <math><mo>(</mo><mn>180</mn><mo>-</mo><mn>40</mn><mo>)</mo><mo>÷</mo><mn>2</mn><mo>=</mo><mn>140</mn><mo>÷</mo><mn>2</mn><mo>=</mo><mn>70</mn><mo>°</mo></math>."
+  },
+  {
+    "id": "maths-3e-espace-geometrie-0064",
+    "question": "On considère deux droites sécantes en <math><mi>O</mi></math> coupées par deux droites parallèles. Si <math><mi>OA</mi><mo>=</mo><mn>4</mn><mtext>\u00a0cm</mtext></math>, <math><mi>OM</mi><mo>=</mo><mn>6</mn><mtext>\u00a0cm</mtext></math> et <math><mi>OB</mi><mo>=</mo><mn>10</mn><mtext>\u00a0cm</mtext></math> (avec <math><mi>A</mi><mo>∈</mo><mrow><mo>[</mo><mi>OB</mi><mo>]</mo></mrow></math>), quelle est la longueur <math><mi>ON</mi></math>\u00a0?",
+    "right": "<math><mn>15</mn><mtext>\u00a0cm</mtext></math>",
+    "wrong": [
+      "<math><mn>6,67</mn><mtext>\u00a0cm</mtext></math>",
+      "<math><mn>12</mn><mtext>\u00a0cm</mtext></math>",
+      "<math><mn>2,4</mn><mtext>\u00a0cm</mtext></math>"
+    ],
+    "comment": "Par Thalès : <math><mfrac><mi>OA</mi><mi>OB</mi></mfrac><mo>=</mo><mfrac><mi>OM</mi><mi>ON</mi></mfrac></math>, soit <math><mfrac><mn>4</mn><mn>10</mn></mfrac><mo>=</mo><mfrac><mn>6</mn><mi>ON</mi></mfrac></math>, donc <math><mi>ON</mi><mo>=</mo><mfrac><mrow><mn>6</mn><mo>×</mo><mn>10</mn></mrow><mn>4</mn></mfrac><mo>=</mo><mn>15</mn><mtext>\u00a0cm</mtext></math>."
+  },
+  {
+    "id": "maths-3e-espace-geometrie-0065",
+    "question": "Vrai ou faux\u00a0? Dans un triangle <math><mi>ABC</mi></math>, si <math><mi>M</mi></math> est le milieu de <math><mrow><mo>[</mo><mi>AB</mi><mo>]</mo></mrow></math> et <math><mi>N</mi></math> le milieu de <math><mrow><mo>[</mo><mi>AC</mi><mo>]</mo></mrow></math>, alors <math><mi>MN</mi><mo>=</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>BC</mi></math> et <math><mrow><mo>(</mo><mi>MN</mi><mo>)</mo></mrow><mo>∥</mo><mrow><mo>(</mo><mi>BC</mi><mo>)</mo></mrow></math>.",
+    "right": "Vrai",
+    "wrong": ["Faux"],
+    "comment": "C'est une conséquence directe de Thalès : le segment joignant les milieux de deux côtés est parallèle au troisième et vaut sa moitié."
+  },
+  {
+    "id": "maths-3e-espace-geometrie-0066",
+    "question": "Quelle est la diagonale d'un carré de côté <math><mn>1</mn><mtext>\u00a0cm</mtext></math>\u00a0?",
+    "right": "<math><msqrt><mn>2</mn></msqrt><mtext>\u00a0cm</mtext></math>",
+    "wrong": [
+      "<math><mn>2</mn><mtext>\u00a0cm</mtext></math>",
+      "<math><mn>1</mn><mtext>\u00a0cm</mtext></math>",
+      "<math><msqrt><mn>3</mn></msqrt><mtext>\u00a0cm</mtext></math>"
+    ],
+    "comment": "D'après Pythagore dans un triangle rectangle isocèle de côté <math><mn>1</mn></math> : <math><msup><mi>d</mi><mn>2</mn></msup><mo>=</mo><msup><mn>1</mn><mn>2</mn></msup><mo>+</mo><msup><mn>1</mn><mn>2</mn></msup><mo>=</mo><mn>2</mn></math>, donc <math><mi>d</mi><mo>=</mo><msqrt><mn>2</mn></msqrt><mtext>\u00a0cm</mtext></math>."
+  },
+  {
+    "id": "maths-3e-espace-geometrie-0067",
+    "question": "Dans un repère orthogonal du plan, quel est le nom du premier axe (horizontal)\u00a0?",
+    "right": "L'axe des abscisses",
+    "wrong": ["L'axe des ordonnées", "L'axe des altitudes", "L'axe des cotes"],
+    "comment": "L'axe horizontal est l'axe des abscisses ; l'axe vertical est celui des ordonnées."
+  },
+  {
+    "id": "maths-3e-espace-geometrie-0068",
+    "question": "Quelle transformation conserve les longueurs et transforme une droite en une droite qui lui est parallèle\u00a0?",
+    "right": "La translation (ou la symétrie centrale)",
+    "wrong": [
+      "La symétrie axiale (cas général)",
+      "Une rotation de <math><mn>90</mn><mtext>\u00a0</mtext><mo>°</mo></math>",
+      "Une homothétie de rapport <math><mn>2</mn></math>"
+    ],
+    "comment": "La translation et la symétrie centrale conservent les longueurs et envoient toute droite sur une droite parallèle."
+  },
+  {
+    "id": "maths-3e-espace-geometrie-0069",
+    "question": "On applique une homothétie de centre <math><mi>O</mi></math> et de rapport <math><mi>k</mi><mo>=</mo><mo>-</mo><mn>3</mn></math> à un point <math><mi>A</mi></math> situé à <math><mn>4</mn><mtext>\u00a0cm</mtext></math> de <math><mi>O</mi></math>. À quelle distance de <math><mi>O</mi></math> se trouve le point image <math><mi>A'</mi></math>\u00a0?",
+    "right": "<math><mn>12</mn><mtext>\u00a0cm</mtext></math>",
+    "wrong": [
+      "<math><mo>-</mo><mn>12</mn><mtext>\u00a0cm</mtext></math>",
+      "<math><mn>7</mn><mtext>\u00a0cm</mtext></math>",
+      "<math><mn>1</mn><mtext>\u00a0cm</mtext></math>"
+    ],
+    "comment": "Une distance est toujours positive : <math><mi>OA'</mi><mo>=</mo><mo>|</mo><mo>-</mo><mn>3</mn><mo>|</mo><mo>×</mo><mn>4</mn><mo>=</mo><mn>12</mn><mtext>\u00a0cm</mtext></math> (le signe moins indique le sens opposé)."
+  },
+  {
+    "id": "maths-3e-espace-geometrie-0070",
+    "question": "Dans un triangle <math><mi>ABC</mi></math> rectangle en <math><mi>C</mi></math>, si <math><mi>tan</mi><mrow><mo>(</mo><mover><mi>A</mi><mo>^</mo></mover><mo>)</mo></mrow><mo>=</mo><mfrac><mn>3</mn><mn>4</mn></mfrac></math> et <math><mi>AC</mi><mo>=</mo><mn>8</mn><mtext>\u00a0cm</mtext></math>, quelle est la longueur <math><mi>BC</mi></math>\u00a0?",
+    "right": "<math><mn>6</mn><mtext>\u00a0cm</mtext></math>",
+    "wrong": [
+      "<math><mn>10</mn><mtext>\u00a0cm</mtext></math>",
+      "<math><mn>10,7</mn><mtext>\u00a0cm</mtext></math>",
+      "<math><mn>3</mn><mtext>\u00a0cm</mtext></math>"
+    ],
+    "comment": "<math><mi>tan</mi><mo>(</mo><mover><mi>A</mi><mo>^</mo></mover><mo>)</mo><mo>=</mo><mfrac><mi>BC</mi><mi>AC</mi></mfrac><mo>=</mo><mfrac><mn>3</mn><mn>4</mn></mfrac></math>, donc <math><mi>BC</mi><mo>=</mo><mfrac><mn>3</mn><mn>4</mn></mfrac><mo>×</mo><mn>8</mn><mo>=</mo><mn>6</mn><mtext>\u00a0cm</mtext></math>."
+  },
+  {
+    "id": "maths-3e-geometrie-plane-0071",
+    "question": "Qu'est-ce qu'un parallélogramme\u00a0?",
+    "right": "Un quadrilatère dont les côtés opposés sont parallèles deux à deux",
+    "wrong": [
+      "Un quadrilatère ayant quatre angles droits",
+      "Un quadrilatère dont les quatre côtés ont la même longueur",
+      "Un quadrilatère ayant uniquement deux côtés parallèles"
+    ],
+    "comment": "C'est la définition même du parallélogramme : un quadrilatère qui a ses côtés opposés parallèles deux à deux."
+  },
+  {
+    "id": "maths-3e-geometrie-plane-0072",
+    "question": "Quelle définition caractérise un rectangle\u00a0?",
+    "right": "Un quadrilatère qui possède quatre angles droits",
+    "wrong": [
+      "Un parallélogramme dont les diagonales sont perpendiculaires",
+      "Un quadrilatère dont les côtés opposés sont de même longueur sans angle droit",
+      "Un triangle possédant un angle droit"
+    ],
+    "comment": "La définition même du rectangle repose sur ses quatre angles droits (ses côtés opposés sont alors automatiquement parallèles et de même longueur)."
+  },
+  {
+    "id": "maths-3e-geometrie-plane-0073",
+    "question": "Comment définit-on un losange\u00a0?",
+    "right": "Un quadrilatère dont les quatre côtés ont la même longueur",
+    "wrong": [
+      "Un parallélogramme possédant quatre angles droits",
+      "Un quadrilatère dont les côtés consécutifs sont perpendiculaires",
+      "Un trapèze dont les bases sont égales"
+    ],
+    "comment": "Un losange se définit uniquement par l'égalité de ses quatre côtés ; ses diagonales se coupent alors perpendiculairement en leur milieu."
+  },
+  {
+    "id": "maths-3e-geometrie-plane-0074",
+    "question": "Quelle définition correspond à un carré\u00a0?",
+    "right": "Un quadrilatère qui a quatre côtés de même longueur et quatre angles droits",
+    "wrong": [
+      "Un parallélogramme dont les diagonales ont la même longueur mais ne sont pas perpendiculaires",
+      "Un losange qui n'a aucun angle droit",
+      "Un quadrilatère dont seuls deux côtés opposés sont égaux"
+    ],
+    "comment": "Le carré cumule les contraintes des côtés égaux et des angles droits."
+  },
+  {
+    "id": "maths-3e-geometrie-plane-0075",
+    "question": "Vrai ou faux\u00a0? Tout carré est à la fois un rectangle et un losange.",
+    "right": "Vrai",
+    "wrong": ["Faux"],
+    "comment": "Comme il a 4 angles droits, c'est un rectangle particulier ; comme il a 4 côtés de même longueur, c'est aussi un losange particulier."
+  },
+  {
+    "id": "maths-3e-geometrie-plane-0076",
+    "question": "Qu'est-ce qu'un trapèze en géométrie plane\u00a0?",
+    "right": "Un quadrilatère qui possède au moins deux côtés parallèles",
+    "wrong": [
+      "Un quadrilatère dont les diagonales se coupent en leur milieu",
+      "Un polygone à cinq côtés de même longueur",
+      "Un quadrilatère dont tous les angles sont obtus"
+    ],
+    "comment": "Ces deux côtés parallèles s'appellent les bases du trapèze (contrairement au parallélogramme qui a ses côtés opposés parallèles deux à deux)."
+  },
+  {
+    "id": "maths-3e-geometrie-plane-0077",
+    "question": "Quelle est la définition d'un triangle isocèle en <math><mi>A</mi></math>\u00a0?",
+    "right": "Un triangle qui a deux côtés de même longueur issus de <math><mi>A</mi></math>",
+    "wrong": [
+      "Un triangle dont les trois côtés ont la même longueur",
+      "Un triangle possédant un angle droit en <math><mi>A</mi></math>",
+      "Un triangle dont tous les angles mesurent <math><mn>60</mn><mo>°</mo></math>"
+    ],
+    "comment": "Le point <math><mi>A</mi></math> est appelé le sommet principal, et ses deux angles à la base ont alors la même mesure."
+  },
+  {
+    "id": "maths-3e-geometrie-plane-0078",
+    "question": "Comment définit-on un triangle équilatéral\u00a0?",
+    "right": "Un triangle dont les trois côtés ont la même longueur",
+    "wrong": [
+      "Un triangle dont deux côtés seulement ont la même longueur",
+      "Un triangle qui possède un angle obtus",
+      "Un triangle dont les diagonales sont perpendiculaires"
+    ],
+    "comment": "En plus d'avoir trois côtés égaux, un triangle équilatéral possède trois angles mesurant chacun <math><mn>60</mn><mo>°</mo></math>."
+  },
+  {
+    "id": "maths-3e-geometrie-plane-0079",
+    "question": "Quelle est la différence entre un cercle et un disque de centre <math><mi>O</mi></math> et de rayon <math><mi>R</mi></math>\u00a0?",
+    "right": "Le cercle est l'ensemble des points situés à la distance <math><mi>R</mi></math> de <math><mi>O</mi></math>, tandis que le disque inclut aussi l'intérieur (distance inférieure ou égale à <math><mi>R</mi></math>)",
+    "wrong": [
+      "Le cercle inclut l'intérieur de la figure, alors que le disque n'est que le contour",
+      "Un disque est forcément délimité par un diamètre, alors qu'un cercle ne l'est pas",
+      "Il n'y a aucune différence : ce sont deux synonymes"
+    ],
+    "comment": "Retiens que le cercle correspond uniquement au contour (on calcule son périmètre), tandis que le disque est une surface pleine (on calcule son aire)."
+  },
+  {
+    "id": "maths-3e-geometrie-plane-0080",
+    "question": "Vrai ou faux\u00a0? Tout rectangle est un parallélogramme.",
+    "right": "Vrai",
+    "wrong": ["Faux"],
+    "comment": "Un rectangle est un parallélogramme particulier : il possède bien des côtés opposés parallèles deux à deux, avec en plus quatre angles droits."
+  }
+]

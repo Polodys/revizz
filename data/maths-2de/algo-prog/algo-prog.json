@@ -1,0 +1,552 @@
+[
+  {
+    "id": "math-2de-algo-prog-0001",
+    "question": "Quel langage de programmation textuel est officiellement retenu par le programme de mathématiques de seconde générale\u00a0?",
+    "right": "Python",
+    "wrong": [
+      "Scratch",
+      "Java",
+      "HTML"
+    ],
+    "comment": "Python est le langage textuel de référence au lycée ; Scratch est un langage par blocs et HTML sert à structurer des pages web."
+  },
+  {
+    "id": "math-2de-algo-prog-0002",
+    "question": "En Python, quel est le type informatique d'une variable contenant le nombre <math><mn>42</mn></math>\u00a0?",
+    "right": "Entier (`int`)",
+    "wrong": [
+      "Flottant (`float`)",
+      "Chaîne de caractères (`str`)",
+      "Booléen (`bool`)"
+    ],
+    "comment": "Sans point décimal ni guillemets, <math><mn>42</mn></math> est un entier (`int`, pour integer)."
+  },
+  {
+    "id": "math-2de-algo-prog-0003",
+    "question": "En Python, quel est le type informatique d'une variable contenant la valeur <math><mn>3.14</mn></math>\u00a0?",
+    "right": "Flottant (`float`)",
+    "wrong": [
+      "Entier (`int`)",
+      "Booléen (`bool`)",
+      "Chaîne de caractères (`str`)"
+    ],
+    "comment": "Les nombres à virgule flottante s'écrivent avec un point en Python et ont le type `float`."
+  },
+  {
+    "id": "math-2de-algo-prog-0004",
+    "question": "En Python, quel est le type informatique de la variable `mot` après l'instruction `mot = \"Bonjour\"`\u00a0?",
+    "right": "Chaîne de caractères (`str`)",
+    "wrong": [
+      "Entier (`int`)",
+      "Flottant (`float`)",
+      "Booléen (`bool`)"
+    ],
+    "comment": "Tout texte entouré de guillemets simples ou doubles est une chaîne de caractères (`str`, pour string)."
+  },
+  {
+    "id": "math-2de-algo-prog-0005",
+    "question": "En Python, quelles sont les deux seules valeurs possibles d'une variable de type booléen (`bool`)\u00a0?",
+    "right": "`True` et `False`",
+    "wrong": [
+      "`0` et `1` uniquement",
+      "`oui` et `non`",
+      "`int` et `float`"
+    ],
+    "comment": "En Python, les booléens s'écrivent avec une majuscule initiale : `True` (vrai) et `False` (faux)."
+  },
+  {
+    "id": "math-2de-algo-prog-0006",
+    "question": "En Python, quel est le type du résultat de l'expression `\"15\" + \"2\"`\u00a0?",
+    "right": "Chaîne de caractères (`str`), valant `\"152\"` (concaténation)",
+    "wrong": [
+      "Entier (`int`), valant `17`",
+      "Flottant (`float`), valant `17.0`",
+      "Booléen (`bool`), valant `True`"
+    ],
+    "comment": "Entre deux chaînes (`str`), l'opérateur `+` colle les textes bout à bout au lieu d'additionner des nombres."
+  },
+  {
+    "id": "math-2de-algo-prog-0007",
+    "question": "En langage naturel, par quel symbole note-t-on l'instruction d'affectation donnant à une variable <math><mi>x</mi></math> la valeur <math><mn>5</mn></math>\u00a0?",
+    "right": "<math><mi>x</mi><mo>←</mo><mn>5</mn></math>",
+    "wrong": [
+      "<math><mi>x</mi><mo>→</mo><mn>5</mn></math>",
+      "<math><mi>x</mi><mo>==</mo><mn>5</mn></math>",
+      "<math><mi>x</mi><mo>∈</mo><mn>5</mn></math>"
+    ],
+    "comment": "La flèche <math><mo>←</mo></math> indique que la valeur à droite est rangée dans la variable située à gauche."
+  },
+  {
+    "id": "math-2de-algo-prog-0008",
+    "question": "En Python, comment écrit-on l'instruction d'affectation correspondant à <math><mi>a</mi><mo>←</mo><mi>a</mi><mo>+</mo><mn>3</mn></math>\u00a0?",
+    "right": "`a = a + 3`",
+    "wrong": [
+      "`a == a + 3`",
+      "`a + 3 = a`",
+      "`a <- a + 3`"
+    ],
+    "comment": "Un simple `=` est l'affectation : Python évalue d'abord `a + 3` avec l'ancienne valeur de `a`, puis met le résultat dans `a`."
+  },
+  {
+    "id": "math-2de-algo-prog-0009",
+    "question": "On exécute la séquence d'instructions suivante :\n`x = 4`\n`y = 2 * x + 1`\n`x = y - 3`\nQuelles sont les valeurs finales des variables `x` et `y`\u00a0?",
+    "right": "`x = 6` et `y = 9`",
+    "wrong": [
+      "`x = 4` et `y = 9`",
+      "`x = 1` et `y = 3`",
+      "`x = 9` et `y = 6`"
+    ],
+    "comment": "D'abord `y = 2 * 4 + 1 = 9`, puis `x = 9 - 3 = 6` ; `y` ne change pas quand `x` est ensuite modifié."
+  },
+  {
+    "id": "math-2de-algo-prog-0010",
+    "question": "Quelle séquence d'instructions permet d'échanger correctement les valeurs de deux variables `a` et `b` en utilisant une variable auxiliaire `c`\u00a0?",
+    "right": "`c = a`, puis `a = b`, puis `b = c`",
+    "wrong": [
+      "`a = b`, puis `b = a`",
+      "`c = a`, puis `b = a`, puis `a = c`",
+      "`a = c`, puis `b = a`, puis `c = b`"
+    ],
+    "comment": "Sans `c = a` au départ, `a = b` écraserait l'ancienne valeur de `a` avant de pouvoir la mettre dans `b`."
+  },
+  {
+    "id": "math-2de-algo-prog-0011",
+    "question": "En Python, quel opérateur permet de tester l'égalité de deux valeurs dans une condition\u00a0?",
+    "right": "`==`",
+    "wrong": [
+      "`=`",
+      "`!=`",
+      "`<-`"
+    ],
+    "comment": "On utilise `==` pour comparer deux valeurs et `=` pour affecter une valeur à une variable."
+  },
+  {
+    "id": "math-2de-algo-prog-0012",
+    "question": "En Python, quel opérateur teste si deux valeurs sont différentes («\u00a0non égal à\u00a0»)\u00a0?",
+    "right": "`!=`",
+    "wrong": [
+      "`==`",
+      "`<>`",
+      "`=/=`"
+    ],
+    "comment": "L'opérateur de différence en Python est `!=` (point d'exclamation suivi d'un signe égal)."
+  },
+  {
+    "id": "math-2de-algo-prog-0013",
+    "question": "En Python, comment écrit-on le calcul de <math><msup><mi>x</mi><mn>3</mn></msup></math> (puissance <math><mn>3</mn></math> de `x`)\u00a0?",
+    "right": "`x**3`",
+    "wrong": [
+      "`x^3`",
+      "`x*3`",
+      "`3**x`"
+    ],
+    "comment": "La puissance se note `**` en Python ; l'accent circonflexe `^` n'est pas l'opérateur de puissance."
+  },
+  {
+    "id": "math-2de-algo-prog-0014",
+    "question": "En Python, que renvoie l'opération `17 // 5`\u00a0?",
+    "right": "`3` (le quotient de la division euclidienne de <math><mn>17</mn></math> par <math><mn>5</mn></math>)",
+    "wrong": [
+      "`3.4`",
+      "`2`",
+      "`85`"
+    ],
+    "comment": "Comme <math><mn>17</mn><mo>=</mo><mn>5</mn><mo>×</mo><mn>3</mn><mo>+</mo><mn>2</mn></math>, le quotient entier `17 // 5` vaut `3`."
+  },
+  {
+    "id": "math-2de-algo-prog-0015",
+    "question": "En Python, que renvoie l'opération `17 % 5`\u00a0?",
+    "right": "`2` (le reste de la division euclidienne de <math><mn>17</mn></math> par <math><mn>5</mn></math>)",
+    "wrong": [
+      "`3`",
+      "`3.4`",
+      "`0.85`"
+    ],
+    "comment": "L'opérateur `%` (modulo) donne le reste entier : <math><mn>17</mn><mo>=</mo><mn>5</mn><mo>×</mo><mn>3</mn><mo>+</mo><mn>2</mn></math>, le reste vaut `2`."
+  },
+  {
+    "id": "math-2de-algo-prog-0016",
+    "question": "Quelle condition Python permet de tester si un entier `n` est pair\u00a0?",
+    "right": "`n % 2 == 0`",
+    "wrong": [
+      "`n // 2 == 0`",
+      "`n % 2 == 1`",
+      "`n / 2 == 0`"
+    ],
+    "comment": "Un entier est pair lorsque le reste de sa division euclidienne par `2` est nul (`n % 2 == 0`)."
+  },
+  {
+    "id": "math-2de-algo-prog-0017",
+    "question": "Comment écrit-on en Python la formule mathématique <math><mfrac><mrow><mi>a</mi><mo>+</mo><mi>b</mi></mrow><mrow><mn>2</mn><mi>c</mi></mrow></mfrac></math>\u00a0?",
+    "right": "`(a + b) / (2 * c)`",
+    "wrong": [
+      "`a + b / 2 * c`",
+      "`(a + b) / 2 * c`",
+      "`a + b / (2 * c)`"
+    ],
+    "comment": "Il faut parenthéser le numérateur et le dénominateur, et écrire explicitement `2 * c`."
+  },
+  {
+    "id": "math-2de-algo-prog-0018",
+    "question": "En Python, comment délimite-t-on les blocs d'instructions appartenant à un `if`, un `for`, un `while` ou une fonction `def`\u00a0?",
+    "right": "Par deux points `:` en fin de ligne d'en-tête suivis d'un décalage vers la droite (indentation)",
+    "wrong": [
+      "Par des accolades `{` et `}`",
+      "Par les mots-clés `DEBUT` et `FIN`",
+      "Par des points-virgules `;` à chaque ligne"
+    ],
+    "comment": "En Python, l'indentation (généralement 4 espaces) définit ce qui est à l'intérieur du bloc."
+  },
+  {
+    "id": "math-2de-algo-prog-0019",
+    "question": "On exécute le script Python suivant :\n`x = 7`\n`if x > 10:`\n`    y = 2 * x`\n`else:`\n`    y = x + 5`\nQuelle est la valeur de `y` après exécution\u00a0?",
+    "right": "`12`",
+    "wrong": [
+      "`14`",
+      "`7`",
+      "`19`"
+    ],
+    "comment": "Comme `7 > 10` est faux, Python exécute le bloc `else` : `y = 7 + 5 = 12`."
+  },
+  {
+    "id": "math-2de-algo-prog-0020",
+    "question": "Quel mot-clé Python permet d'enchaîner un nouveau test conditionnel dans une structure `if ... else` («\u00a0sinon si\u00a0»)\u00a0?",
+    "right": "`elif`",
+    "wrong": [
+      "`elseif`",
+      "`else if`",
+      "`or if`"
+    ],
+    "comment": "La contraction de *else if* en Python est `elif`."
+  },
+  {
+    "id": "math-2de-algo-prog-0021",
+    "question": "Quelle condition Python traduit l'appartenance d'un nombre `x` à l'intervalle fermé <math><mo>[</mo><mn>2</mn><mtext>\u00a0;\u00a0</mtext><mn>8</mn><mo>]</mo></math>\u00a0?",
+    "right": "`2 <= x <= 8` (ou `x >= 2 and x <= 8`)",
+    "wrong": [
+      "`2 < x < 8`",
+      "`x >= 2 or x <= 8`",
+      "`2 <= x and x >= 8`"
+    ],
+    "comment": "L'intervalle étant fermé en <math><mn>2</mn></math> et <math><mn>8</mn></math>, les inégalités sont larges (`<=` et `>=`), reliées par un `and`."
+  },
+  {
+    "id": "math-2de-algo-prog-0022",
+    "question": "Quelle condition Python traduit l'appartenance d'un nombre `x` à la réunion <math><mo>]</mo><mo>-</mo><mo>∞</mo><mtext>\u00a0;\u00a0</mtext><mn>0</mn><mo>[</mo><mo>∪</mo><mo>]</mo><mn>5</mn><mtext>\u00a0;\u00a0</mtext><mo>+</mo><mo>∞</mo><mo>[</mo></math>\u00a0?",
+    "right": "`x < 0 or x > 5`",
+    "wrong": [
+      "`x < 0 and x > 5`",
+      "`0 < x < 5`",
+      "`x <= 0 or x >= 5`"
+    ],
+    "comment": "La réunion <math><mo>∪</mo></math> correspond à l'opérateur logique `or` (ou) : `x` est strictement inférieur à <math><mn>0</mn></math> ou strictement supérieur à <math><mn>5</mn></math>."
+  },
+  {
+    "id": "math-2de-algo-prog-0023",
+    "question": "Quelle est la différence fondamentale entre une boucle bornée (`for`) et une boucle non bornée (`while`)\u00a0?",
+    "right": "La boucle `for` répète les instructions un nombre connu (fixé à l'avance) de fois, tandis que la boucle `while` répète les instructions tant qu'une condition reste vraie (nombre d'itérations inconnu à l'avance)",
+    "wrong": [
+      "La boucle `for` ne s'exécute jamais plus de deux fois",
+      "La boucle `while` est réservée uniquement aux chaînes de caractères",
+      "Il n'y a aucune différence entre `for` et `while`"
+    ],
+    "comment": "On choisit `for` quand on connaît le nombre d'étapes, et `while` quand on s'arrête dès qu'un seuil ou une condition est atteinte."
+  },
+  {
+    "id": "math-2de-algo-prog-0024",
+    "question": "En Python, quelles valeurs successives prend la variable `k` dans la boucle `for k in range(5):`\u00a0?",
+    "right": "`0`, `1`, `2`, `3`, `4` (soit <math><mn>5</mn></math> tours de boucle)",
+    "wrong": [
+      "`1`, `2`, `3`, `4`, `5`",
+      "`0`, `1`, `2`, `3`, `4`, `5`",
+      "`1`, `2`, `3`, `4`"
+    ],
+    "comment": "`range(5)` commence à `0` et s'arrête avant `5`, produisant `5` entiers : `0, 1, 2, 3, 4`."
+  },
+  {
+    "id": "math-2de-algo-prog-0025",
+    "question": "En Python, quelles valeurs successives prend la variable `i` dans la boucle `for i in range(2, 6):`\u00a0?",
+    "right": "`2`, `3`, `4`, `5`",
+    "wrong": [
+      "`2`, `3`, `4`, `5`, `6`",
+      "`0`, `1`, `2`, `3`, `4`, `5`",
+      "`3`, `4`, `5`, `6`"
+    ],
+    "comment": "Dans `range(début, fin)`, la borne de début (`2`) est incluse et la borne de fin (`6`) est exclue."
+  },
+  {
+    "id": "math-2de-algo-prog-0026",
+    "question": "Que calcule le script Python suivant ?\n`S = 0`\n`for k in range(1, 5):`\n`    S = S + k`",
+    "right": "La somme <math><mn>1</mn><mo>+</mo><mn>2</mn><mo>+</mo><mn>3</mn><mo>+</mo><mn>4</mn><mo>=</mo><mn>10</mn></math>",
+    "wrong": [
+      "La somme <math><mn>1</mn><mo>+</mo><mn>2</mn><mo>+</mo><mn>3</mn><mo>+</mo><mn>4</mn><mo>+</mo><mn>5</mn><mo>=</mo><mn>15</mn></math>",
+      "Le produit <math><mn>1</mn><mo>×</mo><mn>2</mn><mo>×</mo><mn>3</mn><mo>×</mo><mn>4</mn><mo>=</mo><mn>24</mn></math>",
+      "La valeur <math><mn>4</mn></math>"
+    ],
+    "comment": "`k` prend les valeurs `1, 2, 3, 4` (`5` est exclu) et s'ajoute à `S`, soit <math><mn>1</mn><mo>+</mo><mn>2</mn><mo>+</mo><mn>3</mn><mo>+</mo><mn>4</mn><mo>=</mo><mn>10</mn></math>."
+  },
+  {
+    "id": "math-2de-algo-prog-0027",
+    "question": "On exécute le programme suivant :\n`u = 3`\n`for n in range(4):`\n`    u = 2 * u - 1`\nQuelle est la valeur finale de `u`\u00a0?",
+    "right": "`33`",
+    "wrong": [
+      "`17`",
+      "`65`",
+      "`5`"
+    ],
+    "comment": "4 tours : `3` → `5` → `9` → `17` → `33`."
+  },
+  {
+    "id": "math-2de-algo-prog-0028",
+    "question": "Que fait l'algorithme suivant ?\n`n = 0`\n`u = 100`\n`while u > 10:`\n`    u = u / 2`\n`    n = n + 1`",
+    "right": "Il détermine le plus petit entier `n` tel que <math><mfrac><mn>100</mn><msup><mn>2</mn><mi>n</mi></msup></mfrac><mo>≤</mo><mn>10</mn></math> (soit `n = 4`)",
+    "wrong": [
+      "Il divise `100` par `2` exactement `10` fois",
+      "Il tourne indéfiniment (boucle infinie)",
+      "Il calcule `100 * 2**10`"
+    ],
+    "comment": "À chaque tour, `u` est divisé par `2` et le compteur `n` augmente de `1`, jusqu'à ce que `u` ne dépasse plus `10`."
+  },
+  {
+    "id": "math-2de-algo-prog-0029",
+    "question": "Quelle est la valeur finale de `n` après exécution du programme :\n`n = 0`\n`u = 100`\n`while u > 10:`\n`    u = u / 2`\n`    n = n + 1`",
+    "right": "`4` (car pour `n=3`, `u=12.5 > 10`, et pour `n=4`, `u=6.25 <= 10`)",
+    "wrong": [
+      "`3`",
+      "`5`",
+      "`10`"
+    ],
+    "comment": "Après 3 divisions (`u = 12.5`), la condition `u > 10` est encore vraie ; au 4e tour (`u = 6.25`), elle devient fausse et la boucle s'arrête avec `n = 4`."
+  },
+  {
+    "id": "math-2de-algo-prog-0030",
+    "question": "Quel risque majeur présente une boucle `while` mal conçue (par exemple si la variable testée dans la condition n'est jamais modifiée dans la boucle)\u00a0?",
+    "right": "Provoquer une boucle infinie (l'algorithme ne se termine jamais)",
+    "wrong": [
+      "Supprimer la mémoire vive de l'ordinateur",
+      "Convertir automatiquement les entiers en chaînes de caractères",
+      "Exécuter la boucle une seule fois"
+    ],
+    "comment": "Si la condition reste toujours vraie, le programme ne sort jamais de la boucle `while`."
+  },
+  {
+    "id": "math-2de-algo-prog-0031",
+    "question": "En Python, quel mot-clé permet de définir une fonction\u00a0?",
+    "right": "`def`",
+    "wrong": [
+      "`function`",
+      "`func`",
+      "`define`"
+    ],
+    "comment": "On définit une fonction avec `def nom_fonction(paramètres):`."
+  },
+  {
+    "id": "math-2de-algo-prog-0032",
+    "question": "En Python, quel mot-clé permet à une fonction de renvoyer un résultat exploitable dans un calcul ou une variable\u00a0?",
+    "right": "`return`",
+    "wrong": [
+      "`print`",
+      "`input`",
+      "`send`"
+    ],
+    "comment": "`return` renvoie la valeur produite par la fonction afin de pouvoir la réutiliser ailleurs."
+  },
+  {
+    "id": "math-2de-algo-prog-0033",
+    "question": "Quelle différence existe-t-il entre `print(x)` et `return x` dans une fonction Python\u00a0?",
+    "right": "`print(x)` affiche la valeur à l'écran sans la renvoyer au programme appelant, alors que `return x` renvoie la valeur et termine l'exécution de la fonction",
+    "wrong": [
+      "`return x` affiche le texte en rouge et `print(x)` en noir",
+      "`print(x)` arrête définitivement la fonction",
+      "Il n'y a aucune différence"
+    ],
+    "comment": "Afficher (`print`) n'est pas renvoyer (`return`) : sans `return`, l'appel de la fonction vaut `None`."
+  },
+  {
+    "id": "math-2de-algo-prog-0034",
+    "question": "On définit la fonction :\n`def f(x):`\n`    return x**2 - 3*x + 2`\nQue renvoie l'appel `f(4)`\u00a0?",
+    "right": "`6`",
+    "wrong": [
+      "`2`",
+      "`12`",
+      "`30`"
+    ],
+    "comment": "On calcule <math><mi>f</mi><mo>(</mo><mn>4</mn><mo>)</mo><mo>=</mo><msup><mn>4</mn><mn>2</mn></msup><mo>-</mo><mn>3</mn><mo>×</mo><mn>4</mn><mo>+</mo><mn>2</mn><mo>=</mo><mn>16</mn><mo>-</mo><mn>12</mn><mo>+</mo><mn>2</mn><mo>=</mo><mn>6</mn></math>."
+  },
+  {
+    "id": "math-2de-algo-prog-0035",
+    "question": "On définit la fonction :\n`def aire_triangle(base, hauteur):`\n`    return (base * hauteur) / 2`\nQuel appel permet d'obtenir l'aire d'un triangle de base <math><mn>6</mn></math> et de hauteur <math><mn>5</mn></math>\u00a0?",
+    "right": "`aire_triangle(6, 5)`",
+    "wrong": [
+      "`aire_triangle(base, hauteur)`",
+      "`def aire_triangle(6, 5)`",
+      "`return aire_triangle(6, 5)`"
+    ],
+    "comment": "On appelle la fonction par son nom en passant directement les valeurs numériques dans l'ordre des paramètres."
+  },
+  {
+    "id": "math-2de-algo-prog-0036",
+    "question": "Quel module Python importe-t-on couramment au lycée pour simuler des expériences aléatoires\u00a0?",
+    "right": "Le module `random` (par exemple `from random import *` ou `import random`)",
+    "wrong": [
+      "Le module `math` uniquement",
+      "Le module `turtle`",
+      "Le module `time`"
+    ],
+    "comment": "Le module `random` fournit les fonctions de tirage aléatoire (`random()`, `randint()`, etc.)."
+  },
+  {
+    "id": "math-2de-algo-prog-0037",
+    "question": "Que renvoie l'instruction `randint(1, 6)` du module `random` en Python\u00a0?",
+    "right": "Un nombre entier aléatoire compris entre <math><mn>1</mn></math> et <math><mn>6</mn></math> inclus (simulant le lancer d'un dé équilibré à <math><mn>6</mn></math> faces)",
+    "wrong": [
+      "Un nombre flottant aléatoire entre <math><mn>0</mn></math> et <math><mn>1</mn></math>",
+      "Un entier aléatoire entre <math><mn>1</mn></math> et <math><mn>5</mn></math> seulement",
+      "Toujours le nombre <math><mn>6</mn></math>"
+    ],
+    "comment": "Contrairement à `range`, `randint(a, b)` inclut bien les deux bornes entières `a` et `b`."
+  },
+  {
+    "id": "math-2de-algo-prog-0038",
+    "question": "Que renvoie l'instruction `random()` du module `random` en Python\u00a0?",
+    "right": "Un nombre flottant aléatoire dans l'intervalle <math><mo>[</mo><mn>0</mn><mtext>\u00a0;\u00a0</mtext><mn>1</mn><mo>[</mo></math>",
+    "wrong": [
+      "Un entier aléatoire entre <math><mn>0</mn></math> et <math><mn>100</mn></math>",
+      "Un booléen aléatoire",
+      "Un nombre entier négatif"
+    ],
+    "comment": "`random()` renvoie un flottant supérieur ou égal à <math><mn>0</mn></math> et strictement inférieur à <math><mn>1</mn></math>."
+  },
+  {
+    "id": "math-2de-algo-prog-0039",
+    "question": "Comment simuler une pièce équilibrée (Pile = `1`, Face = `0`) à l'aide de la fonction `random()` (flottant dans <math><mo>[</mo><mn>0</mn><mtext>\u00a0;\u00a0</mtext><mn>1</mn><mo>[</mo></math>)\u00a0?",
+    "right": "Tester `if random() < 0.5:` renvoyer `1`, sinon renvoyer `0`",
+    "wrong": [
+      "Tester `if random() < 5:` renvoyer `1`",
+      "Tester `if random() == 0.5:` renvoyer `1`",
+      "Calculer `random() * 0`"
+    ],
+    "comment": "Sur <math><mo>[</mo><mn>0</mn><mtext>\u00a0;\u00a0</mtext><mn>1</mn><mo>[</mo></math>, la probabilité d'obtenir un nombre inférieur à `0.5` vaut <math><mn>0,5</mn></math>."
+  },
+  {
+    "id": "math-2de-algo-prog-0040",
+    "question": "Que modélise la fonction Python suivante ?\n`def experience():`\n`    return randint(1, 6) + randint(1, 6)`",
+    "right": "La somme des résultats obtenus en lançant deux dés équilibrés à <math><mn>6</mn></math> faces",
+    "wrong": [
+      "Le double du résultat d'un seul lancer de dé",
+      "Le produit de deux lancers de dés",
+      "La moyenne de six lancers de dés"
+    ],
+    "comment": "Deux appels distincts à `randint(1, 6)` simulent deux lancers indépendants, dont on fait la somme."
+  },
+  {
+    "id": "math-2de-algo-prog-0041",
+    "question": "Que calcule et renvoie la fonction suivante ?\n`def simul(N):`\n`    c = 0`\n`    for k in range(N):`\n`        if randint(1, 6) == 6:`\n`            c = c + 1`\n`    return c / N`",
+    "right": "La fréquence d'apparition du <math><mn>6</mn></math> lors d'un échantillon de <math><mi>N</mi></math> lancers indépendants d'un dé équilibré",
+    "wrong": [
+      "Le nombre total de <math><mn>6</mn></math> obtenus sans diviser par <math><mi>N</mi></math>",
+      "La moyenne des faces obtenues sur <math><mi>N</mi></math> lancers",
+      "La probabilité théorique exacte <math><mfrac><mn>1</mn><mn>6</mn></mfrac></math>"
+    ],
+    "comment": "Le rapport <math><mfrac><mi>c</mi><mi>N</mi></mfrac></math> (effectif divisé par effectif total) est la fréquence observée sur <math><mi>N</mi></math> simulations."
+  },
+  {
+    "id": "math-2de-algo-prog-0042",
+    "question": "Dans la fonction `simul(N)` précédente, quel rôle joue la variable `c` (initialisée à `0` et incrémentée par `c = c + 1`)\u00a0?",
+    "right": "C'est un compteur qui dénombre combien de fois l'événement «\u00a0obtenir <math><mn>6</mn></math>\u00a0» s'est réalisé au cours des <math><mi>N</mi></math> répétitions",
+    "wrong": [
+      "C'est le numéro de la face du dé",
+      "C'est la somme des points obtenus",
+      "C'est l'écart-type de la série"
+    ],
+    "comment": "`c` ajoute `+ 1` uniquement lorsque la condition `randint(1, 6) == 6` est vraie : il compte les succès."
+  },
+  {
+    "id": "math-2de-algo-prog-0043",
+    "question": "Que renvoie la fonction suivante lorsqu'on l'appelle avec `n = 100` ?\n`def mystere(n):`\n`    S = 0`\n`    for i in range(n):`\n`        S = S + randint(1, 6)`\n`    return S / n`",
+    "right": "La moyenne des résultats obtenus sur <math><mn>100</mn></math> lancers d'un dé à <math><mn>6</mn></math> faces",
+    "wrong": [
+      "La fréquence d'apparition du <math><mn>1</mn></math>",
+      "L'étendue de la série statistique",
+      "La médiane des <math><mn>100</mn></math> lancers"
+    ],
+    "comment": "`S` cumule les points obtenus à chaque lancer, puis `S / n` divise cette somme par le nombre `n` de lancers."
+  },
+  {
+    "id": "math-2de-algo-prog-0044",
+    "question": "Dans le script suivant, pourquoi `S = 0` doit-il impérativement être écrit avant la boucle `for` et non à l'intérieur de la boucle ?\n`S = 0`\n`for k in range(10):`\n`    S = S + k`",
+    "right": "Parce que si `S = 0` était dans la boucle, la somme `S` serait remise à zéro à chaque tour de boucle",
+    "wrong": [
+      "Parce que Python interdit d'écrire `0` dans une boucle `for`",
+      "Parce que `S` deviendrait un flottant",
+      "Cela ne changerait rien au résultat final"
+    ],
+    "comment": "On initialise l'accumulateur avant la boucle pour conserver le cumul d'un tour à l'autre."
+  },
+  {
+    "id": "math-2de-algo-prog-0045",
+    "question": "Que renvoie la fonction Python suivante ?\n`def test(a, b):`\n`    if a > b:`\n`        return a`\n`    else:`\n`        return b`",
+    "right": "Le maximum des deux nombres `a` et `b`",
+    "wrong": [
+      "Le minimum des deux nombres `a` et `b`",
+      "La moyenne de `a` et `b`",
+      "La différence `a - b`"
+    ],
+    "comment": "Si `a` est strictement supérieur à `b`, la fonction renvoie `a`, sinon elle renvoie `b` (le plus grand des deux)."
+  },
+  {
+    "id": "math-2de-algo-prog-0046",
+    "question": "Que renvoie la fonction Python suivante pour un nombre réel `x` ?\n`def g(x):`\n`    if x < 0:`\n`        return -x`\n`    return x`",
+    "right": "La valeur absolue <math><mrow><mo>|</mo><mi>x</mi><mo>|</mo></mrow></math> de `x`",
+    "wrong": [
+      "L'opposé <math><mo>-</mo><mi>x</mi></math> pour tout `x`",
+      "Le carré <math><msup><mi>x</mi><mn>2</mn></msup></math>",
+      "Toujours `0`"
+    ],
+    "comment": "Par définition, la valeur absolue vaut `-x` si <math><mi>x</mi><mo>&lt;</mo><mn>0</mn></math> et `x` si <math><mi>x</mi><mo>≥</mo><mn>0</mn></math>."
+  },
+  {
+    "id": "math-2de-algo-prog-0047",
+    "question": "En Python, si l'on écrit `sqrt(16)` après `from math import sqrt`, quel est le type et la valeur du résultat renvoyé\u00a0?",
+    "right": "Flottant (`float`), valant `4.0`",
+    "wrong": [
+      "Entier (`int`), valant `4`",
+      "Chaîne de caractères (`str`), valant `4`",
+      "Flottant (`float`), valant `256.0`"
+    ],
+    "comment": "La fonction `math.sqrt` renvoie toujours un nombre flottant (`float`), ici `4.0`."
+  },
+  {
+    "id": "math-2de-algo-prog-0048",
+    "question": "Quelle ligne faut-il ajouter pour compléter cette fonction afin qu'elle renvoie l'écart-type `s` d'une série à partir de sa variance `V` (avec `from math import sqrt`) ?\n`def ecart_type(V):`\n`    ...`",
+    "right": "`return sqrt(V)`",
+    "wrong": [
+      "`return V**2`",
+      "`return V / 2`",
+      "`print(V)`"
+    ],
+    "comment": "L'écart-type est la racine carrée de la variance (<math><mi>s</mi><mo>=</mo><msqrt><mi>V</mi></msqrt></math>), calculée par `sqrt(V)` et renvoyée par `return`."
+  },
+  {
+    "id": "math-2de-algo-prog-0049",
+    "question": "Dans un algorithme en langage naturel :\n<math><mi>x</mi><mo>←</mo><mn>2</mn></math>\nTant que <math><mi>x</mi><mo>&lt;</mo><mn>20</mn></math>\n    <math><mi>x</mi><mo>←</mo><mn>3</mn><mi>x</mi></math>\nFin Tant que\nQuelle est la valeur finale de <math><mi>x</mi></math>\u00a0?",
+    "right": "<math><mn>54</mn></math> (étapes : <math><mn>2</mn><mo>→</mo><mn>6</mn><mo>→</mo><mn>18</mn><mo>→</mo><mn>54</mn></math>)",
+    "wrong": [
+      "<math><mn>18</mn></math>",
+      "<math><mn>20</mn></math>",
+      "<math><mn>60</mn></math>"
+    ],
+    "comment": "À <math><mi>x</mi><mo>=</mo><mn>18</mn></math>, <math><mn>18</mn><mo>&lt;</mo><mn>20</mn></math> est encore vrai : on effectue un dernier tour qui donne <math><mn>3</mn><mo>×</mo><mn>18</mn><mo>=</mo><mn>54</mn></math>, puis la boucle s'arrête."
+  },
+  {
+    "id": "math-2de-algo-prog-0050",
+    "question": "Pourquoi recommande-t-on en programmation de tester systématiquement un algorithme ou une fonction sur plusieurs cas particuliers connus (trace d'exécution à la main)\u00a0?",
+    "right": "Pour vérifier son exactitude, détecter d'éventuelles erreurs de logique ou de bornes et contrôler qu'il se termine correctement",
+    "wrong": [
+      "Pour ralentir l'exécution du processeur",
+      "Parce que Python ne peut pas exécuter une fonction sans tableau manuel préalable",
+      "Pour convertir un algorithme en texte historique"
+    ],
+    "comment": "Faire tourner l'algorithme à la main sur des valeurs simples ou limites (0, bornes, valeurs négatives) permet de repérer les bugs."
+  }
+]

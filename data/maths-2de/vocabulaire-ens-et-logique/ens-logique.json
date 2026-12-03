@@ -1,0 +1,497 @@
+[
+  {
+    "id": "math-2de-ens-logique-0001",
+    "question": "Que signifie l'écriture mathématique <math><mi>x</mi><mo>∈</mo><mi>E</mi></math>\u00a0?",
+    "right": "<math><mi>x</mi></math> est un élément de l'ensemble <math><mi>E</mi></math> (<math><mi>x</mi></math> appartient à <math><mi>E</mi></math>)",
+    "wrong": [
+      "<math><mi>x</mi></math> est un sous-ensemble de <math><mi>E</mi></math>",
+      "<math><mi>x</mi></math> est égal à l'ensemble <math><mi>E</mi></math>",
+      "<math><mi>x</mi></math> n'appartient pas à <math><mi>E</mi></math>"
+    ],
+    "comment": "Le symbole <math><mo>∈</mo></math> relie un élément à un ensemble dans lequel il se trouve."
+  },
+  {
+    "id": "math-2de-ens-logique-0002",
+    "question": "Que signifie l'écriture mathématique <math><mi>A</mi><mo>⊂</mo><mi>E</mi></math>\u00a0?",
+    "right": "L'ensemble <math><mi>A</mi></math> est inclus dans l'ensemble <math><mi>E</mi></math> (tout élément de <math><mi>A</mi></math> appartient aussi à <math><mi>E</mi></math> ; <math><mi>A</mi></math> est un sous-ensemble de <math><mi>E</mi></math>)",
+    "wrong": [
+      "L'ensemble <math><mi>A</mi></math> est un élément isolé de <math><mi>E</mi></math>",
+      "<math><mi>A</mi></math> et <math><mi>E</mi></math> n'ont aucun élément en commun",
+      "<math><mi>E</mi></math> est inclus dans <math><mi>A</mi></math>"
+    ],
+    "comment": "Le symbole <math><mo>⊂</mo></math> relie deux ensembles : chaque élément de <math><mi>A</mi></math> est aussi dans <math><mi>E</mi></math>."
+  },
+  {
+    "id": "math-2de-ens-logique-0003",
+    "question": "Parmi les notations suivantes, laquelle est correcte pour le nombre <math><mn>3</mn></math> et l'ensemble des entiers naturels <math><mi>ℕ</mi></math>\u00a0?",
+    "right": "<math><mn>3</mn><mo>∈</mo><mi>ℕ</mi></math> (et <math><mrow><mo>{</mo><mn>3</mn><mo>}</mo></mrow><mo>⊂</mo><mi>ℕ</mi></math>)",
+    "wrong": [
+      "<math><mn>3</mn><mo>⊂</mo><mi>ℕ</mi></math>",
+      "<math><mrow><mo>{</mo><mn>3</mn><mo>}</mo></mrow><mo>∈</mo><mi>ℕ</mi></math>",
+      "<math><mn>3</mn><mo>∩</mo><mi>ℕ</mi></math>"
+    ],
+    "comment": "On utilise <math><mo>∈</mo></math> pour un élément (<math><mn>3</mn></math>) et <math><mo>⊂</mo></math> pour un ensemble (le singleton <math><mrow><mo>{</mo><mn>3</mn><mo>}</mo></mrow></math>)."
+  },
+  {
+    "id": "math-2de-ens-logique-0004",
+    "question": "Quelle chaîne d'inclusions entre ensembles de nombres est exacte\u00a0?",
+    "right": "<math><mi>ℕ</mi><mo>⊂</mo><mi>ℤ</mi><mo>⊂</mo><mi>𝔻</mi><mo>⊂</mo><mi>ℚ</mi><mo>⊂</mo><mi>ℝ</mi></math>",
+    "wrong": [
+      "<math><mi>ℝ</mi><mo>⊂</mo><mi>ℚ</mi><mo>⊂</mo><mi>𝔻</mi><mo>⊂</mo><mi>ℤ</mi><mo>⊂</mo><mi>ℕ</mi></math>",
+      "<math><mi>ℕ</mi><mo>⊂</mo><mi>ℚ</mi><mo>⊂</mo><mi>ℤ</mi><mo>⊂</mo><mi>ℝ</mi></math>",
+      "<math><mi>ℤ</mi><mo>⊂</mo><mi>ℕ</mi><mo>⊂</mo><mi>ℝ</mi></math>"
+    ],
+    "comment": "Naturels (<math><mi>ℕ</mi></math>) < entiers relatifs (<math><mi>ℤ</mi></math>) < décimaux (<math><mi>𝔻</mi></math>) < rationnels (<math><mi>ℚ</mi></math>) < réels (<math><mi>ℝ</mi></math>)."
+  },
+  {
+    "id": "math-2de-ens-logique-0005",
+    "question": "Qu'est-ce que l'intersection <math><mi>A</mi><mo>∩</mo><mi>B</mi></math> de deux ensembles <math><mi>A</mi></math> et <math><mi>B</mi></math>\u00a0?",
+    "right": "L'ensemble des éléments qui appartiennent à la fois à <math><mi>A</mi></math> ET à <math><mi>B</mi></math>",
+    "wrong": [
+      "L'ensemble des éléments qui appartiennent à <math><mi>A</mi></math> OU à <math><mi>B</mi></math>",
+      "L'ensemble des éléments de <math><mi>A</mi></math> qui ne sont pas dans <math><mi>B</mi></math>",
+      "L'ensemble vide dans tous les cas"
+    ],
+    "comment": "L'intersection correspond au «\u00a0et\u00a0» : il faut être dans <math><mi>A</mi></math> et dans <math><mi>B</mi></math> simultanément."
+  },
+  {
+    "id": "math-2de-ens-logique-0006",
+    "question": "Qu'est-ce que la réunion <math><mi>A</mi><mo>∪</mo><mi>B</mi></math> de deux ensembles <math><mi>A</mi></math> et <math><mi>B</mi></math>\u00a0?",
+    "right": "L'ensemble des éléments qui appartiennent à <math><mi>A</mi></math> OU à <math><mi>B</mi></math> (ou aux deux à la fois)",
+    "wrong": [
+      "Uniquement les éléments communs à <math><mi>A</mi></math> et <math><mi>B</mi></math>",
+      "L'ensemble des éléments n'appartenant ni à <math><mi>A</mi></math> ni à <math><mi>B</mi></math>",
+      "Le produit des éléments de <math><mi>A</mi></math> et <math><mi>B</mi></math>"
+    ],
+    "comment": "La réunion rassemble tous les éléments de <math><mi>A</mi></math> et ceux de <math><mi>B</mi></math> (le «\u00a0ou\u00a0» est inclusif)."
+  },
+  {
+    "id": "math-2de-ens-logique-0007",
+    "question": "Soient <math><mi>A</mi><mo>=</mo><mrow><mo>{</mo><mn>1</mn><mtext>\u00a0;\u00a0</mtext><mn>2</mn><mtext>\u00a0;\u00a0</mtext><mn>3</mn><mtext>\u00a0;\u00a0</mtext><mn>4</mn><mo>}</mo></mrow></math> et <math><mi>B</mi><mo>=</mo><mrow><mo>{</mo><mn>3</mn><mtext>\u00a0;\u00a0</mtext><mn>4</mn><mtext>\u00a0;\u00a0</mtext><mn>5</mn><mtext>\u00a0;\u00a0</mtext><mn>6</mn><mo>}</mo></mrow></math>. Que vaut <math><mi>A</mi><mo>∩</mo><mi>B</mi></math>\u00a0?",
+    "right": "<math><mrow><mo>{</mo><mn>3</mn><mtext>\u00a0;\u00a0</mtext><mn>4</mn><mo>}</mo></mrow></math>",
+    "wrong": [
+      "<math><mrow><mo>{</mo><mn>1</mn><mtext>\u00a0;\u00a0</mtext><mn>2</mn><mtext>\u00a0;\u00a0</mtext><mn>3</mn><mtext>\u00a0;\u00a0</mtext><mn>4</mn><mtext>\u00a0;\u00a0</mtext><mn>5</mn><mtext>\u00a0;\u00a0</mtext><mn>6</mn><mo>}</mo></mrow></math>",
+      "<math><mrow><mo>{</mo><mn>1</mn><mtext>\u00a0;\u00a0</mtext><mn>2</mn><mo>}</mo></mrow></math>",
+      "<math><mo>∅</mo></math>"
+    ],
+    "comment": "Seuls <math><mn>3</mn></math> et <math><mn>4</mn></math> figurent à la fois dans <math><mi>A</mi></math> et dans <math><mi>B</mi></math>."
+  },
+  {
+    "id": "math-2de-ens-logique-0008",
+    "question": "Avec <math><mi>A</mi><mo>=</mo><mrow><mo>{</mo><mn>1</mn><mtext>\u00a0;\u00a0</mtext><mn>2</mn><mtext>\u00a0;\u00a0</mtext><mn>3</mn><mtext>\u00a0;\u00a0</mtext><mn>4</mn><mo>}</mo></mrow></math> et <math><mi>B</mi><mo>=</mo><mrow><mo>{</mo><mn>3</mn><mtext>\u00a0;\u00a0</mtext><mn>4</mn><mtext>\u00a0;\u00a0</mtext><mn>5</mn><mtext>\u00a0;\u00a0</mtext><mn>6</mn><mo>}</mo></mrow></math>, que vaut <math><mi>A</mi><mo>∪</mo><mi>B</mi></math>\u00a0?",
+    "right": "<math><mrow><mo>{</mo><mn>1</mn><mtext>\u00a0;\u00a0</mtext><mn>2</mn><mtext>\u00a0;\u00a0</mtext><mn>3</mn><mtext>\u00a0;\u00a0</mtext><mn>4</mn><mtext>\u00a0;\u00a0</mtext><mn>5</mn><mtext>\u00a0;\u00a0</mtext><mn>6</mn><mo>}</mo></mrow></math>",
+    "wrong": [
+      "<math><mrow><mo>{</mo><mn>3</mn><mtext>\u00a0;\u00a0</mtext><mn>4</mn><mo>}</mo></mrow></math>",
+      "<math><mrow><mo>{</mo><mn>1</mn><mtext>\u00a0;\u00a0</mtext><mn>2</mn><mtext>\u00a0;\u00a0</mtext><mn>3</mn><mtext>\u00a0;\u00a0</mtext><mn>4</mn><mtext>\u00a0;\u00a0</mtext><mn>3</mn><mtext>\u00a0;\u00a0</mtext><mn>4</mn><mtext>\u00a0;\u00a0</mtext><mn>5</mn><mtext>\u00a0;\u00a0</mtext><mn>6</mn><mo>}</mo></mrow></math>",
+      "<math><mrow><mo>{</mo><mn>5</mn><mtext>\u00a0;\u00a0</mtext><mn>6</mn><mo>}</mo></mrow></math>"
+    ],
+    "comment": "On regroupe tous les éléments distincts des deux ensembles, sans écrire deux fois <math><mn>3</mn></math> et <math><mn>4</mn></math>."
+  },
+  {
+    "id": "math-2de-ens-logique-0009",
+    "question": "Que vaut l'intersection d'intervalles <math><mo>[</mo><mo>-</mo><mn>2</mn><mtext>\u00a0;\u00a0</mtext><mn>4</mn><mo>]</mo><mo>∩</mo><mo>[</mo><mn>1</mn><mtext>\u00a0;\u00a0</mtext><mn>7</mn><mo>]</mo></math>\u00a0?",
+    "right": "<math><mo>[</mo><mn>1</mn><mtext>\u00a0;\u00a0</mtext><mn>4</mn><mo>]</mo></math>",
+    "wrong": [
+      "<math><mo>[</mo><mo>-</mo><mn>2</mn><mtext>\u00a0;\u00a0</mtext><mn>7</mn><mo>]</mo></math>",
+      "<math><mo>[</mo><mo>-</mo><mn>2</mn><mtext>\u00a0;\u00a0</mtext><mn>1</mn><mo>]</mo></math>",
+      "<math><mo>∅</mo></math>"
+    ],
+    "comment": "Les réels communs aux deux segments vont de la plus grande borne gauche (<math><mn>1</mn></math>) à la plus petite borne droite (<math><mn>4</mn></math>)."
+  },
+  {
+    "id": "math-2de-ens-logique-0010",
+    "question": "Que vaut la réunion d'intervalles <math><mo>[</mo><mo>-</mo><mn>2</mn><mtext>\u00a0;\u00a0</mtext><mn>4</mn><mo>]</mo><mo>∪</mo><mo>[</mo><mn>1</mn><mtext>\u00a0;\u00a0</mtext><mn>7</mn><mo>]</mo></math>\u00a0?",
+    "right": "<math><mo>[</mo><mo>-</mo><mn>2</mn><mtext>\u00a0;\u00a0</mtext><mn>7</mn><mo>]</mo></math>",
+    "wrong": [
+      "<math><mo>[</mo><mn>1</mn><mtext>\u00a0;\u00a0</mtext><mn>4</mn><mo>]</mo></math>",
+      "<math><mo>[</mo><mn>4</mn><mtext>\u00a0;\u00a0</mtext><mn>7</mn><mo>]</mo></math>",
+      "<math><mo>]</mo><mo>-</mo><mn>2</mn><mtext>\u00a0;\u00a0</mtext><mn>7</mn><mo>[</mo></math>"
+    ],
+    "comment": "Les deux intervalles se chevauchent : leur réunion s'étend de <math><mo>-</mo><mn>2</mn></math> (inclus) à <math><mn>7</mn></math> (inclus)."
+  },
+  {
+    "id": "math-2de-ens-logique-0011",
+    "question": "Que vaut l'intersection <math><mo>]</mo><mo>-</mo><mo>∞</mo><mtext>\u00a0;\u00a0</mtext><mn>2</mn><mo>[</mo><mo>∩</mo><mo>[</mo><mn>2</mn><mtext>\u00a0;\u00a0</mtext><mn>5</mn><mo>]</mo></math>\u00a0?",
+    "right": "L'ensemble vide <math><mo>∅</mo></math> (car <math><mn>2</mn></math> est exclu du premier intervalle et inclus dans le second)",
+    "wrong": [
+      "<math><mrow><mo>{</mo><mn>2</mn><mo>}</mo></mrow></math>",
+      "<math><mo>]</mo><mo>-</mo><mo>∞</mo><mtext>\u00a0;\u00a0</mtext><mn>5</mn><mo>]</mo></math>",
+      "<math><mo>[</mo><mn>2</mn><mtext>\u00a0;\u00a0</mtext><mn>5</mn><mo>]</mo></math>"
+    ],
+    "comment": "Comme <math><mn>2</mn></math> n'appartient pas à <math><mo>]</mo><mo>-</mo><mo>∞</mo><mtext>\u00a0;\u00a0</mtext><mn>2</mn><mo>[</mo></math>, aucun réel n'est dans les deux intervalles."
+  },
+  {
+    "id": "math-2de-ens-logique-0012",
+    "question": "Qu'est-ce que le complémentaire d'un sous-ensemble <math><mi>A</mi></math> de <math><mi>E</mi></math> (noté <math><mover><mi>A</mi><mo>¯</mo></mover></math> ou <math><mi>E</mi><mo>∖</mo><mi>A</mi></math>)\u00a0?",
+    "right": "L'ensemble des éléments de <math><mi>E</mi></math> qui n'appartiennent pas à <math><mi>A</mi></math>",
+    "wrong": [
+      "L'ensemble des éléments qui appartiennent à la fois à <math><mi>A</mi></math> et à <math><mi>E</mi></math>",
+      "L'ensemble <math><mi>E</mi></math> tout entier",
+      "L'ensemble des sous-ensembles de <math><mi>A</mi></math>"
+    ],
+    "comment": "Le complémentaire de <math><mi>A</mi></math> dans <math><mi>E</mi></math> correspond à «\u00a0tout ce qui est dans <math><mi>E</mi></math> mais pas dans <math><mi>A</mi></math>\u00a0»."
+  },
+  {
+    "id": "math-2de-ens-logique-0013",
+    "question": "Dans l'ensemble <math><mi>ℝ</mi></math>, quel est le complémentaire <math><mi>ℝ</mi><mo>∖</mo><mi>A</mi></math> de l'intervalle <math><mi>A</mi><mo>=</mo><mo>[</mo><mn>3</mn><mtext>\u00a0;\u00a0</mtext><mo>+</mo><mo>∞</mo><mo>[</mo></math>\u00a0?",
+    "right": "<math><mo>]</mo><mo>-</mo><mo>∞</mo><mtext>\u00a0;\u00a0</mtext><mn>3</mn><mo>[</mo></math>",
+    "wrong": [
+      "<math><mo>]</mo><mo>-</mo><mo>∞</mo><mtext>\u00a0;\u00a0</mtext><mn>3</mn><mo>]</mo></math>",
+      "<math><mo>]</mo><mn>3</mn><mtext>\u00a0;\u00a0</mtext><mo>+</mo><mo>∞</mo><mo>[</mo></math>",
+      "<math><mo>∅</mo></math>"
+    ],
+    "comment": "Comme <math><mn>3</mn></math> appartient à <math><mi>A</mi></math>, il est exclu de son complémentaire : le crochet en <math><mn>3</mn></math> est donc ouvert."
+  },
+  {
+    "id": "math-2de-ens-logique-0014",
+    "question": "Dans <math><mi>ℝ</mi></math>, que note-t-on <math><msup><mi>ℝ</mi><mo>*</mo></msup></math>\u00a0?",
+    "right": "L'ensemble des nombres réels non nuls : <math><mi>ℝ</mi><mo>∖</mo><mrow><mo>{</mo><mn>0</mn><mo>}</mo></mrow><mo>=</mo><mo>]</mo><mo>-</mo><mo>∞</mo><mtext>\u00a0;\u00a0</mtext><mn>0</mn><mo>[</mo><mo>∪</mo><mo>]</mo><mn>0</mn><mtext>\u00a0;\u00a0</mtext><mo>+</mo><mo>∞</mo><mo>[</mo></math>",
+    "wrong": [
+      "L'ensemble des nombres réels positifs ou nuls",
+      "L'ensemble des entiers naturels non nuls",
+      "L'ensemble des nombres réels strictement supérieurs à <math><mn>1</mn></math>"
+    ],
+    "comment": "L'astérisque <math><mo>*</mo></math> signifie «\u00a0privé de <math><mn>0</mn></math>\u00a0» (nombres réels différents de <math><mn>0</mn></math>)."
+  },
+  {
+    "id": "math-2de-ens-logique-0015",
+    "question": "Quelle propriété fondamentale distingue un couple <math><mrow><mo>(</mo><mi>a</mi><mtext>\u00a0;\u00a0</mtext><mi>b</mi><mo>)</mo></mrow></math> d'une paire (ensemble à deux éléments) <math><mrow><mo>{</mo><mi>a</mi><mtext>\u00a0;\u00a0</mtext><mn>b</mn><mo>}</mo></mrow></math>\u00a0?",
+    "right": "Dans un couple <math><mrow><mo>(</mo><mi>a</mi><mtext>\u00a0;\u00a0</mtext><mi>b</mi><mo>)</mo></mrow></math>, l'ordre compte : si <math><mi>a</mi><mo>≠</mo><mi>b</mi></math>, alors <math><mrow><mo>(</mo><mi>a</mi><mtext>\u00a0;\u00a0</mtext><mi>b</mi><mo>)</mo></mrow><mo>≠</mo><mrow><mo>(</mo><mi>b</mi><mtext>\u00a0;\u00a0</mtext><mi>a</mi><mo>)</mo></mrow></math>, contrairement à l'ensemble <math><mrow><mo>{</mo><mi>a</mi><mtext>\u00a0;\u00a0</mtext><mi>b</mi><mo>}</mo></mrow><mo>=</mo><mrow><mo>{</mo><mi>b</mi><mtext>\u00a0;\u00a0</mtext><mi>a</mi><mo>}</mo></mrow></math>",
+    "wrong": [
+      "Un couple peut contenir dix éléments",
+      "Dans un couple, les deux nombres sont toujours égaux",
+      "Il n'y a aucune différence entre <math><mrow><mo>(</mo><mn>2</mn><mtext>\u00a0;\u00a0</mtext><mn>5</mn><mo>)</mo></mrow></math> et <math><mrow><mo>(</mo><mn>5</mn><mtext>\u00a0;\u00a0</mtext><mn>2</mn><mo>)</mo></mrow></math>"
+    ],
+    "comment": "Un couple est ordonné (comme les coordonnées d'un point), alors qu'un ensemble n'a pas d'ordre."
+  },
+  {
+    "id": "math-2de-ens-logique-0016",
+    "question": "Qu'est-ce qu'une proposition mathématique (ou assertion)\u00a0?",
+    "right": "Un énoncé mathématique auquel on peut attribuer sans ambiguïté une valeur de vérité : soit vrai (V), soit faux (F)",
+    "wrong": [
+      "Une question posée dans un exercice",
+      "Une simple expression numérique comme <math><mn>3</mn><mi>x</mi><mo>+</mo><mn>2</mn></math>",
+      "Un énoncé à la fois vrai et faux"
+    ],
+    "comment": "Une proposition a un statut clair : elle est soit vraie, soit fausse, jamais les deux ni ni l'un ni l'autre."
+  },
+  {
+    "id": "math-2de-ens-logique-0017",
+    "question": "Parmi les énoncés suivants, lequel N'EST PAS une proposition mathématique\u00a0?",
+    "right": "«\u00a0Calculer <math><mn>2</mn><mi>x</mi><mo>+</mo><mn>5</mn></math>.\u00a0»",
+    "wrong": [
+      "«\u00a0<math><mn>7</mn></math> est un nombre premier.\u00a0»",
+      "«\u00a0<math><mn>2</mn><mo>+</mo><mn>2</mn><mo>=</mo><mn>5</mn></math>.\u00a0»",
+      "«\u00a0Tout carré est un rectangle.\u00a0»"
+    ],
+    "comment": "«\u00a0Calculer...\u00a0» est un ordre, pas un énoncé auquel on peut dire «\u00a0vrai\u00a0» ou «\u00a0faux\u00a0»."
+  },
+  {
+    "id": "math-2de-ens-logique-0018",
+    "question": "Quand la proposition composée «\u00a0<math><mi>P</mi></math> et <math><mi>Q</mi></math>\u00a0» (conjonction) est-elle vraie\u00a0?",
+    "right": "Uniquement lorsque <math><mi>P</mi></math> et <math><mi>Q</mi></math> sont toutes les deux vraies simultanément",
+    "wrong": [
+      "Dès qu'au moins l'une des deux propositions est vraie",
+      "Uniquement lorsque <math><mi>P</mi></math> et <math><mi>Q</mi></math> sont fausses",
+      "Lorsque <math><mi>P</mi></math> est vraie et <math><mi>Q</mi></math> est fausse"
+    ],
+    "comment": "Avec «\u00a0et\u00a0», les deux conditions doivent être remplies : si l'une est fausse, l'ensemble est faux."
+  },
+  {
+    "id": "math-2de-ens-logique-0019",
+    "question": "En mathématiques, quand la proposition composée «\u00a0<math><mi>P</mi></math> ou <math><mi>Q</mi></math>\u00a0» (disjonction inclusive) est-elle vraie\u00a0?",
+    "right": "Lorsque l'une au moins des deux propositions <math><mi>P</mi></math>, <math><mi>Q</mi></math> est vraie (y compris lorsque les deux sont vraies en même temps)",
+    "wrong": [
+      "Uniquement lorsque l'une est vraie et l'autre fausse (exclusion)",
+      "Uniquement lorsque les deux sont vraies en même temps",
+      "Uniquement lorsque les deux sont fausses"
+    ],
+    "comment": "Le «\u00a0ou\u00a0» mathématique est inclusif : il est vrai dès qu'au moins une proposition est vraie, même les deux."
+  },
+  {
+    "id": "math-2de-ens-logique-0020",
+    "question": "Quelle est la valeur de vérité de la proposition : «\u00a0<math><mn>12</mn></math> est un multiple de <math><mn>3</mn></math> ou <math><mn>12</mn></math> est un multiple de <math><mn>4</mn></math>\u00a0»\u00a0?",
+    "right": "Vraie (car le «\u00a0ou\u00a0» mathématique est inclusif et les deux affirmations sont vraies)",
+    "wrong": [
+      "Fausse, car <math><mn>12</mn></math> ne peut pas être à la fois multiple de <math><mn>3</mn></math> et de <math><mn>4</mn></math>",
+      "Fausse, car <math><mn>12</mn></math> n'est multiple ni de <math><mn>3</mn></math> ni de <math><mn>4</mn></math>",
+      "Ce n'est pas une proposition"
+    ],
+    "comment": "<math><mn>12</mn><mo>=</mo><mn>3</mn><mo>×</mo><mn>4</mn></math> est multiple de <math><mn>3</mn></math> et de <math><mn>4</mn></math> ; avec le «\u00a0ou\u00a0» inclusif, la proposition est vraie."
+  },
+  {
+    "id": "math-2de-ens-logique-0021",
+    "question": "Quelle est la négation de la proposition simple «\u00a0<math><mi>x</mi><mo>≥</mo><mn>5</mn></math>\u00a0» (pour un réel <math><mi>x</mi></math>)\u00a0?",
+    "right": "«\u00a0<math><mi>x</mi><mo>&lt;</mo><mn>5</mn></math>\u00a0»",
+    "wrong": [
+      "«\u00a0<math><mi>x</mi><mo>≤</mo><mn>5</mn></math>\u00a0»",
+      "«\u00a0<math><mi>x</mi><mo>&gt;</mo><mn>5</mn></math>\u00a0»",
+      "«\u00a0<math><mi>x</mi><mo>=</mo><mn>5</mn></math>\u00a0»"
+    ],
+    "comment": "Pour nier <math><mi>x</mi><mo>≥</mo><mn>5</mn></math> («\u00a0supérieur ou égal à <math><mn>5</mn></math>\u00a0»), on prend le cas contraire : strictement inférieur à <math><mn>5</mn></math>."
+  },
+  {
+    "id": "math-2de-ens-logique-0022",
+    "question": "Quelle est la négation de la proposition simple «\u00a0<math><mi>x</mi><mo>∈</mo><mrow><mo>[</mo><mn>1</mn><mtext>\u00a0;\u00a0</mtext><mn>4</mn><mo>[</mo></mrow></math>\u00a0» (dans <math><mi>ℝ</mi></math>)\u00a0?",
+    "right": "«\u00a0<math><mi>x</mi><mo>&lt;</mo><mn>1</mn></math> ou <math><mi>x</mi><mo>≥</mo><mn>4</mn></math>\u00a0» (c'est-à-dire <math><mi>x</mi><mo>∈</mo><mo>]</mo><mo>-</mo><mo>∞</mo><mtext>\u00a0;\u00a0</mtext><mn>1</mn><mo>[</mo><mo>∪</mo><mo>[</mo><mn>4</mn><mtext>\u00a0;\u00a0</mtext><mo>+</mo><mo>∞</mo><mo>[</mo></math>)",
+    "wrong": [
+      "«\u00a0<math><mi>x</mi><mo>≤</mo><mn>1</mn></math> et <math><mi>x</mi><mo>&gt;</mo><mn>4</mn></math>\u00a0»",
+      "«\u00a0<math><mi>x</mi><mo>&lt;</mo><mn>1</mn></math> et <math><mi>x</mi><mo>≥</mo><mn>4</mn></math>\u00a0»",
+      "«\u00a0<math><mi>x</mi><mo>∈</mo><mrow><mo>]</mo><mn>1</mn><mtext>\u00a0;\u00a0</mtext><mn>4</mn><mo>]</mo></mrow></math>\u00a0»"
+    ],
+    "comment": "<math><mi>x</mi><mo>∈</mo><mrow><mo>[</mo><mn>1</mn><mtext>\u00a0;\u00a0</mtext><mn>4</mn><mo>[</mo></mrow></math> signifie <math><mn>1</mn><mo>≤</mo><mi>x</mi><mo>&lt;</mo><mn>4</mn></math> ; sa négation est <math><mi>x</mi><mo>&lt;</mo><mn>1</mn></math> ou <math><mi>x</mi><mo>≥</mo><mn>4</mn></math>."
+  },
+  {
+    "id": "math-2de-ens-logique-0023",
+    "question": "Quelle est la négation de la proposition «\u00a0<math><mi>P</mi></math> et <math><mi>Q</mi></math>\u00a0»\u00a0?",
+    "right": "«\u00a0(non <math><mi>P</mi></math>) ou (non <math><mi>Q</mi></math>)\u00a0»",
+    "wrong": [
+      "«\u00a0(non <math><mi>P</mi></math>) et (non <math><mi>Q</mi></math>)\u00a0»",
+      "«\u00a0<math><mi>P</mi></math> ou <math><mi>Q</mi></math>\u00a0»",
+      "«\u00a0non <math><mi>P</mi></math>\u00a0»"
+    ],
+    "comment": "Pour qu'il soit faux que <math><mi>P</mi></math> et <math><mi>Q</mi></math> soient vrais ensemble, il suffit que <math><mi>P</mi></math> soit faux ou que <math><mi>Q</mi></math> soit faux."
+  },
+  {
+    "id": "math-2de-ens-logique-0024",
+    "question": "Quelle est la négation de la proposition «\u00a0<math><mi>P</mi></math> ou <math><mi>Q</mi></math>\u00a0»\u00a0?",
+    "right": "«\u00a0(non <math><mi>P</mi></math>) et (non <math><mi>Q</mi></math>)\u00a0»",
+    "wrong": [
+      "«\u00a0(non <math><mi>P</mi></math>) ou (non <math><mi>Q</mi></math>)\u00a0»",
+      "«\u00a0<math><mi>P</mi></math> et <math><mi>Q</mi></math>\u00a0»",
+      "«\u00a0non <math><mi>Q</mi></math>\u00a0»"
+    ],
+    "comment": "Dire qu'il est faux qu'au moins l'un des deux soit vrai revient à dire que ni l'un ni l'autre n'est vrai (non <math><mi>P</mi></math> et non <math><mi>Q</mi></math>)."
+  },
+  {
+    "id": "math-2de-ens-logique-0025",
+    "question": "Quel contre-exemple permet de démontrer que la proposition «\u00a0Tous les nombres premiers sont impairs\u00a0» est fausse\u00a0?",
+    "right": "Le nombre <math><mn>2</mn></math> (qui est premier et pair)",
+    "wrong": [
+      "Le nombre <math><mn>9</mn></math> (qui est impair mais non premier)",
+      "Le nombre <math><mn>3</mn></math> (qui est premier et impair)",
+      "Le nombre <math><mn>4</mn></math> (qui est pair et non premier)"
+    ],
+    "comment": "Un contre-exemple doit vérifier l'hypothèse («\u00a0être premier\u00a0») et contredire la conclusion («\u00a0être impair\u00a0») : <math><mn>2</mn></math> convient."
+  },
+  {
+    "id": "math-2de-ens-logique-0026",
+    "question": "Quel contre-exemple permet de montrer que la proposition «\u00a0Pour tout nombre réel <math><mi>x</mi></math>, <math><msup><mi>x</mi><mn>2</mn></msup><mo>&gt;</mo><mi>x</mi></math>\u00a0» est fausse\u00a0?",
+    "right": "<math><mi>x</mi><mo>=</mo><mn>0,5</mn></math> (car <math><msup><mn>0,5</mn><mn>2</mn></msup><mo>=</mo><mn>0,25</mn><mo>&lt;</mo><mn>0,5</mn></math>) ou <math><mi>x</mi><mo>=</mo><mn>0</mn></math> ou <math><mi>x</mi><mo>=</mo><mn>1</mn></math>",
+    "wrong": [
+      "<math><mi>x</mi><mo>=</mo><mn>2</mn></math>",
+      "<math><mi>x</mi><mo>=</mo><mo>-</mo><mn>3</mn></math>",
+      "<math><mi>x</mi><mo>=</mo><mn>10</mn></math>"
+    ],
+    "comment": "Entre <math><mn>0</mn></math> et <math><mn>1</mn></math>, mettre au carré diminue le nombre : pour <math><mi>x</mi><mo>=</mo><mn>0,5</mn></math>, <math><msup><mn>0,5</mn><mn>2</mn></msup><mo>=</mo><mn>0,25</mn></math>, qui n'est pas <math><mo>&gt;</mo><mn>0,5</mn></math>."
+  },
+  {
+    "id": "math-2de-ens-logique-0027",
+    "question": "Combien suffit-il d'exhiber de contre-exemples pour prouver qu'une proposition universelle («\u00a0Pour tout <math><mi>x</mi></math>, ...\u00a0») est fausse\u00a0?",
+    "right": "Un seul contre-exemple suffit",
+    "wrong": [
+      "Il faut en trouver au moins trois",
+      "Il faut montrer que la propriété est fausse pour tous les nombres sans exception",
+      "Un contre-exemple ne prouve jamais rien"
+    ],
+    "comment": "«\u00a0Pour tout\u00a0» signifie sans exception : un seul cas où cela échoue suffit à rendre l'affirmation fausse."
+  },
+  {
+    "id": "math-2de-ens-logique-0028",
+    "question": "Comment formule-t-on une implication entre deux propositions <math><mi>P</mi></math> et <math><mi>Q</mi></math>\u00a0?",
+    "right": "«\u00a0Si <math><mi>P</mi></math>, alors <math><mi>Q</mi></math>\u00a0» (notée <math><mi>P</mi><mo>⇒</mo><mi>Q</mi></math>)",
+    "wrong": [
+      "«\u00a0<math><mi>P</mi></math> si et seulement si <math><mi>Q</mi></math>\u00a0»",
+      "«\u00a0Si <math><mi>Q</mi></math>, alors <math><mi>P</mi></math>\u00a0»",
+      "«\u00a0<math><mi>P</mi></math> et <math><mi>Q</mi></math>\u00a0»"
+    ],
+    "comment": "L'implication <math><mi>P</mi><mo>⇒</mo><mi>Q</mi></math> se lit «\u00a0si <math><mi>P</mi></math> est vraie, alors <math><mi>Q</mi></math> est vraie\u00a0»."
+  },
+  {
+    "id": "math-2de-ens-logique-0029",
+    "question": "Quelle est la réciproque de l'implication «\u00a0Si <math><mi>P</mi></math>, alors <math><mi>Q</mi></math>\u00a0»\u00a0?",
+    "right": "«\u00a0Si <math><mi>Q</mi></math>, alors <math><mi>P</mi></math>\u00a0»",
+    "wrong": [
+      "«\u00a0Si non <math><mi>P</mi></math>, alors non <math><mi>Q</mi></math>\u00a0»",
+      "«\u00a0<math><mi>P</mi></math> et non <math><mi>Q</mi></math>\u00a0»",
+      "«\u00a0Si <math><mi>P</mi></math>, alors non <math><mi>Q</mi></math>\u00a0»"
+    ],
+    "comment": "Former la réciproque consiste simplement à inverser le sens de l'implication (<math><mi>P</mi></math> et <math><mi>Q</mi></math> échangent leurs places)."
+  },
+  {
+    "id": "math-2de-ens-logique-0030",
+    "question": "On considère l'implication vraie : «\u00a0Si <math><mi>A</mi><mi>B</mi><mi>C</mi><mi>D</mi></math> est un carré, alors <math><mi>A</mi><mi>B</mi><mi>C</mi><mi>D</mi></math> est un rectangle.\u00a0» Quelle est sa réciproque et est-elle vraie\u00a0?",
+    "right": "«\u00a0Si <math><mi>A</mi><mi>B</mi><mi>C</mi><mi>D</mi></math> est un rectangle, alors <math><mi>A</mi><mi>B</mi><mi>C</mi><mi>D</mi></math> est un carré.\u00a0» — Elle est fausse",
+    "wrong": [
+      "«\u00a0Si <math><mi>A</mi><mi>B</mi><mi>C</mi><mi>D</mi></math> est un rectangle, alors <math><mi>A</mi><mi>B</mi><mi>C</mi><mi>D</mi></math> est un carré.\u00a0» — Elle est vraie",
+      "«\u00a0Si <math><mi>A</mi><mi>B</mi><mi>C</mi><mi>D</mi></math> n'est pas un carré, alors ce n'est pas un rectangle.\u00a0» — Elle est vraie",
+      "«\u00a0<math><mi>A</mi><mi>B</mi><mi>C</mi><mi>D</mi></math> est un losange.\u00a0» — Elle est fausse"
+    ],
+    "comment": "Un rectangle n'a pas forcément quatre côtés de même longueur : il n'est donc pas toujours un carré."
+  },
+  {
+    "id": "math-2de-ens-logique-0031",
+    "question": "Quelle est la réciproque de «\u00a0Si <math><mi>x</mi><mo>=</mo><mn>3</mn></math>, alors <math><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>9</mn></math>\u00a0» et quelle est sa valeur de vérité (dans <math><mi>ℝ</mi></math>)\u00a0?",
+    "right": "«\u00a0Si <math><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>9</mn></math>, alors <math><mi>x</mi><mo>=</mo><mn>3</mn></math>\u00a0» — Elle est fausse (contre-exemple : <math><mi>x</mi><mo>=</mo><mo>-</mo><mn>3</mn></math>)",
+    "wrong": [
+      "«\u00a0Si <math><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>9</mn></math>, alors <math><mi>x</mi><mo>=</mo><mn>3</mn></math>\u00a0» — Elle est vraie",
+      "«\u00a0Si <math><mi>x</mi><mo>≠</mo><mn>3</mn></math>, alors <math><msup><mi>x</mi><mn>2</mn></msup><mo>≠</mo><mn>9</mn></math>\u00a0» — Elle est vraie",
+      "«\u00a0<math><mi>x</mi><mo>=</mo><mn>3</mn></math> et <math><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>9</mn></math>\u00a0» — Elle est vraie"
+    ],
+    "comment": "L'équation <math><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>9</mn></math> a deux solutions dans <math><mi>ℝ</mi></math> : <math><mn>3</mn></math> et <math><mo>-</mo><mn>3</mn></math>."
+  },
+  {
+    "id": "math-2de-ens-logique-0032",
+    "question": "Quand dit-on que deux propositions <math><mi>P</mi></math> et <math><mi>Q</mi></math> sont logiquement équivalentes (noté <math><mi>P</mi><mo>⇔</mo><mi>Q</mi></math>, «\u00a0<math><mi>P</mi></math> si et seulement si <math><mi>Q</mi></math>\u00a0»)\u00a0?",
+    "right": "Lorsque l'implication «\u00a0Si <math><mi>P</mi></math>, alors <math><mi>Q</mi></math>\u00a0» ET sa réciproque «\u00a0Si <math><mi>Q</mi></math>, alors <math><mi>P</mi></math>\u00a0» sont toutes les deux vraies",
+    "wrong": [
+      "Dès que «\u00a0Si <math><mi>P</mi></math>, alors <math><mi>Q</mi></math>\u00a0» est vraie",
+      "Lorsque <math><mi>P</mi></math> est vraie et <math><mi>Q</mi></math> est fausse",
+      "Uniquement lorsque <math><mi>P</mi></math> et <math><mi>Q</mi></math> sont écrites avec les mêmes lettres"
+    ],
+    "comment": "Une équivalence (<math><mo>⇔</mo></math>) fonctionne dans les deux sens : <math><mi>P</mi><mo>⇒</mo><mi>Q</mi></math> et <math><mi>Q</mi><mo>⇒</mo><mi>P</mi></math> sont vraies."
+  },
+  {
+    "id": "math-2de-ens-logique-0033",
+    "question": "Parmi les propositions suivantes concernant deux nombres réels <math><mi>a</mi></math> et <math><mi>b</mi></math>, laquelle est une équivalence vraie\u00a0?",
+    "right": "<math><mi>a</mi><mo>×</mo><mi>b</mi><mo>=</mo><mn>0</mn><mo>⇔</mo><mrow><mo>(</mo><mi>a</mi><mo>=</mo><mn>0</mn><mtext> ou </mtext><mi>b</mi><mo>=</mo><mn>0</mn><mo>)</mo></mrow></math>",
+    "wrong": [
+      "<math><msup><mi>a</mi><mn>2</mn></msup><mo>=</mo><msup><mi>b</mi><mn>2</mn></msup><mo>⇔</mo><mi>a</mi><mo>=</mo><mi>b</mi></math>",
+      "<math><mi>a</mi><mo>&gt;</mo><mn>2</mn><mo>⇔</mo><msup><mi>a</mi><mn>2</mn></msup><mo>&gt;</mo><mn>4</mn></math>",
+      "<math><mi>a</mi><mo>×</mo><mi>b</mi><mo>=</mo><mn>0</mn><mo>⇔</mo><mrow><mo>(</mo><mi>a</mi><mo>=</mo><mn>0</mn><mtext> et </mtext><mi>b</mi><mo>=</mo><mn>0</mn><mo>)</mo></mrow></math>"
+    ],
+    "comment": "C'est la règle du produit nul : un produit est nul si et seulement si l'un au moins des facteurs est nul."
+  },
+  {
+    "id": "math-2de-ens-logique-0034",
+    "question": "Dans l'implication vraie «\u00a0Si un quadrilatère est un losange, alors ses diagonales sont perpendiculaires\u00a0», quelle condition est suffisante et quelle condition est nécessaire\u00a0?",
+    "right": "«\u00a0Être un losange\u00a0» est une condition suffisante ; «\u00a0avoir des diagonales perpendiculaires\u00a0» est une condition nécessaire",
+    "wrong": [
+      "«\u00a0Être un losange\u00a0» est nécessaire et «\u00a0avoir des diagonales perpendiculaires\u00a0» est suffisante",
+      "Les deux conditions sont fausses",
+      "Les deux conditions sont équivalentes"
+    ],
+    "comment": "Dans <math><mi>P</mi><mo>⇒</mo><mi>Q</mi></math>, <math><mi>P</mi></math> suffit à garantir <math><mi>Q</mi></math> (suffisante), et <math><mi>Q</mi></math> est obligatoirement vrai si <math><mi>P</mi></math> l'est (nécessaire)."
+  },
+  {
+    "id": "math-2de-ens-logique-0035",
+    "question": "Laquelle de ces formulations exprime une quantification universelle\u00a0?",
+    "right": "«\u00a0Pour tout nombre réel <math><mi>x</mi></math>, <math><msup><mi>x</mi><mn>2</mn></msup><mo>≥</mo><mn>0</mn></math>.\u00a0»",
+    "wrong": [
+      "«\u00a0Il existe un nombre réel <math><mi>x</mi></math> tel que <math><mn>2</mn><mi>x</mi><mo>-</mo><mn>6</mn><mo>=</mo><mn>0</mn></math>.\u00a0»",
+      "«\u00a0Soit <math><mi>x</mi><mo>=</mo><mn>4</mn></math>.\u00a0»",
+      "«\u00a0Résoudre l'équation <math><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>4</mn></math>.\u00a0»"
+    ],
+    "comment": "«\u00a0Pour tout\u00a0» (ou «\u00a0quel que soit\u00a0») marque une quantification universelle portant sur tous les éléments de l'ensemble."
+  },
+  {
+    "id": "math-2de-ens-logique-0036",
+    "question": "Laquelle de ces formulations exprime une quantification existentielle\u00a0?",
+    "right": "«\u00a0Il existe au moins un entier naturel <math><mi>n</mi></math> tel que <math><msup><mi>n</mi><mn>2</mn></msup><mo>=</mo><mn>49</mn></math>.\u00a0»",
+    "wrong": [
+      "«\u00a0Quel que soit l'entier naturel <math><mi>n</mi></math>, <math><mi>n</mi><mo>≥</mo><mn>0</mn></math>.\u00a0»",
+      "«\u00a0Pour tout triangle rectangle, le théorème de Pythagore s'applique.\u00a0»",
+      "«\u00a0Tous les multiples de <math><mn>4</mn></math> sont pairs.\u00a0»"
+    ],
+    "comment": "«\u00a0Il existe au moins un...\u00a0» affirme la présence d'au moins un élément vérifiant la propriété (ici <math><mi>n</mi><mo>=</mo><mn>7</mn></math>)."
+  },
+  {
+    "id": "math-2de-ens-logique-0037",
+    "question": "Quelle est la valeur de vérité de la proposition existentielle : «\u00a0Il existe un nombre réel <math><mi>x</mi></math> tel que <math><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>1</mn><mo>=</mo><mn>0</mn></math>\u00a0»\u00a0?",
+    "right": "Fausse (car pour tout réel <math><mi>x</mi></math>, <math><msup><mi>x</mi><mn>2</mn></msup><mo>≥</mo><mn>0</mn></math>, donc <math><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>1</mn><mo>≥</mo><mn>1</mn><mo>&gt;</mo><mn>0</mn></math>)",
+    "wrong": [
+      "Vraie (pour <math><mi>x</mi><mo>=</mo><mo>-</mo><mn>1</mn></math>)",
+      "Vraie (pour <math><mi>x</mi><mo>=</mo><mn>0</mn></math>)",
+      "Indéterminée"
+    ],
+    "comment": "Un carré étant toujours positif ou nul dans <math><mi>ℝ</mi></math>, <math><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>1</mn></math> vaut au moins <math><mn>1</mn></math> et n'est jamais nul."
+  },
+  {
+    "id": "math-2de-ens-logique-0038",
+    "question": "Quelle est la négation de la proposition : «\u00a0Tous les élèves de la classe ont eu la moyenne\u00a0»\u00a0?",
+    "right": "«\u00a0Au moins un élève de la classe n'a pas eu la moyenne\u00a0»",
+    "wrong": [
+      "«\u00a0Aucun élève de la classe n'a eu la moyenne\u00a0»",
+      "«\u00a0Tous les élèves de la classe ont eu <math><mn>20</mn></math>\u00a0»",
+      "«\u00a0La moitié des élèves n'a pas eu la moyenne\u00a0»"
+    ],
+    "comment": "La négation de «\u00a0tous...\u00a0» n'est pas «\u00a0aucun...\u00a0», mais «\u00a0il existe au moins un... qui ne...\u00a0»."
+  },
+  {
+    "id": "math-2de-ens-logique-0039",
+    "question": "En quoi consiste un raisonnement par disjonction des cas\u00a0?",
+    "right": "À découper le problème en plusieurs cas couvrant toutes les situations possibles et à démontrer que la propriété est vraie dans chacun de ces cas",
+    "wrong": [
+      "À supposer que le résultat est faux pour aboutir à une contradiction",
+      "À vérifier la propriété sur un seul exemple numérique choisi au hasard",
+      "À remplacer une implication par sa réciproque"
+    ],
+    "comment": "Si l'on traite chaque cas possible sans en oublier aucun, la propriété est établie globalement."
+  },
+  {
+    "id": "math-2de-ens-logique-0040",
+    "question": "Pour démontrer que pour tout entier naturel <math><mi>n</mi></math>, le produit <math><mi>n</mi><mrow><mo>(</mo><mi>n</mi><mo>+</mo><mn>1</mn><mo>)</mo></mrow></math> est pair par disjonction des cas, quels deux cas étudie-t-on naturellement\u00a0?",
+    "right": "1er cas : <math><mi>n</mi></math> est pair ; 2e cas : <math><mi>n</mi></math> est impair (alors <math><mi>n</mi><mo>+</mo><mn>1</mn></math> est pair)",
+    "wrong": [
+      "1er cas : <math><mi>n</mi><mo>=</mo><mn>0</mn></math> ; 2e cas : <math><mi>n</mi><mo>=</mo><mn>1</mn></math>",
+      "1er cas : <math><mi>n</mi><mo>&gt;</mo><mn>10</mn></math> ; 2e cas : <math><mi>n</mi><mo>&gt;</mo><mn>100</mn></math>",
+      "1er cas : <math><mi>n</mi></math> est positif ; 2e cas : <math><mi>n</mi></math> est premier"
+    ],
+    "comment": "Tout entier est pair ou impair : dans les deux cas, l'un des deux facteurs (<math><mi>n</mi></math> ou <math><mi>n</mi><mo>+</mo><mn>1</mn></math>) est pair."
+  },
+  {
+    "id": "math-2de-ens-logique-0041",
+    "question": "Quel est le principe d'un raisonnement par l'absurde pour démontrer qu'une proposition <math><mi>P</mi></math> est vraie\u00a0?",
+    "right": "On suppose que <math><mi>P</mi></math> est fausse (on suppose «\u00a0non <math><mi>P</mi></math>\u00a0») et on montre par des déductions logiques que cela conduit à une contradiction (une absurdité), ce qui prouve que <math><mi>P</mi></math> est vraie",
+    "wrong": [
+      "On affirme que <math><mi>P</mi></math> est vraie sans justification",
+      "On montre que <math><mi>P</mi></math> est vraie pour <math><mi>n</mi><mo>=</mo><mn>1</mn></math> et <math><mi>n</mi><mo>=</mo><mn>2</mn></math>",
+      "On démontre la réciproque de <math><mi>P</mi></math>"
+    ],
+    "comment": "Si supposer «\u00a0non <math><mi>P</mi></math>\u00a0» mène à une impossibilité logique, alors <math><mi>P</mi></math> ne peut pas être fausse : elle est vraie."
+  },
+  {
+    "id": "math-2de-ens-logique-0042",
+    "question": "Pour démontrer par l'absurde que <math><mn>0</mn></math> n'admet pas d'inverse dans <math><mi>ℝ</mi></math>, quelle hypothèse de départ pose-t-on\u00a0?",
+    "right": "On suppose qu'il existe un nombre réel <math><mi>x</mi></math> tel que <math><mn>0</mn><mo>×</mo><mi>x</mi><mo>=</mo><mn>1</mn></math> (ce qui mène à la contradiction <math><mn>0</mn><mo>=</mo><mn>1</mn></math>)",
+    "wrong": [
+      "On suppose que <math><mn>1</mn><mo>×</mo><mn>1</mn><mo>=</mo><mn>1</mn></math>",
+      "On suppose que <math><mn>0</mn></math> est un entier naturel",
+      "On suppose que <math><mi>x</mi><mo>=</mo><mn>0</mn></math>"
+    ],
+    "comment": "On nie ce que l'on veut prouver : or <math><mn>0</mn><mo>×</mo><mi>x</mi><mo>=</mo><mn>0</mn></math> pour tout réel <math><mi>x</mi></math>, donc <math><mn>0</mn><mo>=</mo><mn>1</mn></math>, ce qui est absurde."
+  },
+  {
+    "id": "math-2de-ens-logique-0043",
+    "question": "Quel célèbre résultat du programme de seconde sur les nombres se démontre classiquement par l'absurde (en supposant qu'il s'écrit sous forme de fraction irréductible <math><mfrac><mi>p</mi><mi>q</mi></mfrac></math>)\u00a0?",
+    "right": "L'irrationalité de <math><msqrt><mn>2</mn></msqrt></math> (<math><msqrt><mn>2</mn></msqrt><mo>∉</mo><mi>ℚ</mi></math>)",
+    "wrong": [
+      "Le fait que <math><msqrt><mn>4</mn></msqrt><mo>=</mo><mn>2</mn></math>",
+      "Le fait que <math><mfrac><mn>1</mn><mn>3</mn></mfrac></math> est un nombre rationnel",
+      "Le fait que <math><mn>2</mn><mo>+</mo><mn>3</mn><mo>=</mo><mn>5</mn></math>"
+    ],
+    "comment": "En supposant <math><msqrt><mn>2</mn></msqrt><mo>=</mo><mfrac><mi>p</mi><mi>q</mi></mfrac></math> irréductible, on montre que <math><mi>p</mi></math> et <math><mi>q</mi></math> sont tous deux pairs, contredisant l'irréductibilité."
+  },
+  {
+    "id": "math-2de-ens-logique-0044",
+    "question": "Soient deux sous-ensembles <math><mi>A</mi></math> et <math><mi>B</mi></math> d'un ensemble <math><mi>E</mi></math>. Si <math><mi>A</mi><mo>⊂</mo><mi>B</mi></math>, que vaut leur intersection <math><mi>A</mi><mo>∩</mo><mi>B</mi></math>\u00a0?",
+    "right": "<math><mi>A</mi></math>",
+    "wrong": [
+      "<math><mi>B</mi></math>",
+      "<math><mo>∅</mo></math>",
+      "<math><mi>E</mi></math>"
+    ],
+    "comment": "Tout élément de <math><mi>A</mi></math> est déjà dans <math><mi>B</mi></math>, donc les éléments communs à <math><mi>A</mi></math> et <math><mi>B</mi></math> forment exactement <math><mi>A</mi></math>."
+  },
+  {
+    "id": "math-2de-ens-logique-0045",
+    "question": "Soient deux sous-ensembles <math><mi>A</mi></math> et <math><mi>B</mi></math> d'un ensemble <math><mi>E</mi></math>. Si <math><mi>A</mi><mo>⊂</mo><mi>B</mi></math>, que vaut leur réunion <math><mi>A</mi><mo>∪</mo><mi>B</mi></math>\u00a0?",
+    "right": "<math><mi>B</mi></math>",
+    "wrong": [
+      "<math><mi>A</mi></math>",
+      "<math><mo>∅</mo></math>",
+      "<math><mi>B</mi><mo>∖</mo><mi>A</mi></math>"
+    ],
+    "comment": "Puisque <math><mi>A</mi></math> est entièrement contenu dans <math><mi>B</mi></math>, réunir <math><mi>A</mi></math> et <math><mi>B</mi></math> ne rajoute aucun élément à <math><mi>B</mi></math>."
+  }
+]

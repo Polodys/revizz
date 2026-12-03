@@ -1,0 +1,547 @@
+[
+  {
+    "id": "maths-2de-geometrie-plane-0001",
+    "question": "Qu'est-ce que le projeté orthogonal d'un point <math><mi>M</mi></math> sur une droite <math><mi>d</mi></math>\u00a0?",
+    "right": "Le point d'intersection <math><mi>H</mi></math> de la droite <math><mi>d</mi></math> et de la perpendiculaire à <math><mi>d</mi></math> passant par <math><mi>M</mi></math>",
+    "wrong": [
+      "Le symétrique du point <math><mi>M</mi></math> par rapport à la droite <math><mi>d</mi></math>",
+      "Le milieu du segment reliant <math><mi>M</mi></math> à l'origine du repère",
+      "Le point de la droite <math><mi>d</mi></math> ayant la même abscisse que <math><mi>M</mi></math>"
+    ],
+    "comment": "Par définition, <math><mi>H</mi></math> est sur <math><mi>d</mi></math> et la droite <math><mrow><mo>(</mo><mi>MH</mi><mo>)</mo></mrow></math> est perpendiculaire à <math><mi>d</mi></math>."
+  },
+  {
+    "id": "maths-2de-geometrie-plane-0002",
+    "question": "Si un point <math><mi>M</mi></math> appartient déjà à une droite <math><mi>d</mi></math>, quel est son projeté orthogonal sur <math><mi>d</mi></math>\u00a0?",
+    "right": "Le point <math><mi>M</mi></math> lui-même",
+    "wrong": [
+      "Ce point n'a pas de projeté orthogonal",
+      "L'origine du repère",
+      "Un point situé à une distance de <math><mn>1</mn></math> unité de <math><mi>M</mi></math>"
+    ],
+    "comment": "Comme <math><mi>M</mi></math> est déjà sur <math><mi>d</mi></math>, la distance minimale de <math><mi>M</mi></math> à <math><mi>d</mi></math> vaut <math><mn>0</mn></math> et est atteinte en <math><mi>M</mi></math>."
+  },
+  {
+    "id": "maths-2de-geometrie-plane-0003",
+    "question": "Soit <math><mi>H</mi></math> le projeté orthogonal d'un point <math><mi>M</mi></math> sur une droite <math><mi>d</mi></math>. Quelle propriété fondamentale vérifie le point <math><mi>H</mi></math>\u00a0?",
+    "right": "<math><mi>H</mi></math> est le point de la droite <math><mi>d</mi></math> le plus proche du point <math><mi>M</mi></math>",
+    "wrong": [
+      "<math><mi>H</mi></math> est le point de la droite <math><mi>d</mi></math> le plus éloigné du point <math><mi>M</mi></math>",
+      "La distance <math><mi>MH</mi></math> est toujours égale à <math><mn>0</mn></math>",
+      "Pour tout point <math><mi>N</mi></math> de <math><mi>d</mi></math>, on a <math><mi>MN</mi><mo>≤</mo><mi>MH</mi></math>"
+    ],
+    "comment": "La distance d'un point à une droite est la plus courte distance entre ce point et un point de la droite : elle est réalisée en <math><mi>H</mi></math>."
+  },
+  {
+    "id": "maths-2de-geometrie-plane-0004",
+    "question": "Dans un triangle <math><mi>ABC</mi></math>, quel est le projeté orthogonal du sommet <math><mi>A</mi></math> sur la droite <math><mrow><mo>(</mo><mi>BC</mi><mo>)</mo></mrow></math>\u00a0?",
+    "right": "Le pied de la hauteur issue de <math><mi>A</mi></math>",
+    "wrong": [
+      "Le milieu du segment <math><mrow><mo>[</mo><mi>BC</mi><mo>]</mo></mrow></math>",
+      "Le pied de la bissectrice issue de <math><mi>A</mi></math>",
+      "Le centre du cercle circonscrit au triangle"
+    ],
+    "comment": "La hauteur issue de <math><mi>A</mi></math> est la droite passant par <math><mi>A</mi></math> et perpendiculaire à <math><mrow><mo>(</mo><mi>BC</mi><mo>)</mo></mrow></math> ; son intersection avec <math><mrow><mo>(</mo><mi>BC</mi><mo>)</mo></mrow></math> en est le pied."
+  },
+  {
+    "id": "maths-2de-geometrie-plane-0005",
+    "question": "Dans un triangle <math><mi>ABC</mi></math> rectangle en <math><mi>B</mi></math>, quel est le projeté orthogonal du point <math><mi>A</mi></math> sur la droite <math><mrow><mo>(</mo><mi>BC</mi><mo>)</mo></mrow></math>\u00a0?",
+    "right": "Le point <math><mi>B</mi></math>",
+    "wrong": [
+      "Le point <math><mi>C</mi></math>",
+      "Le milieu du segment <math><mrow><mo>[</mo><mi>AC</mi><mo>]</mo></mrow></math>",
+      "Le milieu du segment <math><mrow><mo>[</mo><mi>BC</mi><mo>]</mo></mrow></math>"
+    ],
+    "comment": "Le triangle étant rectangle en <math><mi>B</mi></math>, la droite <math><mrow><mo>(</mo><mi>AB</mi><mo>)</mo></mrow></math> est perpendiculaire à <math><mrow><mo>(</mo><mi>BC</mi><mo>)</mo></mrow></math> et coupe <math><mrow><mo>(</mo><mi>BC</mi><mo>)</mo></mrow></math> en <math><mi>B</mi></math>."
+  },
+  {
+    "id": "maths-2de-geometrie-plane-0006",
+    "question": "Dans un repère orthonormé, quel est le projeté orthogonal du point <math><mi>M</mi><mrow><mo>(</mo><mn>4</mn><mo>\u00a0;</mo><mo>-</mo><mn>3</mn><mo>)</mo></mrow></math> sur l'axe des abscisses\u00a0?",
+    "right": "Le point de coordonnées <math><mrow><mo>(</mo><mn>4</mn><mo>\u00a0;</mo><mn>0</mn><mo>)</mo></mrow></math>",
+    "wrong": [
+      "Le point de coordonnées <math><mrow><mo>(</mo><mn>0</mn><mo>\u00a0;</mo><mo>-</mo><mn>3</mn><mo>)</mo></mrow></math>",
+      "Le point de coordonnées <math><mrow><mo>(</mo><mo>-</mo><mn>4</mn><mo>\u00a0;</mo><mn>0</mn><mo>)</mo></mrow></math>",
+      "Le point de coordonnées <math><mrow><mo>(</mo><mn>4</mn><mo>\u00a0;</mo><mn>3</mn><mo>)</mo></mrow></math>"
+    ],
+    "comment": "La projection orthogonale sur l'axe des abscisses conserve l'abscisse (<math><mn>4</mn></math>) et met l'ordonnée à <math><mn>0</mn></math>."
+  },
+  {
+    "id": "maths-2de-geometrie-plane-0007",
+    "question": "Dans un repère orthonormé, quel est le projeté orthogonal du point <math><mi>N</mi><mrow><mo>(</mo><mo>-</mo><mn>2</mn><mo>\u00a0;</mo><mn>5</mn><mo>)</mo></mrow></math> sur l'axe des ordonnées\u00a0?",
+    "right": "Le point de coordonnées <math><mrow><mo>(</mo><mn>0</mn><mo>\u00a0;</mo><mn>5</mn><mo>)</mo></mrow></math>",
+    "wrong": [
+      "Le point de coordonnées <math><mrow><mo>(</mo><mo>-</mo><mn>2</mn><mo>\u00a0;</mo><mn>0</mn><mo>)</mo></mrow></math>",
+      "Le point de coordonnées <math><mrow><mo>(</mo><mn>0</mn><mo>\u00a0;</mo><mo>-</mo><mn>5</mn><mo>)</mo></mrow></math>",
+      "Le point de coordonnées <math><mrow><mo>(</mo><mn>2</mn><mo>\u00a0;</mo><mn>5</mn><mo>)</mo></mrow></math>"
+    ],
+    "comment": "La projection orthogonale sur l'axe des ordonnées met l'abscisse à <math><mn>0</mn></math> et conserve l'ordonnée (<math><mn>5</mn></math>)."
+  },
+  {
+    "id": "maths-2de-geometrie-plane-0008",
+    "question": "Si <math><mi>H</mi></math> est le projeté orthogonal de <math><mi>M</mi></math> sur une droite <math><mi>d</mi></math> et <math><mi>N</mi></math> est un point de <math><mi>d</mi></math> distinct de <math><mi>H</mi></math>, quelle inégalité est toujours vraie\u00a0?",
+    "right": "<math><mi>MH</mi><mo>&lt;</mo><mi>MN</mi></math>",
+    "wrong": [
+      "<math><mi>MN</mi><mo>&lt;</mo><mi>MH</mi></math>",
+      "<math><mi>MH</mi><mo>=</mo><mi>MN</mi></math>",
+      "<math><mi>MH</mi><mo>&gt;</mo><mi>MN</mi><mo>+</mo><mi>HN</mi></math>"
+    ],
+    "comment": "Dans le triangle <math><mi>MHN</mi></math> rectangle en <math><mi>H</mi></math>, l'hypoténuse <math><mrow><mo>[</mo><mi>MN</mi><mo>]</mo></mrow></math> est strictement plus longue que le côté <math><mrow><mo>[</mo><mi>MH</mi><mo>]</mo></mrow></math>."
+  },
+  {
+    "id": "maths-2de-geometrie-plane-0009",
+    "question": "Dans un repère quelconque, quelles sont les coordonnées du milieu <math><mi>I</mi></math> du segment <math><mrow><mo>[</mo><mi>AB</mi><mo>]</mo></mrow></math> avec <math><mi>A</mi><mrow><mo>(</mo><msub><mi>x</mi><mi>A</mi></msub><mo>\u00a0;</mo><msub><mi>y</mi><mi>A</mi></msub><mo>)</mo></mrow></math> et <math><mi>B</mi><mrow><mo>(</mo><msub><mi>x</mi><mi>B</mi></msub><mo>\u00a0;</mo><msub><mi>y</mi><mi>B</mi></msub><mo>)</mo></mrow></math>\u00a0?",
+    "right": "<math><mrow><mo>(</mo><mfrac><mrow><msub><mi>x</mi><mi>A</mi></msub><mo>+</mo><msub><mi>x</mi><mi>B</mi></msub></mrow><mn>2</mn></mfrac><mo>\u00a0;</mo><mfrac><mrow><msub><mi>y</mi><mi>A</mi></msub><mo>+</mo><msub><mi>y</mi><mi>B</mi></msub></mrow><mn>2</mn></mfrac><mo>)</mo></mrow></math>",
+    "wrong": [
+      "<math><mrow><mo>(</mo><mfrac><mrow><msub><mi>x</mi><mi>B</mi></msub><mo>-</mo><msub><mi>x</mi><mi>A</mi></msub></mrow><mn>2</mn></mfrac><mo>\u00a0;</mo><mfrac><mrow><msub><mi>y</mi><mi>B</mi></msub><mo>-</mo><msub><mi>y</mi><mi>A</mi></msub></mrow><mn>2</mn></mfrac><mo>)</mo></mrow></math>",
+      "<math><mrow><mo>(</mo><msub><mi>x</mi><mi>A</mi></msub><mo>+</mo><msub><mi>x</mi><mi>B</mi></msub><mo>\u00a0;</mo><msub><mi>y</mi><mi>A</mi></msub><mo>+</mo><msub><mi>y</mi><mi>B</mi></msub><mo>)</mo></mrow></math>",
+      "<math><mrow><mo>(</mo><mfrac><mrow><msub><mi>x</mi><mi>A</mi></msub><mo>×</mo><msub><mi>x</mi><mi>B</mi></msub></mrow><mn>2</mn></mfrac><mo>\u00a0;</mo><mfrac><mrow><msub><mi>y</mi><mi>A</mi></msub><mo>×</mo><msub><mi>y</mi><mi>B</mi></msub></mrow><mn>2</mn></mfrac><mo>)</mo></mrow></math>"
+    ],
+    "comment": "Les coordonnées du milieu sont les moyennes (demi-sommes) des abscisses et des ordonnées de <math><mi>A</mi></math> et <math><mi>B</mi></math>."
+  },
+  {
+    "id": "maths-2de-geometrie-plane-0010",
+    "question": "On donne <math><mi>A</mi><mrow><mo>(</mo><mo>-</mo><mn>4</mn><mo>\u00a0;</mo><mn>6</mn><mo>)</mo></mrow></math> et <math><mi>B</mi><mrow><mo>(</mo><mn>2</mn><mo>\u00a0;</mo><mo>-</mo><mn>2</mn><mo>)</mo></mrow></math>. Quelles sont les coordonnées du milieu <math><mi>I</mi></math> de <math><mrow><mo>[</mo><mi>AB</mi><mo>]</mo></mrow></math>\u00a0?",
+    "right": "<math><mrow><mo>(</mo><mo>-</mo><mn>1</mn><mo>\u00a0;</mo><mn>2</mn><mo>)</mo></mrow></math>",
+    "wrong": [
+      "<math><mrow><mo>(</mo><mn>3</mn><mo>\u00a0;</mo><mo>-</mo><mn>4</mn><mo>)</mo></mrow></math>",
+      "<math><mrow><mo>(</mo><mo>-</mo><mn>2</mn><mo>\u00a0;</mo><mn>4</mn><mo>)</mo></mrow></math>",
+      "<math><mrow><mo>(</mo><mo>-</mo><mn>3</mn><mo>\u00a0;</mo><mn>4</mn><mo>)</mo></mrow></math>"
+    ],
+    "comment": "<math><msub><mi>x</mi><mi>I</mi></msub><mo>=</mo><mfrac><mrow><mo>-</mo><mn>4</mn><mo>+</mo><mn>2</mn></mrow><mn>2</mn></mfrac><mo>=</mo><mo>-</mo><mn>1</mn></math> et <math><msub><mi>y</mi><mi>I</mi></msub><mo>=</mo><mfrac><mrow><mn>6</mn><mo>+</mo><mrow><mo>(</mo><mo>-</mo><mn>2</mn><mo>)</mo></mrow></mrow><mn>2</mn></mfrac><mo>=</mo><mn>2</mn></math>."
+  },
+  {
+    "id": "maths-2de-geometrie-plane-0011",
+    "question": "On donne <math><mi>A</mi><mrow><mo>(</mo><mn>1</mn><mo>\u00a0;</mo><mn>3</mn><mo>)</mo></mrow></math> et le milieu <math><mi>I</mi><mrow><mo>(</mo><mn>4</mn><mo>\u00a0;</mo><mn>1</mn><mo>)</mo></mrow></math> du segment <math><mrow><mo>[</mo><mi>AB</mi><mo>]</mo></mrow></math>. Quelles sont les coordonnées du point <math><mi>B</mi></math>\u00a0?",
+    "right": "<math><mrow><mo>(</mo><mn>7</mn><mo>\u00a0;</mo><mo>-</mo><mn>1</mn><mo>)</mo></mrow></math>",
+    "wrong": [
+      "<math><mrow><mo>(</mo><mn>2,5</mn><mo>\u00a0;</mo><mn>2</mn><mo>)</mo></mrow></math>",
+      "<math><mrow><mo>(</mo><mn>3</mn><mo>\u00a0;</mo><mo>-</mo><mn>2</mn><mo>)</mo></mrow></math>",
+      "<math><mrow><mo>(</mo><mo>-</mo><mn>2</mn><mo>\u00a0;</mo><mn>5</mn><mo>)</mo></mrow></math>"
+    ],
+    "comment": "On a <math><msub><mi>x</mi><mi>B</mi></msub><mo>=</mo><mn>2</mn><msub><mi>x</mi><mi>I</mi></msub><mo>-</mo><msub><mi>x</mi><mi>A</mi></msub><mo>=</mo><mn>8</mn><mo>-</mo><mn>1</mn><mo>=</mo><mn>7</mn></math> et <math><msub><mi>y</mi><mi>B</mi></msub><mo>=</mo><mn>2</mn><msub><mi>y</mi><mi>I</mi></msub><mo>-</mo><msub><mi>y</mi><mi>A</mi></msub><mo>=</mo><mn>2</mn><mo>-</mo><mn>3</mn><mo>=</mo><mo>-</mo><mn>1</mn></math>."
+  },
+  {
+    "id": "maths-2de-geometrie-plane-0012",
+    "question": "Dans un repère orthonormé, quelle est la formule de la distance <math><mi>AB</mi></math> entre <math><mi>A</mi><mrow><mo>(</mo><msub><mi>x</mi><mi>A</mi></msub><mo>\u00a0;</mo><msub><mi>y</mi><mi>A</mi></msub><mo>)</mo></mrow></math> et <math><mi>B</mi><mrow><mo>(</mo><msub><mi>x</mi><mi>B</mi></msub><mo>\u00a0;</mo><msub><mi>y</mi><mi>B</mi></msub><mo>)</mo></mrow></math>\u00a0?",
+    "right": "<math><mi>AB</mi><mo>=</mo><msqrt><msup><mrow><mo>(</mo><msub><mi>x</mi><mi>B</mi></msub><mo>-</mo><msub><mi>x</mi><mi>A</mi></msub><mo>)</mo></mrow><mn>2</mn></msup><mo>+</mo><msup><mrow><mo>(</mo><msub><mi>y</mi><mi>B</mi></msub><mo>-</mo><msub><mi>y</mi><mi>A</mi></msub><mo>)</mo></mrow><mn>2</mn></msup></msqrt></math>",
+    "wrong": [
+      "<math><mi>AB</mi><mo>=</mo><mrow><mo>(</mo><msub><mi>x</mi><mi>B</mi></msub><mo>-</mo><msub><mi>x</mi><mi>A</mi></msub><mo>)</mo></mrow><mo>+</mo><mrow><mo>(</mo><msub><mi>y</mi><mi>B</mi></msub><mo>-</mo><msub><mi>y</mi><mi>A</mi></msub><mo>)</mo></mrow></math>",
+      "<math><mi>AB</mi><mo>=</mo><msqrt><msup><mrow><mo>(</mo><msub><mi>x</mi><mi>B</mi></msub><mo>+</mo><msub><mi>x</mi><mi>A</mi></msub><mo>)</mo></mrow><mn>2</mn></msup><mo>+</mo><msup><mrow><mo>(</mo><msub><mi>y</mi><mi>B</mi></msub><mo>+</mo><msub><mi>y</mi><mi>A</mi></msub><mo>)</mo></mrow><mn>2</mn></msup></msqrt></math>",
+      "<math><mi>AB</mi><mo>=</mo><msup><mrow><mo>(</mo><msub><mi>x</mi><mi>B</mi></msub><mo>-</mo><msub><mi>x</mi><mi>A</mi></msub><mo>)</mo></mrow><mn>2</mn></msup><mo>+</mo><msup><mrow><mo>(</mo><msub><mi>y</mi><mi>B</mi></msub><mo>-</mo><msub><mi>y</mi><mi>A</mi></msub><mo>)</mo></mrow><mn>2</mn></msup></math>"
+    ],
+    "comment": "C'est une application du théorème de Pythagore : on prend la racine carrée de la somme des carrés des écarts en abscisse et en ordonnée."
+  },
+  {
+    "id": "maths-2de-geometrie-plane-0013",
+    "question": "Vrai ou faux\u00a0? La formule <math><mi>AB</mi><mo>=</mo><msqrt><msup><mrow><mo>(</mo><msub><mi>x</mi><mi>B</mi></msub><mo>-</mo><msub><mi>x</mi><mi>A</mi></msub><mo>)</mo></mrow><mn>2</mn></msup><mo>+</mo><msup><mrow><mo>(</mo><msub><mi>y</mi><mi>B</mi></msub><mo>-</mo><msub><mi>y</mi><mi>A</mi></msub><mo>)</mo></mrow><mn>2</mn></msup></msqrt></math> est valable dans n'importe quel repère, même non orthonormé.",
+    "right": "Faux",
+    "wrong": [
+      "Vrai"
+    ],
+    "comment": "Elle nécessite un repère orthonormé pour que les axes soient perpendiculaires et gradués avec la même unité."
+  },
+  {
+    "id": "maths-2de-geometrie-plane-0014",
+    "question": "Dans un repère orthonormé, on donne <math><mi>A</mi><mrow><mo>(</mo><mn>1</mn><mo>\u00a0;</mo><mn>2</mn><mo>)</mo></mrow></math> et <math><mi>B</mi><mrow><mo>(</mo><mn>4</mn><mo>\u00a0;</mo><mn>6</mn><mo>)</mo></mrow></math>. Quelle est la distance <math><mi>AB</mi></math>\u00a0?",
+    "right": "<math><mn>5</mn></math>",
+    "wrong": [
+      "<math><mn>25</mn></math>",
+      "<math><mn>7</mn></math>",
+      "<math><msqrt><mn>7</mn></msqrt></math>"
+    ],
+    "comment": "<math><mi>AB</mi><mo>=</mo><msqrt><msup><mrow><mo>(</mo><mn>4</mn><mo>-</mo><mn>1</mn><mo>)</mo></mrow><mn>2</mn></msup><mo>+</mo><msup><mrow><mo>(</mo><mn>6</mn><mo>-</mo><mn>2</mn><mo>)</mo></mrow><mn>2</mn></msup></msqrt><mo>=</mo><msqrt><msup><mn>3</mn><mn>2</mn></msup><mo>+</mo><msup><mn>4</mn><mn>2</mn></msup></msqrt><mo>=</mo><msqrt><mn>25</mn></msqrt><mo>=</mo><mn>5</mn></math>."
+  },
+  {
+    "id": "maths-2de-geometrie-plane-0015",
+    "question": "Dans un repère orthonormé, on donne <math><mi>C</mi><mrow><mo>(</mo><mo>-</mo><mn>2</mn><mo>\u00a0;</mo><mn>3</mn><mo>)</mo></mrow></math> et <math><mi>D</mi><mrow><mo>(</mo><mn>1</mn><mo>\u00a0;</mo><mn>1</mn><mo>)</mo></mrow></math>. Quelle est la distance <math><mi>CD</mi></math>\u00a0?",
+    "right": "<math><msqrt><mn>13</mn></msqrt></math>",
+    "wrong": [
+      "<math><mn>13</mn></math>",
+      "<math><mn>5</mn></math>",
+      "<math><msqrt><mn>5</mn></msqrt></math>"
+    ],
+    "comment": "<math><mi>CD</mi><mo>=</mo><msqrt><msup><mrow><mo>(</mo><mn>1</mn><mo>-</mo><mrow><mo>(</mo><mo>-</mo><mn>2</mn><mo>)</mo></mrow><mo>)</mo></mrow><mn>2</mn></msup><mo>+</mo><msup><mrow><mo>(</mo><mn>1</mn><mo>-</mo><mn>3</mn><mo>)</mo></mrow><mn>2</mn></msup></msqrt><mo>=</mo><msqrt><msup><mn>3</mn><mn>2</mn></msup><mo>+</mo><msup><mrow><mo>(</mo><mo>-</mo><mn>2</mn><mo>)</mo></mrow><mn>2</mn></msup></msqrt><mo>=</mo><msqrt><mn>13</mn></msqrt></math>."
+  },
+  {
+    "id": "maths-2de-geometrie-plane-0016",
+    "question": "Dans un repère orthonormé, un cercle de centre <math><mi>O</mi><mrow><mo>(</mo><mn>0</mn><mo>\u00a0;</mo><mn>0</mn><mo>)</mo></mrow></math> et de rayon <math><mn>5</mn></math> passe-t-il par le point <math><mi>M</mi><mrow><mo>(</mo><mo>-</mo><mn>3</mn><mo>\u00a0;</mo><mn>4</mn><mo>)</mo></mrow></math>\u00a0?",
+    "right": "Oui, car <math><mi>OM</mi><mo>=</mo><msqrt><msup><mrow><mo>(</mo><mo>-</mo><mn>3</mn><mo>)</mo></mrow><mn>2</mn></msup><mo>+</mo><msup><mn>4</mn><mn>2</mn></msup></msqrt><mo>=</mo><mn>5</mn></math>",
+    "wrong": [
+      "Non, car <math><mo>-</mo><mn>3</mn><mo>+</mo><mn>4</mn><mo>=</mo><mn>1</mn><mo>≠</mo><mn>5</mn></math>",
+      "Non, car l'abscisse du point est négative",
+      "Oui, car <math><mn>3</mn><mo>+</mo><mn>4</mn><mo>=</mo><mn>7</mn><mo>&gt;</mo><mn>5</mn></math>"
+    ],
+    "comment": "Un point appartient au cercle de centre <math><mi>O</mi></math> et de rayon <math><mn>5</mn></math> si et seulement si <math><mi>OM</mi><mo>=</mo><mn>5</mn></math>, ce qui est vérifié ici."
+  },
+  {
+    "id": "maths-2de-geometrie-plane-0017",
+    "question": "Pour tout angle aigu <math><mi>α</mi></math> d'un triangle rectangle, quelle relation trigonométrique lie <math><mi>cos</mi><mrow><mo>(</mo><mi>α</mi><mo>)</mo></mrow></math> et <math><mi>sin</mi><mrow><mo>(</mo><mi>α</mi><mo>)</mo></mrow></math>\u00a0?",
+    "right": "<math><msup><mi>cos</mi><mn>2</mn></msup><mrow><mo>(</mo><mi>α</mi><mo>)</mo></mrow><mo>+</mo><msup><mi>sin</mi><mn>2</mn></msup><mrow><mo>(</mo><mi>α</mi><mo>)</mo></mrow><mo>=</mo><mn>1</mn></math>",
+    "wrong": [
+      "<math><mi>cos</mi><mrow><mo>(</mo><mi>α</mi><mo>)</mo></mrow><mo>+</mo><mi>sin</mi><mrow><mo>(</mo><mi>α</mi><mo>)</mo></mrow><mo>=</mo><mn>1</mn></math>",
+      "<math><msup><mi>cos</mi><mn>2</mn></msup><mrow><mo>(</mo><mi>α</mi><mo>)</mo></mrow><mo>-</mo><msup><mi>sin</mi><mn>2</mn></msup><mrow><mo>(</mo><mi>α</mi><mo>)</mo></mrow><mo>=</mo><mn>1</mn></math>",
+      "<math><msup><mi>cos</mi><mn>2</mn></msup><mrow><mo>(</mo><mi>α</mi><mo>)</mo></mrow><mo>×</mo><msup><mi>sin</mi><mn>2</mn></msup><mrow><mo>(</mo><mi>α</mi><mo>)</mo></mrow><mo>=</mo><mn>1</mn></math>"
+    ],
+    "comment": "C'est l'identité trigonométrique fondamentale : la somme des carrés du cosinus et du sinus vaut toujours <math><mn>1</mn></math>."
+  },
+  {
+    "id": "maths-2de-geometrie-plane-0018",
+    "question": "Sachant que <math><mi>α</mi></math> est un angle aigu et que <math><mi>cos</mi><mrow><mo>(</mo><mi>α</mi><mo>)</mo></mrow><mo>=</mo><mn>0,6</mn></math>, quelle est la valeur exacte de <math><mi>sin</mi><mrow><mo>(</mo><mi>α</mi><mo>)</mo></mrow></math>\u00a0?",
+    "right": "<math><mn>0,8</mn></math>",
+    "wrong": [
+      "<math><mn>0,4</mn></math>",
+      "<math><mn>0,64</mn></math>",
+      "<math><mo>-</mo><mn>0,8</mn></math>"
+    ],
+    "comment": "<math><msup><mi>sin</mi><mn>2</mn></msup><mrow><mo>(</mo><mi>α</mi><mo>)</mo></mrow><mo>=</mo><mn>1</mn><mo>-</mo><msup><mn>0,6</mn><mn>2</mn></msup><mo>=</mo><mn>0,64</mn></math> ; comme <math><mi>α</mi></math> est aigu, <math><mi>sin</mi><mrow><mo>(</mo><mi>α</mi><mo>)</mo></mrow><mo>&gt;</mo><mn>0</mn></math>, donc <math><mi>sin</mi><mrow><mo>(</mo><mi>α</mi><mo>)</mo></mrow><mo>=</mo><mn>0,8</mn></math>."
+  },
+  {
+    "id": "maths-2de-geometrie-plane-0019",
+    "question": "Sachant que <math><mi>α</mi></math> est un angle aigu et que <math><mi>sin</mi><mrow><mo>(</mo><mi>α</mi><mo>)</mo></mrow><mo>=</mo><mfrac><mn>3</mn><mn>5</mn></mfrac></math>, que vaut <math><mi>cos</mi><mrow><mo>(</mo><mi>α</mi><mo>)</mo></mrow></math>\u00a0?",
+    "right": "<math><mfrac><mn>4</mn><mn>5</mn></mfrac></math>",
+    "wrong": [
+      "<math><mfrac><mn>2</mn><mn>5</mn></mfrac></math>",
+      "<math><mfrac><mn>16</mn><mn>25</mn></mfrac></math>",
+      "<math><mfrac><mn>5</mn><mn>4</mn></mfrac></math>"
+    ],
+    "comment": "<math><msup><mi>cos</mi><mn>2</mn></msup><mrow><mo>(</mo><mi>α</mi><mo>)</mo></mrow><mo>=</mo><mn>1</mn><mo>-</mo><msup><mrow><mo>(</mo><mfrac><mn>3</mn><mn>5</mn></mfrac><mo>)</mo></mrow><mn>2</mn></msup><mo>=</mo><mfrac><mn>16</mn><mn>25</mn></mfrac></math> et <math><mi>cos</mi><mrow><mo>(</mo><mi>α</mi><mo>)</mo></mrow><mo>&gt;</mo><mn>0</mn></math>, d'où <math><mi>cos</mi><mrow><mo>(</mo><mi>α</mi><mo>)</mo></mrow><mo>=</mo><mfrac><mn>4</mn><mn>5</mn></mfrac></math>."
+  },
+  {
+    "id": "maths-2de-geometrie-plane-0020",
+    "question": "Pour un angle aigu <math><mi>α</mi></math>, comment s'exprime <math><mi>tan</mi><mrow><mo>(</mo><mi>α</mi><mo>)</mo></mrow></math> en fonction de <math><mi>sin</mi><mrow><mo>(</mo><mi>α</mi><mo>)</mo></mrow></math> et <math><mi>cos</mi><mrow><mo>(</mo><mi>α</mi><mo>)</mo></mrow></math>\u00a0?",
+    "right": "<math><mi>tan</mi><mrow><mo>(</mo><mi>α</mi><mo>)</mo></mrow><mo>=</mo><mfrac><mrow><mi>sin</mi><mrow><mo>(</mo><mi>α</mi><mo>)</mo></mrow></mrow><mrow><mi>cos</mi><mrow><mo>(</mo><mi>α</mi><mo>)</mo></mrow></mrow></mfrac></math>",
+    "wrong": [
+      "<math><mi>tan</mi><mrow><mo>(</mo><mi>α</mi><mo>)</mo></mrow><mo>=</mo><mfrac><mrow><mi>cos</mi><mrow><mo>(</mo><mi>α</mi><mo>)</mo></mrow></mrow><mrow><mi>sin</mi><mrow><mo>(</mo><mi>α</mi><mo>)</mo></mrow></mrow></mfrac></math>",
+      "<math><mi>tan</mi><mrow><mo>(</mo><mi>α</mi><mo>)</mo></mrow><mo>=</mo><mi>sin</mi><mrow><mo>(</mo><mi>α</mi><mo>)</mo></mrow><mo>×</mo><mi>cos</mi><mrow><mo>(</mo><mi>α</mi><mo>)</mo></mrow></math>",
+      "<math><mi>tan</mi><mrow><mo>(</mo><mi>α</mi><mo>)</mo></mrow><mo>=</mo><mn>1</mn><mo>-</mo><mi>cos</mi><mrow><mo>(</mo><mi>α</mi><mo>)</mo></mrow></math>"
+    ],
+    "comment": "Dans un triangle rectangle, <math><mfrac><mrow><mi>sin</mi><mrow><mo>(</mo><mi>α</mi><mo>)</mo></mrow></mrow><mrow><mi>cos</mi><mrow><mo>(</mo><mi>α</mi><mo>)</mo></mrow></mrow></mfrac><mo>=</mo><mfrac><mrow><mtext>opposé</mtext><mo>/</mo><mtext>hypoténuse</mtext></mrow><mrow><mtext>adjacent</mtext><mo>/</mo><mtext>hypoténuse</mtext></mrow></mfrac><mo>=</mo><mfrac><mtext>opposé</mtext><mtext>adjacent</mtext></mfrac><mo>=</mo><mi>tan</mi><mrow><mo>(</mo><mi>α</mi><mo>)</mo></mrow></math>."
+  },
+  {
+    "id": "maths-2de-geometrie-plane-0021",
+    "question": "Quelle est la valeur exacte de <math><mi>cos</mi><mrow><mo>(</mo><mn>60</mn><mtext>\u00a0</mtext><mo>°</mo><mo>)</mo></mrow></math>\u00a0?",
+    "right": "<math><mfrac><mn>1</mn><mn>2</mn></mfrac></math>",
+    "wrong": [
+      "<math><mfrac><msqrt><mn>3</mn></msqrt><mn>2</mn></mfrac></math>",
+      "<math><mfrac><msqrt><mn>2</mn></msqrt><mn>2</mn></mfrac></math>",
+      "<math><mn>1</mn></math>"
+    ],
+    "comment": "Dans un triangle équilatéral de côté <math><mn>1</mn></math>, la hauteur coupe le côté opposé en son milieu de longueur <math><mfrac><mn>1</mn><mn>2</mn></mfrac></math>, ce qui donne <math><mi>cos</mi><mrow><mo>(</mo><mn>60</mn><mo>°</mo><mo>)</mo></mrow><mo>=</mo><mfrac><mn>1</mn><mn>2</mn></mfrac></math>."
+  },
+  {
+    "id": "maths-2de-geometrie-plane-0022",
+    "question": "Quelle est la valeur exacte de <math><mi>sin</mi><mrow><mo>(</mo><mn>45</mn><mtext>\u00a0</mtext><mo>°</mo><mo>)</mo></mrow></math>\u00a0?",
+    "right": "<math><mfrac><msqrt><mn>2</mn></msqrt><mn>2</mn></mfrac></math>",
+    "wrong": [
+      "<math><mfrac><mn>1</mn><mn>2</mn></mfrac></math>",
+      "<math><mfrac><msqrt><mn>3</mn></msqrt><mn>2</mn></mfrac></math>",
+      "<math><mn>1</mn></math>"
+    ],
+    "comment": "C'est une valeur remarquable à connaître : <math><mi>sin</mi><mrow><mo>(</mo><mn>45</mn><mo>°</mo><mo>)</mo></mrow><mo>=</mo><mi>cos</mi><mrow><mo>(</mo><mn>45</mn><mo>°</mo><mo>)</mo></mrow><mo>=</mo><mfrac><msqrt><mn>2</mn></msqrt><mn>2</mn></mfrac></math>."
+  },
+  {
+    "id": "maths-2de-geometrie-plane-0023",
+    "question": "Quelle est la valeur exacte de <math><mi>sin</mi><mrow><mo>(</mo><mn>60</mn><mtext>\u00a0</mtext><mo>°</mo><mo>)</mo></mrow></math>\u00a0?",
+    "right": "<math><mfrac><msqrt><mn>3</mn></msqrt><mn>2</mn></mfrac></math>",
+    "wrong": [
+      "<math><mfrac><mn>1</mn><mn>2</mn></mfrac></math>",
+      "<math><mfrac><msqrt><mn>2</mn></msqrt><mn>2</mn></mfrac></math>",
+      "<math><msqrt><mn>3</mn></msqrt></math>"
+    ],
+    "comment": "C'est une valeur remarquable à retenir : <math><mi>sin</mi><mrow><mo>(</mo><mn>60</mn><mo>°</mo><mo>)</mo></mrow><mo>=</mo><mfrac><msqrt><mn>3</mn></msqrt><mn>2</mn></mfrac></math>."
+  },
+  {
+    "id": "maths-2de-geometrie-plane-0024",
+    "question": "Quelle est la valeur exacte de <math><mi>tan</mi><mrow><mo>(</mo><mn>45</mn><mtext>\u00a0</mtext><mo>°</mo><mo>)</mo></mrow></math>\u00a0?",
+    "right": "<math><mn>1</mn></math>",
+    "wrong": [
+      "<math><mn>0</mn></math>",
+      "<math><mfrac><msqrt><mn>2</mn></msqrt><mn>2</mn></mfrac></math>",
+      "<math><msqrt><mn>3</mn></msqrt></math>"
+    ],
+    "comment": "Comme <math><mi>sin</mi><mrow><mo>(</mo><mn>45</mn><mo>°</mo><mo>)</mo></mrow><mo>=</mo><mi>cos</mi><mrow><mo>(</mo><mn>45</mn><mo>°</mo><mo>)</mo></mrow></math>, leur quotient <math><mi>tan</mi><mrow><mo>(</mo><mn>45</mn><mo>°</mo><mo>)</mo></mrow></math> vaut <math><mn>1</mn></math>."
+  },
+  {
+    "id": "maths-2de-geometrie-plane-0025",
+    "question": "Vrai ou faux\u00a0? Pour tout angle aigu <math><mi>α</mi></math>, on a <math><mn>0</mn><mo>&lt;</mo><mi>cos</mi><mrow><mo>(</mo><mi>α</mi><mo>)</mo></mrow><mo>&lt;</mo><mn>1</mn></math> et <math><mn>0</mn><mo>&lt;</mo><mi>sin</mi><mrow><mo>(</mo><mi>α</mi><mo>)</mo></mrow><mo>&lt;</mo><mn>1</mn></math>.",
+    "right": "Vrai",
+    "wrong": [
+      "Faux"
+    ],
+    "comment": "Dans un triangle rectangle, un côté de l'angle droit est strictement positif et strictement plus court que l'hypoténuse."
+  },
+  {
+    "id": "maths-2de-geometrie-plane-0026",
+    "question": "Dans un triangle <math><mi>ABC</mi></math> rectangle en <math><mi>A</mi></math> tel que <math><mi>BC</mi><mo>=</mo><mn>10</mn><mtext>\u00a0cm</mtext></math> et <math><mover><mi>ABC</mi><mo>^</mo></mover><mo>=</mo><mn>30</mn><mtext>\u00a0</mtext><mo>°</mo></math>, quelle est la longueur <math><mi>AC</mi></math>\u00a0?",
+    "right": "<math><mn>5</mn><mtext>\u00a0cm</mtext></math>",
+    "wrong": [
+      "<math><mn>5</mn><msqrt><mn>3</mn></msqrt><mtext>\u00a0cm</mtext></math>",
+      "<math><mn>20</mn><mtext>\u00a0cm</mtext></math>",
+      "<math><mn>5</mn><msqrt><mn>2</mn></msqrt><mtext>\u00a0cm</mtext></math>"
+    ],
+    "comment": "<math><mi>AC</mi></math> est opposé à l'angle de <math><mn>30</mn><mo>°</mo></math> et <math><mi>BC</mi></math> est l'hypoténuse : <math><mi>AC</mi><mo>=</mo><mi>BC</mi><mo>×</mo><mi>sin</mi><mrow><mo>(</mo><mn>30</mn><mo>°</mo><mo>)</mo></mrow><mo>=</mo><mn>10</mn><mo>×</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mo>=</mo><mn>5</mn><mtext>\u00a0cm</mtext></math>."
+  },
+  {
+    "id": "maths-2de-geometrie-plane-0027",
+    "question": "Dans un triangle <math><mi>ABC</mi></math>, comment appelle-t-on le point de concours des trois médiatrices\u00a0?",
+    "right": "Le centre du cercle circonscrit au triangle",
+    "wrong": [
+      "L'orthocentre du triangle",
+      "Le centre de gravité du triangle",
+      "Le centre du cercle inscrit dans le triangle"
+    ],
+    "comment": "Chaque médiatrice est l'ensemble des points équidistants des extrémités d'un côté ; leur point commun est à égale distance des trois sommets."
+  },
+  {
+    "id": "maths-2de-geometrie-plane-0028",
+    "question": "Comment appelle-t-on le point de concours des trois hauteurs d'un triangle\u00a0?",
+    "right": "L'orthocentre du triangle",
+    "wrong": [
+      "Le centre du cercle circonscrit",
+      "Le centre de gravité",
+      "Le centre du cercle inscrit"
+    ],
+    "comment": "Par définition, l'orthocentre d'un triangle est le point d'intersection de ses trois hauteurs."
+  },
+  {
+    "id": "maths-2de-geometrie-plane-0029",
+    "question": "Quelle est la longueur de la diagonale d'un carré de côté <math><mi>a</mi></math>\u00a0?",
+    "right": "<math><mi>a</mi><msqrt><mn>2</mn></msqrt></math>",
+    "wrong": [
+      "<math><mn>2</mn><mi>a</mi></math>",
+      "<math><mi>a</mi><msqrt><mn>3</mn></msqrt></math>",
+      "<math><msup><mi>a</mi><mn>2</mn></msup></math>"
+    ],
+    "comment": "D'après le théorème de Pythagore, la diagonale <math><mi>d</mi></math> vérifie <math><msup><mi>d</mi><mn>2</mn></msup><mo>=</mo><msup><mi>a</mi><mn>2</mn></msup><mo>+</mo><msup><mi>a</mi><mn>2</mn></msup><mo>=</mo><mn>2</mn><msup><mi>a</mi><mn>2</mn></msup></math>, soit <math><mi>d</mi><mo>=</mo><mi>a</mi><msqrt><mn>2</mn></msqrt></math>."
+  },
+  {
+    "id": "maths-2de-geometrie-plane-0030",
+    "question": "Quelle est la longueur de la hauteur d'un triangle équilatéral de côté <math><mi>a</mi></math>\u00a0?",
+    "right": "<math><mfrac><mrow><mi>a</mi><msqrt><mn>3</mn></msqrt></mrow><mn>2</mn></mfrac></math>",
+    "wrong": [
+      "<math><mfrac><mi>a</mi><mn>2</mn></mfrac></math>",
+      "<math><mfrac><mrow><mi>a</mi><msqrt><mn>2</mn></msqrt></mrow><mn>2</mn></mfrac></math>",
+      "<math><mi>a</mi><msqrt><mn>3</mn></msqrt></math>"
+    ],
+    "comment": "La hauteur coupe le côté opposé de longueur <math><mi>a</mi></math> en deux segments de <math><mfrac><mi>a</mi><mn>2</mn></mfrac></math> ; Pythagore donne <math><msup><mi>h</mi><mn>2</mn></msup><mo>=</mo><msup><mi>a</mi><mn>2</mn></msup><mo>-</mo><mfrac><msup><mi>a</mi><mn>2</mn></msup><mn>4</mn></mfrac><mo>=</mo><mfrac><mrow><mn>3</mn><msup><mi>a</mi><mn>2</mn></msup></mrow><mn>4</mn></mfrac></math>."
+  },
+  {
+    "id": "maths-2de-geometrie-plane-0031",
+    "question": "Quelle est l'aire d'un triangle équilatéral de côté <math><mn>4</mn><mtext>\u00a0cm</mtext></math>\u00a0?",
+    "right": "<math><mn>4</mn><msqrt><mn>3</mn></msqrt><msup><mtext>\u00a0cm</mtext><mn>2</mn></msup></math>",
+    "wrong": [
+      "<math><mn>8</mn><msup><mtext>\u00a0cm</mtext><mn>2</mn></msup></math>",
+      "<math><mn>16</mn><msup><mtext>\u00a0cm</mtext><mn>2</mn></msup></math>",
+      "<math><mn>2</mn><msqrt><mn>3</mn></msqrt><msup><mtext>\u00a0cm</mtext><mn>2</mn></msup></math>"
+    ],
+    "comment": "La hauteur mesure <math><mfrac><mrow><mn>4</mn><msqrt><mn>3</mn></msqrt></mrow><mn>2</mn></mfrac><mo>=</mo><mn>2</mn><msqrt><mn>3</mn></msqrt><mtext>\u00a0cm</mtext></math>, donc l'aire vaut <math><mfrac><mrow><mn>4</mn><mo>×</mo><mn>2</mn><msqrt><mn>3</mn></msqrt></mrow><mn>2</mn></mfrac><mo>=</mo><mn>4</mn><msqrt><mn>3</mn></msqrt><msup><mtext>\u00a0cm</mtext><mn>2</mn></msup></math>."
+  },
+  {
+    "id": "maths-2de-geometrie-plane-0032",
+    "question": "Quelle expression donne l'aire d'un triangle <math><mi>ABC</mi></math> connaissant les longueurs <math><mi>a</mi><mo>=</mo><mi>BC</mi></math>, <math><mi>b</mi><mo>=</mo><mi>AC</mi></math> et l'angle <math><mover><mi>C</mi><mo>^</mo></mover></math>\u00a0?",
+    "right": "<math><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>a</mi><mi>b</mi><mi>sin</mi><mrow><mo>(</mo><mover><mi>C</mi><mo>^</mo></mover><mo>)</mo></mrow></math>",
+    "wrong": [
+      "<math><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>a</mi><mi>b</mi><mi>cos</mi><mrow><mo>(</mo><mover><mi>C</mi><mo>^</mo></mover><mo>)</mo></mrow></math>",
+      "<math><mi>a</mi><mi>b</mi><mi>sin</mi><mrow><mo>(</mo><mover><mi>C</mi><mo>^</mo></mover><mo>)</mo></mrow></math>",
+      "<math><mfrac><mn>1</mn><mn>2</mn></mfrac><mrow><mo>(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo>)</mo></mrow><mi>sin</mi><mrow><mo>(</mo><mover><mi>C</mi><mo>^</mo></mover><mo>)</mo></mrow></math>"
+    ],
+    "comment": "La hauteur issue de <math><mi>A</mi></math> vaut <math><mi>b</mi><mi>sin</mi><mrow><mo>(</mo><mover><mi>C</mi><mo>^</mo></mover><mo>)</mo></mrow></math>, d'où <math><mtext>Aire</mtext><mo>=</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mo>×</mo><mi>a</mi><mo>×</mo><mi>b</mi><mi>sin</mi><mrow><mo>(</mo><mover><mi>C</mi><mo>^</mo></mover><mo>)</mo></mrow></math>."
+  },
+  {
+    "id": "maths-2de-geometrie-plane-0033",
+    "question": "Dans un triangle <math><mi>ABC</mi></math> quelconque, quelle relation correspond à la formule d'Al-Kashi pour le côté <math><mi>c</mi><mo>=</mo><mi>AB</mi></math>\u00a0?",
+    "right": "<math><msup><mi>c</mi><mn>2</mn></msup><mo>=</mo><msup><mi>a</mi><mn>2</mn></msup><mo>+</mo><msup><mi>b</mi><mn>2</mn></msup><mo>-</mo><mn>2</mn><mi>a</mi><mi>b</mi><mi>cos</mi><mrow><mo>(</mo><mover><mi>C</mi><mo>^</mo></mover><mo>)</mo></mrow></math>",
+    "wrong": [
+      "<math><msup><mi>c</mi><mn>2</mn></msup><mo>=</mo><msup><mi>a</mi><mn>2</mn></msup><mo>+</mo><msup><mi>b</mi><mn>2</mn></msup><mo>+</mo><mn>2</mn><mi>a</mi><mi>b</mi><mi>cos</mi><mrow><mo>(</mo><mover><mi>C</mi><mo>^</mo></mover><mo>)</mo></mrow></math>",
+      "<math><msup><mi>c</mi><mn>2</mn></msup><mo>=</mo><msup><mi>a</mi><mn>2</mn></msup><mo>+</mo><msup><mi>b</mi><mn>2</mn></msup><mo>-</mo><mn>2</mn><mi>a</mi><mi>b</mi><mi>sin</mi><mrow><mo>(</mo><mover><mi>C</mi><mo>^</mo></mover><mo>)</mo></mrow></math>",
+      "<math><msup><mi>c</mi><mn>2</mn></msup><mo>=</mo><msup><mi>a</mi><mn>2</mn></msup><mo>-</mo><msup><mi>b</mi><mn>2</mn></msup><mo>-</mo><mi>a</mi><mi>b</mi><mi>cos</mi><mrow><mo>(</mo><mover><mi>C</mi><mo>^</mo></mover><mo>)</mo></mrow></math>"
+    ],
+    "comment": "C'est la généralisation du théorème de Pythagore (on retrouve <math><msup><mi>c</mi><mn>2</mn></msup><mo>=</mo><msup><mi>a</mi><mn>2</mn></msup><mo>+</mo><msup><mi>b</mi><mn>2</mn></msup></math> quand <math><mover><mi>C</mi><mo>^</mo></mover><mo>=</mo><mn>90</mn><mo>°</mo></math>)."
+  },
+  {
+    "id": "maths-2de-geometrie-plane-0034",
+    "question": "Si <math><mrow><mo>[</mo><mi>AB</mi><mo>]</mo></mrow></math> est un diamètre d'un cercle et <math><mi>M</mi></math> est un point de ce cercle distinct de <math><mi>A</mi></math> et <math><mi>B</mi></math>, quelle est la nature du triangle <math><mi>ABM</mi></math>\u00a0?",
+    "right": "Il est rectangle en <math><mi>M</mi></math>",
+    "wrong": [
+      "Il est équilatéral",
+      "Il est rectangle en <math><mi>A</mi></math>",
+      "Il est nécessairement isocèle en <math><mi>M</mi></math>"
+    ],
+    "comment": "Tout triangle inscrit dans un cercle ayant pour côté un diamètre est rectangle au sommet opposé à ce diamètre."
+  },
+  {
+    "id": "maths-2de-geometrie-plane-0035",
+    "question": "Dans un repère orthonormé, on considère <math><mi>A</mi><mrow><mo>(</mo><mn>0</mn><mo>\u00a0;</mo><mn>0</mn><mo>)</mo></mrow></math>, <math><mi>B</mi><mrow><mo>(</mo><mn>3</mn><mo>\u00a0;</mo><mn>0</mn><mo>)</mo></mrow></math> et <math><mi>C</mi><mrow><mo>(</mo><mn>0</mn><mo>\u00a0;</mo><mn>4</mn><mo>)</mo></mrow></math>. Quelle est la nature du triangle <math><mi>ABC</mi></math>\u00a0?",
+    "right": "Rectangle en <math><mi>A</mi></math>",
+    "wrong": [
+      "Isocèle en <math><mi>A</mi></math>",
+      "Équilatéral",
+      "Rectangle en <math><mi>B</mi></math>"
+    ],
+    "comment": "<math><mi>B</mi></math> est sur l'axe des abscisses, <math><mi>C</mi></math> sur l'axe des ordonnées et <math><mi>A</mi></math> à l'origine : les demi-droites <math><mrow><mo>[</mo><mi>AB</mi><mo>)</mo></mrow></math> et <math><mrow><mo>[</mo><mi>AC</mi><mo>)</mo></mrow></math> forment un angle droit en <math><mi>A</mi></math>."
+  },
+  {
+    "id": "maths-2de-geometrie-plane-0036",
+    "question": "Dans un repère orthonormé, on donne <math><mi>A</mi><mrow><mo>(</mo><mn>1</mn><mo>\u00a0;</mo><mn>1</mn><mo>)</mo></mrow></math>, <math><mi>B</mi><mrow><mo>(</mo><mn>5</mn><mo>\u00a0;</mo><mn>1</mn><mo>)</mo></mrow></math> et <math><mi>C</mi><mrow><mo>(</mo><mn>3</mn><mo>\u00a0;</mo><mn>4</mn><mo>)</mo></mrow></math>. Quelle est la nature du triangle <math><mi>ABC</mi></math>\u00a0?",
+    "right": "Isocèle en <math><mi>C</mi></math>",
+    "wrong": [
+      "Équilatéral",
+      "Rectangle en <math><mi>C</mi></math>",
+      "Scalène (quelconque)"
+    ],
+    "comment": "<math><mi>AC</mi><mo>=</mo><msqrt><msup><mrow><mo>(</mo><mn>3</mn><mo>-</mo><mn>1</mn><mo>)</mo></mrow><mn>2</mn></msup><mo>+</mo><msup><mrow><mo>(</mo><mn>4</mn><mo>-</mo><mn>1</mn><mo>)</mo></mrow><mn>2</mn></msup></msqrt><mo>=</mo><msqrt><mn>13</mn></msqrt></math> et <math><mi>BC</mi><mo>=</mo><msqrt><msup><mrow><mo>(</mo><mn>3</mn><mo>-</mo><mn>5</mn><mo>)</mo></mrow><mn>2</mn></msup><mo>+</mo><msup><mrow><mo>(</mo><mn>4</mn><mo>-</mo><mn>1</mn><mo>)</mo></mrow><mn>2</mn></msup></msqrt><mo>=</mo><msqrt><mn>13</mn></msqrt></math>, donc <math><mi>AC</mi><mo>=</mo><mi>BC</mi></math>."
+  },
+  {
+    "id": "maths-2de-geometrie-plane-0037",
+    "question": "Comment démontre-t-on dans un repère orthonormé qu'un parallélogramme <math><mi>ABCD</mi></math> est un losange\u00a0?",
+    "right": "En montrant que deux côtés consécutifs ont la même longueur (par exemple <math><mi>AB</mi><mo>=</mo><mi>BC</mi></math>)",
+    "wrong": [
+      "En montrant que ses diagonales ont la même longueur (<math><mi>AC</mi><mo>=</mo><mi>BD</mi></math>)",
+      "En montrant que <math><mover><mi>AB</mi><mo>→</mo></mover><mo>=</mo><mover><mi>DC</mi><mo>→</mo></mover></math>",
+      "En montrant que les milieux de <math><mrow><mo>[</mo><mi>AC</mi><mo>]</mo></mrow></math> et <math><mrow><mo>[</mo><mi>BD</mi><mo>]</mo></mrow></math> sont confondus"
+    ],
+    "comment": "Un parallélogramme qui a deux côtés consécutifs de même longueur a tous ses côtés égaux : c'est un losange."
+  },
+  {
+    "id": "maths-2de-geometrie-plane-0038",
+    "question": "Comment démontre-t-on dans un repère orthonormé qu'un parallélogramme <math><mi>ABCD</mi></math> est un rectangle\u00a0?",
+    "right": "En montrant que ses diagonales ont la même longueur (<math><mi>AC</mi><mo>=</mo><mi>BD</mi></math>) ou qu'il possède un angle droit",
+    "wrong": [
+      "En montrant uniquement que <math><mi>AB</mi><mo>=</mo><mi>BC</mi></math>",
+      "En montrant que <math><mover><mi>AB</mi><mo>→</mo></mover><mo>=</mo><mover><mi>DC</mi><mo>→</mo></mover></math>",
+      "En montrant que ses côtés opposés sont parallèles"
+    ],
+    "comment": "Un parallélogramme est un rectangle s'il a un angle droit ou si ses diagonales ont la même longueur."
+  },
+  {
+    "id": "maths-2de-geometrie-plane-0039",
+    "question": "Qu'est-ce qu'un repère orthonormé <math><mrow><mo>(</mo><mi>O</mi><mo>\u00a0;</mo><mover><mi>i</mi><mo>→</mo></mover><mo>\u00a0;</mo><mover><mi>j</mi><mo>→</mo></mover><mo>)</mo></mrow></math>\u00a0?",
+    "right": "Un repère dont les axes sont perpendiculaires et dont les vecteurs de base ont la même norme égale à <math><mn>1</mn></math>",
+    "wrong": [
+      "Un repère dont les axes forment un angle de <math><mn>45</mn><mtext>\u00a0</mtext><mo>°</mo></math>",
+      "Un repère dont les axes sont perpendiculaires mais avec des unités différentes",
+      "Un repère dont l'origine a pour coordonnées <math><mrow><mo>(</mo><mn>1</mn><mo>\u00a0;</mo><mn>1</mn><mo>)</mo></mrow></math>"
+    ],
+    "comment": "« Ortho » signifie que les axes sont perpendiculaires et « normé » que les vecteurs <math><mover><mi>i</mi><mo>→</mo></mover></math> et <math><mover><mi>j</mi><mo>→</mo></mover></math> sont de norme <math><mn>1</mn></math>."
+  },
+  {
+    "id": "maths-2de-geometrie-plane-0040",
+    "question": "La tangente à un cercle de centre <math><mi>O</mi></math> en un point <math><mi>A</mi></math> de ce cercle est…\u00a0?",
+    "right": "La droite perpendiculaire au rayon <math><mrow><mo>[</mo><mi>OA</mi><mo>]</mo></mrow></math> passant par <math><mi>A</mi></math>",
+    "wrong": [
+      "La droite parallèle au rayon <math><mrow><mo>[</mo><mi>OA</mi><mo>]</mo></mrow></math>",
+      "Une droite qui coupe le cercle en deux points distincts",
+      "La médiatrice du segment <math><mrow><mo>[</mo><mi>OA</mi><mo>]</mo></mrow></math>"
+    ],
+    "comment": "La tangente en <math><mi>A</mi></math> ne touche le cercle qu'en <math><mi>A</mi></math> et est perpendiculaire au rayon <math><mrow><mo>[</mo><mi>OA</mi><mo>]</mo></mrow></math>."
+  },
+  {
+    "id": "maths-2de-geometrie-plane-0041",
+    "question": "Si la distance d'un point <math><mi>O</mi></math> à une droite <math><mi>d</mi></math> est strictement inférieure au rayon <math><mi>R</mi></math> d'un cercle de centre <math><mi>O</mi></math>, combien de points d'intersection la droite <math><mi>d</mi></math> et le cercle ont-ils\u00a0?",
+    "right": "<math><mn>2</mn></math> points distincts",
+    "wrong": [
+      "<math><mn>1</mn></math> seul point (la droite est tangente)",
+      "<math><mn>0</mn></math> point",
+      "Une infinité de points"
+    ],
+    "comment": "La distance de <math><mi>O</mi></math> à <math><mi>d</mi></math> étant plus petite que le rayon <math><mi>R</mi></math>, la droite pénètre à l'intérieur du cercle et le coupe en deux points."
+  },
+  {
+    "id": "maths-2de-geometrie-plane-0042",
+    "question": "Quelle est l'aire latérale d'un cylindre de révolution de rayon <math><mi>r</mi></math> et de hauteur <math><mi>h</mi></math>\u00a0?",
+    "right": "<math><mn>2</mn><mi>π</mi><mi>r</mi><mi>h</mi></math>",
+    "wrong": [
+      "<math><mi>π</mi><msup><mi>r</mi><mn>2</mn></msup><mi>h</mi></math>",
+      "<math><mn>4</mn><mi>π</mi><msup><mi>r</mi><mn>2</mn></msup></math>",
+      "<math><mi>π</mi><mi>r</mi><mi>h</mi></math>"
+    ],
+    "comment": "Dépliée à plat, la surface latérale est un rectangle de largeur <math><mi>h</mi></math> et de longueur égale au périmètre du disque <math><mn>2</mn><mi>π</mi><mi>r</mi></math>."
+  },
+  {
+    "id": "maths-2de-geometrie-plane-0043",
+    "question": "Quelle est l'aire d'une sphère de rayon <math><mi>r</mi></math>\u00a0?",
+    "right": "<math><mn>4</mn><mi>π</mi><msup><mi>r</mi><mn>2</mn></msup></math>",
+    "wrong": [
+      "<math><mfrac><mn>4</mn><mn>3</mn></mfrac><mi>π</mi><msup><mi>r</mi><mn>3</mn></msup></math>",
+      "<math><mn>2</mn><mi>π</mi><msup><mi>r</mi><mn>2</mn></msup></math>",
+      "<math><mi>π</mi><msup><mi>r</mi><mn>2</mn></msup></math>"
+    ],
+    "comment": "L'aire d'une sphère de rayon <math><mi>r</mi></math> vaut <math><mn>4</mn><mi>π</mi><msup><mi>r</mi><mn>2</mn></msup></math> (à ne pas confondre avec le volume de la boule <math><mfrac><mn>4</mn><mn>3</mn></mfrac><mi>π</mi><msup><mi>r</mi><mn>3</mn></msup></math>)."
+  },
+  {
+    "id": "maths-2de-geometrie-plane-0044",
+    "question": "Dans un problème d'optimisation géométrique, on cherche à construire un rectangle de périmètre fixé égal à <math><mn>20</mn><mtext>\u00a0cm</mtext></math>. Pour quelles dimensions son aire est-elle maximale\u00a0?",
+    "right": "Lorsque c'est un carré de côté <math><mn>5</mn><mtext>\u00a0cm</mtext></math> (aire maximale de <math><mn>25</mn><msup><mtext>\u00a0cm</mtext><mn>2</mn></msup></math>)",
+    "wrong": [
+      "Pour une longueur de <math><mn>9</mn><mtext>\u00a0cm</mtext></math> et une largeur de <math><mn>1</mn><mtext>\u00a0cm</mtext></math>",
+      "Pour une longueur de <math><mn>8</mn><mtext>\u00a0cm</mtext></math> et une largeur de <math><mn>2</mn><mtext>\u00a0cm</mtext></math>",
+      "Toutes les dimensions donnent la même aire"
+    ],
+    "comment": "Si un côté mesure <math><mi>x</mi></math>, l'autre vaut <math><mn>10</mn><mo>-</mo><mi>x</mi></math> et l'aire vaut <math><mi>x</mi><mrow><mo>(</mo><mn>10</mn><mo>-</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><mn>25</mn><mo>-</mo><msup><mrow><mo>(</mo><mi>x</mi><mo>-</mo><mn>5</mn><mo>)</mo></mrow><mn>2</mn></msup></math>, maximale pour <math><mi>x</mi><mo>=</mo><mn>5</mn></math>."
+  }
+,
+  {
+    "id": "maths-2de-geometrie-plane-0045",
+    "question": "Dans un problème d'optimisation, on considère un point <math><mi>A</mi></math> extérieur à une droite <math><mi>d</mi></math> et un point <math><mi>M</mi></math> mobile sur <math><mi>d</mi></math>. Pour quelle position de <math><mi>M</mi></math> la longueur <math><mi>AM</mi></math> est-elle minimale\u00a0?",
+    "right": "Lorsque <math><mi>M</mi></math> est confondu avec le projeté orthogonal de <math><mi>A</mi></math> sur <math><mi>d</mi></math>",
+    "wrong": [
+      "Lorsque le triangle formé est équilatéral",
+      "Lorsque la droite <math><mrow><mo>(</mo><mi>AM</mi><mo>)</mo></mrow></math> forme un angle de <math><mn>45</mn><mtext>\u00a0</mtext><mo>°</mo></math> avec <math><mi>d</mi></math>",
+      "Il n'existe pas de minimum"
+    ],
+    "comment": "La distance la plus courte d'un point à une droite est toujours la perpendiculaire\u00a0: dans tout autre triangle rectangle formé, l'hypoténuse <math><mrow><mo>[</mo><mi>AM</mi><mo>]</mo></mrow></math> est strictement plus longue que le côté adjacent à l'angle droit."
+  },
+  {
+    "id": "maths-2de-geometrie-plane-0046",
+    "question": "Soient deux angles complémentaires <math><mi>α</mi></math> et <math><mi>β</mi></math> (c'est-à-dire <math><mi>α</mi><mo>+</mo><mi>β</mi><mo>=</mo><mn>90</mn><mtext>\u00a0</mtext><mo>°</mo></math>). Quelle égalité est vraie\u00a0?",
+    "right": "<math><mi>cos</mi><mrow><mo>(</mo><mi>α</mi><mo>)</mo></mrow><mo>=</mo><mi>sin</mi><mrow><mo>(</mo><mi>β</mi><mo>)</mo></mrow></math>",
+    "wrong": [
+      "<math><mi>cos</mi><mrow><mo>(</mo><mi>α</mi><mo>)</mo></mrow><mo>=</mo><mi>cos</mi><mrow><mo>(</mo><mi>β</mi><mo>)</mo></mrow></math>",
+      "<math><mi>cos</mi><mrow><mo>(</mo><mi>α</mi><mo>)</mo></mrow><mo>+</mo><mi>sin</mi><mrow><mo>(</mo><mi>β</mi><mo>)</mo></mrow><mo>=</mo><mn>0</mn></math>",
+      "<math><mi>tan</mi><mrow><mo>(</mo><mi>α</mi><mo>)</mo></mrow><mo>=</mo><mi>tan</mi><mrow><mo>(</mo><mi>β</mi><mo>)</mo></mrow></math>"
+    ],
+    "comment": "Dans un triangle rectangle, les deux angles aigus sont complémentaires\u00a0: le côté adjacent à <math><mi>α</mi></math> est le côté opposé à <math><mi>β</mi></math>, d'où <math><mi>cos</mi><mrow><mo>(</mo><mi>α</mi><mo>)</mo></mrow><mo>=</mo><mi>sin</mi><mrow><mo>(</mo><mi>β</mi><mo>)</mo></mrow></math>."
+  },
+  {
+    "id": "maths-2de-geometrie-plane-0047",
+    "question": "Dans un triangle <math><mi>ABC</mi></math>, la droite passant par les milieux de <math><mrow><mo>[</mo><mi>AB</mi><mo>]</mo></mrow></math> et <math><mrow><mo>[</mo><mi>AC</mi><mo>]</mo></mrow></math> est…\u00a0?",
+    "right": "Parallèle à la droite <math><mrow><mo>(</mo><mi>BC</mi><mo>)</mo></mrow></math> et la longueur du segment joignant ces milieux vaut <math><mfrac><mi>BC</mi><mn>2</mn></mfrac></math>",
+    "wrong": [
+      "Perpendiculaire à la droite <math><mrow><mo>(</mo><mi>BC</mi><mo>)</mo></mrow></math>",
+      "De même longueur que le côté <math><mrow><mo>[</mo><mi>BC</mi><mo>]</mo></mrow></math>",
+      "Confondue avec la hauteur issue de <math><mi>A</mi></math>"
+    ],
+    "comment": "C'est le théorème des milieux (cas particulier du théorème de Thalès avec un rapport de réduction de <math><mfrac><mn>1</mn><mn>2</mn></mfrac></math>)."
+  },
+  {
+    "id": "maths-2de-geometrie-plane-0048",
+    "question": "Dans le plan muni d'un repère orthonormé, quel est l'ensemble des points <math><mi>M</mi><mrow><mo>(</mo><mi>x</mi><mo>\u00a0;</mo><mi>y</mi><mo>)</mo></mrow></math> équidistants de l'axe des abscisses et du point <math><mi>F</mi><mrow><mo>(</mo><mn>0</mn><mo>\u00a0;</mo><mn>1</mn><mo>)</mo></mrow></math>\u00a0?",
+    "right": "La parabole d'équation <math><mi>y</mi><mo>=</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac></math>",
+    "wrong": [
+      "La droite d'équation <math><mi>y</mi><mo>=</mo><mfrac><mn>1</mn><mn>2</mn></mfrac></math>",
+      "Le cercle de centre <math><mi>F</mi></math> et de rayon <math><mn>1</mn></math>",
+      "L'axe des ordonnées d'équation <math><mi>x</mi><mo>=</mo><mn>0</mn></math>"
+    ],
+    "comment": "L'égalité des distances donne <math><mrow><mo>|</mo><mi>y</mi><mo>|</mo></mrow><mo>=</mo><msqrt><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><msup><mrow><mo>(</mo><mi>y</mi><mo>-</mo><mn>1</mn><mo>)</mo></mrow><mn>2</mn></msup></msqrt></math>. En élevant au carré, les <math><msup><mi>y</mi><mn>2</mn></msup></math> s'annulent et on obtient <math><msup><mi>x</mi><mn>2</mn></msup><mo>-</mo><mn>2</mn><mi>y</mi><mo>+</mo><mn>1</mn><mo>=</mo><mn>0</mn></math>."
+  },
+  {
+    "id": "maths-2de-geometrie-plane-0049",
+    "question": "Dans un repère, quelle partie du plan est décrite par l'inéquation <math><mi>y</mi><mo>≥</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>1</mn></math> ?",
+    "right": "Le demi-plan situé au-dessus de la droite d'équation <math><mi>y</mi><mo>=</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>1</mn></math> (droite incluse)",
+    "wrong": [
+      "Le demi-plan situé en dessous de la droite d’équation <math><mi>y</mi><mo>=</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>1</mn></math> (droite incluse)",
+      "Le demi-plan situé au-dessus de la droite d’équation <math><mi>y</mi><mo>=</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>1</mn></math> (droite exclue)",
+      "Le demi-plan situé en dessous de la droite d’équation <math><mi>y</mi><mo>=</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>1</mn></math> (droite exclue)"
+    ],
+    "comment": "Pour un <math><mi>x</mi></math> donné, l'ordonnée <math><mi>y</mi></math> est supérieure ou égale à celle du point de la droite\u00a0: le point se situe donc au-dessus (ou sur la droite car l'inégalité est large)."
+  },
+  {
+    "id": "maths-2de-geometrie-plane-0050",
+    "question": "Vrai ou faux\u00a0? Si <math><mi>ABCD</mi></math> est un quadrilatère dont les diagonales <math><mrow><mo>[</mo><mi>AC</mi><mo>]</mo></mrow></math> et <math><mrow><mo>[</mo><mi>BD</mi><mo>]</mo></mrow></math> ont le même milieu, alors <math><mi>ABCD</mi></math> est un parallélogramme.",
+    "right": "Vrai",
+    "wrong": [
+      "Faux"
+    ],
+    "comment": "C'est une propriété caractéristique du parallélogramme (équivalente à l'égalité vectorielle <math><mover><mi>AB</mi><mo>→</mo></mover><mo>=</mo><mover><mi>DC</mi><mo>→</mo></mover></math>)."
+  }
+]

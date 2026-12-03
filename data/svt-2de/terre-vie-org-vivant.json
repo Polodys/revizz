@@ -7,7 +7,8 @@
       "Cellule > Tissu > Organe > Organisme > Molécule > Organite",
       "Organisme > Tissu > Organe > Cellule > Molécule > Organite",
       "Organe > Organisme > Cellule > Tissu > Organite > Molécule"
-    ]
+    ],
+    "comment": "On descend du tout (l'organisme complet) vers ses composants de plus en plus petits : organes, tissus, cellules, organites puis molécules."
   },
   {
     "id": "svt-2de-terre-vie-org-vivant-0002",
@@ -17,19 +18,22 @@
       "Un regroupement d'organes différents travaillant ensemble",
       "La membrane protectrice qui entoure chaque cellule",
       "L'ensemble de l'ADN contenu dans un noyau"
-    ]
+    ],
+    "comment": "Un tissu regroupe des cellules d'un même type qui coopèrent pour assurer une fonction précise (ex. : tissu musculaire ou chlorophyllien)."
   },
   {
     "id": "svt-2de-terre-vie-org-vivant-0003",
     "question": "Quel organite cellulaire est le siège de la respiration cellulaire chez les eucaryotes\u00a0?",
     "right": "La mitochondrie",
-    "wrong": ["Le chloroplaste", "Le noyau", "Le réticulum endoplasmique"]
+    "wrong": ["Le chloroplaste", "Le noyau", "Le réticulum endoplasmique"],
+    "comment": "La mitochondrie utilise du dioxygène et des nutriments (comme le glucose) pour produire de l'énergie utilisable par la cellule."
   },
   {
     "id": "svt-2de-terre-vie-org-vivant-0004",
     "question": "Quel organite permet la réalisation de la photosynthèse chez les cellules végétales chlorophylliennes\u00a0?",
     "right": "Le chloroplaste",
-    "wrong": ["La mitochondrie", "La vacuole", "Le lysosome"]
+    "wrong": ["La mitochondrie", "La vacuole", "Le lysosome"],
+    "comment": "Grâce à la chlorophylle qu'il contient, le chloroplaste capte l'énergie lumineuse pour synthétiser de la matière organique."
   },
   {
     "id": "svt-2de-terre-vie-org-vivant-0005",
@@ -39,7 +43,8 @@
       "La paroi pectocellulosique",
       "La matrice extracellulaire",
       "L'enveloppe nucléaire"
-    ]
+    ],
+    "comment": "La membrane plasmique entoure toute cellule vivante et régule l'entrée et la sortie de diverses substances."
   },
   {
     "id": "svt-2de-terre-vie-org-vivant-0006",
@@ -49,7 +54,8 @@
       "Le liquide situé à l'intérieur du noyau",
       "La couche interne du cytoplasme",
       "Un ensemble de protéines transportant l'oxygène"
-    ]
+    ],
+    "comment": "Placée à l'extérieur des cellules, cette structure assure le maintien, la cohésion et parfois la rigidité des tissus."
   },
   {
     "id": "svt-2de-terre-vie-org-vivant-0007",
@@ -59,7 +65,8 @@
       "Le fait d'avoir un bagage génétique différent des autres cellules",
       "L'absence totale de noyau et de membrane",
       "La capacité de se transformer en n'importe quel organe"
-    ]
+    ],
+    "comment": "La spécialisation se voit dans l'organisation de la cellule : par exemple, beaucoup de mitochondries dans une cellule très active."
   },
   {
     "id": "svt-2de-terre-vie-org-vivant-0008",
@@ -69,7 +76,8 @@
       "Chaque type cellulaire possède des gènes uniques absents des autres cellules",
       "Seules les cellules nerveuses possèdent l'intégralité de l'ADN",
       "L'ADN est modifié à chaque fois qu'une cellule se spécialise"
-    ]
+    ],
+    "comment": "Issues d'une même cellule-œuf par divisions conformes, les cellules somatiques partagent le même programme génétique complet."
   },
   {
     "id": "svt-2de-terre-vie-org-vivant-0009",
@@ -79,7 +87,8 @@
       "Par la suppression physique des gènes inutiles",
       "Par le dédoublement aléatoire des chromosomes",
       "Par la création de nouveaux gènes après la naissance"
-    ]
+    ],
+    "comment": "Chaque cellule spécialisée n'active que les gènes utiles à son rôle et laisse les autres inactifs."
   },
   {
     "id": "svt-2de-terre-vie-org-vivant-0010",
@@ -89,7 +98,8 @@
       "Une cellule morte servant de soutien aux tissus",
       "Une cellule présente uniquement dans la racine des végétaux",
       "Une cellule spécialisée exclusivement dans la défense immunitaire"
-    ]
+    ],
+    "comment": "Une cellule souche est une réserve de cellules peu ou pas spécialisées qui peuvent se renouveler et se différencier."
   },
   {
     "id": "svt-2de-terre-vie-org-vivant-0011",
@@ -99,7 +109,8 @@
       "Dans le cytoplasme",
       "Dans la membrane plasmique",
       "Dans l'appareil de Golgi"
-    ]
+    ],
+    "comment": "Chez les eucaryotes, l'ADN est principalement enfermé dans le noyau (avec une petite part dans les mitochondries et chloroplastes)."
   },
   {
     "id": "svt-2de-terre-vie-org-vivant-0012",
@@ -109,7 +120,8 @@
       "D'un brin unique d'acides aminés repliés",
       "De trois chaînes de lipides et de glucides",
       "D'une chaîne linéaire de protéines simples"
-    ]
+    ],
+    "comment": "L'ADN forme une double hélice composée de deux brins complémentaires constitués chacun d'une suite de nucléotides."
   },
   {
     "id": "svt-2de-terre-vie-org-vivant-0013",
@@ -119,7 +131,8 @@
       "Adénine (A), Uracile (U), Cytosine (C), Guanine (G)",
       "Alanine (A), Tyrosine (T), Cystéine (C), Glutamine (G)",
       "Adénine (A), Thiamine (T), Choline (C), Glycine (G)"
-    ]
+    ],
+    "comment": "Les quatre nucléotides de l'ADN se distinguent par leur base azotée : A, T, C et G (l'uracile remplace la thymine dans l'ARN)."
   },
   {
     "id": "svt-2de-terre-vie-org-vivant-0014",
@@ -129,7 +142,8 @@
       "L'Adénine (A) s'associe avec la Cytosine (C), et la Thymine (T) avec la Guanine (G)",
       "L'Adénine (A) s'associe avec la Guanine (G), et la Thymine (T) avec la Cytosine (C)",
       "Les bases s'associent de manière totalement aléatoire"
-    ]
+    ],
+    "comment": "À chaque A d'un brin correspond un T sur l'autre brin, et à chaque C correspond un G : retenir « A-T » et « C-G »."
   },
   {
     "id": "svt-2de-terre-vie-org-vivant-0015",
@@ -139,7 +153,8 @@
       "D'une protéine, d'un lipide et d'une molécule d'eau",
       "D'un acide aminé, d'un glucose et d'un stéroïde",
       "D'un brin d'ARN, d'un ribosome et de magnésium"
-    ]
+    ],
+    "comment": "Chaque nucléotide réunit trois éléments : un groupement phosphate, un sucre (désoxyribose dans l'ADN) et une base azotée."
   },
   {
     "id": "svt-2de-terre-vie-org-vivant-0016",
@@ -149,7 +164,8 @@
       "L'intégralité d'un chromosome sous forme condensée",
       "Une protéine située sur la membrane plasmique",
       "Un organite chargé de la division cellulaire"
-    ]
+    ],
+    "comment": "Un gène est un segment délimité d'ADN dont l'enchaînement des nucléotides code pour une information biologique."
   },
   {
     "id": "svt-2de-terre-vie-org-vivant-0017",
@@ -159,7 +175,8 @@
       "La longueur totale de la molécule exprimée en micromètres",
       "Le nombre total de liaisons hydrogène du chromosome",
       "Le taux de condensation de la chromatine"
-    ]
+    ],
+    "comment": "C'est l'ordre de succession des lettres A, T, C et G qui constitue le message codé de la séquence."
   },
   {
     "id": "svt-2de-terre-vie-org-vivant-0018",
@@ -169,13 +186,15 @@
       "Elle modifie directement la température interne de la cellule",
       "Elle fabrique directement les lipides de la membrane",
       "Elle détruit les organites inutiles pour libérer de l'espace"
-    ]
+    ],
+    "comment": "L'ADN est lu et utilisé pour fabriquer des protéines, qui assurent la majorité des fonctions cellulaires."
   },
   {
     "id": "svt-2de-terre-vie-org-vivant-0019",
     "question": "Quelle est la forme prise par la molécule d'ADN au cours de la division cellulaire lorsqu'elle se condense au maximum\u00a0?",
     "right": "Un chromosome",
-    "wrong": ["Un nucléosome", "Une chromatine fluide", "Un filament d'ARN"]
+    "wrong": ["Un nucléosome", "Une chromatine fluide", "Un filament d'ARN"],
+    "comment": "Lors de la division cellulaire, l'ADN s'enroule et se compacte fortement pour former des chromosomes visibles au microscope."
   },
   {
     "id": "svt-2de-terre-vie-org-vivant-0020",
@@ -185,13 +204,15 @@
       "Parce qu'il est présent dans l'air, l'eau et le sol à l'état libre",
       "Parce qu'il permet de se déplacer d'un milieu à un autre",
       "Parce qu'il a exactement la même longueur chez toutes les espèces"
-    ]
+    ],
+    "comment": "Bactéries, plantes, champignons et animaux utilisent tous la même molécule d'ADN et les mêmes quatre nucléotides."
   },
   {
     "id": "svt-2de-terre-vie-org-vivant-0021",
     "question": "À quel niveau d'organisation appartient l'élodée\u00a0?",
     "right": "Organisme",
-    "wrong": ["Organe", "Tissu", "Cellule"]
+    "wrong": ["Organe", "Tissu", "Cellule"],
+    "comment": "L'élodée est une plante aquatique entière : c'est donc un organisme vivant à part entière."
   },
   {
     "id": "svt-2de-terre-vie-org-vivant-0022",
@@ -201,31 +222,36 @@
       "La plus petite structure vivante",
       "Un compartiment délimité dans le cytoplasme assurant une fonction précise",
       "Un assemblage d'atomes"
-    ]
+    ],
+    "comment": "Un organe (comme une feuille ou le cerveau) est formé de plusieurs tissus et contribue à une fonction de l'organisme."
   },
   {
     "id": "svt-2de-terre-vie-org-vivant-0023",
     "question": "Quel niveau d'organisation est défini comme « la plus petite structure vivante »\u00a0?",
     "right": "La cellule",
-    "wrong": ["L'organite", "La molécule", "Le tissu"]
+    "wrong": ["L'organite", "La molécule", "Le tissu"],
+    "comment": "En dessous de la cellule, les organites, molécules et atomes ne sont pas vivants par eux-mêmes."
   },
   {
     "id": "svt-2de-terre-vie-org-vivant-0024",
     "question": "À quel niveau d'organisation se situe le tissu chlorophyllien\u00a0?",
     "right": "Tissu",
-    "wrong": ["Organe", "Organite", "Cellule"]
+    "wrong": ["Organe", "Organite", "Cellule"],
+    "comment": "Le mot « tissu » l'indique directement : c'est un ensemble de cellules chlorophylliennes réalisant la même fonction."
   },
   {
     "id": "svt-2de-terre-vie-org-vivant-0025",
     "question": "À quel niveau d'organisation appartient le chloroplaste\u00a0?",
     "right": "Organite",
-    "wrong": ["Cellule", "Molécule", "Tissu"]
+    "wrong": ["Cellule", "Molécule", "Tissu"],
+    "comment": "Le chloroplaste est un compartiment spécialisé situé à l'intérieur de la cellule végétale : c'est un organite."
   },
   {
     "id": "svt-2de-terre-vie-org-vivant-0026",
     "question": "À quel niveau d'organisation appartient la chlorophylle\u00a0?",
     "right": "Molécule",
-    "wrong": ["Organite", "Atome", "Cellule"]
+    "wrong": ["Organite", "Atome", "Cellule"],
+    "comment": "La chlorophylle est un pigment chimique formé de plusieurs atomes liés entre eux : c'est une molécule."
   },
   {
     "id": "svt-2de-terre-vie-org-vivant-0027",
@@ -235,13 +261,15 @@
       "La plus petite structure vivante",
       "Un compartiment délimité dans le cytoplasme",
       "Un assemblage de cellules spécialisées"
-    ]
+    ],
+    "comment": "L'atome est l'unité de base de la matière chimique, constitué d'un noyau (protons et neutrons) entouré d'électrons."
   },
   {
     "id": "svt-2de-terre-vie-org-vivant-0028",
     "question": "Quel niveau d'organisation présente une taille inférieure à 1 nm\u00a0?",
     "right": "L'atome",
-    "wrong": ["La molécule", "L'organite", "La cellule"]
+    "wrong": ["La molécule", "L'organite", "La cellule"],
+    "comment": "Un atome a un diamètre de l'ordre du dixième de nanomètre (environ 0,1 nm), donc inférieur à 1 nm."
   },
   {
     "id": "svt-2de-terre-vie-org-vivant-0029",
@@ -251,19 +279,22 @@
       "Le chloroplaste",
       "La cellule végétale",
       "Le tissu chlorophyllien"
-    ]
+    ],
+    "comment": "La chlorophylle est une molécule trop petite (quelques nanomètres) pour être distinguée au microscope optique."
   },
   {
     "id": "svt-2de-terre-vie-org-vivant-0030",
     "question": "À quel niveau d'organisation appartient le cerveau\u00a0?",
     "right": "Organe",
-    "wrong": ["Tissu", "Organisme", "Cellule"]
+    "wrong": ["Tissu", "Organisme", "Cellule"],
+    "comment": "Le cerveau est un organe composé de différents tissus (dont le tissu nerveux) participant au contrôle de l'organisme."
   },
   {
     "id": "svt-2de-terre-vie-org-vivant-0031",
     "question": "À quel niveau d'organisation se situe le tissu nerveux\u00a0?",
     "right": "Tissu",
-    "wrong": ["Organe", "Cellule", "Organite"]
+    "wrong": ["Organe", "Cellule", "Organite"],
+    "comment": "Le tissu nerveux rassemble des cellules spécialisées (notamment les neurones) assurant la transmission de messages."
   },
   {
     "id": "svt-2de-terre-vie-org-vivant-0032",
@@ -273,25 +304,29 @@
       "La plus petite structure vivante",
       "Un ensemble de cellules spécialisées qui réalisent une fonction",
       "Un assemblage d'atomes"
-    ]
+    ],
+    "comment": "Dans une cellule eucaryote, les organites (mitochondrie, chloroplaste, noyau...) compartimentent des activités précises."
   },
   {
     "id": "svt-2de-terre-vie-org-vivant-0033",
     "question": "Quels niveaux d'organisation sont visibles directement à l'œil nu\u00a0?",
     "right": "Organisme et Organe",
-    "wrong": ["Tissu et Cellule", "Cellule et Organite", "Organite et Molécule"]
+    "wrong": ["Tissu et Cellule", "Cellule et Organite", "Organite et Molécule"],
+    "comment": "À l'œil nu, on distingue un organisme entier ou un organe (comme une feuille ou un cerveau), mais pas les cellules."
   },
   {
     "id": "svt-2de-terre-vie-org-vivant-0034",
     "question": "Quels niveaux d'organisation s'observent au microscope\u00a0?",
     "right": "Tissu, Cellule et Organite",
-    "wrong": ["Organisme et Organe", "Molécule et Atome", "Organe et Tissu"]
+    "wrong": ["Organisme et Organe", "Molécule et Atome", "Organe et Tissu"],
+    "comment": "Le microscope permet d'observer l'organisation en tissus, les cellules et les plus gros organites (comme les chloroplastes)."
   },
   {
     "id": "svt-2de-terre-vie-org-vivant-0035",
     "question": "Quels niveaux d'organisation ne sont pas visibles au microscope optique\u00a0?",
     "right": "Molécule et Atome",
-    "wrong": ["Organite et Cellule", "Tissu et Organite", "Cellule et Molécule"]
+    "wrong": ["Organite et Cellule", "Tissu et Organite", "Cellule et Molécule"],
+    "comment": "Les molécules et les atomes sont trop petits par rapport à la limite de résolution d'un microscope optique classique."
   },
   {
     "id": "svt-2de-terre-vie-org-vivant-0036",
@@ -301,7 +336,8 @@
       "Une structure qui participe à la réalisation d'une fonction",
       "La plus petite structure vivante",
       "Un compartiment délimité dans le cytoplasme"
-    ]
+    ],
+    "comment": "Un tissu correspond à des cellules spécialisées associées pour accomplir une même fonction."
   },
   {
     "id": "svt-2de-terre-vie-org-vivant-0037",
@@ -311,7 +347,8 @@
       "Une structure qui participe à la réalisation d'une fonction",
       "Un ensemble de cellules spécialisées",
       "La plus petite structure vivante"
-    ]
+    ],
+    "comment": "Contrairement à un organe ou un tissu, l'organisme fonctionne comme un être vivant complet."
   },
   {
     "id": "svt-2de-terre-vie-org-vivant-0038",
@@ -321,7 +358,8 @@
       "1,5 mm (<math><mo>&approx;</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>3</mn></mrow></msup><mtext> m</mtext></math>)",
       "20 µm (<math><mo>&approx;</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>6</mn></mrow></msup><mtext> m</mtext></math>)",
       "8 nm (<math><mo>&approx;</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>9</mn></mrow></msup><mtext> m</mtext></math>)"
-    ]
+    ],
+    "comment": "1,5 cm vaut 0,015 m, soit un ordre de grandeur d'environ 10⁻² m (visible à l'œil nu)."
   },
   {
     "id": "svt-2de-terre-vie-org-vivant-0039",
@@ -331,7 +369,8 @@
       "5 µm (<math><mo>&approx;</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>6</mn></mrow></msup><mtext> m</mtext></math>)",
       "1,5 mm (<math><mo>&approx;</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>3</mn></mrow></msup><mtext> m</mtext></math>)",
       "8 nm (<math><mo>&approx;</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>9</mn></mrow></msup><mtext> m</mtext></math>)"
-    ]
+    ],
+    "comment": "Une cellule végétale mesure ici autour de 20 µm (20 × 10⁻⁶ m), bien visible au microscope optique."
   },
   {
     "id": "svt-2de-terre-vie-org-vivant-0040",
@@ -341,7 +380,8 @@
       "< 1 nm",
       "5 µm (<math><mo>&approx;</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>6</mn></mrow></msup><mtext> m</mtext></math>)",
       "20 µm (<math><mo>&approx;</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>6</mn></mrow></msup><mtext> m</mtext></math>)"
-    ]
+    ],
+    "comment": "La molécule de chlorophylle se situe à l'échelle nanométrique (environ 8 nm, soit quelques 10⁻⁹ m)."
   },
   {
     "id": "svt-2de-terre-vie-org-vivant-0041",
@@ -351,7 +391,8 @@
       "500 µm (<math><mo>&approx;</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>6</mn></mrow></msup><mtext> m</mtext></math>)",
       "1,5 mm (<math><mo>&approx;</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>3</mn></mrow></msup><mtext> m</mtext></math>)",
       "8 nm (<math><mo>&approx;</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>9</mn></mrow></msup><mtext> m</mtext></math>)"
-    ]
+    ],
+    "comment": "Le corps cellulaire d'un neurone est de l'ordre de quelques dizaines de micromètres (ici ~20 µm, soit ~10⁻⁶ m)."
   },
   {
     "id": "svt-2de-terre-vie-org-vivant-0042",
@@ -361,7 +402,8 @@
       "20 µm (<math><mo>&approx;</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>6</mn></mrow></msup><mtext> m</mtext></math>)",
       "8 nm (<math><mo>&approx;</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>9</mn></mrow></msup><mtext> m</mtext></math>)",
       "1,5 mm (<math><mo>&approx;</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>3</mn></mrow></msup><mtext> m</mtext></math>)"
-    ]
+    ],
+    "comment": "Plus petite que la cellule qui l'abrite, la mitochondrie mesure ici environ 5 µm (ordre de 10⁻⁶ m)."
   },
   {
     "id": "svt-2de-terre-vie-org-vivant-0043",
@@ -371,6 +413,7 @@
       "La transmission aléatoire des caractères héréditaires entre générations",
       "Le processus de modification physique de l'ADN lors du vieillissement",
       "La vitesse à laquelle les chromosomes se dupliquent avant la mitose"
-    ]
+    ],
+    "comment": "Exprimer un gène, c'est décoder l'information qu'il contient pour produire des molécules (souvent des protéines) actives dans la cellule."
   }
 ]

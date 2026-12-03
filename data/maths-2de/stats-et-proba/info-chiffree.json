@@ -1,0 +1,548 @@
+[
+  {
+    "id": "maths-2de-info-0001",
+    "question": "Dans un lycée de <math><mn>1&#160;200</mn></math> élèves, <math><mn>35</mn><mtext>&#160;%</mtext></math> sont en classe de seconde. Combien cela représente-t-il d'élèves ?",
+    "right": "<math><mn>420</mn></math> élèves",
+    "wrong": [
+      "<math><mn>350</mn></math> élèves",
+      "<math><mn>480</mn></math> élèves",
+      "<math><mn>343</mn></math> élèves"
+    ],
+    "comment": "On calcule 1 200 × 0,35 = 420."
+  },
+  {
+    "id": "maths-2de-info-0002",
+    "question": "Une entreprise compte <math><mn>85</mn></math> salariés, dont <math><mn>34</mn></math> femmes. Quelle est la proportion de femmes dans cette entreprise ?",
+    "right": "<math><mn>40</mn><mtext>&#160;%</mtext></math>",
+    "wrong": [
+      "<math><mn>34</mn><mtext>&#160;%</mtext></math>",
+      "<math><mn>25</mn><mtext>&#160;%</mtext></math>",
+      "<math><mn>45</mn><mtext>&#160;%</mtext></math>"
+    ],
+    "comment": "Le rapport effectif partiel sur effectif total vaut 34 / 85 = 0,4."
+  },
+  {
+    "id": "maths-2de-info-0003",
+    "question": "Dans un club sportif, <math><mn>18</mn></math> adhérents pratiquent le tennis, ce qui représente <math><mn>15</mn><mtext>&#160;%</mtext></math> des inscrits. Quel est le nombre total d'adhérents du club ?",
+    "right": "<math><mn>120</mn></math> adhérents",
+    "wrong": [
+      "<math><mn>270</mn></math> adhérents",
+      "<math><mn>135</mn></math> adhérents",
+      "<math><mn>90</mn></math> adhérents"
+    ],
+    "comment": "On divise l'effectif par la proportion : 18 / 0,15 = 120."
+  },
+  {
+    "id": "maths-2de-info-0004",
+    "question": "Dans une classe, <math><mn>60</mn><mtext>&#160;%</mtext></math> des élèves étudient l'espagnol et, parmi eux, <math><mn>25</mn><mtext>&#160;%</mtext></math> font partie de la section européenne. Quelle est la proportion d'élèves de la classe qui sont en section européenne d'espagnol ?",
+    "right": "<math><mn>15</mn><mtext>&#160;%</mtext></math>",
+    "wrong": [
+      "<math><mn>85</mn><mtext>&#160;%</mtext></math>",
+      "<math><mn>35</mn><mtext>&#160;%</mtext></math>",
+      "<math><mn>42,5</mn><mtext>&#160;%</mtext></math>"
+    ],
+    "comment": "On multiplie les proportions : 0,60 × 0,25 = 0,15."
+  },
+  {
+    "id": "maths-2de-info-0005",
+    "question": "Sur une tablette de chocolat de <math><mn>200</mn><mtext>&#160;g</mtext></math>, l'étiquette indique <math><mn>70</mn><mtext>&#160;%</mtext></math> de cacao, dont <math><mn>40</mn><mtext>&#160;%</mtext></math> provient d'Équateur. Quelle masse de cacao d'Équateur contient cette tablette ?",
+    "right": "<math><mn>56</mn><mtext>&#160;g</mtext></math>",
+    "wrong": [
+      "<math><mn>140</mn><mtext>&#160;g</mtext></math>",
+      "<math><mn>80</mn><mtext>&#160;g</mtext></math>",
+      "<math><mn>28</mn><mtext>&#160;g</mtext></math>"
+    ],
+    "comment": "La part de cacao d'Équateur est 0,70 × 0,40 = 28 %, soit 56 g."
+  },
+  {
+    "id": "maths-2de-info-0006",
+    "question": "Dans un village, <math><mn>45</mn><mtext>&#160;%</mtext></math> des habitants sont des hommes et <math><mn>20</mn><mtext>&#160;%</mtext></math> des hommes ont plus de <math><mn>65</mn><mtext>&#160;ans</mtext></math>. La proportion d'hommes de plus de <math><mn>65</mn><mtext>&#160;ans</mtext></math> dans le village est de <math><mn>9</mn><mtext>&#160;%</mtext></math>. Vrai ou faux ?",
+    "right": "Vrai",
+    "wrong": [
+      "Faux"
+    ],
+    "comment": "0,45 × 0,20 = 0,09, soit exactement 9 % de la population totale."
+  },
+  {
+    "id": "maths-2de-info-0007",
+    "question": "Quel est le coefficient multiplicateur associé à une hausse de <math><mn>24</mn><mtext>&#160;%</mtext></math> ?",
+    "right": "<math><mn>1,24</mn></math>",
+    "wrong": [
+      "<math><mn>0,24</mn></math>",
+      "<math><mn>1,024</mn></math>",
+      "<math><mn>2,4</mn></math>"
+    ],
+    "comment": "Une augmentation de t % correspond à multiplier par 1 + t/100."
+  },
+  {
+    "id": "maths-2de-info-0008",
+    "question": "Quel est le coefficient multiplicateur associé à une baisse de <math><mn>18</mn><mtext>&#160;%</mtext></math> ?",
+    "right": "<math><mn>0,82</mn></math>",
+    "wrong": [
+      "<math><mn>0,18</mn></math>",
+      "<math><mn>1,18</mn></math>",
+      "<math><mn>-0,18</mn></math>"
+    ],
+    "comment": "Une diminution de t % correspond à multiplier par 1 - t/100."
+  },
+  {
+    "id": "maths-2de-info-0009",
+    "question": "Quel est le coefficient multiplicateur associé à une hausse de <math><mn>3,5</mn><mtext>&#160;%</mtext></math> ?",
+    "right": "<math><mn>1,035</mn></math>",
+    "wrong": [
+      "<math><mn>1,35</mn></math>",
+      "<math><mn>0,965</mn></math>",
+      "<math><mn>4,5</mn></math>"
+    ],
+    "comment": "3,5 % = 0,035, donc le coefficient vaut 1 + 0,035 = 1,035."
+  },
+  {
+    "id": "maths-2de-info-0010",
+    "question": "Quel est le coefficient multiplicateur associé à une baisse de <math><mn>4,2</mn><mtext>&#160;%</mtext></math> ?",
+    "right": "<math><mn>0,958</mn></math>",
+    "wrong": [
+      "<math><mn>0,58</mn></math>",
+      "<math><mn>0,968</mn></math>",
+      "<math><mn>1,042</mn></math>"
+    ],
+    "comment": "On soustrait 0,042 à 1 : 1 - 0,042 = 0,958."
+  },
+  {
+    "id": "maths-2de-info-0011",
+    "question": "Quel est le coefficient multiplicateur associé à une hausse de <math><mn>150</mn><mtext>&#160;%</mtext></math> ?",
+    "right": "<math><mn>2,5</mn></math>",
+    "wrong": [
+      "<math><mn>1,5</mn></math>",
+      "<math><mn>15,1</mn></math>",
+      "<math><mn>0,5</mn></math>"
+    ],
+    "comment": "150 % = 1,5, donc 1 + 1,5 = 2,5."
+  },
+  {
+    "id": "maths-2de-info-0012",
+    "question": "Multiplier une quantité par <math><mn>1,08</mn></math> revient à lui appliquer une évolution de :",
+    "right": "<math><mo>+</mo><mn>8</mn><mtext>&#160;%</mtext></math>",
+    "wrong": [
+      "<math><mo>+</mo><mn>80</mn><mtext>&#160;%</mtext></math>",
+      "<math><mo>+</mo><mn>1,08</mn><mtext>&#160;%</mtext></math>",
+      "<math><mo>+</mo><mn>0,8</mn><mtext>&#160;%</mtext></math>"
+    ],
+    "comment": "1,08 - 1 = +0,08, ce qui correspond à +8 %."
+  },
+  {
+    "id": "maths-2de-info-0013",
+    "question": "Multiplier une quantité par <math><mn>0,65</mn></math> revient à lui appliquer une évolution de :",
+    "right": "<math><mo>-</mo><mn>35</mn><mtext>&#160;%</mtext></math>",
+    "wrong": [
+      "<math><mo>-</mo><mn>65</mn><mtext>&#160;%</mtext></math>",
+      "<math><mo>+</mo><mn>65</mn><mtext>&#160;%</mtext></math>",
+      "<math><mo>-</mo><mn>3,5</mn><mtext>&#160;%</mtext></math>"
+    ],
+    "comment": "0,65 - 1 = -0,35, soit une baisse de 35 %."
+  },
+  {
+    "id": "maths-2de-info-0014",
+    "question": "Multiplier une quantité par <math><mn>3</mn></math> revient à l'augmenter de :",
+    "right": "<math><mn>200</mn><mtext>&#160;%</mtext></math>",
+    "wrong": [
+      "<math><mn>300</mn><mtext>&#160;%</mtext></math>",
+      "<math><mn>30</mn><mtext>&#160;%</mtext></math>",
+      "<math><mn>2</mn><mtext>&#160;%</mtext></math>"
+    ],
+    "comment": "3 - 1 = 2, soit une augmentation de 200 %."
+  },
+  {
+    "id": "maths-2de-info-0015",
+    "question": "Un article coûte <math><mn>80</mn><mtext>&#160;€</mtext></math>. Son prix augmente de <math><mn>15</mn><mtext>&#160;%</mtext></math>. Quel est son nouveau prix ?",
+    "right": "<math><mn>92</mn><mtext>&#160;€</mtext></math>",
+    "wrong": [
+      "<math><mn>95</mn><mtext>&#160;€</mtext></math>",
+      "<math><mn>88</mn><mtext>&#160;€</mtext></math>",
+      "<math><mn>68</mn><mtext>&#160;€</mtext></math>"
+    ],
+    "comment": "80 × 1,15 = 92 €."
+  },
+  {
+    "id": "maths-2de-info-0016",
+    "question": "Un vélo coûte <math><mn>450</mn><mtext>&#160;€</mtext></math>. Pendant les soldes, il bénéficie d'une remise de <math><mn>30</mn><mtext>&#160;%</mtext></math>. Quel est son prix soldé ?",
+    "right": "<math><mn>315</mn><mtext>&#160;€</mtext></math>",
+    "wrong": [
+      "<math><mn>420</mn><mtext>&#160;€</mtext></math>",
+      "<math><mn>135</mn><mtext>&#160;€</mtext></math>",
+      "<math><mn>325</mn><mtext>&#160;€</mtext></math>"
+    ],
+    "comment": "450 × 0,70 = 315 €."
+  },
+  {
+    "id": "maths-2de-info-0017",
+    "question": "Après une remise de <math><mn>20</mn><mtext>&#160;%</mtext></math>, un manteau est vendu <math><mn>96</mn><mtext>&#160;€</mtext></math>. Quel était son prix initial avant la remise ?",
+    "right": "<math><mn>120</mn><mtext>&#160;€</mtext></math>",
+    "wrong": [
+      "<math><mn>115,20</mn><mtext>&#160;€</mtext></math>",
+      "<math><mn>116</mn><mtext>&#160;€</mtext></math>",
+      "<math><mn>124</mn><mtext>&#160;€</mtext></math>"
+    ],
+    "comment": "On divise le prix final par le coefficient multiplicateur : 96 / 0,80 = 120 €."
+  },
+  {
+    "id": "maths-2de-info-0018",
+    "question": "Après une augmentation de <math><mn>10</mn><mtext>&#160;%</mtext></math>, le loyer d'un studio s'élève à <math><mn>550</mn><mtext>&#160;€</mtext></math>. Quel était le montant du loyer avant l'augmentation ?",
+    "right": "<math><mn>500</mn><mtext>&#160;€</mtext></math>",
+    "wrong": [
+      "<math><mn>495</mn><mtext>&#160;€</mtext></math>",
+      "<math><mn>540</mn><mtext>&#160;€</mtext></math>",
+      "<math><mn>505</mn><mtext>&#160;€</mtext></math>"
+    ],
+    "comment": "550 / 1,10 = 500 €."
+  },
+  {
+    "id": "maths-2de-info-0019",
+    "question": "Le prix d'un abonnement passe de <math><mn>40</mn><mtext>&#160;€</mtext></math> à <math><mn>50</mn><mtext>&#160;€</mtext></math>. Quelle est la variation relative de ce prix ?",
+    "right": "<math><mo>+</mo><mn>25</mn><mtext>&#160;%</mtext></math>",
+    "wrong": [
+      "<math><mo>+</mo><mn>20</mn><mtext>&#160;%</mtext></math>",
+      "<math><mo>+</mo><mn>10</mn><mtext>&#160;%</mtext></math>",
+      "<math><mo>+</mo><mn>80</mn><mtext>&#160;%</mtext></math>"
+    ],
+    "comment": "(50 - 40) / 40 = 10 / 40 = 0,25, soit +25 %."
+  },
+  {
+    "id": "maths-2de-info-0020",
+    "question": "Le nombre d'abonnés d'un journal passe de <math><mn>2&#160;500</mn></math> à <math><mn>2&#160;100</mn></math>. Quel est le taux d'évolution de ce nombre d'abonnés ?",
+    "right": "<math><mo>-</mo><mn>16</mn><mtext>&#160;%</mtext></math>",
+    "wrong": [
+      "<math><mo>-</mo><mn>19</mn><mtext>&#160;%</mtext></math>",
+      "<math><mo>-</mo><mn>40</mn><mtext>&#160;%</mtext></math>",
+      "<math><mo>-</mo><mn>84</mn><mtext>&#160;%</mtext></math>"
+    ],
+    "comment": "(2 100 - 2 500) / 2 500 = -400 / 2 500 = -0,16."
+  },
+  {
+    "id": "maths-2de-info-0021",
+    "question": "Une grandeur passe de <math><mn>120</mn></math> à <math><mn>90</mn></math>. Quelle est sa variation absolue ?",
+    "right": "<math><mo>-</mo><mn>30</mn></math>",
+    "wrong": [
+      "<math><mo>-</mo><mn>25</mn><mtext>&#160;%</mtext></math>",
+      "<math><mn>30</mn></math>",
+      "<math><mn>0,75</mn></math>"
+    ],
+    "comment": "La variation absolue est la différence V_arrivée - V_départ = 90 - 120 = -30."
+  },
+  {
+    "id": "maths-2de-info-0022",
+    "question": "Un prix subit une hausse de <math><mn>20</mn><mtext>&#160;%</mtext></math> suivie d'une seconde hausse de <math><mn>10</mn><mtext>&#160;%</mtext></math>. Quel est le taux d'évolution global ?",
+    "right": "<math><mo>+</mo><mn>32</mn><mtext>&#160;%</mtext></math>",
+    "wrong": [
+      "<math><mo>+</mo><mn>30</mn><mtext>&#160;%</mtext></math>",
+      "<math><mo>+</mo><mn>200</mn><mtext>&#160;%</mtext></math>",
+      "<math><mo>+</mo><mn>15</mn><mtext>&#160;%</mtext></math>"
+    ],
+    "comment": "Le coefficient global vaut 1,20 × 1,10 = 1,32, soit +32 %."
+  },
+  {
+    "id": "maths-2de-info-0023",
+    "question": "Un article subit deux baisses successives de <math><mn>10</mn><mtext>&#160;%</mtext></math>. Quel est le taux d'évolution global ?",
+    "right": "<math><mo>-</mo><mn>19</mn><mtext>&#160;%</mtext></math>",
+    "wrong": [
+      "<math><mo>-</mo><mn>20</mn><mtext>&#160;%</mtext></math>",
+      "<math><mo>-</mo><mn>21</mn><mtext>&#160;%</mtext></math>",
+      "<math><mo>-</mo><mn>100</mn><mtext>&#160;%</mtext></math>"
+    ],
+    "comment": "0,90 × 0,90 = 0,81, ce qui correspond à 0,81 - 1 = -0,19."
+  },
+  {
+    "id": "maths-2de-info-0024",
+    "question": "Une quantité augmente de <math><mn>25</mn><mtext>&#160;%</mtext></math>, puis diminue de <math><mn>20</mn><mtext>&#160;%</mtext></math>. Quelle est son évolution globale ?",
+    "right": "<math><mn>0</mn><mtext>&#160;%</mtext></math> (elle revient à sa valeur initiale)",
+    "wrong": [
+      "<math><mo>+</mo><mn>5</mn><mtext>&#160;%</mtext></math>",
+      "<math><mo>-</mo><mn>5</mn><mtext>&#160;%</mtext></math>",
+      "<math><mo>-</mo><mn>0,5</mn><mtext>&#160;%</mtext></math>"
+    ],
+    "comment": "1,25 × 0,80 = 1, la valeur finale est égale à la valeur de départ."
+  },
+  {
+    "id": "maths-2de-info-0025",
+    "question": "Une action perd <math><mn>50</mn><mtext>&#160;%</mtext></math> de sa valeur puis gagne <math><mn>50</mn><mtext>&#160;%</mtext></math>. Quel est le taux d'évolution global ?",
+    "right": "<math><mo>-</mo><mn>25</mn><mtext>&#160;%</mtext></math>",
+    "wrong": [
+      "<math><mn>0</mn><mtext>&#160;%</mtext></math>",
+      "<math><mo>+</mo><mn>25</mn><mtext>&#160;%</mtext></math>",
+      "<math><mo>-</mo><mn>75</mn><mtext>&#160;%</mtext></math>"
+    ],
+    "comment": "0,50 × 1,50 = 0,75, soit une baisse globale de 25 %."
+  },
+  {
+    "id": "maths-2de-info-0026",
+    "question": "Après une augmentation de <math><mn>25</mn><mtext>&#160;%</mtext></math>, quel taux d'évolution faut-il appliquer pour revenir au prix initial ?",
+    "right": "<math><mo>-</mo><mn>20</mn><mtext>&#160;%</mtext></math>",
+    "wrong": [
+      "<math><mo>-</mo><mn>25</mn><mtext>&#160;%</mtext></math>",
+      "<math><mo>-</mo><mn>80</mn><mtext>&#160;%</mtext></math>",
+      "<math><mo>-</mo><mn>15</mn><mtext>&#160;%</mtext></math>"
+    ],
+    "comment": "Le coefficient réciproque est 1 / 1,25 = 0,80, soit -20 %."
+  },
+  {
+    "id": "maths-2de-info-0027",
+    "question": "Après une baisse de <math><mn>50</mn><mtext>&#160;%</mtext></math>, quel taux d'évolution faut-il appliquer pour retrouver la valeur de départ ?",
+    "right": "<math><mo>+</mo><mn>100</mn><mtext>&#160;%</mtext></math>",
+    "wrong": [
+      "<math><mo>+</mo><mn>50</mn><mtext>&#160;%</mtext></math>",
+      "<math><mo>+</mo><mn>200</mn><mtext>&#160;%</mtext></math>",
+      "<math><mo>+</mo><mn>25</mn><mtext>&#160;%</mtext></math>"
+    ],
+    "comment": "Le coefficient réciproque de 0,50 est 1 / 0,50 = 2, soit +100 %."
+  },
+  {
+    "id": "maths-2de-info-0028",
+    "question": "Après une baisse de <math><mn>20</mn><mtext>&#160;%</mtext></math>, quel est le taux d'évolution réciproque ?",
+    "right": "<math><mo>+</mo><mn>25</mn><mtext>&#160;%</mtext></math>",
+    "wrong": [
+      "<math><mo>+</mo><mn>20</mn><mtext>&#160;%</mtext></math>",
+      "<math><mo>+</mo><mn>80</mn><mtext>&#160;%</mtext></math>",
+      "<math><mo>+</mo><mn>125</mn><mtext>&#160;%</mtext></math>"
+    ],
+    "comment": "1 / 0,80 = 1,25, ce qui équivaut à une hausse de 25 %."
+  },
+  {
+    "id": "maths-2de-info-0029",
+    "question": "Une quantité augmente de <math><mn>60</mn><mtext>&#160;%</mtext></math>. Quel est le taux d'évolution réciproque exact ?",
+    "right": "<math><mo>-</mo><mn>37,5</mn><mtext>&#160;%</mtext></math>",
+    "wrong": [
+      "<math><mo>-</mo><mn>60</mn><mtext>&#160;%</mtext></math>",
+      "<math><mo>-</mo><mn>40</mn><mtext>&#160;%</mtext></math>",
+      "<math><mo>-</mo><mn>62,5</mn><mtext>&#160;%</mtext></math>"
+    ],
+    "comment": "1 / 1,60 = 0,625, et 0,625 - 1 = -0,375."
+  },
+  {
+    "id": "maths-2de-info-0030",
+    "question": "Dans une assemblée, <math><mn>30</mn><mtext>&#160;%</mtext></math> des personnes sont mineures. Parmi les majeurs, <math><mn>50</mn><mtext>&#160;%</mtext></math> sont des femmes. Quelle proportion de l'assemblée représentent les femmes majeures ?",
+    "right": "<math><mn>35</mn><mtext>&#160;%</mtext></math>",
+    "wrong": [
+      "<math><mn>15</mn><mtext>&#160;%</mtext></math>",
+      "<math><mn>80</mn><mtext>&#160;%</mtext></math>",
+      "<math><mn>20</mn><mtext>&#160;%</mtext></math>"
+    ],
+    "comment": "70 % sont majeurs, donc 0,70 × 0,50 = 0,35 (soit 35 %)."
+  },
+  {
+    "id": "maths-2de-info-0031",
+    "question": "Un article augmente de <math><mn>10</mn><mtext>&#160;%</mtext></math>, puis baisse de <math><mn>10</mn><mtext>&#160;%</mtext></math>. Il retrouve son prix de départ. Vrai ou faux ?",
+    "right": "Faux",
+    "wrong": [
+      "Vrai"
+    ],
+    "comment": "1,10 × 0,90 = 0,99 : le prix final a baissé de 1 %."
+  },
+  {
+    "id": "maths-2de-info-0032",
+    "question": "Le prix d'un produit est multiplié par <math><mn>1,44</mn></math> après deux augmentations identiques successives. Quel était le taux de chaque augmentation ?",
+    "right": "<math><mo>+</mo><mn>20</mn><mtext>&#160;%</mtext></math>",
+    "wrong": [
+      "<math><mo>+</mo><mn>22</mn><mtext>&#160;%</mtext></math>",
+      "<math><mo>+</mo><mn>12</mn><mtext>&#160;%</mtext></math>",
+      "<math><mo>+</mo><mn>72</mn><mtext>&#160;%</mtext></math>"
+    ],
+    "comment": "Le coefficient multiplicateur de chaque hausse vérifie c² = 1,44, donc c = 1,20."
+  },
+  {
+    "id": "maths-2de-info-0033",
+    "question": "La population d'une ville passe de <math><mn>40&#160;000</mn></math> à <math><mn>41&#160;200</mn></math> habitants. Quel est le pourcentage d'augmentation ?",
+    "right": "<math><mo>+</mo><mn>3</mn><mtext>&#160;%</mtext></math>",
+    "wrong": [
+      "<math><mo>+</mo><mn>1,2</mn><mtext>&#160;%</mtext></math>",
+      "<math><mo>+</mo><mn>30</mn><mtext>&#160;%</mtext></math>",
+      "<math><mo>+</mo><mn>0,3</mn><mtext>&#160;%</mtext></math>"
+    ],
+    "comment": "1 200 / 40 000 = 12 / 400 = 3 / 100 = 3 %."
+  },
+  {
+    "id": "maths-2de-info-0034",
+    "question": "Une facture passe de <math><mn>150</mn><mtext>&#160;€</mtext></math> à <math><mn>120</mn><mtext>&#160;€</mtext></math>. Quel est le pourcentage de baisse ?",
+    "right": "<math><mo>-</mo><mn>20</mn><mtext>&#160;%</mtext></math>",
+    "wrong": [
+      "<math><mo>-</mo><mn>25</mn><mtext>&#160;%</mtext></math>",
+      "<math><mo>-</mo><mn>30</mn><mtext>&#160;%</mtext></math>",
+      "<math><mo>-</mo><mn>80</mn><mtext>&#160;%</mtext></math>"
+    ],
+    "comment": "(120 - 150) / 150 = -30 / 150 = -0,20."
+  },
+  {
+    "id": "maths-2de-info-0035",
+    "question": "Quel est le coefficient multiplicateur associé à une diminution de <math><mn>0,5</mn><mtext>&#160;%</mtext></math> ?",
+    "right": "<math><mn>0,995</mn></math>",
+    "wrong": [
+      "<math><mn>0,95</mn></math>",
+      "<math><mn>0,5</mn></math>",
+      "<math><mn>1,005</mn></math>"
+    ],
+    "comment": "1 - 0,5/100 = 1 - 0,005 = 0,995."
+  },
+  {
+    "id": "maths-2de-info-0036",
+    "question": "Sur <math><mn>250</mn></math> candidats à un examen, <math><mn>215</mn></math> sont reçus. Quel est le taux de réussite ?",
+    "right": "<math><mn>86</mn><mtext>&#160;%</mtext></math>",
+    "wrong": [
+      "<math><mn>82</mn><mtext>&#160;%</mtext></math>",
+      "<math><mn>88</mn><mtext>&#160;%</mtext></math>",
+      "<math><mn>78</mn><mtext>&#160;%</mtext></math>"
+    ],
+    "comment": "215 / 250 = 430 / 500 = 86 / 100."
+  },
+  {
+    "id": "maths-2de-info-0037",
+    "question": "Dans un magasin, un article à <math><mn>60</mn><mtext>&#160;€</mtext></math> est soldé à <math><mo>-</mo><mn>30</mn><mtext>&#160;%</mtext></math>, puis bénéficie en caisse d'une remise supplémentaire de <math><mn>10</mn><mtext>&#160;%</mtext></math> sur le prix soldé. Combien paie le client ?",
+    "right": "<math><mn>37,80</mn><mtext>&#160;€</mtext></math>",
+    "wrong": [
+      "<math><mn>36</mn><mtext>&#160;€</mtext></math>",
+      "<math><mn>40</mn><mtext>&#160;€</mtext></math>",
+      "<math><mn>38,20</mn><mtext>&#160;€</mtext></math>"
+    ],
+    "comment": "60 × 0,70 × 0,90 = 60 × 0,63 = 37,80 €."
+  },
+  {
+    "id": "maths-2de-info-0038",
+    "question": "Un salaire augmente de <math><mn>4</mn><mtext>&#160;%</mtext></math> la première année et de <math><mn>5</mn><mtext>&#160;%</mtext></math> la deuxième année. Quel est le taux d'évolution global sur ces deux années ?",
+    "right": "<math><mo>+</mo><mn>9,2</mn><mtext>&#160;%</mtext></math>",
+    "wrong": [
+      "<math><mo>+</mo><mn>9</mn><mtext>&#160;%</mtext></math>",
+      "<math><mo>+</mo><mn>20</mn><mtext>&#160;%</mtext></math>",
+      "<math><mo>+</mo><mn>9,02</mn><mtext>&#160;%</mtext></math>"
+    ],
+    "comment": "1,04 × 1,05 = 1,092, soit +9,2 %."
+  },
+  {
+    "id": "maths-2de-info-0039",
+    "question": "Le volume d'un glacier diminue de <math><mn>20</mn><mtext>&#160;%</mtext></math> en dix ans, puis encore de <math><mn>25</mn><mtext>&#160;%</mtext></math> les dix années suivantes. Quel est le taux d'évolution global sur les vingt ans ?",
+    "right": "<math><mo>-</mo><mn>40</mn><mtext>&#160;%</mtext></math>",
+    "wrong": [
+      "<math><mo>-</mo><mn>45</mn><mtext>&#160;%</mtext></math>",
+      "<math><mo>-</mo><mn>50</mn><mtext>&#160;%</mtext></math>",
+      "<math><mo>-</mo><mn>35</mn><mtext>&#160;%</mtext></math>"
+    ],
+    "comment": "0,80 × 0,75 = 0,60, ce qui représente une baisse de 40 %."
+  },
+  {
+    "id": "maths-2de-info-0040",
+    "question": "Une grandeur est multipliée par <math><mn>0,04</mn></math>. Quel est le taux d'évolution correspondant ?",
+    "right": "<math><mo>-</mo><mn>96</mn><mtext>&#160;%</mtext></math>",
+    "wrong": [
+      "<math><mo>-</mo><mn>4</mn><mtext>&#160;%</mtext></math>",
+      "<math><mo>+</mo><mn>4</mn><mtext>&#160;%</mtext></math>",
+      "<math><mo>-</mo><mn>60</mn><mtext>&#160;%</mtext></math>"
+    ],
+    "comment": "0,04 - 1 = -0,96, soit -96 %."
+  },
+  {
+    "id": "maths-2de-info-0041",
+    "question": "Si une quantité augmente de <math><mn>300</mn><mtext>&#160;%</mtext></math>, par combien est-elle multipliée ?",
+    "right": "Par <math><mn>4</mn></math>",
+    "wrong": [
+      "Par <math><mn>3</mn></math>",
+      "Par <math><mn>300</mn></math>",
+      "Par <math><mn>3,01</mn></math>"
+    ],
+    "comment": "Le coefficient multiplicateur est 1 + 300/100 = 1 + 3 = 4."
+  },
+  {
+    "id": "maths-2de-info-0042",
+    "question": "Un prix HT de <math><mn>200</mn><mtext>&#160;€</mtext></math> est soumis à une TVA de <math><mn>20</mn><mtext>&#160;%</mtext></math>. Quel est le prix TTC ?",
+    "right": "<math><mn>240</mn><mtext>&#160;€</mtext></math>",
+    "wrong": [
+      "<math><mn>220</mn><mtext>&#160;€</mtext></math>",
+      "<math><mn>250</mn><mtext>&#160;€</mtext></math>",
+      "<math><mn>160</mn><mtext>&#160;€</mtext></math>"
+    ],
+    "comment": "200 × 1,20 = 240 €."
+  },
+  {
+    "id": "maths-2de-info-0043",
+    "question": "Un prix TTC avec une TVA à <math><mn>20</mn><mtext>&#160;%</mtext></math> est de <math><mn>360</mn><mtext>&#160;€</mtext></math>. Quel est le prix HT correspondant ?",
+    "right": "<math><mn>300</mn><mtext>&#160;€</mtext></math>",
+    "wrong": [
+      "<math><mn>288</mn><mtext>&#160;€</mtext></math>",
+      "<math><mn>340</mn><mtext>&#160;€</mtext></math>",
+      "<math><mn>290</mn><mtext>&#160;€</mtext></math>"
+    ],
+    "comment": "On divise le prix TTC par 1,20 : 360 / 1,20 = 300 €."
+  },
+  {
+    "id": "maths-2de-info-0044",
+    "question": "Dans une bibliothèque, <math><mn>40</mn><mtext>&#160;%</mtext></math> des livres sont des romans, et <math><mn>15</mn><mtext>&#160;%</mtext></math> des romans sont des romans policiers. Quelle proportion de l'ensemble des livres représentent les romans policiers ?",
+    "right": "<math><mn>6</mn><mtext>&#160;%</mtext></math>",
+    "wrong": [
+      "<math><mn>55</mn><mtext>&#160;%</mtext></math>",
+      "<math><mn>25</mn><mtext>&#160;%</mtext></math>",
+      "<math><mn>37,5</mn><mtext>&#160;%</mtext></math>"
+    ],
+    "comment": "0,40 × 0,15 = 0,06, soit 6 %."
+  },
+  {
+    "id": "maths-2de-info-0045",
+    "question": "Une grandeur subit une hausse de <math><mn>50</mn><mtext>&#160;%</mtext></math> puis une baisse de <math><mn>20</mn><mtext>&#160;%</mtext></math>. Quel est le coefficient multiplicateur global ?",
+    "right": "<math><mn>1,2</mn></math>",
+    "wrong": [
+      "<math><mn>1,3</mn></math>",
+      "<math><mn>0,3</mn></math>",
+      "<math><mn>1,7</mn></math>"
+    ],
+    "comment": "1,50 × 0,80 = 1,20."
+  },
+  {
+    "id": "maths-2de-info-0046",
+    "question": "Une quantité diminue de <math><mn>75</mn><mtext>&#160;%</mtext></math>. Par combien faut-il la multiplier pour retrouver sa valeur initiale ?",
+    "right": "Par <math><mn>4</mn></math>",
+    "wrong": [
+      "Par <math><mn>1,75</mn></math>",
+      "Par <math><mn>3</mn></math>",
+      "Par <math><mn>2,5</mn></math>"
+    ],
+    "comment": "Une baisse de 75 % revient à multiplier par 0,25 = 1/4 ; l'inverse est 4."
+  },
+  {
+    "id": "maths-2de-info-0047",
+    "question": "Le prix d'un billet de train passe de <math><mn>80</mn><mtext>&#160;€</mtext></math> à <math><mn>68</mn><mtext>&#160;€</mtext></math>. Quel est le taux d'évolution ?",
+    "right": "<math><mo>-</mo><mn>15</mn><mtext>&#160;%</mtext></math>",
+    "wrong": [
+      "<math><mo>-</mo><mn>12</mn><mtext>&#160;%</mtext></math>",
+      "<math><mo>-</mo><mn>17,6</mn><mtext>&#160;%</mtext></math>",
+      "<math><mo>-</mo><mn>85</mn><mtext>&#160;%</mtext></math>"
+    ],
+    "comment": "(68 - 80) / 80 = -12 / 80 = -0,15."
+  },
+  {
+    "id": "maths-2de-info-0048",
+    "question": "En <math><mn>2024</mn></math>, un club comptait <math><mn>200</mn></math> membres. En <math><mn>2025</mn></math>, il en compte <math><mn>230</mn></math>. En <math><mn>2026</mn></math>, il en compte <math><mn>207</mn></math>. Quel est le taux d'évolution entre <math><mn>2025</mn></math> et <math><mn>2026</mn></math> ?",
+    "right": "<math><mo>-</mo><mn>10</mn><mtext>&#160;%</mtext></math>",
+    "wrong": [
+      "<math><mo>+</mo><mn>3,5</mn><mtext>&#160;%</mtext></math>",
+      "<math><mo>-</mo><mn>23</mn><mtext>&#160;%</mtext></math>",
+      "<math><mo>-</mo><mn>11,1</mn><mtext>&#160;%</mtext></math>"
+    ],
+    "comment": "(207 - 230) / 230 = -23 / 230 = -0,10."
+  },
+  {
+    "id": "maths-2de-info-0049",
+    "question": "Si <math><mi>c</mi></math> est le coefficient multiplicateur d'une évolution, comment obtient-on le coefficient multiplicateur <math><mi>c'</mi></math> de l'évolution réciproque ?",
+    "right": "<math><mi>c'</mi><mo>=</mo><mfrac><mn>1</mn><mi>c</mi></mfrac></math>",
+    "wrong": [
+      "<math><mi>c'</mi><mo>=</mo><mo>-</mo><mi>c</mi></math>",
+      "<math><mi>c'</mi><mo>=</mo><mn>1</mn><mo>-</mo><mi>c</mi></math>",
+      "<math><mi>c'</mi><mo>=</mo><mn>2</mn><mo>-</mo><mi>c</mi></math>"
+    ],
+    "comment": "Pour annuler une multiplication par c, il faut diviser par c, soit multiplier par 1/c."
+  },
+  {
+    "id": "maths-2de-info-0050",
+    "question": "Dans un lycée, <math><mn>52</mn><mtext>&#160;%</mtext></math> des élèves sont des filles et <math><mn>40</mn><mtext>&#160;%</mtext></math> des élèves sont demi-pensionnaires. Peut-on affirmer que <math><mn>20,8</mn><mtext>&#160;%</mtext></math> des élèves sont des filles demi-pensionnaires ?",
+    "right": "Non, car on ignore la proportion de demi-pensionnaires parmi les filles",
+    "wrong": [
+      "Oui, en multipliant 0,52 par 0,40",
+      "Oui, car les deux événements sont toujours indépendants",
+      "Non, car il faut additionner 52 % et 40 %"
+    ],
+    "comment": "La règle p = p1 × p2 s'applique uniquement lorsque le second pourcentage porte sur la sous-population du premier."
+  }
+]

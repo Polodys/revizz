@@ -1,0 +1,872 @@
+[
+  {
+    "id": "pc-2de-transfo-energie-0001",
+    "question": "Quels sont les trois grands types de transformations de la matière abordés en classe de 2de ?",
+    "right": "Les transformations physiques, les transformations chimiques et les transformations nucléaires",
+    "wrong": [
+      "Les transformations de changement d'état, de dissolution et de mélange",
+      "Les transformations acido-basiques, d'oxydoréduction et de précipitation",
+      "Les transformations mécaniques, électriques et optiques uniquement"
+    ],
+    "comment": "Une transformation de la matière se décrit par les espèces présentes et les échanges d'énergie, en respectant les lois de conservation."
+  },
+  {
+    "id": "pc-2de-transfo-energie-0002",
+    "question": "Qu'est-ce qui caractérise une transformation physique ?",
+    "right": "La nature chimique des espèces ne change pas",
+    "wrong": [
+      "Les noyaux atomiques sont modifiés",
+      "De nouvelles espèces chimiques apparaissent et d'autres disparaissent",
+      "La masse ne se conserve jamais"
+    ],
+    "comment": "Une transformation physique change l'état ou l'aspect de la matière sans changer les espèces chimiques présentes."
+  },
+  {
+    "id": "pc-2de-transfo-energie-0003",
+    "question": "Quelle est l'écriture symbolique correcte de la fusion de l'eau pure ?",
+    "right": "<math><msub><mtext>H</mtext><mn>2</mn></msub><mtext>O</mtext><mrow><mo>(</mo><mtext>s</mtext><mo>)</mo></mrow><mo>→</mo><msub><mtext>H</mtext><mn>2</mn></msub><mtext>O</mtext><mrow><mo>(</mo><mtext>l</mtext><mo>)</mo></mrow></math>",
+    "wrong": [
+      "<math><msub><mtext>H</mtext><mn>2</mn></msub><mtext>O</mtext><mrow><mo>(</mo><mtext>l</mtext><mo>)</mo></mrow><mo>→</mo><msub><mtext>H</mtext><mn>2</mn></msub><mtext>O</mtext><mrow><mo>(</mo><mtext>s</mtext><mo>)</mo></mrow></math>",
+      "<math><msub><mtext>H</mtext><mn>2</mn></msub><mtext>O</mtext><mrow><mo>(</mo><mtext>g</mtext><mo>)</mo></mrow><mo>→</mo><msub><mtext>H</mtext><mn>2</mn></msub><mtext>O</mtext><mrow><mo>(</mo><mtext>l</mtext><mo>)</mo></mrow></math>",
+      "<math><mn>2</mn><msub><mtext>H</mtext><mn>2</mn></msub><mrow><mo>(</mo><mtext>g</mtext><mo>)</mo></mrow><mo>+</mo><msub><mtext>O</mtext><mn>2</mn></msub><mrow><mo>(</mo><mtext>g</mtext><mo>)</mo></mrow><mo>→</mo><mn>2</mn><msub><mtext>H</mtext><mn>2</mn></msub><mtext>O</mtext><mrow><mo>(</mo><mtext>l</mtext><mo>)</mo></mrow></math>"
+    ],
+    "comment": "La fusion est le passage du solide au liquide ; la formule de l'espèce reste H₂O."
+  },
+  {
+    "id": "pc-2de-transfo-energie-0004",
+    "question": "Quelle différence distingue la fusion d'une dissolution ?",
+    "right": "La fusion est le passage de l'état solide à l'état liquide ; la dissolution est la dispersion d'un soluté dans un solvant pour former une solution",
+    "wrong": [
+      "La dissolution nécessite toujours une température supérieure à <math><mn>100</mn><mtext> °C</mtext></math>",
+      "La fusion crée un mélange homogène de deux espèces différentes",
+      "Il n'y a aucune différence entre fusion et dissolution"
+    ],
+    "comment": "La fusion est un changement d'état ; la dissolution met un soluté en solution dans un solvant."
+  },
+  {
+    "id": "pc-2de-transfo-energie-0005",
+    "question": "Au niveau microscopique, que se produit-il lors de la vaporisation d'un liquide ?",
+    "right": "Les entités chimiques s'éloignent les unes des autres pour former un gaz.",
+    "wrong": [
+      "Les atomes se cassent en protons et électrons",
+      "Les molécules se rapprochent et se figent sur un réseau rigide",
+      "Le numéro atomique des éléments augmente"
+    ],
+    "comment": "Pendant la vaporisation, les entités restent les mêmes mais s'éloignent ; elles ne se transforment pas en atomes ou particules subatomiques."
+  },
+  {
+    "id": "pc-2de-transfo-energie-0006",
+    "question": "Quand qualifie-t-on un changement d'état d'endothermique ?",
+    "right": "Il absorbe de l'énergie thermique du milieu extérieur.",
+    "wrong": [
+      "Lorsqu'il libère de l'énergie thermique vers l'extérieur (par exemple la solidification ou la liquéfaction)",
+      "Lorsqu'il n'y a aucun échange d'énergie",
+      "Uniquement lorsqu'il se produit dans le vide"
+    ],
+    "comment": "Fusion et vaporisation nécessitent un apport d'énergie thermique."
+  },
+  {
+    "id": "pc-2de-transfo-energie-0007",
+    "question": "Quand qualifie-t-on un changement d'état d'exothermique ?",
+    "right": "Il cède de l'énergie thermique au milieu extérieur.",
+    "wrong": [
+      "Lorsqu'il absorbe de la chaleur pour faire fondre un solide",
+      "Lorsqu'il fait augmenter la pression atmosphérique",
+      "Uniquement lorsque la masse diminue"
+    ],
+    "comment": "Solidification et liquéfaction libèrent de l'énergie thermique vers le milieu extérieur."
+  },
+  {
+    "id": "pc-2de-transfo-energie-0008",
+    "question": "Quelle relation relie l'énergie thermique <math><mi>Q</mi></math> transférée lors d'un changement d'état, la masse <math><mi>m</mi></math> d'espèce qui change d'état et l'énergie massique de changement d'état <math><mi>L</mi></math> (ou <math><mi>ℓ</mi></math>) ?",
+    "right": "<math><mi>Q</mi><mo>=</mo><mi>m</mi><mo>×</mo><mi>L</mi></math>.",
+    "wrong": [
+      "<math><mi>Q</mi><mo>=</mo><mfrac><mi>L</mi><mi>m</mi></mfrac></math>",
+      "<math><mi>Q</mi><mo>=</mo><mi>m</mi><mo>+</mo><mi>L</mi></math>",
+      "<math><mi>Q</mi><mo>=</mo><mi>m</mi><msup><mi>L</mi><mn>2</mn></msup></math>"
+    ],
+    "comment": "Q en joules, m en kilogrammes et L en joules par kilogramme : le produit m×L donne bien une énergie."
+  },
+  {
+    "id": "pc-2de-transfo-energie-0009",
+    "question": "Si l'énergie massique de fusion de l'eau vaut <math><msub><mi>L</mi><mi>f</mi></msub><mo>=</mo><mn>3,34</mn><mo>×</mo><msup><mn>10</mn><mn>5</mn></msup><mtext> J/kg</mtext></math>, quelle énergie thermique faut-il apporter pour faire fondre <math><mn>0,50</mn><mtext> kg</mtext></math> de glace à <math><mn>0</mn><mtext> °C</mtext></math> ?",
+    "right": "<math><mn>1,67</mn><mo>×</mo><msup><mn>10</mn><mn>5</mn></msup><mtext> J</mtext></math>",
+    "wrong": [
+      "<math><mn>6,68</mn><mo>×</mo><msup><mn>10</mn><mn>5</mn></msup><mtext> J</mtext></math>",
+      "<math><mn>3,34</mn><mo>×</mo><msup><mn>10</mn><mn>5</mn></msup><mtext> J</mtext></math>",
+      "<math><mn>1,50</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>6</mn></mrow></msup><mtext> J</mtext></math>"
+    ],
+    "comment": "On applique Q=m×Lf : 0,50×3,34×10⁵=1,67×10⁵ J."
+  },
+  {
+    "id": "pc-2de-transfo-energie-0010",
+    "question": "Qu'est-ce qui caractérise une transformation chimique au niveau microscopique ?",
+    "right": "Les réactifs disparaissent et de nouvelles espèces chimiques apparaissent.",
+    "wrong": [
+      "Le noyau des atomes se scinde en deux noyaux plus légers",
+      "L'eau passe simplement de l'état liquide à l'état gazeux",
+      "Les atomes disparaissent totalement"
+    ],
+    "comment": "Une réaction chimique réorganise les atomes : les réactifs sont consommés et de nouvelles espèces (produits) se forment."
+  },
+  {
+    "id": "pc-2de-transfo-energie-0011",
+    "question": "Quelles lois de conservation respecte-t-on lorsqu'on ajuste l'équation d'une réaction chimique ?",
+    "right": "La conservation de chaque élément chimique et de la charge électrique totale.",
+    "wrong": [
+      "La conservation du volume et de la couleur",
+      "La conservation du nombre de molécules",
+      "La conservation de la température"
+    ],
+    "comment": "On ajuste les coefficients pour retrouver le même nombre d'atomes de chaque élément et la même charge totale de part et d'autre."
+  },
+  {
+    "id": "pc-2de-transfo-energie-0012",
+    "question": "Quelle est l'équation chimique ajustée de la combustion complète du carbone <math><mtext>C</mtext><mrow><mo>(</mo><mtext>s</mtext><mo>)</mo></mrow></math> dans le dioxygène <math><msub><mtext>O</mtext><mn>2</mn></msub><mrow><mo>(</mo><mtext>g</mtext><mo>)</mo></mrow></math> ?",
+    "right": "<math><mtext>C</mtext><mrow><mo>(</mo><mtext>s</mtext><mo>)</mo></mrow><mo>+</mo><msub><mtext>O</mtext><mn>2</mn></msub><mrow><mo>(</mo><mtext>g</mtext><mo>)</mo></mrow><mo>→</mo><msub><mtext>CO</mtext><mn>2</mn></msub><mrow><mo>(</mo><mtext>g</mtext><mo>)</mo></mrow></math>",
+    "wrong": [
+      "<math><mn>2</mn><mtext>C</mtext><mrow><mo>(</mo><mtext>s</mtext><mo>)</mo></mrow><mo>+</mo><msub><mtext>O</mtext><mn>2</mn></msub><mrow><mo>(</mo><mtext>g</mtext><mo>)</mo></mrow><mo>→</mo><msub><mtext>CO</mtext><mn>2</mn></msub><mrow><mo>(</mo><mtext>g</mtext><mo>)</mo></mrow></math>",
+      "<math><mtext>C</mtext><mrow><mo>(</mo><mtext>s</mtext><mo>)</mo></mrow><mo>+</mo><mn>2</mn><msub><mtext>O</mtext><mn>2</mn></msub><mrow><mo>(</mo><mtext>g</mtext><mo>)</mo></mrow><mo>→</mo><msub><mtext>CO</mtext><mn>2</mn></msub><mrow><mo>(</mo><mtext>g</mtext><mo>)</mo></mrow></math>",
+      "<math><mtext>C</mtext><mrow><mo>(</mo><mtext>s</mtext><mo>)</mo></mrow><mo>+</mo><msub><mtext>O</mtext><mn>2</mn></msub><mrow><mo>(</mo><mtext>g</mtext><mo>)</mo></mrow><mo>→</mo><mtext>CO</mtext><mrow><mo>(</mo><mtext>g</mtext><mo>)</mo></mrow><mo>+</mo><mtext>O</mtext><mrow><mo>(</mo><mtext>g</mtext><mo>)</mo></mrow></math>"
+    ],
+    "comment": "Une équation de réaction respecte la conservation des éléments et de la charge ; les coefficients stœchiométriques fixent les proportions consommées et formées."
+  },
+  {
+    "id": "pc-2de-transfo-energie-0013",
+    "question": "Quelle est l'équation chimique ajustée de la combustion complète du méthane <math><msub><mtext>CH</mtext><mn>4</mn></msub><mrow><mo>(</mo><mtext>g</mtext><mo>)</mo></mrow></math> dans le dioxygène <math><msub><mtext>O</mtext><mn>2</mn></msub><mrow><mo>(</mo><mtext>g</mtext><mo>)</mo></mrow></math> ?",
+    "right": "<math><msub><mtext>CH</mtext><mn>4</mn></msub><mrow><mo>(</mo><mtext>g</mtext><mo>)</mo></mrow><mo>+</mo><mn>2</mn><msub><mtext>O</mtext><mn>2</mn></msub><mrow><mo>(</mo><mtext>g</mtext><mo>)</mo></mrow><mo>→</mo><msub><mtext>CO</mtext><mn>2</mn></msub><mrow><mo>(</mo><mtext>g</mtext><mo>)</mo></mrow><mo>+</mo><mn>2</mn><msub><mtext>H</mtext><mn>2</mn></msub><mtext>O</mtext><mrow><mo>(</mo><mtext>g</mtext><mo>)</mo></mrow></math>",
+    "wrong": [
+      "<math><msub><mtext>CH</mtext><mn>4</mn></msub><mrow><mo>(</mo><mtext>g</mtext><mo>)</mo></mrow><mo>+</mo><msub><mtext>O</mtext><mn>2</mn></msub><mrow><mo>(</mo><mtext>g</mtext><mo>)</mo></mrow><mo>→</mo><msub><mtext>CO</mtext><mn>2</mn></msub><mrow><mo>(</mo><mtext>g</mtext><mo>)</mo></mrow><mo>+</mo><msub><mtext>H</mtext><mn>2</mn></msub><mtext>O</mtext><mrow><mo>(</mo><mtext>g</mtext><mo>)</mo></mrow></math>",
+      "<math><msub><mtext>CH</mtext><mn>4</mn></msub><mrow><mo>(</mo><mtext>g</mtext><mo>)</mo></mrow><mo>+</mo><mn>3</mn><msub><mtext>O</mtext><mn>2</mn></msub><mrow><mo>(</mo><mtext>g</mtext><mo>)</mo></mrow><mo>→</mo><msub><mtext>CO</mtext><mn>2</mn></msub><mrow><mo>(</mo><mtext>g</mtext><mo>)</mo></mrow><mo>+</mo><mn>2</mn><msub><mtext>H</mtext><mn>2</mn></msub><mtext>O</mtext><mrow><mo>(</mo><mtext>g</mtext><mo>)</mo></mrow></math>",
+      "<math><mn>2</mn><msub><mtext>CH</mtext><mn>4</mn></msub><mrow><mo>(</mo><mtext>g</mtext><mo>)</mo></mrow><mo>+</mo><mn>2</mn><msub><mtext>O</mtext><mn>2</mn></msub><mrow><mo>(</mo><mtext>g</mtext><mo>)</mo></mrow><mo>→</mo><msub><mtext>CO</mtext><mn>2</mn></msub><mrow><mo>(</mo><mtext>g</mtext><mo>)</mo></mrow><mo>+</mo><mn>4</mn><msub><mtext>H</mtext><mn>2</mn></msub><mtext>O</mtext><mrow><mo>(</mo><mtext>g</mtext><mo>)</mo></mrow></math>"
+    ],
+    "comment": "L'ajustement donne 1 C, 4 H et 4 O de chaque côté : il faut 2 molécules de dioxygène."
+  },
+  {
+    "id": "pc-2de-transfo-energie-0014",
+    "question": "Qu'est-ce qu'une espèce spectatrice lors d'une transformation chimique ?",
+    "right": "Une espèce présente dans le milieu réactionnel mais qui ne réagit pas.",
+    "wrong": [
+      "Le réactif qui disparaît en premier",
+      "Le produit formé en plus grande quantité",
+      "Une espèce qui n'apparaît qu'à l'état final"
+    ],
+    "comment": "Une espèce spectatrice reste présente sans être consommée ni formée par la réaction."
+  },
+  {
+    "id": "pc-2de-transfo-energie-0015",
+    "question": "Lors d'une transformation chimique totale, qu'est-ce que le réactif limitant ?",
+    "right": "Le réactif entièrement consommé à l'état final.",
+    "wrong": [
+      "Le réactif dont la masse initiale est la plus grande dans le mélange réactionnel",
+      "Une espèce spectatrice qui reste présente sans participer à la transformation",
+      "Le produit gazeux formé en plus petite quantité à l'état final"
+    ],
+    "comment": "Le réactif limitant est épuisé en premier ; les autres réactifs peuvent rester en excès."
+  },
+  {
+    "id": "pc-2de-transfo-energie-0016",
+    "question": "On considère la réaction d'équation <math><mtext>A</mtext><mo>+</mo><mn>2</mn><mtext>B</mtext><mo>→</mo><mtext>C</mtext></math>. Si l'état initial contient <math><mn>4,0</mn><mtext> mol</mtext></math> de <math><mtext>A</mtext></math> et <math><mn>6,0</mn><mtext> mol</mtext></math> de <math><mtext>B</mtext></math>, quel est le réactif limitant si la transformation est totale ?",
+    "right": "B.",
+    "wrong": [
+      "<math><mtext>A</mtext></math>",
+      "<math><mtext>C</mtext></math>",
+      "Aucun des deux, ils disparaissent exactement en même temps"
+    ],
+    "comment": "Le rapport stœchiométrique est 1 mol de A pour 2 mol de B ; 6 mol de B consomment 3 mol de A."
+  },
+  {
+    "id": "pc-2de-transfo-energie-0017",
+    "question": "Dans l'exemple précédent (<math><mtext>A</mtext><mo>+</mo><mn>2</mn><mtext>B</mtext><mo>→</mo><mtext>C</mtext></math>, avec initialement <math><mn>4,0</mn><mtext> mol</mtext></math> de <math><mtext>A</mtext></math> et <math><mn>6,0</mn><mtext> mol</mtext></math> de <math><mtext>B</mtext></math>), quelle quantité de matière de produit <math><mtext>C</mtext></math> est formée à l'état final ?",
+    "right": "<math><mn>3,0</mn><mtext> mol</mtext></math>",
+    "wrong": [
+      "<math><mn>4,0</mn><mtext> mol</mtext></math>",
+      "<math><mn>6,0</mn><mtext> mol</mtext></math>",
+      "<math><mn>10,0</mn><mtext> mol</mtext></math>"
+    ],
+    "comment": "Le coefficient de C est 1 et 6,0 mol de B permettent de former 3,0 mol de C."
+  },
+  {
+    "id": "pc-2de-transfo-energie-0018",
+    "question": "Comment peut-on déterminer expérimentalement le réactif limitant d'une transformation chimique totale ?",
+    "right": "Le réactif absent à l'état final.",
+    "wrong": [
+      "En mesurant uniquement la masse totale du mélange à l'état final",
+      "En comparant seulement les masses initiales des deux réactifs, sans tenir compte de l'équation",
+      "En observant seulement la couleur du récipient, sans réaliser de test d'identification"
+    ],
+    "comment": "On identifie les espèces encore présentes à l'état final : le réactif limitant est celui qui a disparu."
+  },
+  {
+    "id": "pc-2de-transfo-energie-0019",
+    "question": "Quelle est l'équation de modélisation de la réaction entre les ions hydrogène <math><msup><mtext>H</mtext><mo>+</mo></msup><mrow><mo>(</mo><mtext>aq</mtext><mo>)</mo></mrow></math> et les ions hydroxyde <math><msup><mtext>HO</mtext><mo>-</mo></msup><mrow><mo>(</mo><mtext>aq</mtext><mo>)</mo></mrow></math> (action de l'acide chlorhydrique sur l'hydroxyde de sodium) ?",
+    "right": "<math><msup><mtext>H</mtext><mo>+</mo></msup><mrow><mo>(</mo><mtext>aq</mtext><mo>)</mo></mrow><mo>+</mo><msup><mtext>HO</mtext><mo>-</mo></msup><mrow><mo>(</mo><mtext>aq</mtext><mo>)</mo></mrow><mo>→</mo><msub><mtext>H</mtext><mn>2</mn></msub><mtext>O</mtext><mrow><mo>(</mo><mtext>l</mtext><mo>)</mo></mrow></math>",
+    "wrong": [
+      "<math><msup><mtext>H</mtext><mo>+</mo></msup><mrow><mo>(</mo><mtext>aq</mtext><mo>)</mo></mrow><mo>+</mo><msup><mtext>HO</mtext><mo>-</mo></msup><mrow><mo>(</mo><mtext>aq</mtext><mo>)</mo></mrow><mo>→</mo><msub><mtext>H</mtext><mn>2</mn></msub><mrow><mo>(</mo><mtext>g</mtext><mo>)</mo></mrow><mo>+</mo><msub><mtext>O</mtext><mn>2</mn></msub><mrow><mo>(</mo><mtext>g</mtext><mo>)</mo></mrow></math>",
+      "<math><msup><mtext>Na</mtext><mo>+</mo></msup><mrow><mo>(</mo><mtext>aq</mtext><mo>)</mo></mrow><mo>+</mo><msup><mtext>Cl</mtext><mo>-</mo></msup><mrow><mo>(</mo><mtext>aq</mtext><mo>)</mo></mrow><mo>→</mo><mtext>NaCl</mtext><mrow><mo>(</mo><mtext>s</mtext><mo>)</mo></mrow></math>",
+      "<math><mn>2</mn><msup><mtext>H</mtext><mo>+</mo></msup><mrow><mo>(</mo><mtext>aq</mtext><mo>)</mo></mrow><mo>+</mo><msup><mtext>HO</mtext><mo>-</mo></msup><mrow><mo>(</mo><mtext>aq</mtext><mo>)</mo></mrow><mo>→</mo><msub><mtext>H</mtext><mn>2</mn></msub><mtext>O</mtext><mrow><mo>(</mo><mtext>l</mtext><mo>)</mo></mrow></math>"
+    ],
+    "comment": "Un ion se forme par gain ou perte d'électrons ; dans un composé ionique, les charges positives et négatives doivent se compenser."
+  },
+  {
+    "id": "pc-2de-transfo-energie-0020",
+    "question": "Dans la réaction entre l'acide chlorhydrique <math><mrow><mo>(</mo><msup><mtext>H</mtext><mo>+</mo></msup><mrow><mo>(</mo><mtext>aq</mtext><mo>)</mo></mrow><mo>+</mo><msup><mtext>Cl</mtext><mo>-</mo></msup><mrow><mo>(</mo><mtext>aq</mtext><mo>)</mo></mrow><mo>)</mo></mrow></math> et l'hydroxyde de sodium <math><mrow><mo>(</mo><msup><mtext>Na</mtext><mo>+</mo></msup><mrow><mo>(</mo><mtext>aq</mtext><mo>)</mo></mrow><mo>+</mo><msup><mtext>HO</mtext><mo>-</mo></msup><mrow><mo>(</mo><mtext>aq</mtext><mo>)</mo></mrow><mo>)</mo></mrow></math>, quels ions sont souvent spectateurs ?",
+    "right": "Les ions chlorure <math><msup><mtext>Cl</mtext><mo>-</mo></msup><mrow><mo>(</mo><mtext>aq</mtext><mo>)</mo></mrow></math> et les ions sodium <math><msup><mtext>Na</mtext><mo>+</mo></msup><mrow><mo>(</mo><mtext>aq</mtext><mo>)</mo></mrow></math>",
+    "wrong": [
+      "Les ions hydrogène <math><msup><mtext>H</mtext><mo>+</mo></msup><mrow><mo>(</mo><mtext>aq</mtext><mo>)</mo></mrow></math> et hydroxyde <math><msup><mtext>HO</mtext><mo>-</mo></msup><mrow><mo>(</mo><mtext>aq</mtext><mo>)</mo></mrow></math>",
+      "Uniquement l'eau formée",
+      "Aucun ion n'est spectateur"
+    ],
+    "comment": "Les ions Na⁺ et Cl⁻ ne participent pas à l'équation ionique nette ; ils restent présents en solution."
+  },
+  {
+    "id": "pc-2de-transfo-energie-0021",
+    "question": "Dans une expérience suffisamment isolée, comment peut-on repérer qu'une transformation chimique est exothermique en suivant la température du mélange réactionnel ?",
+    "right": "La température du mélange réactionnel augmente : l'énergie libérée par la transformation réchauffe le milieu.",
+    "wrong": [
+      "La masse totale du système diminue nécessairement pendant la réaction",
+      "La température du mélange diminue (le système cède de l'énergie au milieu)",
+      "La température reste toujours égale à celle du laboratoire, quelle que soit la réaction"
+    ],
+    "comment": "Dans un système suffisamment isolé, une hausse de température du mélange indique que la réaction a libéré de l'énergie thermique."
+  },
+  {
+    "id": "pc-2de-transfo-energie-0022",
+    "question": "Comment varie l'énergie transférée lors d'une transformation chimique lorsque l'on double les quantités de matière des réactifs dans les mêmes proportions ?",
+    "right": "L'énergie transférée double.",
+    "wrong": [
+      "L'énergie transférée est divisée par deux à quantité de matière doublée",
+      "L'énergie transférée garde la même valeur, car elle ne dépend que de la température",
+      "L'énergie transférée est multipliée par quatre, comme si elle dépendait du carré des quantités"
+    ],
+    "comment": "À proportions identiques, doubler les quantités transformées double l'avancement et l'énergie échangée."
+  },
+  {
+    "id": "pc-2de-transfo-energie-0023",
+    "question": "Quel est le rôle principal d'un montage à reflux lors de la synthèse d'une espèce chimique au laboratoire ?",
+    "right": "Chauffer le mélange réactionnel pour accélérer la réaction tout en condensant les vapeurs afin d'éviter les pertes de matière",
+    "wrong": [
+      "Refroidir le mélange réactionnel pour ralentir la transformation avant toute séparation",
+      "Séparer les constituants du mélange par filtration sur Büchner après chauffage",
+      "Mesurer la température et la pression du mélange sans récupérer les vapeurs"
+    ],
+    "comment": "Le reflux permet de chauffer sans perdre les espèces volatiles : les vapeurs se condensent et retombent dans le ballon."
+  },
+  {
+    "id": "pc-2de-transfo-energie-0024",
+    "question": "Quelle technique permet de comparer une espèce chimique synthétisée au laboratoire à une espèce extraite de la nature ?",
+    "right": "La chromatographie sur couche mince (CCM).",
+    "wrong": [
+      "La distillation fractionnée (qui sépare selon les températures d'ébullition)",
+      "La filtration sous vide (qui retient les solides insolubles)",
+      "La mesure de conductivité électrique (qui renseigne sur les ions en solution)"
+    ],
+    "comment": "Une transformation de la matière se décrit par les espèces présentes et les échanges d'énergie, en respectant les lois de conservation."
+  },
+  {
+    "id": "pc-2de-transfo-energie-0025",
+    "question": "Sur un chromatogramme (CCM), à quoi reconnaît-on que deux taches correspondent probablement à la même espèce chimique (dans l'éluant choisi) ?",
+    "right": "Elles ont la même hauteur (même rapport frontal) et le même aspect",
+    "wrong": [
+      "Elles ont la même couleur, même si leurs hauteurs de migration sont différentes",
+      "L'une est au niveau de la ligne de dépôt et l'autre au niveau du front de l'éluant",
+      "Elles ont des masses molaires identiques, ce qui suffit à prouver leur identité"
+    ],
+    "comment": "Dans un même éluant, deux taches à la même hauteur et d'aspect semblable ont le même rapport frontal et peuvent correspondre à la même espèce."
+  },
+  {
+    "id": "pc-2de-transfo-energie-0026",
+    "question": "Vrai ou faux ? Deux espèces chimiques qui ont la même formule brute sont nécessairement une seule et même espèce chimique.",
+    "right": "Faux : des isomères peuvent avoir la même formule brute.",
+    "wrong": [
+      "Vrai",
+      "Faux uniquement si les deux espèces sont à l'état gazeux",
+      "Faux uniquement si les deux espèces ont des masses différentes"
+    ],
+    "comment": "La formule brute donne le nombre d'atomes de chaque élément, pas leur organisation ; des isomères peuvent donc avoir la même formule."
+  },
+  {
+    "id": "pc-2de-transfo-energie-0027",
+    "question": "Qu'est-ce que des isotopes ?",
+    "right": "Des noyaux d'un même élément, avec des nombres de neutrons différents.",
+    "wrong": [
+      "Des atomes d'éléments différents ayant le même nombre de protons",
+      "Des ions de même charge électrique",
+      "Deux molécules de même formule brute"
+    ],
+    "comment": "Des isotopes ont le même numéro atomique Z mais des nombres de masse A différents, donc des nombres de neutrons différents."
+  },
+  {
+    "id": "pc-2de-transfo-energie-0028",
+    "question": "Parmi les couples suivants, lequel représente deux isotopes ?",
+    "right": "<math><mmultiscripts><mtext>C</mtext><mprescripts></mprescripts><mn>6</mn><mn>12</mn></mmultiscripts></math> et <math><mmultiscripts><mtext>C</mtext><mprescripts></mprescripts><mn>6</mn><mn>14</mn></mmultiscripts></math>",
+    "wrong": [
+      "<math><mmultiscripts><mtext>C</mtext><mprescripts></mprescripts><mn>6</mn><mn>12</mn></mmultiscripts></math> et <math><mmultiscripts><mtext>N</mtext><mprescripts></mprescripts><mn>7</mn><mn>14</mn></mmultiscripts></math>",
+      "<math><mmultiscripts><mtext>O</mtext><mprescripts></mprescripts><mn>8</mn><mn>16</mn></mmultiscripts></math> et <math><mmultiscripts><mtext>Ne</mtext><mprescripts></mprescripts><mn>10</mn><mn>20</mn></mmultiscripts></math>",
+      "<math><mmultiscripts><mtext>H</mtext><mprescripts></mprescripts><mn>1</mn><mn>1</mn></mmultiscripts></math> et <math><mmultiscripts><mtext>He</mtext><mprescripts></mprescripts><mn>2</mn><mn>4</mn></mmultiscripts></math>"
+    ],
+    "comment": "Le numéro atomique Z compte les protons et le nombre de masse A compte les nucléons ; ces grandeurs se conservent dans une équation nucléaire."
+  },
+  {
+    "id": "pc-2de-transfo-energie-0029",
+    "question": "Qu'est-ce qui caractérise une transformation nucléaire ?",
+    "right": "La modification de la composition du noyau atomique.",
+    "wrong": [
+      "Un simple changement d'état physique",
+      "Un échange d'électrons de valence sans modifier les noyaux",
+      "Une dissolution dans l'eau"
+    ],
+    "comment": "Une transformation nucléaire touche les noyaux ; une transformation chimique réorganise seulement les électrons et les liaisons."
+  },
+  {
+    "id": "pc-2de-transfo-energie-0030",
+    "question": "Quelles grandeurs sont conservées lors d'une réaction nucléaire ?",
+    "right": "Les nombres A (nucléons) et Z (charge).",
+    "wrong": [
+      "Le nombre de molécules",
+      "La température du réacteur",
+      "Le nombre de doublets liants"
+    ],
+    "comment": "A est le nombre de nucléons et Z le nombre de protons ; ils se conservent dans l'équation nucléaire."
+  },
+  {
+    "id": "pc-2de-transfo-energie-0031",
+    "question": "Quel type de réaction nucléaire se produit principalement au cœur du Soleil ?",
+    "right": "La fusion nucléaire.",
+    "wrong": [
+      "La combustion du charbon",
+      "L'électrolyse de l'eau",
+      "La vaporisation du dioxygène"
+    ],
+    "comment": "Dans le Soleil, des noyaux légers fusionnent pour former des noyaux plus lourds, en libérant de l'énergie."
+  },
+  {
+    "id": "pc-2de-transfo-energie-0032",
+    "question": "Quel type de réaction nucléaire est exploité dans les centrales nucléaires actuelles ?",
+    "right": "La fission nucléaire.",
+    "wrong": [
+      "La fusion de deux noyaux de carbone",
+      "La réaction entre un acide et une base",
+      "La sublimation de la glace sèche"
+    ],
+    "comment": "Les centrales actuelles exploitent la fission de noyaux lourds, déclenchée notamment par l'absorption d'un neutron."
+  },
+  {
+    "id": "pc-2de-transfo-energie-0033",
+    "question": "Comment classe-t-on la transformation <math><msub><mtext>H</mtext><mn>2</mn></msub><mtext>O</mtext><mrow><mo>(</mo><mtext>l</mtext><mo>)</mo></mrow><mo>→</mo><msub><mtext>H</mtext><mn>2</mn></msub><mtext>O</mtext><mrow><mo>(</mo><mtext>g</mtext><mo>)</mo></mrow></math> ?",
+    "right": "Transformation physique (vaporisation)",
+    "wrong": [
+      "Transformation chimique",
+      "Transformation nucléaire",
+      "Réaction acido-basique"
+    ],
+    "comment": "Un ion se forme par gain ou perte d'électrons ; dans un composé ionique, les charges positives et négatives doivent se compenser."
+  },
+  {
+    "id": "pc-2de-transfo-energie-0034",
+    "question": "Comment classe-t-on la transformation <math><mmultiscripts><mtext>U</mtext><mprescripts></mprescripts><mn>92</mn><mn>235</mn></mmultiscripts><mo>+</mo><mmultiscripts><mtext>n</mtext><mprescripts></mprescripts><mn>0</mn><mn>1</mn></mmultiscripts><mo>→</mo><mmultiscripts><mtext>Xe</mtext><mprescripts></mprescripts><mn>54</mn><mn>139</mn></mmultiscripts><mo>+</mo><mmultiscripts><mtext>Sr</mtext><mprescripts></mprescripts><mn>38</mn><mn>95</mn></mmultiscripts><mo>+</mo><mn>2</mn><mmultiscripts><mtext>n</mtext><mprescripts></mprescripts><mn>0</mn><mn>1</mn></mmultiscripts></math> ?",
+    "right": "Transformation nucléaire",
+    "wrong": [
+      "Transformation physique",
+      "Transformation chimique",
+      "Dissolution"
+    ],
+    "comment": "Un ion se forme par gain ou perte d'électrons ; dans un composé ionique, les charges positives et négatives doivent se compenser."
+  },
+  {
+    "id": "pc-2de-transfo-energie-0035",
+    "question": "Comment classe-t-on la combustion du méthane dans le dioxygène ?",
+    "right": "Transformation chimique",
+    "wrong": [
+      "Transformation physique",
+      "Transformation nucléaire",
+      "Changement d'état"
+    ],
+    "comment": "Un ion se forme par gain ou perte d'électrons ; dans un composé ionique, les charges positives et négatives doivent se compenser."
+  },
+  {
+    "id": "pc-2de-transfo-energie-0036",
+    "question": "Vrai ou faux ? Lors d'une transformation nucléaire, l'énergie libérée par unité de masse de matière engagée est généralement beaucoup plus importante que lors d'une transformation chimique.",
+    "right": "Vrai",
+    "wrong": [
+      "Faux"
+    ],
+    "comment": "Il faut identifier le sens du transfert d'énergie et la grandeur qui contrôle l'échange ; pour un changement d'état, Q=m×L."
+  },
+  {
+    "id": "pc-2de-transfo-energie-0037",
+    "question": "Lors de l'action d'un acide sur le calcaire (carbonate de calcium <math><msub><mtext>CaCO</mtext><mn>3</mn></msub><mrow><mo>(</mo><mtext>s</mtext><mo>)</mo></mrow></math>), quel gaz est fréquemment dégagé ?",
+    "right": "Le dioxyde de carbone (CO₂).",
+    "wrong": [
+      "Le dioxygène (<math><msub><mtext>O</mtext><mn>2</mn></msub></math>)",
+      "L'ozone (<math><msub><mtext>O</mtext><mn>3</mn></msub></math>)",
+      "Le diazote (<math><msub><mtext>N</mtext><mn>2</mn></msub></math>)"
+    ],
+    "comment": "Un carbonate réagit avec un acide en produisant notamment du dioxyde de carbone."
+  },
+  {
+    "id": "pc-2de-transfo-energie-0038",
+    "question": "Lors de la corrosion d'un métal (comme le fer ou le zinc) par une solution acide contenant des ions <math><msup><mtext>H</mtext><mo>+</mo></msup><mrow><mo>(</mo><mtext>aq</mtext><mo>)</mo></mrow></math>, quel gaz se forme souvent ?",
+    "right": "Le dihydrogène (H₂).",
+    "wrong": [
+      "Le dioxyde de carbone (<math><msub><mtext>CO</mtext><mn>2</mn></msub></math>)",
+      "Le chlore (<math><msub><mtext>Cl</mtext><mn>2</mn></msub></math>)",
+      "Le méthane (<math><msub><mtext>CH</mtext><mn>4</mn></msub></math>)"
+    ],
+    "comment": "Des métaux réagissant avec les ions H⁺ peuvent produire du dihydrogène gazeux."
+  },
+  {
+    "id": "pc-2de-transfo-energie-0039",
+    "question": "Dans un système chimique modélisé par l'équation <math><msub><mtext>N</mtext><mn>2</mn></msub><mrow><mo>(</mo><mtext>g</mtext><mo>)</mo></mrow><mo>+</mo><mn>3</mn><msub><mtext>H</mtext><mn>2</mn></msub><mrow><mo>(</mo><mtext>g</mtext><mo>)</mo></mrow><mo>→</mo><mn>2</mn><msub><mtext>NH</mtext><mn>3</mn></msub><mrow><mo>(</mo><mtext>g</mtext><mo>)</mo></mrow></math>, si <math><mn>1,0</mn><mtext> mol</mtext></math> de <math><msub><mtext>N</mtext><mn>2</mn></msub></math> réagit entièrement avec suffisamment de <math><msub><mtext>H</mtext><mn>2</mn></msub></math>, quelle quantité de matière de <math><msub><mtext>H</mtext><mn>2</mn></msub></math> est consommée ?",
+    "right": "<math><mn>3,0</mn><mtext> mol</mtext></math>",
+    "wrong": [
+      "<math><mn>1,0</mn><mtext> mol</mtext></math>",
+      "<math><mn>2,0</mn><mtext> mol</mtext></math>",
+      "<math><mn>6,0</mn><mtext> mol</mtext></math>"
+    ],
+    "comment": "Un ion se forme par gain ou perte d'électrons ; dans un composé ionique, les charges positives et négatives doivent se compenser."
+  },
+  {
+    "id": "pc-2de-transfo-energie-0040",
+    "question": "Dans la même réaction <math><msub><mtext>N</mtext><mn>2</mn></msub><mrow><mo>(</mo><mtext>g</mtext><mo>)</mo></mrow><mo>+</mo><mn>3</mn><msub><mtext>H</mtext><mn>2</mn></msub><mrow><mo>(</mo><mtext>g</mtext><mo>)</mo></mrow><mo>→</mo><mn>2</mn><msub><mtext>NH</mtext><mn>3</mn></msub><mrow><mo>(</mo><mtext>g</mtext><mo>)</mo></mrow></math>, quelle quantité de matière d'ammoniac <math><msub><mtext>NH</mtext><mn>3</mn></msub></math> est formée lorsque <math><mn>1,0</mn><mtext> mol</mtext></math> de <math><msub><mtext>N</mtext><mn>2</mn></msub></math> est consommée ?",
+    "right": "<math><mn>2,0</mn><mtext> mol</mtext></math>",
+    "wrong": [
+      "<math><mn>1,0</mn><mtext> mol</mtext></math>",
+      "<math><mn>3,0</mn><mtext> mol</mtext></math>",
+      "<math><mn>4,0</mn><mtext> mol</mtext></math>"
+    ],
+    "comment": "Un ion se forme par gain ou perte d'électrons ; dans un composé ionique, les charges positives et négatives doivent se compenser."
+  },
+  {
+    "id": "pc-2de-transfo-energie-0041",
+    "question": "Que signifie l'expression « réactifs introduits dans les proportions stœchiométriques » ?",
+    "right": "Les quantités initiales sont proportionnelles aux coefficients stœchiométriques.",
+    "wrong": [
+      "Les réactifs ont exactement la même masse en grammes",
+      "Les réactifs occupent exactement le même volume",
+      "Aucun produit ne se forme"
+    ],
+    "comment": "Les quantités de matière doivent être dans le même rapport que les coefficients de l'équation, et non avoir la même masse ou le même volume."
+  },
+  {
+    "id": "pc-2de-transfo-energie-0042",
+    "question": "Quel est l'ordre logique de la démarche de modélisation d'une transformation chimique à partir de l'expérience ?",
+    "right": "Observer les modifications visibles → identifier les espèces présentes à l'état initial et à l'état final → écrire et ajuster l'équation de réaction",
+    "wrong": [
+      "Écrire l'équation au hasard → mesurer la température → jeter les réactifs",
+      "Identifier les produits → oublier les réactifs → ne pas ajuster l'équation",
+      "Mesurer uniquement la masse du solvant"
+    ],
+    "comment": "Une équation de réaction respecte la conservation des éléments et de la charge ; les coefficients stœchiométriques fixent les proportions consommées et formées."
+  },
+  {
+    "id": "pc-2de-transfo-energie-0043",
+    "question": "Quelle est l'unité légale de l'énergie dans le Système international (SI) ?",
+    "right": "Le joule (<math><mtext>J</mtext></math>)",
+    "wrong": [
+      "Le watt (<math><mtext>W</mtext></math>)",
+      "L'ohm (<math><mtext>Ω</mtext></math>)",
+      "La mole (<math><mtext>mol</mtext></math>)"
+    ],
+    "comment": "Il faut identifier le sens du transfert d'énergie et la grandeur qui contrôle l'échange ; pour un changement d'état, Q=m×L."
+  },
+  {
+    "id": "pc-2de-transfo-energie-0044",
+    "question": "Si on double la masse d'eau liquide qui se vaporise à température constante, comment évolue l'énergie thermique transférée <math><mi>Q</mi></math> ?",
+    "right": "Elle double.",
+    "wrong": [
+      "Elle est divisée par deux",
+      "Elle reste constante",
+      "Elle est multipliée par quatre"
+    ],
+    "comment": "Pour un même changement d'état, Q est proportionnel à m."
+  },
+  {
+    "id": "pc-2de-transfo-energie-0045",
+    "question": "Vrai ou faux ? La solidification de l'eau liquide en glace est un phénomène endothermique.",
+    "right": "Faux",
+    "wrong": [
+      "Vrai"
+    ],
+    "comment": "Lors d'un changement d'état, l'espèce chimique reste la même ; le système reçoit ou cède de l'énergie thermique selon le sens du changement."
+  },
+  {
+    "id": "pc-2de-transfo-energie-0046",
+    "question": "Quel changement d'état correspond au passage direct de l'état solide à l'état gazeux ?",
+    "right": "La sublimation",
+    "wrong": [
+      "La liquéfaction",
+      "La condensation liquide",
+      "La fusion"
+    ],
+    "comment": "Une transformation de la matière se décrit par les espèces présentes et les échanges d'énergie, en respectant les lois de conservation."
+  },
+  {
+    "id": "pc-2de-transfo-energie-0047",
+    "question": "Quel changement d'état correspond au passage de l'état gazeux à l'état liquide ?",
+    "right": "La liquéfaction.",
+    "wrong": [
+      "La vaporisation",
+      "La fusion",
+      "La solidification"
+    ],
+    "comment": "La liquéfaction est le passage de l'état gazeux à l'état liquide."
+  },
+  {
+    "id": "pc-2de-transfo-energie-0048",
+    "question": "Lors d'une transformation chimique endothermique, que se passe-t-il généralement pour la température du mélange réactionnel (non chauffé de l'extérieur) ?",
+    "right": "Elle a tendance à diminuer.",
+    "wrong": [
+      "Elle augmente fortement",
+      "Elle dépasse toujours <math><mn>100</mn><mtext> °C</mtext></math>",
+      "Elle est forcément nulle"
+    ],
+    "comment": "Une transformation endothermique absorbe de l'énergie thermique ; le mélange tend donc à se refroidir."
+  },
+  {
+    "id": "pc-2de-transfo-energie-0049",
+    "question": "Pourquoi est-il important d'identifier le réactif limitant lorsqu'on étudie l'énergie transférée lors d'une transformation chimique totale ?",
+    "right": "La réaction s'arrête lorsque le réactif limitant est épuisé.",
+    "wrong": [
+      "Parce que le réactif limitant a toujours une masse nulle",
+      "Parce que le réactif limitant est toujours de l'eau",
+      "Cela n'a aucun lien avec la quantité de matière consommée"
+    ],
+    "comment": "L'épuisement du réactif limitant fixe l'avancement final, donc la quantité transformée et l'énergie échangée."
+  },
+  {
+    "id": "pc-2de-transfo-energie-0050",
+    "question": "Dans une réaction nucléaire, si un noyau initial a pour numéro atomique <math><msub><mi>Z</mi><mtext>init</mtext></msub><mo>=</mo><mn>92</mn></math> et produit un noyau de numéro atomique <math><mn>54</mn></math> et un second noyau, quel est le numéro atomique du second noyau (en l'absence d'autres particules chargées) ?",
+    "right": "38.",
+    "wrong": [
+      "<math><mn>146</mn></math>",
+      "<math><mn>54</mn></math>",
+      "<math><mn>92</mn></math>"
+    ],
+    "comment": "Le numéro atomique se conserve : le second noyau doit porter la charge 92−54=38."
+  },
+  {
+    "id": "pc-2de-transfo-energie-0051",
+    "question": "Quelle est l'écriture symbolique de la solidification de l'eau pure ?",
+    "right": "<math><msub><mtext>H</mtext><mn>2</mn></msub><mtext>O</mtext><mrow><mo>(</mo><mtext>l</mtext><mo>)</mo></mrow><mo>→</mo><msub><mtext>H</mtext><mn>2</mn></msub><mtext>O</mtext><mrow><mo>(</mo><mtext>s</mtext><mo>)</mo></mrow></math>",
+    "wrong": [
+      "<math><msub><mtext>H</mtext><mn>2</mn></msub><mtext>O</mtext><mrow><mo>(</mo><mtext>s</mtext><mo>)</mo></mrow><mo>→</mo><msub><mtext>H</mtext><mn>2</mn></msub><mtext>O</mtext><mrow><mo>(</mo><mtext>l</mtext><mo>)</mo></mrow></math>",
+      "<math><msub><mtext>H</mtext><mn>2</mn></msub><mtext>O</mtext><mrow><mo>(</mo><mtext>l</mtext><mo>)</mo></mrow><mo>→</mo><msub><mtext>H</mtext><mn>2</mn></msub><mtext>O</mtext><mrow><mo>(</mo><mtext>g</mtext><mo>)</mo></mrow></math>",
+      "<math><msub><mtext>H</mtext><mn>2</mn></msub><mtext>O</mtext><mrow><mo>(</mo><mtext>s</mtext><mo>)</mo></mrow><mo>→</mo><msub><mtext>H</mtext><mn>2</mn></msub><mrow><mo>(</mo><mtext>g</mtext><mo>)</mo></mrow><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><msub><mtext>O</mtext><mn>2</mn></msub><mrow><mo>(</mo><mtext>g</mtext><mo>)</mo></mrow></math>"
+    ],
+    "comment": "Lors d'un changement d'état, l'espèce chimique reste la même ; le système reçoit ou cède de l'énergie thermique selon le sens du changement."
+  },
+  {
+    "id": "pc-2de-transfo-energie-0052",
+    "question": "Quel est le sens du transfert thermique lors de la vaporisation d'un liquide ?",
+    "right": "Le système reçoit de l'énergie thermique du milieu extérieur.",
+    "wrong": [
+      "Le système cède de l'énergie thermique au milieu extérieur (transformation exothermique)",
+      "Aucun transfert thermique n'a lieu",
+      "La température du liquide augmente forcément pendant tout le changement d'état pour un corps pur"
+    ],
+    "comment": "Pendant la vaporisation, le système reçoit l'énergie nécessaire pour passer de l'état liquide à l'état gazeux."
+  },
+  {
+    "id": "pc-2de-transfo-energie-0053",
+    "question": "Quel est le sens du transfert thermique lors de la liquéfaction d'une vapeur ?",
+    "right": "Le système cède de l'énergie thermique au milieu extérieur.",
+    "wrong": [
+      "Le système absorbe de l'énergie thermique",
+      "La masse de la substance diminue",
+      "La molécule change de formule chimique"
+    ],
+    "comment": "Pendant la liquéfaction, le système cède de l'énergie thermique au milieu extérieur."
+  },
+  {
+    "id": "pc-2de-transfo-energie-0054",
+    "question": "Si l'énergie massique de vaporisation de l'eau vaut <math><msub><mi>L</mi><mi>v</mi></msub><mo>≈</mo><mn>2,26</mn><mo>×</mo><msup><mn>10</mn><mn>6</mn></msup><mtext> J/kg</mtext></math>, quelle énergie thermique faut-il apporter pour vaporiser <math><mn>2,0</mn><mtext> kg</mtext></math> d'eau à <math><mn>100</mn><mtext> °C</mtext></math> ?",
+    "right": "<math><mn>4,52</mn><mo>×</mo><msup><mn>10</mn><mn>6</mn></msup><mtext> J</mtext></math>",
+    "wrong": [
+      "<math><mn>1,13</mn><mo>×</mo><msup><mn>10</mn><mn>6</mn></msup><mtext> J</mtext></math>",
+      "<math><mn>2,26</mn><mo>×</mo><msup><mn>10</mn><mn>6</mn></msup><mtext> J</mtext></math>",
+      "<math><mn>8,84</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>7</mn></mrow></msup><mtext> J</mtext></math>"
+    ],
+    "comment": "On applique Q=m×Lv : 2,0×2,26×10⁶=4,52×10⁶ J."
+  },
+  {
+    "id": "pc-2de-transfo-energie-0055",
+    "question": "Si l'énergie thermique transférée lors de la fusion d'une masse <math><mi>m</mi><mo>=</mo><mn>0,25</mn><mtext> kg</mtext></math> d'un solide vaut <math><mi>Q</mi><mo>=</mo><mn>5,0</mn><mo>×</mo><msup><mn>10</mn><mn>4</mn></msup><mtext> J</mtext></math>, quelle est l'énergie massique de fusion <math><msub><mi>L</mi><mi>f</mi></msub></math> de ce solide ?",
+    "right": "<math><mn>2,0</mn><mo>×</mo><msup><mn>10</mn><mn>5</mn></msup><mtext> J/kg</mtext></math>",
+    "wrong": [
+      "<math><mn>1,25</mn><mo>×</mo><msup><mn>10</mn><mn>4</mn></msup><mtext> J/kg</mtext></math>",
+      "<math><mn>5,0</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>6</mn></mrow></msup><mtext> J/kg</mtext></math>",
+      "<math><mn>2,0</mn><mo>×</mo><msup><mn>10</mn><mn>4</mn></msup><mtext> J/kg</mtext></math>"
+    ],
+    "comment": "On isole L dans Q=m×L : L=Q/m=5,0×10⁴/0,25=2,0×10⁵ J/kg."
+  },
+  {
+    "id": "pc-2de-transfo-energie-0056",
+    "question": "Comment ajuste-t-on l'équation de combustion du carbone <math><mtext>C</mtext><mrow><mo>(</mo><mtext>s</mtext><mo>)</mo></mrow><mo>+</mo><msub><mtext>O</mtext><mn>2</mn></msub><mrow><mo>(</mo><mtext>g</mtext><mo>)</mo></mrow><mo>→</mo><msub><mtext>CO</mtext><mn>2</mn></msub><mrow><mo>(</mo><mtext>g</mtext><mo>)</mo></mrow></math> ?",
+    "right": "Les coefficients sont déjà tous égaux à 1.",
+    "wrong": [
+      "Il faut placer un <math><mn>2</mn></math> devant <math><msub><mtext>CO</mtext><mn>2</mn></msub></math> uniquement",
+      "Il faut placer un <math><mn>3</mn></math> devant <math><msub><mtext>O</mtext><mn>2</mn></msub></math>",
+      "Il faut ajouter <math><msub><mtext>H</mtext><mn>2</mn></msub><mtext>O</mtext></math> à droite"
+    ],
+    "comment": "L'équation C+O₂→CO₂ contient déjà le même nombre d'atomes de carbone et d'oxygène de chaque côté."
+  },
+  {
+    "id": "pc-2de-transfo-energie-0057",
+    "question": "Quel est le nombre stœchiométrique devant <math><msub><mtext>O</mtext><mn>2</mn></msub><mrow><mo>(</mo><mtext>g</mtext><mo>)</mo></mrow></math> dans l'équation ajustée de la combustion complète du propane <math><msub><mtext>C</mtext><mn>3</mn></msub><msub><mtext>H</mtext><mn>8</mn></msub><mrow><mo>(</mo><mtext>g</mtext><mo>)</mo></mrow><mo>+</mo><mo>…</mo><msub><mtext>O</mtext><mn>2</mn></msub><mrow><mo>(</mo><mtext>g</mtext><mo>)</mo></mrow><mo>→</mo><mn>3</mn><msub><mtext>CO</mtext><mn>2</mn></msub><mrow><mo>(</mo><mtext>g</mtext><mo>)</mo></mrow><mo>+</mo><mn>4</mn><msub><mtext>H</mtext><mn>2</mn></msub><mtext>O</mtext><mrow><mo>(</mo><mtext>g</mtext><mo>)</mo></mrow></math> ?",
+    "right": "<math><mn>5</mn></math>",
+    "wrong": [
+      "<math><mn>3</mn></math>",
+      "<math><mn>4</mn></math>",
+      "<math><mn>7</mn></math>"
+    ],
+    "comment": "Pour former 3 CO₂, il faut 9 atomes d'oxygène ; les 4 H₂O en apportent 4, il en reste 10 dans 5 O₂."
+  },
+  {
+    "id": "pc-2de-transfo-energie-0058",
+    "question": "Lors de l'action d'un acide chlorhydrique concentré sur le calcaire (carbonate de calcium <math><msub><mtext>CaCO</mtext><mn>3</mn></msub><mrow><mo>(</mo><mtext>s</mtext><mo>)</mo></mrow></math>), quelle observation expérimentale traduit le dégagement gazeux ?",
+    "right": "Une effervescence (apparition de bulles de gaz)",
+    "wrong": [
+      "La formation d'un bloc de glace",
+      "Le virage du sulfate de cuivre au bleu",
+      "L'émission d'une lumière blanche continue"
+    ],
+    "comment": "Un ion se forme par gain ou perte d'électrons ; dans un composé ionique, les charges positives et négatives doivent se compenser."
+  },
+  {
+    "id": "pc-2de-transfo-energie-0059",
+    "question": "Dans une réaction modélisée par <math><mtext>Zn</mtext><mrow><mo>(</mo><mtext>s</mtext><mo>)</mo></mrow><mo>+</mo><mn>2</mn><msup><mtext>H</mtext><mo>+</mo></msup><mrow><mo>(</mo><mtext>aq</mtext><mo>)</mo></mrow><mo>→</mo><msup><mtext>Zn</mtext><mrow><mn>2</mn><mo>+</mo></mrow></msup><mrow><mo>(</mo><mtext>aq</mtext><mo>)</mo></mrow><mo>+</mo><msub><mtext>H</mtext><mn>2</mn></msub><mrow><mo>(</mo><mtext>g</mtext><mo>)</mo></mrow></math>, si l'état initial contient <math><mn>2,0</mn><mtext> mol</mtext></math> de <math><mtext>Zn</mtext><mrow><mo>(</mo><mtext>s</mtext><mo>)</mo></mrow></math> et <math><mn>6,0</mn><mtext> mol</mtext></math> de <math><msup><mtext>H</mtext><mo>+</mo></msup><mrow><mo>(</mo><mtext>aq</mtext><mo>)</mo></mrow></math>, quel est le réactif limitant ?",
+    "right": "Zn(s).",
+    "wrong": [
+      "<math><msup><mtext>H</mtext><mo>+</mo></msup><mrow><mo>(</mo><mtext>aq</mtext><mo>)</mo></mrow></math>",
+      "<math><msub><mtext>H</mtext><mn>2</mn></msub><mrow><mo>(</mo><mtext>g</mtext><mo>)</mo></mrow></math>",
+      "Aucun des deux"
+    ],
+    "comment": "Deux moles de zinc consomment quatre moles de H⁺ ; il reste donc H⁺ en excès."
+  },
+  {
+    "id": "pc-2de-transfo-energie-0060",
+    "question": "Dans la réaction <math><mtext>Zn</mtext><mrow><mo>(</mo><mtext>s</mtext><mo>)</mo></mrow><mo>+</mo><mn>2</mn><msup><mtext>H</mtext><mo>+</mo></msup><mrow><mo>(</mo><mtext>aq</mtext><mo>)</mo></mrow><mo>→</mo><msup><mtext>Zn</mtext><mrow><mn>2</mn><mo>+</mo></mrow></msup><mrow><mo>(</mo><mtext>aq</mtext><mo>)</mo></mrow><mo>+</mo><msub><mtext>H</mtext><mn>2</mn></msub><mrow><mo>(</mo><mtext>g</mtext><mo>)</mo></mrow></math> avec initialement <math><mn>2,0</mn><mtext> mol</mtext></math> de <math><mtext>Zn</mtext></math> et <math><mn>6,0</mn><mtext> mol</mtext></math> de <math><msup><mtext>H</mtext><mo>+</mo></msup></math>, quelle quantité de matière de <math><msub><mtext>H</mtext><mn>2</mn></msub><mrow><mo>(</mo><mtext>g</mtext><mo>)</mo></mrow></math> est formée à la fin d'une transformation totale ?",
+    "right": "<math><mn>2,0</mn><mtext> mol</mtext></math>",
+    "wrong": [
+      "<math><mn>6,0</mn><mtext> mol</mtext></math>",
+      "<math><mn>4,0</mn><mtext> mol</mtext></math>",
+      "<math><mn>1,0</mn><mtext> mol</mtext></math>"
+    ],
+    "comment": "Le rapport Zn:H₂ est 1:1 ; 2,0 mol de zinc forment donc 2,0 mol de dihydrogène."
+  },
+  {
+    "id": "pc-2de-transfo-energie-0061",
+    "question": "Si, dans l'état final d'une transformation chimique totale entre deux réactifs <math><mtext>R1</mtext></math> et <math><mtext>R2</mtext></math>, on constate qu'il reste du réactif <math><mtext>R1</mtext></math> et qu'il n'y a plus de <math><mtext>R2</mtext></math>, quel est le réactif limitant ?",
+    "right": "<math><mtext>R2</mtext></math>",
+    "wrong": [
+      "<math><mtext>R1</mtext></math>",
+      "Les deux sont limitants",
+      "On ne peut pas conclure"
+    ],
+    "comment": "Une équation de réaction respecte la conservation des éléments et de la charge ; les coefficients stœchiométriques fixent les proportions consommées et formées."
+  },
+  {
+    "id": "pc-2de-transfo-energie-0062",
+    "question": "Vrai ou faux ? Dans une réaction chimique, la masse totale des espèces présentes dans un système fermé se conserve.",
+    "right": "Vrai",
+    "wrong": [
+      "Faux"
+    ],
+    "comment": "Une équation de réaction respecte la conservation des éléments et de la charge ; les coefficients stœchiométriques fixent les proportions consommées et formées."
+  },
+  {
+    "id": "pc-2de-transfo-energie-0063",
+    "question": "Vrai ou faux ? Lors d'une réaction chimique, le nombre total de molécules se conserve toujours.",
+    "right": "Faux",
+    "wrong": [
+      "Vrai"
+    ],
+    "comment": "Une équation de réaction respecte la conservation des éléments et de la charge ; les coefficients stœchiométriques fixent les proportions consommées et formées."
+  },
+  {
+    "id": "pc-2de-transfo-energie-0064",
+    "question": "Quel est le rôle du réfrigérant à eau dans un montage à reflux ?",
+    "right": "Refroidir les vapeurs pour les condenser et les faire retomber dans le ballon.",
+    "wrong": [
+      "Fournir de l'électricité au chauffe-ballon",
+      "Mesurer la température de la pièce",
+      "Filtrer les impuretés solides"
+    ],
+    "comment": "Le réfrigérant ne sépare pas les espèces : il condense les vapeurs pour qu'elles retournent dans le ballon."
+  },
+  {
+    "id": "pc-2de-transfo-energie-0065",
+    "question": "Dans un montage à reflux, pourquoi l'extrémité supérieure du réfrigérant doit-elle rester ouverte à l'air libre (et non bouchée hermétiquement) ?",
+    "right": "Pour éviter une surpression dangereuse à l'intérieur du montage lors du chauffage",
+    "wrong": [
+      "Pour permettre au dioxygène de réagir avec le solvant",
+      "Pour faire évaporer tout le mélange",
+      "Pour refroidir l'eau du robinet"
+    ],
+    "comment": "Il faut identifier le sens du transfert d'énergie et la grandeur qui contrôle l'échange ; pour un changement d'état, Q=m×L."
+  },
+  {
+    "id": "pc-2de-transfo-energie-0066",
+    "question": "Pourquoi chauffe-t-on souvent un mélange réactionnel lors d'une synthèse chimique au laboratoire ?",
+    "right": "Pour accélérer la transformation chimique.",
+    "wrong": [
+      "Pour modifier la nature des éléments chimiques",
+      "Pour faire disparaître les produits",
+      "Pour transformer la réaction chimique en réaction nucléaire"
+    ],
+    "comment": "Une élévation de température augmente généralement la vitesse de réaction, sans changer l'identité des espèces."
+  },
+  {
+    "id": "pc-2de-transfo-energie-0067",
+    "question": "Sur une plaque de CCM, pourquoi trace-t-on la ligne de dépôt au crayon à papier plutôt qu'avec un stylo à encre ?",
+    "right": "Parce que le graphite du crayon ne migre pas avec l'éluant, contrairement aux colorants de certaines encres qui fausseraient l'analyse",
+    "wrong": [
+      "Parce que le stylo détruit la silice de la plaque",
+      "Parce que le crayon rend la plaque transparente",
+      "Il n'y a aucune différence"
+    ],
+    "comment": "En CCM, les espèces migrent différemment selon leurs interactions avec la plaque et l'éluant ; on compare leurs taches dans les mêmes conditions."
+  },
+  {
+    "id": "pc-2de-transfo-energie-0068",
+    "question": "Lorsqu'on réalise une CCM, à quelle hauteur place-t-on les dépôts par rapport au niveau initial de l'éluant dans la cuve ?",
+    "right": "Au-dessus du niveau initial de l'éluant.",
+    "wrong": [
+      "Directement immergés sous le niveau de l'éluant",
+      "Tout en haut de la plaque, au-dessus du front de solvant final",
+      "Sur le couvercle de la cuve"
+    ],
+    "comment": "Les dépôts doivent rester hors du liquide au départ ; l'éluant monte ensuite par capillarité le long de la plaque."
+  },
+  {
+    "id": "pc-2de-transfo-energie-0069",
+    "question": "Deux noyaux <math><mmultiscripts><mtext>Cl</mtext><mprescripts></mprescripts><mn>17</mn><mn>35</mn></mmultiscripts></math> et <math><mmultiscripts><mtext>Cl</mtext><mprescripts></mprescripts><mn>17</mn><mn>37</mn></mmultiscripts></math> sont isotopes. Combien chacun possède-t-il de neutrons ?",
+    "right": "<math><mn>18</mn></math> neutrons pour <math><mmultiscripts><mtext>Cl</mtext><mprescripts></mprescripts><mn>17</mn><mn>35</mn></mmultiscripts></math> et <math><mn>20</mn></math> neutrons pour <math><mmultiscripts><mtext>Cl</mtext><mprescripts></mprescripts><mn>17</mn><mn>37</mn></mmultiscripts></math>",
+    "wrong": [
+      "<math><mn>17</mn></math> neutrons pour les deux",
+      "<math><mn>35</mn></math> neutrons et <math><mn>37</mn></math> neutrons",
+      "<math><mn>20</mn></math> neutrons et <math><mn>18</mn></math> neutrons"
+    ],
+    "comment": "Le nombre de neutrons vaut A−Z : 35−17=18 et 37−17=20."
+  },
+  {
+    "id": "pc-2de-transfo-energie-0070",
+    "question": "Dans une réaction nucléaire, quel est le numéro atomique <math><mi>Z</mi></math> et le nombre de masse <math><mi>A</mi></math> d'un proton (<math><mmultiscripts><mtext>p</mtext><mprescripts></mprescripts><mn>1</mn><mn>1</mn></mmultiscripts></math>) ?",
+    "right": "<math><mi>Z</mi><mo>=</mo><mn>1</mn></math> et <math><mi>A</mi><mo>=</mo><mn>1</mn></math>",
+    "wrong": [
+      "<math><mi>Z</mi><mo>=</mo><mn>0</mn></math> et <math><mi>A</mi><mo>=</mo><mn>1</mn></math>",
+      "<math><mi>Z</mi><mo>=</mo><mn>1</mn></math> et <math><mi>A</mi><mo>=</mo><mn>0</mn></math>",
+      "<math><mi>Z</mi><mo>=</mo><mo>-</mo><mn>1</mn></math> et <math><mi>A</mi><mo>=</mo><mn>0</mn></math>"
+    ],
+    "comment": "Le numéro atomique Z compte les protons et le nombre de masse A compte les nucléons ; ces grandeurs se conservent dans une équation nucléaire."
+  },
+  {
+    "id": "pc-2de-transfo-energie-0071",
+    "question": "Dans une réaction nucléaire, quel est le numéro atomique <math><mi>Z</mi></math> et le nombre de masse <math><mi>A</mi></math> d'un neutron (<math><mmultiscripts><mtext>n</mtext><mprescripts></mprescripts><mn>0</mn><mn>1</mn></mmultiscripts></math>) ?",
+    "right": "<math><mi>Z</mi><mo>=</mo><mn>0</mn></math> et <math><mi>A</mi><mo>=</mo><mn>1</mn></math>",
+    "wrong": [
+      "<math><mi>Z</mi><mo>=</mo><mn>1</mn></math> et <math><mi>A</mi><mo>=</mo><mn>1</mn></math>",
+      "<math><mi>Z</mi><mo>=</mo><mn>0</mn></math> et <math><mi>A</mi><mo>=</mo><mn>0</mn></math>",
+      "<math><mi>Z</mi><mo>=</mo><mn>1</mn></math> et <math><mi>A</mi><mo>=</mo><mn>0</mn></math>"
+    ],
+    "comment": "Le numéro atomique Z compte les protons et le nombre de masse A compte les nucléons ; ces grandeurs se conservent dans une équation nucléaire."
+  },
+  {
+    "id": "pc-2de-transfo-energie-0072",
+    "question": "Complétez l'équation nucléaire suivante selon les lois de conservation : <math><mmultiscripts><mtext>He</mtext><mprescripts></mprescripts><mn>2</mn><mn>4</mn></mmultiscripts><mo>+</mo><mmultiscripts><mtext>Be</mtext><mprescripts></mprescripts><mn>4</mn><mn>9</mn></mmultiscripts><mo>→</mo><mmultiscripts><mtext>C</mtext><mprescripts></mprescripts><mi>Z</mi><mi>A</mi></mmultiscripts><mo>+</mo><mmultiscripts><mtext>n</mtext><mprescripts></mprescripts><mn>0</mn><mn>1</mn></mmultiscripts></math>. Quelles sont les valeurs de <math><mi>A</mi></math> et <math><mi>Z</mi></math> ?",
+    "right": "<math><mi>A</mi><mo>=</mo><mn>12</mn></math> et <math><mi>Z</mi><mo>=</mo><mn>6</mn></math>",
+    "wrong": [
+      "<math><mi>A</mi><mo>=</mo><mn>13</mn></math> et <math><mi>Z</mi><mo>=</mo><mn>6</mn></math>",
+      "<math><mi>A</mi><mo>=</mo><mn>12</mn></math> et <math><mi>Z</mi><mo>=</mo><mn>7</mn></math>",
+      "<math><mi>A</mi><mo>=</mo><mn>14</mn></math> et <math><mi>Z</mi><mo>=</mo><mn>6</mn></math>"
+    ],
+    "comment": "On conserve A et Z : A=4+9−1=12 et Z=2+4=6."
+  },
+  {
+    "id": "pc-2de-transfo-energie-0073",
+    "question": "Quelle est la principale différence entre une transformation chimique et une transformation nucléaire ?",
+    "right": "Une transformation nucléaire modifie la composition des noyaux.",
+    "wrong": [
+      "Une transformation chimique ne libère jamais d'énergie",
+      "Une transformation nucléaire ne conserve ni le nombre de protons ni le nombre de nucléons",
+      "Une transformation chimique n'a pas d'équation"
+    ],
+    "comment": "La chimie concerne les réarrangements d'atomes ; le nucléaire concerne la structure ou la composition des noyaux."
+  },
+  {
+    "id": "pc-2de-transfo-energie-0074",
+    "question": "Si on double la masse du réactif limitant lors d'une transformation chimique totale exothermique (en conservant l'autre réactif en excès), comment évolue l'énergie thermique transférée ?",
+    "right": "Elle double.",
+    "wrong": [
+      "Elle est divisée par deux",
+      "Elle reste nulle",
+      "Elle ne change jamais"
+    ],
+    "comment": "Tant que le même réactif reste limitant et que la transformation est totale, doubler sa quantité double l'énergie échangée."
+  },
+  {
+    "id": "pc-2de-transfo-energie-0075",
+    "question": "Comment appelle-t-on le passage direct d'un gaz à l'état solide ?",
+    "right": "La condensation solide (dépôt).",
+    "wrong": [
+      "La fusion",
+      "La vaporisation",
+      "La liquéfaction"
+    ],
+    "comment": "La condensation solide (dépôt) est le passage direct du gaz au solide."
+  },
+  {
+    "id": "pc-2de-transfo-energie-0076",
+    "question": "Pourquoi la température d'un corps pur reste-t-elle constante pendant sa fusion à pression atmosphérique constante même si on continue à le chauffer ?",
+    "right": "L'énergie sert au changement d'état, pas à élever la température.",
+    "wrong": [
+      "Parce que le chauffage s'arrête automatiquement",
+      "Parce que le solide ne reçoit plus d'énergie",
+      "Parce que l'eau pure ne bout jamais"
+    ],
+    "comment": "À pression constante, l'énergie fournie pendant la fusion d'un corps pur sert au changement d'état ; la température reste constante."
+  },
+  {
+    "id": "pc-2de-transfo-energie-0077",
+    "question": "Dans une réaction d'équation <math><msub><mtext>CH</mtext><mn>4</mn></msub><mrow><mo>(</mo><mtext>g</mtext><mo>)</mo></mrow><mo>+</mo><mn>2</mn><msub><mtext>O</mtext><mn>2</mn></msub><mrow><mo>(</mo><mtext>g</mtext><mo>)</mo></mrow><mo>→</mo><msub><mtext>CO</mtext><mn>2</mn></msub><mrow><mo>(</mo><mtext>g</mtext><mo>)</mo></mrow><mo>+</mo><mn>2</mn><msub><mtext>H</mtext><mn>2</mn></msub><mtext>O</mtext><mrow><mo>(</mo><mtext>g</mtext><mo>)</mo></mrow></math>, si l'on introduit <math><mn>3,0</mn><mtext> mol</mtext></math> de <math><msub><mtext>CH</mtext><mn>4</mn></msub></math> et <math><mn>4,0</mn><mtext> mol</mtext></math> de <math><msub><mtext>O</mtext><mn>2</mn></msub></math>, quel est le réactif limitant ?",
+    "right": "O₂.",
+    "wrong": [
+      "<math><msub><mtext>CH</mtext><mn>4</mn></msub></math>",
+      "<math><msub><mtext>CO</mtext><mn>2</mn></msub></math>",
+      "Aucun des deux"
+    ],
+    "comment": "Il faut deux moles de O₂ par mole de CH₄ : 4 mol de O₂ permettent de consommer 2 mol de CH₄."
+  },
+  {
+    "id": "pc-2de-transfo-energie-0078",
+    "question": "Dans la situation précédente (<math><mn>3,0</mn><mtext> mol</mtext></math> de <math><msub><mtext>CH</mtext><mn>4</mn></msub></math> et <math><mn>4,0</mn><mtext> mol</mtext></math> de <math><msub><mtext>O</mtext><mn>2</mn></msub></math>), quelle quantité de matière de dioxyde de carbone <math><msub><mtext>CO</mtext><mn>2</mn></msub></math> est formée à la fin de la réaction ?",
+    "right": "<math><mn>2,0</mn><mtext> mol</mtext></math>",
+    "wrong": [
+      "<math><mn>3,0</mn><mtext> mol</mtext></math>",
+      "<math><mn>4,0</mn><mtext> mol</mtext></math>",
+      "<math><mn>1,0</mn><mtext> mol</mtext></math>"
+    ],
+    "comment": "Le rapport CH₄:CO₂ est 1:1 ; les 2,0 mol de CH₄ consommées forment 2,0 mol de CO₂."
+  },
+  {
+    "id": "pc-2de-transfo-energie-0079",
+    "question": "Vrai ou faux ? Une espèce chimique extraite d'une plante et la même espèce synthétisée au laboratoire ont les mêmes propriétés physico-chimiques (à pureté égale).",
+    "right": "Vrai",
+    "wrong": [
+      "Faux"
+    ],
+    "comment": "Une transformation de la matière se décrit par les espèces présentes et les échanges d'énergie, en respectant les lois de conservation."
+  },
+  {
+    "id": "pc-2de-transfo-energie-0080",
+    "question": "Quel est l'intérêt principal de modéliser une transformation de la matière par une équation de réaction ?",
+    "right": "Décrire le bilan des réactifs consommés et des produits formés, dans les proportions stœchiométriques.",
+    "wrong": [
+      "Mesurer directement la température de la flamme en degrés Celsius",
+      "Calculer la vitesse de propagation du son",
+      "Remplacer toutes les expériences de chimie par des calculs de géométrie"
+    ],
+    "comment": "L'équation formalise le bilan chimique et les proportions de réaction tout en respectant les conservations."
+  }
+]

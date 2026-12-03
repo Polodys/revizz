@@ -7,7 +7,8 @@
       "<math><msup><mi>a</mi><mn>2</mn></msup><mo>+</mo><msup><mi>b</mi><mn>2</mn></msup></math>",
       "<math><msup><mi>a</mi><mn>2</mn></msup><mo>-</mo><mn>2</mn><mi>a</mi><mi>b</mi><mo>+</mo><msup><mi>b</mi><mn>2</mn></msup></math>",
       "<math><msup><mi>a</mi><mn>2</mn></msup><mo>+</mo><mi>a</mi><mi>b</mi><mo>+</mo><msup><mi>b</mi><mn>2</mn></msup></math>"
-    ]
+    ],
+    "comment": "Identité remarquable : <math><msup><mrow><mo>(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo>)</mo></mrow><mn>2</mn></msup><mo>=</mo><msup><mi>a</mi><mn>2</mn></msup><mo>+</mo><mn>2</mn><mi>a</mi><mi>b</mi><mo>+</mo><msup><mi>b</mi><mn>2</mn></msup></math> (ne pas oublier le double produit <math><mn>2</mn><mi>a</mi><mi>b</mi></math>)."
   },
   {
     "id": "maths-2de-algebre-0002",
@@ -17,7 +18,8 @@
       "<math><msup><mi>a</mi><mn>2</mn></msup><mo>-</mo><msup><mi>b</mi><mn>2</mn></msup></math>",
       "<math><msup><mi>a</mi><mn>2</mn></msup><mo>-</mo><mn>2</mn><mi>a</mi><mi>b</mi><mo>-</mo><msup><mi>b</mi><mn>2</mn></msup></math>",
       "<math><msup><mi>a</mi><mn>2</mn></msup><mo>+</mo><mn>2</mn><mi>a</mi><mi>b</mi><mo>-</mo><msup><mi>b</mi><mn>2</mn></msup></math>"
-    ]
+    ],
+    "comment": "Identité remarquable : <math><msup><mrow><mo>(</mo><mi>a</mi><mo>-</mo><mi>b</mi><mo>)</mo></mrow><mn>2</mn></msup><mo>=</mo><msup><mi>a</mi><mn>2</mn></msup><mo>-</mo><mn>2</mn><mi>a</mi><mi>b</mi><mo>+</mo><msup><mi>b</mi><mn>2</mn></msup></math> ; le carré de <math><mo>-</mo><mi>b</mi></math> est positif (<math><mo>+</mo><msup><mi>b</mi><mn>2</mn></msup></math>)."
   },
   {
     "id": "maths-2de-algebre-0003",
@@ -27,7 +29,8 @@
       "<math><msup><mi>a</mi><mn>2</mn></msup><mo>+</mo><msup><mi>b</mi><mn>2</mn></msup></math>",
       "<math><msup><mi>a</mi><mn>2</mn></msup><mo>-</mo><mn>2</mn><mi>a</mi><mi>b</mi><mo>+</mo><msup><mi>b</mi><mn>2</mn></msup></math>",
       "<math><msup><mi>a</mi><mn>2</mn></msup><mo>-</mo><mn>2</mn><mi>a</mi><mi>b</mi><mo>-</mo><msup><mi>b</mi><mn>2</mn></msup></math>"
-    ]
+    ],
+    "comment": "Identité remarquable : <math><mrow><mo>(</mo><mi>a</mi><mo>-</mo><mi>b</mi><mo>)</mo></mrow><mrow><mo>(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo>)</mo></mrow><mo>=</mo><msup><mi>a</mi><mn>2</mn></msup><mo>-</mo><msup><mi>b</mi><mn>2</mn></msup></math> ; les termes <math><mo>+</mo><mi>a</mi><mi>b</mi></math> et <math><mo>-</mo><mi>a</mi><mi>b</mi></math> s'annulent."
   },
   {
     "id": "maths-2de-algebre-0004",
@@ -37,7 +40,8 @@
       "<math><mn>3</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>12</mn><mi>x</mi><mo>+</mo><mn>4</mn></math>",
       "<math><mn>9</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>4</mn></math>",
       "<math><mn>9</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>6</mn><mi>x</mi><mo>+</mo><mn>4</mn></math>"
-    ]
+    ],
+    "comment": "Avec <math><mi>a</mi><mo>=</mo><mn>3</mn><mi>x</mi></math> et <math><mi>b</mi><mo>=</mo><mn>2</mn></math> : <math><msup><mrow><mo>(</mo><mn>3</mn><mi>x</mi><mo>)</mo></mrow><mn>2</mn></msup><mo>+</mo><mn>2</mn><mo>&#x00D7;</mo><mn>3</mn><mi>x</mi><mo>&#x00D7;</mo><mn>2</mn><mo>+</mo><msup><mn>2</mn><mn>2</mn></msup><mo>=</mo><mn>9</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>12</mn><mi>x</mi><mo>+</mo><mn>4</mn></math>."
   },
   {
     "id": "maths-2de-algebre-0005",
@@ -47,7 +51,8 @@
       "<math><mn>4</mn><msup><mi>x</mi><mn>2</mn></msup><mo>-</mo><mn>25</mn></math>",
       "<math><mn>4</mn><msup><mi>x</mi><mn>2</mn></msup><mo>-</mo><mn>10</mn><mi>x</mi><mo>+</mo><mn>25</mn></math>",
       "<math><mn>4</mn><msup><mi>x</mi><mn>2</mn></msup><mo>-</mo><mn>20</mn><mi>x</mi><mo>-</mo><mn>25</mn></math>"
-    ]
+    ],
+    "comment": "Avec <math><mi>a</mi><mo>=</mo><mn>2</mn><mi>x</mi></math> et <math><mi>b</mi><mo>=</mo><mn>5</mn></math> : <math><msup><mrow><mo>(</mo><mn>2</mn><mi>x</mi><mo>)</mo></mrow><mn>2</mn></msup><mo>-</mo><mn>2</mn><mo>&#x00D7;</mo><mn>2</mn><mi>x</mi><mo>&#x00D7;</mo><mn>5</mn><mo>+</mo><msup><mn>5</mn><mn>2</mn></msup><mo>=</mo><mn>4</mn><msup><mi>x</mi><mn>2</mn></msup><mo>-</mo><mn>20</mn><mi>x</mi><mo>+</mo><mn>25</mn></math>."
   },
   {
     "id": "maths-2de-algebre-0006",
@@ -57,7 +62,8 @@
       "<math><mn>4</mn><msup><mi>x</mi><mn>2</mn></msup><mo>-</mo><mn>9</mn></math>",
       "<math><mn>16</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>9</mn></math>",
       "<math><mn>16</mn><msup><mi>x</mi><mn>2</mn></msup><mo>-</mo><mn>24</mn><mi>x</mi><mo>+</mo><mn>9</mn></math>"
-    ]
+    ],
+    "comment": "On applique <math><mrow><mo>(</mo><mi>a</mi><mo>-</mo><mi>b</mi><mo>)</mo></mrow><mrow><mo>(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo>)</mo></mrow><mo>=</mo><msup><mi>a</mi><mn>2</mn></msup><mo>-</mo><msup><mi>b</mi><mn>2</mn></msup></math> avec <math><mi>a</mi><mo>=</mo><mn>4</mn><mi>x</mi></math> et <math><mi>b</mi><mo>=</mo><mn>3</mn></math> : <math><mn>16</mn><msup><mi>x</mi><mn>2</mn></msup><mo>-</mo><mn>9</mn></math>."
   },
   {
     "id": "maths-2de-algebre-0007",
@@ -67,7 +73,8 @@
       "<math><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>9</mn><mi>x</mi><mo>-</mo><mn>4</mn></math>",
       "<math><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup><mo>-</mo><mn>4</mn></math>",
       "<math><mn>3</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>7</mn><mi>x</mi><mo>+</mo><mn>3</mn></math>"
-    ]
+    ],
+    "comment": "Double distributivité : <math><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>8</mn><mi>x</mi><mo>-</mo><mi>x</mi><mo>-</mo><mn>4</mn><mo>=</mo><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>7</mn><mi>x</mi><mo>-</mo><mn>4</mn></math>."
   },
   {
     "id": "maths-2de-algebre-0008",
@@ -77,7 +84,8 @@
       "<math><mo>-</mo><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup><mo>-</mo><mn>5</mn></math>",
       "<math><mo>-</mo><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>3</mn><mi>x</mi><mo>-</mo><mn>5</mn></math>",
       "<math><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>6</mn><mi>x</mi><mo>-</mo><mn>5</mn></math>"
-    ]
+    ],
+    "comment": "On développe le produit (<math><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup><mo>-</mo><mn>3</mn><mi>x</mi><mo>-</mo><mn>5</mn></math>), puis on change tous les signes à cause du <math><mo>-</mo></math> devant."
   },
   {
     "id": "maths-2de-algebre-0009",
@@ -87,7 +95,8 @@
       "<math><mn>3</mn><mrow><mo>(</mo><mn>2</mn><mi>x</mi><mo>-</mo><mn>3</mn><mo>)</mo></mrow></math>",
       "<math><mi>x</mi><mrow><mo>(</mo><mn>6</mn><mi>x</mi><mo>-</mo><mn>9</mn><mo>)</mo></mrow></math> uniquement",
       "<math><mn>3</mn><msup><mi>x</mi><mn>2</mn></msup><mrow><mo>(</mo><mn>2</mn><mo>-</mo><mn>3</mn><mi>x</mi><mo>)</mo></mrow></math>"
-    ]
+    ],
+    "comment": "Le facteur commun maximal à <math><mn>6</mn><msup><mi>x</mi><mn>2</mn></msup></math> et <math><mn>9</mn><mi>x</mi></math> est <math><mn>3</mn><mi>x</mi></math>."
   },
   {
     "id": "maths-2de-algebre-0010",
@@ -97,7 +106,8 @@
       "<math><mrow><mo>(</mo><mi>x</mi><mo>+</mo><mn>2</mn><mo>)</mo></mrow><mrow><mo>(</mo><mn>4</mn><mi>x</mi><mo>+</mo><mn>6</mn><mo>)</mo></mrow></math>",
       "<math><mrow><mo>(</mo><mi>x</mi><mo>+</mo><mn>2</mn><mo>)</mo></mrow><mrow><mo>(</mo><mn>2</mn><mi>x</mi><mo>-</mo><mn>6</mn><mo>)</mo></mrow></math>",
       "<math><msup><mrow><mo>(</mo><mi>x</mi><mo>+</mo><mn>2</mn><mo>)</mo></mrow><mn>2</mn></msup><mrow><mo>(</mo><mn>4</mn><mi>x</mi><mo>+</mo><mn>4</mn><mo>)</mo></mrow></math>"
-    ]
+    ],
+    "comment": "Facteur commun <math><mi>x</mi><mo>+</mo><mn>2</mn></math> : <math><mrow><mo>(</mo><mi>x</mi><mo>+</mo><mn>2</mn><mo>)</mo></mrow><mrow><mo>(</mo><mn>4</mn><mi>x</mi><mo>+</mo><mn>4</mn><mo>)</mo></mrow></math>, puis on factorise encore par <math><mn>4</mn></math>."
   },
   {
     "id": "maths-2de-algebre-0011",
@@ -107,7 +117,8 @@
       "<math><mrow><mo>(</mo><mn>2</mn><mi>x</mi><mo>-</mo><mn>3</mn><mo>)</mo></mrow><mrow><mo>(</mo><mi>x</mi><mo>+</mo><mn>1</mn><mo>)</mo></mrow></math>",
       "<math><mrow><mo>(</mo><mn>2</mn><mi>x</mi><mo>-</mo><mn>3</mn><mo>)</mo></mrow><mrow><mo>(</mo><mn>3</mn><mi>x</mi><mo>+</mo><mn>1</mn><mo>)</mo></mrow></math>",
       "<math><mrow><mo>(</mo><mn>2</mn><mi>x</mi><mo>-</mo><mn>3</mn><mo>)</mo></mrow><mrow><mo>(</mo><mi>x</mi><mo>-</mo><mn>1</mn><mo>)</mo></mrow></math>"
-    ]
+    ],
+    "comment": "On met <math><mn>2</mn><mi>x</mi><mo>-</mo><mn>3</mn></math> en facteur : <math><mrow><mo>(</mo><mn>2</mn><mi>x</mi><mo>-</mo><mn>3</mn><mo>)</mo></mrow><mrow><mo>[</mo><mrow><mo>(</mo><mn>2</mn><mi>x</mi><mo>-</mo><mn>3</mn><mo>)</mo></mrow><mo>-</mo><mrow><mo>(</mo><mi>x</mi><mo>+</mo><mn>4</mn><mo>)</mo></mrow><mo>]</mo></mrow><mo>=</mo><mrow><mo>(</mo><mn>2</mn><mi>x</mi><mo>-</mo><mn>3</mn><mo>)</mo></mrow><mrow><mo>(</mo><mi>x</mi><mo>-</mo><mn>7</mn><mo>)</mo></mrow></math>."
   },
   {
     "id": "maths-2de-algebre-0012",
@@ -117,7 +128,8 @@
       "<math><msup><mrow><mo>(</mo><mn>5</mn><mi>x</mi><mo>-</mo><mn>6</mn><mo>)</mo></mrow><mn>2</mn></msup></math>",
       "<math><mrow><mo>(</mo><mn>25</mn><mi>x</mi><mo>-</mo><mn>6</mn><mo>)</mo></mrow><mrow><mo>(</mo><mn>25</mn><mi>x</mi><mo>+</mo><mn>6</mn><mo>)</mo></mrow></math>",
       "<math><mrow><mo>(</mo><mn>5</mn><mi>x</mi><mo>-</mo><mn>36</mn><mo>)</mo></mrow><mrow><mo>(</mo><mn>5</mn><mi>x</mi><mo>+</mo><mn>36</mn><mo>)</mo></mrow></math>"
-    ]
+    ],
+    "comment": "Différence de deux carrés : <math><msup><mrow><mo>(</mo><mn>5</mn><mi>x</mi><mo>)</mo></mrow><mn>2</mn></msup><mo>-</mo><msup><mn>6</mn><mn>2</mn></msup><mo>=</mo><mrow><mo>(</mo><mn>5</mn><mi>x</mi><mo>-</mo><mn>6</mn><mo>)</mo></mrow><mrow><mo>(</mo><mn>5</mn><mi>x</mi><mo>+</mo><mn>6</mn><mo>)</mo></mrow></math>."
   },
   {
     "id": "maths-2de-algebre-0013",
@@ -127,7 +139,8 @@
       "<math><msup><mrow><mo>(</mo><mn>9</mn><mi>x</mi><mo>+</mo><mn>4</mn><mo>)</mo></mrow><mn>2</mn></msup></math>",
       "<math><mrow><mo>(</mo><mn>3</mn><mi>x</mi><mo>-</mo><mn>4</mn><mo>)</mo></mrow><mrow><mo>(</mo><mn>3</mn><mi>x</mi><mo>+</mo><mn>4</mn><mo>)</mo></mrow></math>",
       "<math><msup><mrow><mo>(</mo><mn>3</mn><mi>x</mi><mo>+</mo><mn>8</mn><mo>)</mo></mrow><mn>2</mn></msup></math>"
-    ]
+    ],
+    "comment": "Forme <math><msup><mi>a</mi><mn>2</mn></msup><mo>+</mo><mn>2</mn><mi>a</mi><mi>b</mi><mo>+</mo><msup><mi>b</mi><mn>2</mn></msup></math> avec <math><mi>a</mi><mo>=</mo><mn>3</mn><mi>x</mi></math> et <math><mi>b</mi><mo>=</mo><mn>4</mn></math> (on vérifie <math><mn>2</mn><mo>&#x00D7;</mo><mn>3</mn><mi>x</mi><mo>&#x00D7;</mo><mn>4</mn><mo>=</mo><mn>24</mn><mi>x</mi></math>)."
   },
   {
     "id": "maths-2de-algebre-0014",
@@ -137,7 +150,8 @@
       "<math><msup><mrow><mo>(</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>3</mn><mo>)</mo></mrow><mn>2</mn></msup></math>",
       "<math><mrow><mo>(</mo><mn>2</mn><mi>x</mi><mo>-</mo><mn>3</mn><mo>)</mo></mrow><mrow><mo>(</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>3</mn><mo>)</mo></mrow></math>",
       "<math><msup><mrow><mo>(</mo><mn>4</mn><mi>x</mi><mo>-</mo><mn>3</mn><mo>)</mo></mrow><mn>2</mn></msup></math>"
-    ]
+    ],
+    "comment": "Forme <math><msup><mi>a</mi><mn>2</mn></msup><mo>-</mo><mn>2</mn><mi>a</mi><mi>b</mi><mo>+</mo><msup><mi>b</mi><mn>2</mn></msup></math> avec <math><mi>a</mi><mo>=</mo><mn>2</mn><mi>x</mi></math> et <math><mi>b</mi><mo>=</mo><mn>3</mn></math>, d'où <math><msup><mrow><mo>(</mo><mn>2</mn><mi>x</mi><mo>-</mo><mn>3</mn><mo>)</mo></mrow><mn>2</mn></msup></math>."
   },
   {
     "id": "maths-2de-algebre-0015",
@@ -147,7 +161,8 @@
       "<math><mrow><mo>(</mo><mn>3</mn><mi>x</mi><mo>-</mo><mn>48</mn><mo>)</mo></mrow><mrow><mo>(</mo><mn>3</mn><mi>x</mi><mo>+</mo><mn>50</mn><mo>)</mo></mrow></math>",
       "<math><msup><mrow><mo>(</mo><mn>3</mn><mi>x</mi><mo>-</mo><mn>6</mn><mo>)</mo></mrow><mn>2</mn></msup></math>",
       "<math><mrow><mo>(</mo><mn>3</mn><mi>x</mi><mo>-</mo><mn>7</mn><mo>)</mo></mrow><mrow><mo>(</mo><mn>3</mn><mi>x</mi><mo>+</mo><mn>7</mn><mo>)</mo></mrow></math>"
-    ]
+    ],
+    "comment": "Avec <math><msup><mi>A</mi><mn>2</mn></msup><mo>-</mo><msup><mn>7</mn><mn>2</mn></msup></math> : <math><mrow><mo>[</mo><mrow><mo>(</mo><mn>3</mn><mi>x</mi><mo>+</mo><mn>1</mn><mo>)</mo></mrow><mo>-</mo><mn>7</mn><mo>]</mo></mrow><mrow><mo>[</mo><mrow><mo>(</mo><mn>3</mn><mi>x</mi><mo>+</mo><mn>1</mn><mo>)</mo></mrow><mo>+</mo><mn>7</mn><mo>]</mo></mrow><mo>=</mo><mrow><mo>(</mo><mn>3</mn><mi>x</mi><mo>-</mo><mn>6</mn><mo>)</mo></mrow><mrow><mo>(</mo><mn>3</mn><mi>x</mi><mo>+</mo><mn>8</mn><mo>)</mo></mrow></math>."
   },
   {
     "id": "maths-2de-algebre-0016",
@@ -157,7 +172,8 @@
       "<math><mrow><mo>(</mo><mi>x</mi><mo>+</mo><mn>4</mn><mo>)</mo></mrow><mrow><mo>(</mo><mn>3</mn><mi>x</mi><mo>+</mo><mn>4</mn><mo>)</mo></mrow></math>",
       "<math><mrow><mo>(</mo><mi>x</mi><mo>+</mo><mn>6</mn><mo>)</mo></mrow><mrow><mo>(</mo><mn>3</mn><mi>x</mi><mo>+</mo><mn>6</mn><mo>)</mo></mrow></math>",
       "<math><msup><mrow><mo>(</mo><mi>x</mi><mo>+</mo><mn>6</mn><mo>)</mo></mrow><mn>2</mn></msup></math>"
-    ]
+    ],
+    "comment": "On applique <math><msup><mi>A</mi><mn>2</mn></msup><mo>-</mo><msup><mi>B</mi><mn>2</mn></msup><mo>=</mo><mrow><mo>(</mo><mi>A</mi><mo>-</mo><mi>B</mi><mo>)</mo></mrow><mrow><mo>(</mo><mi>A</mi><mo>+</mo><mi>B</mi><mo>)</mo></mrow></math> en faisant attention au signe <math><mo>-</mo></math> devant <math><mi>x</mi><mo>-</mo><mn>1</mn></math>."
   },
   {
     "id": "maths-2de-algebre-0017",
@@ -167,7 +183,8 @@
       "<math><mrow><mo>(</mo><mi>x</mi><mo>-</mo><mn>4</mn><mo>)</mo></mrow><mrow><mo>(</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>3</mn><mo>)</mo></mrow></math>",
       "<math><mrow><mo>(</mo><mi>x</mi><mo>-</mo><mn>4</mn><mo>)</mo></mrow><mrow><mo>(</mo><mn>2</mn><mi>x</mi><mo>-</mo><mn>1</mn><mo>)</mo></mrow></math>",
       "<math><mn>2</mn><mrow><mo>(</mo><mi>x</mi><mo>-</mo><mn>4</mn><mo>)</mo></mrow><mrow><mo>(</mo><mi>x</mi><mo>+</mo><mn>1</mn><mo>)</mo></mrow></math>"
-    ]
+    ],
+    "comment": "On écrit <math><mi>x</mi><mo>-</mo><mn>4</mn><mo>=</mo><mrow><mo>(</mo><mi>x</mi><mo>-</mo><mn>4</mn><mo>)</mo></mrow><mo>&#x00D7;</mo><mn>1</mn></math> : <math><mrow><mo>(</mo><mi>x</mi><mo>-</mo><mn>4</mn><mo>)</mo></mrow><mrow><mo>(</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>4</mn><mo>)</mo></mrow><mo>=</mo><mn>2</mn><mrow><mo>(</mo><mi>x</mi><mo>-</mo><mn>4</mn><mo>)</mo></mrow><mrow><mo>(</mo><mi>x</mi><mo>+</mo><mn>2</mn><mo>)</mo></mrow></math>."
   },
   {
     "id": "maths-2de-algebre-0018",
@@ -177,7 +194,8 @@
       "<math><msup><mi>a</mi><mrow><mo>-</mo><mn>10</mn></mrow></msup></math>",
       "<math><msup><mi>a</mi><mn>7</mn></msup></math>",
       "<math><msup><mi>a</mi><mrow><mo>-</mo><mn>3</mn></mrow></msup></math>"
-    ]
+    ],
+    "comment": "On additionne les exposants : <math><msup><mi>a</mi><mi>m</mi></msup><mo>&#x00D7;</mo><msup><mi>a</mi><mi>n</mi></msup><mo>=</mo><msup><mi>a</mi><mrow><mi>m</mi><mo>+</mo><mi>n</mi></mrow></msup></math>, ici <math><mn>5</mn><mo>+</mo><mrow><mo>(</mo><mo>-</mo><mn>2</mn><mo>)</mo></mrow><mo>=</mo><mn>3</mn></math>."
   },
   {
     "id": "maths-2de-algebre-0019",
@@ -187,7 +205,8 @@
       "<math><msup><mi>a</mi><mn>1</mn></msup></math>",
       "<math><msup><mi>a</mi><mrow><mo>-</mo><mn>12</mn></mrow></msup></math>",
       "<math><msup><mi>a</mi><mrow><mo>-</mo><mn>7</mn></mrow></msup></math>"
-    ]
+    ],
+    "comment": "On soustrait les exposants : <math><mfrac><msup><mi>a</mi><mi>m</mi></msup><msup><mi>a</mi><mi>n</mi></msup></mfrac><mo>=</mo><msup><mi>a</mi><mrow><mi>m</mi><mo>-</mo><mi>n</mi></mrow></msup></math>, ici <math><mn>4</mn><mo>-</mo><mrow><mo>(</mo><mo>-</mo><mn>3</mn><mo>)</mo></mrow><mo>=</mo><mn>4</mn><mo>+</mo><mn>3</mn><mo>=</mo><mn>7</mn></math>."
   },
   {
     "id": "maths-2de-algebre-0020",
@@ -197,7 +216,8 @@
       "<math><mn>8</mn><msup><mi>x</mi><mn>7</mn></msup></math>",
       "<math><mn>2</mn><msup><mi>x</mi><mn>12</mn></msup></math>",
       "<math><mn>16</mn><msup><mi>x</mi><mn>7</mn></msup></math>"
-    ]
+    ],
+    "comment": "On élève chaque facteur à la puissance <math><mn>4</mn></math> : <math><msup><mn>2</mn><mn>4</mn></msup><mo>=</mo><mn>16</mn></math> et <math><msup><mrow><mo>(</mo><msup><mi>x</mi><mn>3</mn></msup><mo>)</mo></mrow><mn>4</mn></msup><mo>=</mo><msup><mi>x</mi><mrow><mn>3</mn><mo>&#x00D7;</mo><mn>4</mn></mrow></msup><mo>=</mo><msup><mi>x</mi><mn>12</mn></msup></math>."
   },
   {
     "id": "maths-2de-algebre-0021",
@@ -207,7 +227,8 @@
       "<math><msqrt><mi>a</mi><mo>+</mo><mi>b</mi></msqrt><mo>=</mo><msqrt><mi>a</mi></msqrt><mo>+</mo><msqrt><mi>b</mi></msqrt></math>",
       "<math><msqrt><msup><mi>a</mi><mn>2</mn></msup><mo>+</mo><msup><mi>b</mi><mn>2</mn></msup></msqrt><mo>=</mo><mi>a</mi><mo>+</mo><mi>b</mi></math>",
       "<math><msqrt><mi>a</mi><mo>-</mo><mi>b</mi></msqrt><mo>=</mo><msqrt><mi>a</mi></msqrt><mo>-</mo><msqrt><mi>b</mi></msqrt></math>"
-    ]
+    ],
+    "comment": "La racine carrée est compatible avec le produit (pour <math><mi>a</mi><mo>&#x2265;</mo><mn>0</mn></math> et <math><mi>b</mi><mo>&#x2265;</mo><mn>0</mn></math>), mais pas avec l'addition ou la soustraction."
   },
   {
     "id": "maths-2de-algebre-0022",
@@ -217,7 +238,8 @@
       "<math><mn>6</mn><msqrt><mn>3</mn></msqrt></math>",
       "<math><msqrt><mn>2</mn></msqrt></math>",
       "<math><mn>3</mn><msqrt><mn>2</mn></msqrt></math>"
-    ]
+    ],
+    "comment": "On multiplie numérateur et dénominateur par <math><msqrt><mn>3</mn></msqrt></math> : <math><mfrac><mrow><mn>6</mn><msqrt><mn>3</mn></msqrt></mrow><mn>3</mn></mfrac><mo>=</mo><mn>2</mn><msqrt><mn>3</mn></msqrt></math>."
   },
   {
     "id": "maths-2de-algebre-0023",
@@ -227,7 +249,8 @@
       "<math><msqrt><mn>68</mn></msqrt></math>",
       "<math><mn>34</mn><msqrt><mn>2</mn></msqrt></math>",
       "<math><mn>15</mn><msqrt><mn>2</mn></msqrt></math>"
-    ]
+    ],
+    "comment": "<math><msqrt><mn>50</mn></msqrt><mo>=</mo><msqrt><mn>25</mn><mo>&#x00D7;</mo><mn>2</mn></msqrt><mo>=</mo><mn>5</mn><msqrt><mn>2</mn></msqrt></math> et <math><msqrt><mn>18</mn></msqrt><mo>=</mo><msqrt><mn>9</mn><mo>&#x00D7;</mo><mn>2</mn></msqrt><mo>=</mo><mn>3</mn><msqrt><mn>2</mn></msqrt></math>, soit <math><mn>8</mn><msqrt><mn>2</mn></msqrt></math>."
   },
   {
     "id": "maths-2de-algebre-0024",
@@ -237,7 +260,8 @@
       "<math><mn>1</mn></math>",
       "<math><mn>9</mn><mo>-</mo><mn>2</mn><msqrt><mn>5</mn></msqrt></math>",
       "<math><mn>3</mn></math>"
-    ]
+    ],
+    "comment": "<math><msup><mrow><mo>(</mo><msqrt><mn>5</mn></msqrt><mo>)</mo></mrow><mn>2</mn></msup><mo>-</mo><mn>2</mn><mo>&#x00D7;</mo><msqrt><mn>5</mn></msqrt><mo>&#x00D7;</mo><mn>2</mn><mo>+</mo><msup><mn>2</mn><mn>2</mn></msup><mo>=</mo><mn>5</mn><mo>-</mo><mn>4</mn><msqrt><mn>5</mn></msqrt><mo>+</mo><mn>4</mn><mo>=</mo><mn>9</mn><mo>-</mo><mn>4</mn><msqrt><mn>5</mn></msqrt></math>."
   },
   {
     "id": "maths-2de-algebre-0025",
@@ -247,7 +271,8 @@
       "<math><mfrac><mn>5</mn><mrow><mn>2</mn><mi>x</mi><mo>+</mo><mn>1</mn></mrow></mfrac></math>",
       "<math><mfrac><mrow><mn>5</mn><mi>x</mi><mo>+</mo><mn>1</mn></mrow><mrow><mi>x</mi><mrow><mo>(</mo><mi>x</mi><mo>+</mo><mn>1</mn><mo>)</mo></mrow></mrow></mfrac></math>",
       "<math><mfrac><mn>6</mn><mrow><mi>x</mi><mrow><mo>(</mo><mi>x</mi><mo>+</mo><mn>1</mn><mo>)</mo></mrow></mrow></mfrac></math>"
-    ]
+    ],
+    "comment": "Dénominateur commun <math><mi>x</mi><mrow><mo>(</mo><mi>x</mi><mo>+</mo><mn>1</mn><mo>)</mo></mrow></math> : <math><mfrac><mrow><mn>2</mn><mrow><mo>(</mo><mi>x</mi><mo>+</mo><mn>1</mn><mo>)</mo></mrow><mo>+</mo><mn>3</mn><mi>x</mi></mrow><mrow><mi>x</mi><mrow><mo>(</mo><mi>x</mi><mo>+</mo><mn>1</mn><mo>)</mo></mrow></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>5</mn><mi>x</mi><mo>+</mo><mn>2</mn></mrow><mrow><mi>x</mi><mrow><mo>(</mo><mi>x</mi><mo>+</mo><mn>1</mn><mo>)</mo></mrow></mrow></mfrac></math>."
   },
   {
     "id": "maths-2de-algebre-0026",
@@ -257,7 +282,8 @@
       "<math><mfrac><mrow><mn>3</mn><mi>x</mi><mo>-</mo><mn>6</mn></mrow><mrow><mi>x</mi><mo>-</mo><mn>2</mn></mrow></mfrac></math>",
       "<math><mfrac><mrow><mo>-</mo><mn>1</mn></mrow><mrow><mi>x</mi><mo>-</mo><mn>2</mn></mrow></mfrac></math>",
       "<math><mfrac><mrow><mn>3</mn><mi>x</mi><mo>-</mo><mn>2</mn></mrow><mrow><mi>x</mi><mo>-</mo><mn>2</mn></mrow></mfrac></math>"
-    ]
+    ],
+    "comment": "On met au même dénominateur : <math><mfrac><mrow><mn>3</mn><mrow><mo>(</mo><mi>x</mi><mo>-</mo><mn>2</mn><mo>)</mo></mrow><mo>-</mo><mn>4</mn></mrow><mrow><mi>x</mi><mo>-</mo><mn>2</mn></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>3</mn><mi>x</mi><mo>-</mo><mn>6</mn><mo>-</mo><mn>4</mn></mrow><mrow><mi>x</mi><mo>-</mo><mn>2</mn></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>3</mn><mi>x</mi><mo>-</mo><mn>10</mn></mrow><mrow><mi>x</mi><mo>-</mo><mn>2</mn></mrow></mfrac></math>."
   },
   {
     "id": "maths-2de-algebre-0027",
@@ -267,7 +293,8 @@
       "<math><mi>S</mi><mo>=</mo><mo>{</mo><mo>-</mo><mn>1</mn><mo>}</mo></math>",
       "<math><mi>S</mi><mo>=</mo><mo>{</mo><mn>2</mn><mo>}</mo></math>",
       "<math><mi>S</mi><mo>=</mo><mo>{</mo><mo>-</mo><mn>6</mn><mo>}</mo></math>"
-    ]
+    ],
+    "comment": "<math><mn>4</mn><mi>x</mi><mo>-</mo><mn>2</mn><mi>x</mi><mo>=</mo><mn>5</mn><mo>+</mo><mn>7</mn><mo>&#x21D2;</mo><mn>2</mn><mi>x</mi><mo>=</mo><mn>12</mn><mo>&#x21D2;</mo><mi>x</mi><mo>=</mo><mn>6</mn></math>."
   },
   {
     "id": "maths-2de-algebre-0028",
@@ -277,7 +304,8 @@
       "<math><mi>S</mi><mo>=</mo><mo>{</mo><mn>10</mn><mo>}</mo></math>",
       "<math><mi>S</mi><mo>=</mo><mo>{</mo><mn>5</mn><mo>}</mo></math>",
       "<math><mi>S</mi><mo>=</mo><mo>{</mo><mo>-</mo><mn>14</mn><mo>}</mo></math>"
-    ]
+    ],
+    "comment": "Produit en croix : <math><mn>2</mn><mrow><mo>(</mo><mn>2</mn><mi>x</mi><mo>-</mo><mn>1</mn><mo>)</mo></mrow><mo>=</mo><mn>3</mn><mrow><mo>(</mo><mi>x</mi><mo>+</mo><mn>4</mn><mo>)</mo></mrow><mo>&#x21D2;</mo><mn>4</mn><mi>x</mi><mo>-</mo><mn>2</mn><mo>=</mo><mn>3</mn><mi>x</mi><mo>+</mo><mn>12</mn><mo>&#x21D2;</mo><mi>x</mi><mo>=</mo><mn>14</mn></math>."
   },
   {
     "id": "maths-2de-algebre-0029",
@@ -287,7 +315,8 @@
       "<math><mi>A</mi><mo>=</mo><mn>0</mn></math> et <math><mi>B</mi><mo>=</mo><mn>0</mn></math>",
       "<math><mi>A</mi><mo>=</mo><mi>B</mi></math>",
       "<math><mi>A</mi><mo>+</mo><mi>B</mi><mo>=</mo><mn>0</mn></math>"
-    ]
+    ],
+    "comment": "Un produit de facteurs est nul si et seulement si l'un au moins des facteurs est nul (connecteur « ou »)."
   },
   {
     "id": "maths-2de-algebre-0030",
@@ -297,7 +326,8 @@
       "<math><mi>S</mi><mo>=</mo><mo>{</mo><mn>3</mn><mo>;</mo><mo>-</mo><mfrac><mn>2</mn><mn>5</mn></mfrac><mo>}</mo></math>",
       "<math><mi>S</mi><mo>=</mo><mo>{</mo><mo>-</mo><mn>3</mn><mo>;</mo><mfrac><mn>5</mn><mn>2</mn></mfrac><mo>}</mo></math>",
       "<math><mi>S</mi><mo>=</mo><mo>{</mo><mo>-</mo><mn>6</mn><mo>;</mo><mn>2</mn><mo>}</mo></math>"
-    ]
+    ],
+    "comment": "<math><mn>2</mn><mi>x</mi><mo>+</mo><mn>6</mn><mo>=</mo><mn>0</mn></math> donne <math><mi>x</mi><mo>=</mo><mo>-</mo><mn>3</mn></math> et <math><mn>5</mn><mi>x</mi><mo>-</mo><mn>2</mn><mo>=</mo><mn>0</mn></math> donne <math><mi>x</mi><mo>=</mo><mfrac><mn>2</mn><mn>5</mn></mfrac></math>."
   },
   {
     "id": "maths-2de-algebre-0031",
@@ -307,7 +337,8 @@
       "<math><mi>S</mi><mo>=</mo><mo>{</mo><mn>7</mn><mo>}</mo></math>",
       "<math><mi>S</mi><mo>=</mo><mo>{</mo><mo>-</mo><mn>49</mn><mo>;</mo><mn>49</mn><mo>}</mo></math>",
       "<math><mi>S</mi><mo>=</mo><mo>&#x2205;</mo></math>"
-    ]
+    ],
+    "comment": "L'équation <math><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mi>k</mi></math> (avec <math><mi>k</mi><mo>&gt;</mo><mn>0</mn></math>) a deux solutions opposées : <math><mo>-</mo><msqrt><mn>49</mn></msqrt><mo>=</mo><mo>-</mo><mn>7</mn></math> et <math><msqrt><mn>49</mn></msqrt><mo>=</mo><mn>7</mn></math>."
   },
   {
     "id": "maths-2de-algebre-0032",
@@ -317,7 +348,8 @@
       "<math><mi>S</mi><mo>=</mo><mo>{</mo><mo>-</mo><mn>4</mn><mo>;</mo><mn>4</mn><mo>}</mo></math>",
       "<math><mi>S</mi><mo>=</mo><mo>{</mo><mo>-</mo><mn>4</mn><mo>}</mo></math>",
       "<math><mi>S</mi><mo>=</mo><mo>{</mo><mo>-</mo><mn>16</mn><mo>;</mo><mn>16</mn><mo>}</mo></math>"
-    ]
+    ],
+    "comment": "Cela équivaut à <math><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mo>-</mo><mn>16</mn></math>, impossible dans <math><mi>&#x211D;</mi></math> car un carré est toujours positif ou nul."
   },
   {
     "id": "maths-2de-algebre-0033",
@@ -327,7 +359,8 @@
       "<math><mi>S</mi><mo>=</mo><mo>{</mo><mn>4</mn><mo>}</mo></math>",
       "<math><mi>S</mi><mo>=</mo><mo>{</mo><mo>-</mo><mn>4</mn><mo>;</mo><mn>4</mn><mo>}</mo></math>",
       "<math><mi>S</mi><mo>=</mo><mo>{</mo><mn>0</mn><mo>;</mo><mn>9</mn><mo>}</mo></math>"
-    ]
+    ],
+    "comment": "On factorise après passage à gauche : <math><mn>3</mn><mi>x</mi><mrow><mo>(</mo><mi>x</mi><mo>-</mo><mn>4</mn><mo>)</mo></mrow><mo>=</mo><mn>0</mn></math> (ne pas diviser par <math><mi>x</mi></math>, sinon on perd la solution <math><mn>0</mn></math>)."
   },
   {
     "id": "maths-2de-algebre-0034",
@@ -337,7 +370,8 @@
       "<math><mi>S</mi><mo>=</mo><mo>{</mo><mn>5</mn><mo>}</mo></math>",
       "<math><mi>S</mi><mo>=</mo><mo>{</mo><mn>11</mn><mo>}</mo></math>",
       "<math><mi>S</mi><mo>=</mo><mo>{</mo><mo>-</mo><mn>7</mn><mo>;</mo><mn>11</mn><mo>}</mo></math>"
-    ]
+    ],
+    "comment": "<math><mi>x</mi><mo>-</mo><mn>2</mn><mo>=</mo><mn>3</mn></math> ou <math><mi>x</mi><mo>-</mo><mn>2</mn><mo>=</mo><mo>-</mo><mn>3</mn></math>, ce qui donne <math><mi>x</mi><mo>=</mo><mn>5</mn></math> ou <math><mi>x</mi><mo>=</mo><mo>-</mo><mn>1</mn></math>."
   },
   {
     "id": "maths-2de-algebre-0035",
@@ -347,7 +381,8 @@
       "<math><mi>A</mi><mo>(</mo><mi>x</mi><mo>)</mo><mo>=</mo><mn>0</mn></math> ou <math><mi>B</mi><mo>(</mo><mi>x</mi><mo>)</mo><mo>=</mo><mn>0</mn></math>",
       "<math><mi>B</mi><mo>(</mo><mi>x</mi><mo>)</mo><mo>=</mo><mn>0</mn></math> et <math><mi>A</mi><mo>(</mo><mi>x</mi><mo>)</mo><mo>&#x2260;</mo><mn>0</mn></math>",
       "<math><mi>A</mi><mo>(</mo><mi>x</mi><mo>)</mo><mo>=</mo><mi>B</mi><mo>(</mo><mi>x</mi><mo>)</mo></math>"
-    ]
+    ],
+    "comment": "Un quotient est nul quand son numérateur est nul, à condition que le dénominateur ne s'annule pas (valeur interdite)."
   },
   {
     "id": "maths-2de-algebre-0036",
@@ -357,7 +392,8 @@
       "<math><mn>4</mn></math>",
       "<math><mn>2</mn></math>",
       "<math><mo>-</mo><mn>6</mn></math>"
-    ]
+    ],
+    "comment": "On résout <math><mn>3</mn><mi>x</mi><mo>+</mo><mn>6</mn><mo>=</mo><mn>0</mn></math>, soit <math><mi>x</mi><mo>=</mo><mo>-</mo><mn>2</mn></math>, valeur qui annulerait le dénominateur."
   },
   {
     "id": "maths-2de-algebre-0037",
@@ -367,7 +403,8 @@
       "<math><mi>S</mi><mo>=</mo><mo>{</mo><mo>-</mo><mn>3</mn><mo>;</mo><mn>3</mn><mo>}</mo></math>",
       "<math><mi>S</mi><mo>=</mo><mo>{</mo><mn>3</mn><mo>}</mo></math>",
       "<math><mi>S</mi><mo>=</mo><mo>&#x2205;</mo></math>"
-    ]
+    ],
+    "comment": "<math><msup><mi>x</mi><mn>2</mn></msup><mo>-</mo><mn>9</mn><mo>=</mo><mn>0</mn></math> donne <math><mo>-</mo><mn>3</mn></math> et <math><mn>3</mn></math>, mais <math><mn>3</mn></math> est interdite car <math><mi>x</mi><mo>-</mo><mn>3</mn><mo>&#x2260;</mo><mn>0</mn></math>."
   },
   {
     "id": "maths-2de-algebre-0038",
@@ -377,7 +414,8 @@
       "<math><mi>S</mi><mo>=</mo><mo>{</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mo>}</mo></math>",
       "<math><mi>S</mi><mo>=</mo><mo>{</mo><mn>1</mn><mo>}</mo></math>",
       "<math><mi>S</mi><mo>=</mo><mo>{</mo><mfrac><mn>7</mn><mn>2</mn></mfrac><mo>}</mo></math>"
-    ]
+    ],
+    "comment": "Pour <math><mi>x</mi><mo>&#x2260;</mo><mn>1</mn></math> : <math><mn>3</mn><mo>=</mo><mn>2</mn><mrow><mo>(</mo><mi>x</mi><mo>-</mo><mn>1</mn><mo>)</mo></mrow><mo>&#x21D2;</mo><mn>3</mn><mo>=</mo><mn>2</mn><mi>x</mi><mo>-</mo><mn>2</mn><mo>&#x21D2;</mo><mn>2</mn><mi>x</mi><mo>=</mo><mn>5</mn><mo>&#x21D2;</mo><mi>x</mi><mo>=</mo><mfrac><mn>5</mn><mn>2</mn></mfrac></math>."
   },
   {
     "id": "maths-2de-algebre-0039",
@@ -387,7 +425,8 @@
       "<math><mi>S</mi><mo>=</mo><mo>[</mo><mn>2</mn><mo>;</mo><mo>+</mo><mi>&#x221E;</mi><mo>[</mo></math>",
       "<math><mi>S</mi><mo>=</mo><mo>]</mo><mo>-</mo><mi>&#x221E;</mi><mo>;</mo><mo>-</mo><mn>2</mn><mo>]</mo></math>",
       "<math><mi>S</mi><mo>=</mo><mo>]</mo><mo>-</mo><mi>&#x221E;</mi><mo>;</mo><mn>2</mn><mo>[</mo></math>"
-    ]
+    ],
+    "comment": "<math><mo>-</mo><mn>3</mn><mi>x</mi><mo>&#x2265;</mo><mo>-</mo><mn>6</mn><mo>&#x21D2;</mo><mi>x</mi><mo>&#x2264;</mo><mn>2</mn></math> (on inverse le sens de l'inégalité en divisant par <math><mo>-</mo><mn>3</mn><mo>&lt;</mo><mn>0</mn></math>)."
   },
   {
     "id": "maths-2de-algebre-0040",
@@ -397,7 +436,8 @@
       "<math><mi>S</mi><mo>=</mo><mo>]</mo><mo>-</mo><mn>3</mn><mo>;</mo><mo>+</mo><mi>&#x221E;</mi><mo>[</mo></math>",
       "<math><mi>S</mi><mo>=</mo><mo>]</mo><mo>-</mo><mi>&#x221E;</mi><mo>;</mo><mn>3</mn><mo>[</mo></math>",
       "<math><mi>S</mi><mo>=</mo><mo>]</mo><mo>-</mo><mi>&#x221E;</mi><mo>;</mo><mo>-</mo><mn>3</mn><mo>]</mo></math>"
-    ]
+    ],
+    "comment": "<math><mo>-</mo><mn>2</mn><mi>x</mi><mo>&gt;</mo><mn>6</mn><mo>&#x21D2;</mo><mi>x</mi><mo>&lt;</mo><mo>-</mo><mn>3</mn></math> (inégalité stricte, donc crochet ouvert en <math><mo>-</mo><mn>3</mn></math>)."
   },
   {
     "id": "maths-2de-algebre-0041",
@@ -407,7 +447,8 @@
       "Positif (<math><mi>f</mi><mo>(</mo><mi>x</mi><mo>)</mo><mo>&gt;</mo><mn>0</mn></math>)",
       "Toujours nul",
       "Cela dépend du signe de <math><mi>p</mi></math>"
-    ]
+    ],
+    "comment": "Comme <math><mi>m</mi><mo>&lt;</mo><mn>0</mn></math>, la fonction est décroissante : elle est positive avant <math><mo>-</mo><mfrac><mi>p</mi><mi>m</mi></mfrac></math> et négative après."
   },
   {
     "id": "maths-2de-algebre-0042",
@@ -417,7 +458,8 @@
       "<math><mi>S</mi><mo>=</mo><mo>]</mo><mo>-</mo><mi>&#x221E;</mi><mo>;</mo><mo>-</mo><mn>4</mn><mo>]</mo><mo>&#x222A;</mo><mo>[</mo><mn>1</mn><mo>;</mo><mo>+</mo><mi>&#x221E;</mi><mo>[</mo></math>",
       "<math><mi>S</mi><mo>=</mo><mo>[</mo><mo>-</mo><mn>1</mn><mo>;</mo><mn>4</mn><mo>]</mo></math>",
       "<math><mi>S</mi><mo>=</mo><mo>]</mo><mo>-</mo><mn>4</mn><mo>;</mo><mn>1</mn><mo>[</mo></math>"
-    ]
+    ],
+    "comment": "Les racines sont <math><mo>-</mo><mn>4</mn></math> et <math><mn>1</mn></math> ; le produit de deux facteurs de coefficient directeur positif est négatif ou nul entre les racines."
   },
   {
     "id": "maths-2de-algebre-0043",
@@ -427,7 +469,8 @@
       "<math><mi>S</mi><mo>=</mo><mo>]</mo><mo>-</mo><mi>&#x221E;</mi><mo>;</mo><mn>1</mn><mo>[</mo><mo>&#x222A;</mo><mo>]</mo><mn>3</mn><mo>;</mo><mo>+</mo><mi>&#x221E;</mi><mo>[</mo></math>",
       "<math><mi>S</mi><mo>=</mo><mo>[</mo><mn>1</mn><mo>;</mo><mn>3</mn><mo>]</mo></math>",
       "<math><mi>S</mi><mo>=</mo><mo>]</mo><mo>-</mo><mn>3</mn><mo>;</mo><mo>-</mo><mn>1</mn><mo>[</mo></math>"
-    ]
+    ],
+    "comment": "Les facteurs s'annulent en <math><mn>3</mn></math> et <math><mn>1</mn></math> ; par tableau de signes, le produit est strictement positif sur <math><mo>]</mo><mn>1</mn><mo>;</mo><mn>3</mn><mo>[</mo></math>."
   },
   {
     "id": "maths-2de-algebre-0044",
@@ -437,7 +480,8 @@
       "<math><mi>S</mi><mo>=</mo><mo>]</mo><mo>-</mo><mi>&#x221E;</mi><mo>;</mo><mn>5</mn><mo>[</mo></math>",
       "<math><mi>S</mi><mo>=</mo><mo>]</mo><mo>-</mo><mi>&#x221E;</mi><mo>;</mo><mo>-</mo><mn>5</mn><mo>[</mo><mo>&#x222A;</mo><mo>]</mo><mn>5</mn><mo>;</mo><mo>+</mo><mi>&#x221E;</mi><mo>[</mo></math>",
       "<math><mi>S</mi><mo>=</mo><mo>[</mo><mo>-</mo><mn>5</mn><mo>;</mo><mn>5</mn><mo>]</mo></math>"
-    ]
+    ],
+    "comment": "<math><msup><mi>x</mi><mn>2</mn></msup><mo>&lt;</mo><mn>25</mn></math> équivaut à <math><mo>-</mo><mn>5</mn><mo>&lt;</mo><mi>x</mi><mo>&lt;</mo><mn>5</mn></math> (inégalité stricte, donc crochets ouverts)."
   },
   {
     "id": "maths-2de-algebre-0045",
@@ -447,7 +491,8 @@
       "<math><mi>S</mi><mo>=</mo><mo>[</mo><mo>-</mo><mn>3</mn><mo>;</mo><mn>3</mn><mo>]</mo></math>",
       "<math><mi>S</mi><mo>=</mo><mo>[</mo><mn>3</mn><mo>;</mo><mo>+</mo><mi>&#x221E;</mi><mo>[</mo></math>",
       "<math><mi>S</mi><mo>=</mo><mo>]</mo><mo>-</mo><mi>&#x221E;</mi><mo>;</mo><mo>-</mo><mn>3</mn><mo>[</mo><mo>&#x222A;</mo><mo>]</mo><mn>3</mn><mo>;</mo><mo>+</mo><mi>&#x221E;</mi><mo>[</mo></math>"
-    ]
+    ],
+    "comment": "La fonction carré est supérieure ou égale à <math><mn>9</mn></math> à l'extérieur des racines <math><mo>-</mo><mn>3</mn></math> et <math><mn>3</mn></math>. L'inégalité étant large (<math><mo>&#x2265;</mo></math>), les crochets sont fermés."
   },
   {
     "id": "maths-2de-algebre-0046",
@@ -457,7 +502,8 @@
       "Par un zéro sur la ligne du quotient",
       "Par le symbole <math><mo>&#x2205;</mo></math>",
       "Par un signe <math><mo>+</mo></math> entre parenthèses"
-    ]
+    ],
+    "comment": "On ne peut jamais diviser par zéro : la double barre rappelle que la valeur est exclue de l'ensemble des solutions (crochet toujours ouvert)."
   },
   {
     "id": "maths-2de-algebre-0047",
@@ -467,7 +513,8 @@
       "<math><mi>S</mi><mo>=</mo><mo>[</mo><mo>-</mo><mn>3</mn><mo>;</mo><mn>2</mn><mo>]</mo></math>",
       "<math><mi>S</mi><mo>=</mo><mo>]</mo><mo>-</mo><mi>&#x221E;</mi><mo>;</mo><mo>-</mo><mn>3</mn><mo>[</mo><mo>&#x222A;</mo><mo>[</mo><mn>2</mn><mo>;</mo><mo>+</mo><mi>&#x221E;</mi><mo>[</mo></math>",
       "<math><mi>S</mi><mo>=</mo><mo>[</mo><mo>-</mo><mn>3</mn><mo>;</mo><mn>2</mn><mo>[</mo></math>"
-    ]
+    ],
+    "comment": "D'après le tableau de signes, le quotient est négatif entre <math><mo>-</mo><mn>3</mn></math> et <math><mn>2</mn></math>. On exclut <math><mo>-</mo><mn>3</mn></math> (valeur interdite) et on inclut <math><mn>2</mn></math> (car <math><mo>&#x2264;</mo><mn>0</mn></math>)."
   },
   {
     "id": "maths-2de-algebre-0048",
@@ -477,7 +524,8 @@
       "<math><mi>S</mi><mo>=</mo><mo>]</mo><mo>-</mo><mi>&#x221E;</mi><mo>;</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mo>[</mo></math>",
       "<math><mi>S</mi><mo>=</mo><mo>]</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mo>;</mo><mo>+</mo><mi>&#x221E;</mi><mo>[</mo></math>",
       "<math><mi>S</mi><mo>=</mo><mo>[</mo><mn>0</mn><mo>;</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mo>]</mo></math>"
-    ]
+    ],
+    "comment": "Pour que l'inverse soit strictement positif, <math><mi>x</mi></math> doit être strictement positif (<math><mi>x</mi><mo>&gt;</mo><mn>0</mn></math>). Comme la fonction inverse est décroissante sur <math><mo>]</mo><mn>0</mn><mo>;</mo><mo>+</mo><mi>&#x221E;</mi><mo>[</mo></math>, on obtient <math><mn>0</mn><mo>&lt;</mo><mi>x</mi><mo>&lt;</mo><mfrac><mn>1</mn><mn>2</mn></mfrac></math>."
   },
   {
     "id": "maths-2de-algebre-0049",
@@ -487,7 +535,8 @@
       "<math><mi>h</mi><mo>=</mo><mi>V</mi><mo>-</mo><mi>&#x03C0;</mi><msup><mi>r</mi><mn>2</mn></msup></math>",
       "<math><mi>h</mi><mo>=</mo><mfrac><mrow><mi>&#x03C0;</mi><msup><mi>r</mi><mn>2</mn></msup></mrow><mi>V</mi></mfrac></math>",
       "<math><mi>h</mi><mo>=</mo><msqrt><mfrac><mi>V</mi><mrow><mi>&#x03C0;</mi><mi>r</mi></mrow></mfrac></msqrt></math>"
-    ]
+    ],
+    "comment": "Comme <math><mi>h</mi></math> est multiplié par <math><mi>&#x03C0;</mi><msup><mi>r</mi><mn>2</mn></msup></math>, on divise les deux membres de l'égalité par <math><mi>&#x03C0;</mi><msup><mi>r</mi><mn>2</mn></msup></math> (non nul) pour l'isoler."
   },
   {
     "id": "maths-2de-algebre-0050",
@@ -497,6 +546,7 @@
       "Multiplier les deux membres par <math><mi>x</mi><mo>-</mo><mn>3</mn></math> pour obtenir <math><mn>2</mn><mi>x</mi><mo>+</mo><mn>1</mn><mo>&#x2265;</mo><mi>x</mi><mo>-</mo><mn>3</mn></math>",
       "Résoudre séparément <math><mn>2</mn><mi>x</mi><mo>+</mo><mn>1</mn><mo>&#x2265;</mo><mn>1</mn></math> et <math><mi>x</mi><mo>-</mo><mn>3</mn><mo>&#x2265;</mo><mn>1</mn></math>",
       "Élever les deux membres au carré pour supprimer le quotient"
-    ]
+    ],
+    "comment": "On ne connaît pas le signe de <math><mi>x</mi><mo>-</mo><mn>3</mn></math>, donc on ne peut pas multiplier par <math><mi>x</mi><mo>-</mo><mn>3</mn></math> sans risquer de changer le sens de l'inégalité. Il faut se ramener à zéro."
   }
 ]

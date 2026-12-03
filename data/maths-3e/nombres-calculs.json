@@ -1,0 +1,1015 @@
+[
+  {
+    "id": "maths-3e-nombres-calculs-0001",
+    "question": "Quel est l'opposé du nombre <math><mo>-</mo><mn>7,4</mn></math>\u00a0?",
+    "right": "<math><mn>7,4</mn></math>",
+    "wrong": [
+      "<math><mfrac><mn>1</mn><mrow><mn>7,4</mn></mrow></mfrac></math>",
+      "<math><mo>-</mo><mfrac><mn>1</mn><mrow><mn>7,4</mn></mrow></mfrac></math>",
+      "<math><mo>-</mo><mn>7,4</mn></math>"
+    ],
+    "comment": "L'opposé d'un nombre s'obtient en changeant son signe : l'opposé de -7,4 est +7,4 (leur somme vaut 0)."
+  },
+  {
+    "id": "maths-3e-nombres-calculs-0002",
+    "question": "Quel est l'inverse du nombre <math><mo>-</mo><mfrac><mn>3</mn><mn>5</mn></mfrac></math>\u00a0?",
+    "right": "<math><mo>-</mo><mfrac><mn>5</mn><mn>3</mn></mfrac></math>",
+    "wrong": [
+      "<math><mfrac><mn>3</mn><mn>5</mn></mfrac></math>",
+      "<math><mfrac><mn>5</mn><mn>3</mn></mfrac></math>",
+      "<math><mo>-</mo><mfrac><mn>3</mn><mn>5</mn></mfrac></math>"
+    ],
+    "comment": "L'inverse d'une fraction non nulle s'obtient en inversant numérateur et dénominateur, en gardant le même signe."
+  },
+  {
+    "id": "maths-3e-nombres-calculs-0003",
+    "question": "Le nombre <math><mn>0</mn></math> admet-il un inverse\u00a0?",
+    "right": "Non, aucun nombre multiplié par <math><mn>0</mn></math> ne donne <math><mn>1</mn></math>",
+    "wrong": [
+      "Oui, son inverse est <math><mn>0</mn></math>",
+      "Oui, son inverse est <math><mn>1</mn></math>",
+      "Oui, son inverse est infini"
+    ],
+    "comment": "Deux nombres sont inverses quand leur produit vaut 1. Or 0 multiplié par n'importe quel nombre donne toujours 0."
+  },
+  {
+    "id": "maths-3e-nombres-calculs-0004",
+    "question": "Quel est le résultat de <math><mo>-</mo><mn>4,5</mn><mo>+</mo><mn>8,2</mn></math>\u00a0?",
+    "right": "<math><mn>3,7</mn></math>",
+    "wrong": [
+      "<math><mo>-</mo><mn>3,7</mn></math>",
+      "<math><mn>12,7</mn></math>",
+      "<math><mo>-</mo><mn>12,7</mn></math>"
+    ],
+    "comment": "Les deux nombres sont de signes contraires : on soustrait les distances à zéro (8,2 - 4,5 = 3,7) et on garde le signe du plus grand (8,2)."
+  },
+  {
+    "id": "maths-3e-nombres-calculs-0005",
+    "question": "Quel est le résultat de <math><mn>6</mn><mo>-</mo><mrow><mo>(</mo><mo>-</mo><mn>9</mn><mo>)</mo></mrow></math>\u00a0?",
+    "right": "<math><mn>15</mn></math>",
+    "wrong": [
+      "<math><mo>-</mo><mn>3</mn></math>",
+      "<math><mn>3</mn></math>",
+      "<math><mo>-</mo><mn>15</mn></math>"
+    ],
+    "comment": "Soustraire un nombre relatif revient à ajouter son opposé : 6 - (-9) = 6 + 9 = 15."
+  },
+  {
+    "id": "maths-3e-nombres-calculs-0006",
+    "question": "Quel est le résultat de <math><mfrac><mn>2</mn><mn>3</mn></mfrac><mo>+</mo><mfrac><mn>5</mn><mn>6</mn></mfrac></math>\u00a0?",
+    "right": "<math><mfrac><mn>3</mn><mn>2</mn></mfrac></math>",
+    "wrong": [
+      "<math><mfrac><mn>7</mn><mn>9</mn></mfrac></math>",
+      "<math><mfrac><mn>7</mn><mn>18</mn></mfrac></math>",
+      "<math><mfrac><mn>10</mn><mn>18</mn></mfrac></math>"
+    ],
+    "comment": "On met au même dénominateur 6 : 4/6 + 5/6 = 9/6, qui se simplifie par 3 en 3/2."
+  },
+  {
+    "id": "maths-3e-nombres-calculs-0007",
+    "question": "Quel est le résultat de <math><mfrac><mn>4</mn><mn>7</mn></mfrac><mo>-</mo><mfrac><mn>2</mn><mn>3</mn></mfrac></math>\u00a0?",
+    "right": "<math><mo>-</mo><mfrac><mn>2</mn><mn>21</mn></mfrac></math>",
+    "wrong": [
+      "<math><mfrac><mn>2</mn><mn>21</mn></mfrac></math>",
+      "<math><mfrac><mn>2</mn><mn>4</mn></mfrac></math>",
+      "<math><mo>-</mo><mfrac><mn>6</mn><mn>21</mn></mfrac></math>"
+    ],
+    "comment": "Avec le dénominateur commun 21 : 12/21 - 14/21 = -2/21."
+  },
+  {
+    "id": "maths-3e-nombres-calculs-0008",
+    "question": "Quel est le produit <math><mo>-</mo><mfrac><mn>3</mn><mn>4</mn></mfrac><mo>×</mo><mfrac><mn>8</mn><mn>9</mn></mfrac></math> sous forme irréductible\u00a0?",
+    "right": "<math><mo>-</mo><mfrac><mn>2</mn><mn>3</mn></mfrac></math>",
+    "wrong": [
+      "<math><mfrac><mn>2</mn><mn>3</mn></mfrac></math>",
+      "<math><mo>-</mo><mfrac><mn>24</mn><mn>36</mn></mfrac></math>",
+      "<math><mo>-</mo><mfrac><mn>27</mn><mn>32</mn></mfrac></math>"
+    ],
+    "comment": "Le produit est négatif. En simplifiant avant de multiplier (8/4 = 2 et 3/9 = 1/3), on obtient -2/3."
+  },
+  {
+    "id": "maths-3e-nombres-calculs-0009",
+    "question": "Quel est le quotient <math><mfrac><mn>5</mn><mn>6</mn></mfrac><mo>÷</mo><mrow><mo>(</mo><mo>-</mo><mfrac><mn>10</mn><mn>3</mn></mfrac><mo>)</mo></mrow></math> sous forme irréductible\u00a0?",
+    "right": "<math><mo>-</mo><mfrac><mn>1</mn><mn>4</mn></mfrac></math>",
+    "wrong": [
+      "<math><mo>-</mo><mfrac><mn>25</mn><mn>9</mn></mfrac></math>",
+      "<math><mfrac><mn>1</mn><mn>4</mn></mfrac></math>",
+      "<math><mo>-</mo><mfrac><mn>15</mn><mn>60</mn></mfrac></math>"
+    ],
+    "comment": "Diviser par une fraction revient à multiplier par son inverse : (5/6) × (-3/10) = -15/60 = -1/4."
+  },
+  {
+    "id": "maths-3e-nombres-calculs-0010",
+    "question": "Vrai ou faux\u00a0? Si <math><mi>a</mi><mi>d</mi><mo>=</mo><mi>b</mi><mi>c</mi></math> (avec <math><mi>b</mi><mo>≠</mo><mn>0</mn></math> et <math><mi>d</mi><mo>≠</mo><mn>0</mn></math>), alors <math><mfrac><mi>a</mi><mi>b</mi></mfrac><mo>=</mo><mfrac><mi>c</mi><mi>d</mi></mfrac></math>.",
+    "right": "Vrai",
+    "wrong": ["Faux"],
+    "comment": "C'est l'égalité des produits en croix : si ad = bc avec b et d non nuls, les deux fractions sont égales."
+  },
+  {
+    "id": "maths-3e-nombres-calculs-0011",
+    "question": "Lequel de ces nombres rationnels est le plus grand\u00a0?",
+    "right": "<math><mo>-</mo><mfrac><mn>2</mn><mn>5</mn></mfrac></math>",
+    "wrong": [
+      "<math><mo>-</mo><mfrac><mn>1</mn><mn>2</mn></mfrac></math>",
+      "<math><mo>-</mo><mfrac><mn>3</mn><mn>4</mn></mfrac></math>",
+      "<math><mo>-</mo><mfrac><mn>4</mn><mn>5</mn></mfrac></math>"
+    ],
+    "comment": "En écriture décimale : -2/5 = -0,4 ; -1/2 = -0,5 ; -3/4 = -0,75 ; -4/5 = -0,8. Le plus proche de 0 est le plus grand : -0,4."
+  },
+  {
+    "id": "maths-3e-nombres-calculs-0012",
+    "question": "Comment s'écrit <math><mn>8</mn><mo>×</mo><mn>8</mn><mo>×</mo><mn>8</mn><mo>×</mo><mn>8</mn><mo>×</mo><mn>8</mn></math> à l'aide d'une puissance\u00a0?",
+    "right": "<math><msup><mn>8</mn><mn>5</mn></msup></math>",
+    "wrong": [
+      "<math><mn>8</mn><mo>×</mo><mn>5</mn></math>",
+      "<math><msup><mn>5</mn><mn>8</mn></msup></math>",
+      "<math><msup><mn>40</mn><mn>5</mn></msup></math>"
+    ],
+    "comment": "Le facteur 8 est répété 5 fois en multiplication, ce qui s'écrit 8 puissance 5."
+  },
+  {
+    "id": "maths-3e-nombres-calculs-0013",
+    "question": "Comment s'écrit <math><mfrac><mn>1</mn><mrow><mn>6</mn><mo>×</mo><mn>6</mn><mo>×</mo><mn>6</mn><mo>×</mo><mn>6</mn><mo>×</mo><mn>6</mn></mrow></mfrac></math> à l'aide d'une puissance à exposant négatif\u00a0?",
+    "right": "<math><msup><mn>6</mn><mrow><mo>-</mo><mn>5</mn></mrow></msup></math>",
+    "wrong": [
+      "<math><mo>-</mo><msup><mn>6</mn><mn>5</mn></msup></math>",
+      "<math><msup><mn>6</mn><mn>5</mn></msup></math>",
+      "<math><msup><mrow><mo>(</mo><mo>-</mo><mn>6</mn><mo>)</mo></mrow><mn>5</mn></msup></math>"
+    ],
+    "comment": "Le dénominateur vaut 6⁵. Par définition, 1 / aⁿ = a⁻ⁿ, donc ici 6⁻⁵."
+  },
+  {
+    "id": "maths-3e-nombres-calculs-0014",
+    "question": "Quelle est la valeur de <math><msup><mn>10</mn><mrow><mo>-</mo><mn>3</mn></mrow></msup></math> en écriture décimale\u00a0?",
+    "right": "<math><mn>0,001</mn></math>",
+    "wrong": [
+      "<math><mo>-</mo><mn>1000</mn></math>",
+      "<math><mo>-</mo><mn>0,001</mn></math>",
+      "<math><mn>0,0001</mn></math>"
+    ],
+    "comment": "10⁻³ = 1 / 10³ = 1 / 1000 = 0,001 (un exposant négatif ne rend pas le nombre négatif)."
+  },
+  {
+    "id": "maths-3e-nombres-calculs-0015",
+    "question": "Vrai ou faux\u00a0? <math><msup><mrow><mo>(</mo><mo>-</mo><mn>3</mn><mo>)</mo></mrow><mn>4</mn></msup><mo>=</mo><mo>-</mo><mn>81</mn></math>.",
+    "right": "Faux",
+    "wrong": ["Vrai"],
+    "comment": "L'exposant 4 est pair : (-3)⁴ = (-3)×(-3)×(-3)×(-3) = +81."
+  },
+  {
+    "id": "maths-3e-nombres-calculs-0016",
+    "question": "Quelle est la simplification de <math><msup><mn>10</mn><mn>4</mn></msup><mo>×</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>7</mn></mrow></msup></math>\u00a0?",
+    "right": "<math><msup><mn>10</mn><mrow><mo>-</mo><mn>3</mn></mrow></msup></math>",
+    "wrong": [
+      "<math><msup><mn>10</mn><mrow><mo>-</mo><mn>28</mn></mrow></msup></math>",
+      "<math><msup><mn>10</mn><mn>11</mn></msup></math>",
+      "<math><msup><mn>10</mn><mn>3</mn></msup></math>"
+    ],
+    "comment": "On additionne les exposants d'un produit de puissances de même base : 4 + (-7) = -3, soit 10⁻³."
+  },
+  {
+    "id": "maths-3e-nombres-calculs-0017",
+    "question": "Quelle est la simplification de <math><mfrac><mrow><msup><mn>5</mn><mn>6</mn></msup></mrow><mrow><msup><mn>5</mn><mn>2</mn></msup></mrow></mfrac></math>\u00a0?",
+    "right": "<math><msup><mn>5</mn><mn>4</mn></msup></math>",
+    "wrong": [
+      "<math><msup><mn>5</mn><mn>3</mn></msup></math>",
+      "<math><msup><mn>5</mn><mn>8</mn></msup></math>",
+      "<math><msup><mn>1</mn><mn>3</mn></msup></math>"
+    ],
+    "comment": "On soustrait les exposants d'un quotient de puissances de même base : 6 - 2 = 4, soit 5⁴."
+  },
+  {
+    "id": "maths-3e-nombres-calculs-0018",
+    "question": "Quelle est la notation scientifique de <math><mn>0,00045</mn></math>\u00a0?",
+    "right": "<math><mn>4,5</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>4</mn></mrow></msup></math>",
+    "wrong": [
+      "<math><mn>4,5</mn><mo>×</mo><msup><mn>10</mn><mn>4</mn></msup></math>",
+      "<math><mn>45</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>5</mn></mrow></msup></math>",
+      "<math><mn>0,45</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>3</mn></mrow></msup></math>"
+    ],
+    "comment": "On décale la virgule de 4 rangs vers la droite pour obtenir 4,5 (entre 1 et 10), d'où le facteur 10⁻⁴."
+  },
+  {
+    "id": "maths-3e-nombres-calculs-0019",
+    "question": "Quelle est la notation scientifique de <math><mn>320</mn><mo>×</mo><msup><mn>10</mn><mn>5</mn></msup></math>\u00a0?",
+    "right": "<math><mn>3,2</mn><mo>×</mo><msup><mn>10</mn><mn>7</mn></msup></math>",
+    "wrong": [
+      "<math><mn>3,2</mn><mo>×</mo><msup><mn>10</mn><mn>3</mn></msup></math>",
+      "<math><mn>32</mn><mo>×</mo><msup><mn>10</mn><mn>6</mn></msup></math>",
+      "<math><mn>3,2</mn><mo>×</mo><msup><mn>10</mn><mn>5</mn></msup></math>"
+    ],
+    "comment": "320 = 3,2 × 10², donc 320 × 10⁵ = 3,2 × 10² × 10⁵ = 3,2 × 10⁷."
+  },
+  {
+    "id": "maths-3e-nombres-calculs-0020",
+    "question": "À quelle puissance de <math><mn>10</mn></math> correspond le préfixe «\u00a0nano\u00a0» (<math><mtext>n</mtext></math>)\u00a0?",
+    "right": "<math><msup><mn>10</mn><mrow><mo>-</mo><mn>9</mn></mrow></msup></math>",
+    "wrong": [
+      "<math><msup><mn>10</mn><mn>9</mn></msup></math>",
+      "<math><msup><mn>10</mn><mrow><mo>-</mo><mn>6</mn></mrow></msup></math>",
+      "<math><msup><mn>10</mn><mrow><mo>-</mo><mn>12</mn></mrow></msup></math>"
+    ],
+    "comment": "Le préfixe « nano » (n) correspond à un milliardième, soit 10⁻⁹."
+  },
+  {
+    "id": "maths-3e-nombres-calculs-0021",
+    "question": "À quelle puissance de <math><mn>10</mn></math> correspond le préfixe «\u00a0giga\u00a0» (<math><mtext>G</mtext></math>)\u00a0?",
+    "right": "<math><msup><mn>10</mn><mn>9</mn></msup></math>",
+    "wrong": [
+      "<math><msup><mn>10</mn><mn>6</mn></msup></math>",
+      "<math><msup><mn>10</mn><mn>12</mn></msup></math>",
+      "<math><msup><mn>10</mn><mrow><mo>-</mo><mn>9</mn></mrow></msup></math>"
+    ],
+    "comment": "Le préfixe « giga » (G) correspond à un milliard, soit 10⁹."
+  },
+  {
+    "id": "maths-3e-nombres-calculs-0022",
+    "question": "Combien font <math><mn>211</mn><mtext> ng</mtext></math> en grammes\u00a0?",
+    "right": "<math><mn>2,11</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>7</mn></mrow></msup><mtext> g</mtext></math>",
+    "wrong": [
+      "<math><mn>2,11</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>9</mn></mrow></msup><mtext> g</mtext></math>",
+      "<math><mn>2,11</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>11</mn></mrow></msup><mtext> g</mtext></math>",
+      "<math><mn>2,11</mn><mo>×</mo><msup><mn>10</mn><mn>7</mn></msup><mtext> g</mtext></math>"
+    ],
+    "comment": "211 ng = 211 × 10⁻⁹ g = (2,11 × 10²) × 10⁻⁹ g = 2,11 × 10⁻⁷ g."
+  },
+  {
+    "id": "maths-3e-nombres-calculs-0023",
+    "question": "Une bactérie se divise en <math><mn>2</mn></math> toutes les <math><mn>30</mn></math> minutes. Combien y a-t-il de bactéries issues d'une seule bactérie au bout de <math><mn>3</mn></math> heures\u00a0?",
+    "right": "<math><msup><mn>2</mn><mn>6</mn></msup><mo>=</mo><mn>64</mn></math>",
+    "wrong": [
+      "<math><msup><mn>2</mn><mn>3</mn></msup><mo>=</mo><mn>8</mn></math>",
+      "<math><mn>2</mn><mo>×</mo><mn>3</mn><mo>=</mo><mn>6</mn></math>",
+      "<math><msup><mn>2</mn><mn>12</mn></msup><mo>=</mo><mn>4096</mn></math>"
+    ],
+    "comment": "En 3 heures, il y a 6 périodes de 30 minutes : le nombre de bactéries est multiplié par 2 six fois, soit 2⁶ = 64."
+  },
+  {
+    "id": "maths-3e-nombres-calculs-0024",
+    "question": "Une balle lâchée d'une hauteur de <math><mn>1</mn><mtext> m</mtext></math> rebondit aux <math><mfrac><mn>3</mn><mn>4</mn></mfrac></math> de la hauteur précédente. Quelle hauteur atteint-elle au <math><mn>3</mn><mtext>e</mtext></math> rebond\u00a0?",
+    "right": "<math><mfrac><mn>27</mn><mn>64</mn></mfrac><mtext> m</mtext></math>",
+    "wrong": [
+      "<math><mfrac><mn>9</mn><mn>16</mn></mfrac><mtext> m</mtext></math>",
+      "<math><mfrac><mn>9</mn><mn>4</mn></mfrac><mtext> m</mtext></math>",
+      "<math><mfrac><mn>3</mn><mn>4</mn></mfrac><mtext> m</mtext></math>"
+    ],
+    "comment": "À chaque rebond, la hauteur est multipliée par 3/4 : au 3e rebond, elle vaut (3/4)³ = 27/64 m."
+  },
+  {
+    "id": "maths-3e-nombres-calculs-0025",
+    "question": "Parmi les nombres suivants, lequel n'est PAS un carré parfait compris entre <math><mn>1</mn></math> et <math><mn>144</mn></math>\u00a0?",
+    "right": "<math><mn>108</mn></math>",
+    "wrong": [
+      "<math><mn>81</mn></math>",
+      "<math><mn>121</mn></math>",
+      "<math><mn>144</mn></math>"
+    ],
+    "comment": "81 = 9², 121 = 11² et 144 = 12² sont des carrés d'entiers, alors qu'aucun entier au carré ne vaut 108 (10² = 100 et 11² = 121)."
+  },
+  {
+    "id": "maths-3e-nombres-calculs-0026",
+    "question": "Quelle est la valeur exacte de <math><msqrt><mn>121</mn></msqrt></math>\u00a0?",
+    "right": "<math><mn>11</mn></math>",
+    "wrong": [
+      "<math><mn>60,5</mn></math>",
+      "<math><mo>-</mo><mn>11</mn></math>",
+      "<math><mn>12</mn></math>"
+    ],
+    "comment": "La racine carrée de 121 est le nombre positif dont le carré vaut 121 : 11² = 121."
+  },
+  {
+    "id": "maths-3e-nombres-calculs-0027",
+    "question": "Vrai ou faux\u00a0? <math><msqrt><mn>9</mn></msqrt><mo>+</mo><msqrt><mn>16</mn></msqrt><mo>=</mo><msqrt><mn>25</mn></msqrt></math>.",
+    "right": "Faux",
+    "wrong": ["Vrai"],
+    "comment": "À gauche : √9 + √16 = 3 + 4 = 7. À droite : √25 = 5. La racine carrée ne se distribue pas sur une addition."
+  },
+  {
+    "id": "maths-3e-nombres-calculs-0028",
+    "question": "Quelle est la longueur exacte du côté d'un carré d'aire <math><mn>17</mn><msup><mtext> cm</mtext><mn>2</mn></msup></math>\u00a0?",
+    "right": "<math><msqrt><mn>17</mn></msqrt><mtext> cm</mtext></math>",
+    "wrong": [
+      "<math><mn>8,5</mn><mtext> cm</mtext></math>",
+      "<math><msup><mn>17</mn><mn>2</mn></msup><mtext> cm</mtext></math>",
+      "<math><mfrac><mn>17</mn><mn>4</mn></mfrac><mtext> cm</mtext></math>"
+    ],
+    "comment": "Si c est la longueur du côté, c² = 17, donc c = √17 cm (17 n'étant pas un carré parfait)."
+  },
+  {
+    "id": "maths-3e-nombres-calculs-0029",
+    "question": "Entre quels deux entiers consécutifs se situe <math><msqrt><mn>50</mn></msqrt></math>\u00a0?",
+    "right": "<math><mn>7</mn></math> et <math><mn>8</mn></math>",
+    "wrong": [
+      "<math><mn>6</mn></math> et <math><mn>7</mn></math>",
+      "<math><mn>24</mn></math> et <math><mn>26</mn></math>",
+      "<math><mn>49</mn></math> et <math><mn>51</mn></math>"
+    ],
+    "comment": "Comme 49 < 50 < 64, on a 7² < 50 < 8², donc √50 est compris entre 7 et 8."
+  },
+  {
+    "id": "maths-3e-nombres-calculs-0030",
+    "question": "Quel est le résultat de <math><msup><mrow><mo>(</mo><msqrt><mn>13</mn></msqrt><mo>)</mo></mrow><mn>2</mn></msup></math>\u00a0?",
+    "right": "<math><mn>13</mn></math>",
+    "wrong": [
+      "<math><mn>169</mn></math>",
+      "<math><mn>26</mn></math>",
+      "<math><msqrt><mn>169</mn></msqrt></math>"
+    ],
+    "comment": "Par définition de la racine carrée d'un nombre positif, (√a)² = a pour tout a ≥ 0."
+  },
+  {
+    "id": "maths-3e-nombres-calculs-0031",
+    "question": "Quel est le quotient et le reste de la division euclidienne de <math><mn>147</mn></math> par <math><mn>12</mn></math>\u00a0?",
+    "right": "Quotient <math><mn>12</mn></math> et reste <math><mn>3</mn></math>",
+    "wrong": [
+      "Quotient <math><mn>11</mn></math> et reste <math><mn>15</mn></math>",
+      "Quotient <math><mn>12,25</mn></math> et reste <math><mn>0</mn></math>",
+      "Quotient <math><mn>13</mn></math> et reste <math><mn>9</mn></math>"
+    ],
+    "comment": "147 = 12 × 12 + 3, avec un reste entier 3 strictement inférieur au diviseur 12."
+  },
+  {
+    "id": "maths-3e-nombres-calculs-0032",
+    "question": "Parmi ces nombres, lequel est divisible à la fois par <math><mn>3</mn></math> et par <math><mn>5</mn></math>\u00a0?",
+    "right": "<math><mn>435</mn></math>",
+    "wrong": [
+      "<math><mn>415</mn></math>",
+      "<math><mn>423</mn></math>",
+      "<math><mn>128</mn></math>"
+    ],
+    "comment": "Pour être divisible par 5, il faut finir par 0 ou 5 (435 et 415). Pour être divisible par 3, la somme des chiffres est multiple de 3 : 4 + 3 + 5 = 12."
+  },
+  {
+    "id": "maths-3e-nombres-calculs-0033",
+    "question": "Vrai ou faux\u00a0? Tout nombre divisible par <math><mn>9</mn></math> est divisible par <math><mn>3</mn></math>.",
+    "right": "Vrai",
+    "wrong": ["Faux"],
+    "comment": "9 est un multiple de 3 (9 = 3 × 3), donc tout multiple de 9 est aussi un multiple de 3."
+  },
+  {
+    "id": "maths-3e-nombres-calculs-0034",
+    "question": "Lequel de ces nombres est un nombre premier\u00a0?",
+    "right": "<math><mn>29</mn></math>",
+    "wrong": [
+      "<math><mn>21</mn></math>",
+      "<math><mn>27</mn></math>",
+      "<math><mn>1</mn></math>"
+    ],
+    "comment": "29 n'a que deux diviseurs positifs : 1 et lui-même. (21 = 3×7, 27 = 3×9, et 1 n'est pas premier par convention.)"
+  },
+  {
+    "id": "maths-3e-nombres-calculs-0035",
+    "question": "Combien y a-t-il de nombres premiers inférieurs ou égaux à <math><mn>30</mn></math>\u00a0?",
+    "right": "<math><mn>10</mn></math>",
+    "wrong": [
+      "<math><mn>9</mn></math>",
+      "<math><mn>11</mn></math>",
+      "<math><mn>12</mn></math>"
+    ],
+    "comment": "Ce sont 2, 3, 5, 7, 11, 13, 17, 19, 23 et 29, soit 10 nombres premiers."
+  },
+  {
+    "id": "maths-3e-nombres-calculs-0036",
+    "question": "Quelle est la décomposition en produit de facteurs premiers de <math><mn>124</mn></math>\u00a0?",
+    "right": "<math><msup><mn>2</mn><mn>2</mn></msup><mo>×</mo><mn>31</mn></math>",
+    "wrong": [
+      "<math><mn>2</mn><mo>×</mo><mn>62</mn></math>",
+      "<math><mn>4</mn><mo>×</mo><mn>31</mn></math>",
+      "<math><msup><mn>2</mn><mn>2</mn></msup><mo>×</mo><mn>3</mn><mo>×</mo><mn>11</mn></math>"
+    ],
+    "comment": "124 = 2 × 62 = 2 × 2 × 31 = 2² × 31, et 31 est un nombre premier."
+  },
+  {
+    "id": "maths-3e-nombres-calculs-0037",
+    "question": "Quelle est la décomposition en produit de facteurs premiers de <math><mn>306</mn></math>\u00a0?",
+    "right": "<math><mn>2</mn><mo>×</mo><msup><mn>3</mn><mn>2</mn></msup><mo>×</mo><mn>17</mn></math>",
+    "wrong": [
+      "<math><mn>2</mn><mo>×</mo><mn>3</mn><mo>×</mo><mn>51</mn></math>",
+      "<math><msup><mn>2</mn><mn>2</mn></msup><mo>×</mo><mn>3</mn><mo>×</mo><mn>17</mn></math>",
+      "<math><mn>6</mn><mo>×</mo><msup><mn>3</mn><mn>2</mn></msup><mo>×</mo><mn>17</mn></math>"
+    ],
+    "comment": "306 = 2 × 153 = 2 × 9 × 17 = 2 × 3² × 17 (2, 3 et 17 sont tous premiers)."
+  },
+  {
+    "id": "maths-3e-nombres-calculs-0038",
+    "question": "Quelle est la forme irréductible de la fraction <math><mfrac><mn>30</mn><mn>66</mn></mfrac></math>\u00a0?",
+    "right": "<math><mfrac><mn>5</mn><mn>11</mn></mfrac></math>",
+    "wrong": [
+      "<math><mfrac><mn>15</mn><mn>33</mn></mfrac></math>",
+      "<math><mfrac><mn>10</mn><mn>22</mn></mfrac></math>",
+      "<math><mfrac><mn>11</mn><mn>5</mn></mfrac></math>"
+    ],
+    "comment": "On simplifie par le plus grand diviseur commun, qui est 6 : 30 ÷ 6 = 5 et 66 ÷ 6 = 11."
+  },
+  {
+    "id": "maths-3e-nombres-calculs-0039",
+    "question": "Quelle est la forme irréductible de la fraction <math><mfrac><mn>51</mn><mn>12</mn></mfrac></math>\u00a0?",
+    "right": "<math><mfrac><mn>17</mn><mn>4</mn></mfrac></math>",
+    "wrong": [
+      "<math><mfrac><mn>4</mn><mn>17</mn></mfrac></math>",
+      "<math><mfrac><mn>25</mn><mn>6</mn></mfrac></math>",
+      "<math><mfrac><mn>51</mn><mn>12</mn></mfrac></math>"
+    ],
+    "comment": "51 et 12 sont divisibles par 3 (51 = 3 × 17 et 12 = 3 × 4), d'où la fraction irréductible 17/4."
+  },
+  {
+    "id": "maths-3e-nombres-calculs-0040",
+    "question": "Quelle est la forme irréductible de la fraction <math><mfrac><mn>340</mn><mn>140</mn></mfrac></math>\u00a0?",
+    "right": "<math><mfrac><mn>17</mn><mn>7</mn></mfrac></math>",
+    "wrong": [
+      "<math><mfrac><mn>34</mn><mn>14</mn></mfrac></math>",
+      "<math><mfrac><mn>7</mn><mn>17</mn></mfrac></math>",
+      "<math><mfrac><mn>24</mn><mn>10</mn></mfrac></math>"
+    ],
+    "comment": "On simplifie d'abord par 10 (34/14), puis par 2 pour obtenir 17/7."
+  },
+  {
+    "id": "maths-3e-nombres-calculs-0041",
+    "question": "Quel est le plus petit multiple commun non nul de <math><mn>12</mn></math> et <math><mn>18</mn></math>\u00a0?",
+    "right": "<math><mn>36</mn></math>",
+    "wrong": [
+      "<math><mn>6</mn></math>",
+      "<math><mn>72</mn></math>",
+      "<math><mn>216</mn></math>"
+    ],
+    "comment": "Multiples de 12 : 12, 24, 36... Multiples de 18 : 18, 36... Le plus petit multiple commun est 36."
+  },
+  {
+    "id": "maths-3e-nombres-calculs-0042",
+    "question": "Un engrenage A de <math><mn>12</mn></math> dents entraîne un engrenage B de <math><mn>18</mn></math> dents. Combien de tours doit faire la roue A pour que les deux roues reviennent ensemble dans leur position initiale\u00a0?",
+    "right": "<math><mn>3</mn></math> tours",
+    "wrong": [
+      "<math><mn>2</mn></math> tours",
+      "<math><mn>6</mn></math> tours",
+      "<math><mn>18</mn></math> tours"
+    ],
+    "comment": "Le plus petit multiple commun de 12 et 18 est 36 dents : 36 ÷ 12 = 3 tours pour la roue A (et 2 tours pour B)."
+  },
+  {
+    "id": "maths-3e-nombres-calculs-0043",
+    "question": "Deux feux clignotent\u00a0: l'un toutes les <math><mn>6</mn></math> secondes et l'autre toutes les <math><mn>8</mn></math> secondes. S'ils clignotent ensemble à <math><mn>0</mn><mtext> s</mtext></math>, au bout de combien de secondes clignoteront-ils à nouveau ensemble pour la première fois\u00a0?",
+    "right": "<math><mn>24</mn><mtext> s</mtext></math>",
+    "wrong": [
+      "<math><mn>14</mn><mtext> s</mtext></math>",
+      "<math><mn>48</mn><mtext> s</mtext></math>",
+      "<math><mn>12</mn><mtext> s</mtext></math>"
+    ],
+    "comment": "On cherche le plus petit multiple commun non nul de 6 et 8 : c'est 24 (6 × 4 = 24 et 8 × 3 = 24)."
+  },
+  {
+    "id": "maths-3e-nombres-calculs-0044",
+    "question": "Vrai ou faux\u00a0? <math><mn>91</mn></math> est un nombre premier.",
+    "right": "Faux",
+    "wrong": ["Vrai"],
+    "comment": "Piège classique : 91 n'est pas premier car 91 = 7 × 13."
+  },
+  {
+    "id": "maths-3e-nombres-calculs-0045",
+    "question": "Quelle est l'expression réduite de <math><mo>-</mo><mrow><mo>(</mo><mn>3</mn><mi>x</mi><mo>-</mo><mn>7</mn><mo>)</mo></mrow></math>\u00a0?",
+    "right": "<math><mo>-</mo><mn>3</mn><mi>x</mi><mo>+</mo><mn>7</mn></math>",
+    "wrong": [
+      "<math><mo>-</mo><mn>3</mn><mi>x</mi><mo>-</mo><mn>7</mn></math>",
+      "<math><mn>3</mn><mi>x</mi><mo>+</mo><mn>7</mn></math>",
+      "<math><mn>3</mn><mi>x</mi><mo>-</mo><mn>7</mn></math>"
+    ],
+    "comment": "Un signe « - » devant des parenthèses change le signe de chaque terme à l'intérieur : -3x + 7."
+  },
+  {
+    "id": "maths-3e-nombres-calculs-0046",
+    "question": "Quel est le développement réduit de <math><mo>-</mo><mn>4</mn><mi>x</mi><mrow><mo>(</mo><mn>6</mn><mo>-</mo><mn>3</mn><mi>x</mi><mo>)</mo></mrow></math>\u00a0?",
+    "right": "<math><mn>12</mn><msup><mi>x</mi><mn>2</mn></msup><mo>-</mo><mn>24</mn><mi>x</mi></math>",
+    "wrong": [
+      "<math><mo>-</mo><mn>12</mn><msup><mi>x</mi><mn>2</mn></msup><mo>-</mo><mn>24</mn><mi>x</mi></math>",
+      "<math><mn>12</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>24</mn><mi>x</mi></math>",
+      "<math><mo>-</mo><mn>24</mn><mi>x</mi><mo>-</mo><mn>12</mn><msup><mi>x</mi><mn>2</mn></msup></math>"
+    ],
+    "comment": "On distribue -4x : (-4x) × 6 = -24x et (-4x) × (-3x) = +12x²."
+  },
+  {
+    "id": "maths-3e-nombres-calculs-0047",
+    "question": "Quel est le développement réduit de <math><mrow><mo>(</mo><mn>2</mn><mi>x</mi><mo>-</mo><mn>3</mn><mo>)</mo></mrow><mrow><mo>(</mo><mn>5</mn><mi>x</mi><mo>+</mo><mn>7</mn><mo>)</mo></mrow></math>\u00a0?",
+    "right": "<math><mn>10</mn><msup><mi>x</mi><mn>2</mn></msup><mo>-</mo><mi>x</mi><mo>-</mo><mn>21</mn></math>",
+    "wrong": [
+      "<math><mn>10</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mi>x</mi><mo>-</mo><mn>21</mn></math>",
+      "<math><mn>10</mn><msup><mi>x</mi><mn>2</mn></msup><mo>-</mo><mn>29</mn><mi>x</mi><mo>-</mo><mn>21</mn></math>",
+      "<math><mn>7</mn><mi>x</mi><mo>+</mo><mn>4</mn></math>"
+    ],
+    "comment": "Double distributivité : 10x² + 14x - 15x - 21 = 10x² - x - 21."
+  },
+  {
+    "id": "maths-3e-nombres-calculs-0048",
+    "question": "Quelle est l'expression réduite de <math><mn>3</mn><mrow><mo>(</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>1</mn><mo>)</mo></mrow><mo>-</mo><mrow><mo>(</mo><mn>6</mn><mo>-</mo><mi>x</mi><mo>)</mo></mrow></math>\u00a0?",
+    "right": "<math><mn>7</mn><mi>x</mi><mo>-</mo><mn>3</mn></math>",
+    "wrong": [
+      "<math><mn>5</mn><mi>x</mi><mo>-</mo><mn>3</mn></math>",
+      "<math><mn>7</mn><mi>x</mi><mo>+</mo><mn>9</mn></math>",
+      "<math><mn>5</mn><mi>x</mi><mo>+</mo><mn>9</mn></math>"
+    ],
+    "comment": "On développe : 6x + 3 - 6 + x = (6x + x) + (3 - 6) = 7x - 3."
+  },
+  {
+    "id": "maths-3e-nombres-calculs-0049",
+    "question": "Quelle est la factorisation de <math><msup><mi>x</mi><mn>2</mn></msup><mo>-</mo><mn>64</mn></math>\u00a0?",
+    "right": "<math><mrow><mo>(</mo><mi>x</mi><mo>+</mo><mn>8</mn><mo>)</mo></mrow><mrow><mo>(</mo><mi>x</mi><mo>-</mo><mn>8</mn><mo>)</mo></mrow></math>",
+    "wrong": [
+      "<math><msup><mrow><mo>(</mo><mi>x</mi><mo>-</mo><mn>8</mn><mo>)</mo></mrow><mn>2</mn></msup></math>",
+      "<math><msup><mrow><mo>(</mo><mi>x</mi><mo>+</mo><mn>8</mn><mo>)</mo></mrow><mn>2</mn></msup></math>",
+      "<math><mrow><mo>(</mo><mi>x</mi><mo>+</mo><mn>32</mn><mo>)</mo></mrow><mrow><mo>(</mo><mi>x</mi><mo>-</mo><mn>32</mn><mo>)</mo></mrow></math>"
+    ],
+    "comment": "On reconnaît a² - b² avec a = x et b = 8 : a² - b² = (a + b)(a - b) = (x + 8)(x - 8)."
+  },
+  {
+    "id": "maths-3e-nombres-calculs-0050",
+    "question": "Quelle est la factorisation de <math><mn>4</mn><msup><mi>x</mi><mn>2</mn></msup><mo>-</mo><mn>49</mn></math>\u00a0?",
+    "right": "<math><mrow><mo>(</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>7</mn><mo>)</mo></mrow><mrow><mo>(</mo><mn>2</mn><mi>x</mi><mo>-</mo><mn>7</mn><mo>)</mo></mrow></math>",
+    "wrong": [
+      "<math><mrow><mo>(</mo><mn>4</mn><mi>x</mi><mo>+</mo><mn>7</mn><mo>)</mo></mrow><mrow><mo>(</mo><mn>4</mn><mi>x</mi><mo>-</mo><mn>7</mn><mo>)</mo></mrow></math>",
+      "<math><msup><mrow><mo>(</mo><mn>2</mn><mi>x</mi><mo>-</mo><mn>7</mn><mo>)</mo></mrow><mn>2</mn></msup></math>",
+      "<math><mrow><mo>(</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>49</mn><mo>)</mo></mrow><mrow><mo>(</mo><mn>2</mn><mi>x</mi><mo>-</mo><mn>49</mn><mo>)</mo></mrow></math>"
+    ],
+    "comment": "4x² = (2x)² et 49 = 7² : on applique a² - b² = (a + b)(a - b) avec a = 2x et b = 7."
+  },
+  {
+    "id": "maths-3e-nombres-calculs-0051",
+    "question": "Quelle est la factorisation de <math><msup><mi>x</mi><mn>2</mn></msup><mo>-</mo><mn>13</mn></math>\u00a0?",
+    "right": "<math><mrow><mo>(</mo><mi>x</mi><mo>+</mo><msqrt><mn>13</mn></msqrt><mo>)</mo></mrow><mrow><mo>(</mo><mi>x</mi><mo>-</mo><msqrt><mn>13</mn></msqrt><mo>)</mo></mrow></math>",
+    "wrong": [
+      "<math><mrow><mo>(</mo><mi>x</mi><mo>+</mo><mn>13</mn><mo>)</mo></mrow><mrow><mo>(</mo><mi>x</mi><mo>-</mo><mn>13</mn><mo>)</mo></mrow></math>",
+      "<math><msup><mrow><mo>(</mo><mi>x</mi><mo>-</mo><msqrt><mn>13</mn></msqrt><mo>)</mo></mrow><mn>2</mn></msup></math>",
+      "Impossible à factoriser"
+    ],
+    "comment": "Comme 13 = (√13)², on a x² - (√13)² = (x + √13)(x - √13)."
+  },
+  {
+    "id": "maths-3e-nombres-calculs-0052",
+    "question": "Quelle est la factorisation de <math><mn>12</mn><msup><mi>x</mi><mn>2</mn></msup><mo>-</mo><mn>15</mn><mi>x</mi></math>\u00a0?",
+    "right": "<math><mn>3</mn><mi>x</mi><mrow><mo>(</mo><mn>4</mn><mi>x</mi><mo>-</mo><mn>5</mn><mo>)</mo></mrow></math>",
+    "wrong": [
+      "<math><mi>x</mi><mrow><mo>(</mo><mn>12</mn><mi>x</mi><mo>-</mo><mn>15</mn><mo>)</mo></mrow></math>",
+      "<math><mn>3</mn><mrow><mo>(</mo><mn>4</mn><msup><mi>x</mi><mn>2</mn></msup><mo>-</mo><mn>5</mn><mi>x</mi><mo>)</mo></mrow></math>",
+      "<math><mn>3</mn><msup><mi>x</mi><mn>2</mn></msup><mrow><mo>(</mo><mn>4</mn><mo>-</mo><mn>5</mn><mi>x</mi><mo>)</mo></mrow></math>"
+    ],
+    "comment": "Le facteur commun maximal à 12x² et 15x est 3x : 12x² - 15x = 3x(4x - 5)."
+  },
+  {
+    "id": "maths-3e-nombres-calculs-0053",
+    "question": "Quelle est la factorisation de <math><mn>5</mn><mi>a</mi><mo>+</mo><mn>15</mn><mi>b</mi></math>\u00a0?",
+    "right": "<math><mn>5</mn><mrow><mo>(</mo><mi>a</mi><mo>+</mo><mn>3</mn><mi>b</mi><mo>)</mo></mrow></math>",
+    "wrong": [
+      "<math><mn>5</mn><mi>a</mi><mrow><mo>(</mo><mn>1</mn><mo>+</mo><mn>3</mn><mi>b</mi><mo>)</mo></mrow></math>",
+      "<math><mn>15</mn><mrow><mo>(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo>)</mo></mrow></math>",
+      "<math><mn>5</mn><mrow><mo>(</mo><mi>a</mi><mo>+</mo><mn>10</mn><mi>b</mi><mo>)</mo></mrow></math>"
+    ],
+    "comment": "5 est un facteur commun à 5a et 15b (15b = 5 × 3b), d'où 5(a + 3b)."
+  },
+  {
+    "id": "maths-3e-nombres-calculs-0054",
+    "question": "Quel est le développement de <math><mrow><mo>(</mo><mn>2</mn><mi>x</mi><mo>-</mo><mn>5</mn><mo>)</mo></mrow><mrow><mo>(</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>5</mn><mo>)</mo></mrow></math>\u00a0?",
+    "right": "<math><mn>4</mn><msup><mi>x</mi><mn>2</mn></msup><mo>-</mo><mn>25</mn></math>",
+    "wrong": [
+      "<math><mn>4</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>25</mn></math>",
+      "<math><mn>4</mn><msup><mi>x</mi><mn>2</mn></msup><mo>-</mo><mn>20</mn><mi>x</mi><mo>-</mo><mn>25</mn></math>",
+      "<math><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup><mo>-</mo><mn>25</mn></math>"
+    ],
+    "comment": "Identité (a - b)(a + b) = a² - b² avec a = 2x et b = 5 : (2x)² - 5² = 4x² - 25."
+  },
+  {
+    "id": "maths-3e-nombres-calculs-0055",
+    "question": "Vrai ou faux\u00a0? La somme de trois entiers consécutifs est toujours un multiple de <math><mn>3</mn></math>.",
+    "right": "Vrai",
+    "wrong": ["Faux"],
+    "comment": "Pour tout entier n : n + (n + 1) + (n + 2) = 3n + 3 = 3(n + 1), qui est toujours un multiple de 3."
+  },
+  {
+    "id": "maths-3e-nombres-calculs-0056",
+    "question": "Quelle est la solution de l'équation <math><mo>-</mo><mn>3</mn><mi>x</mi><mo>=</mo><mn>12</mn></math>\u00a0?",
+    "right": "<math><mi>x</mi><mo>=</mo><mo>-</mo><mn>4</mn></math>",
+    "wrong": [
+      "<math><mi>x</mi><mo>=</mo><mn>4</mn></math>",
+      "<math><mi>x</mi><mo>=</mo><mo>-</mo><mn>9</mn></math>",
+      "<math><mi>x</mi><mo>=</mo><mo>-</mo><mn>36</mn></math>"
+    ],
+    "comment": "On divise chaque membre par -3 : x = 12 / (-3) = -4."
+  },
+  {
+    "id": "maths-3e-nombres-calculs-0057",
+    "question": "Quelle est la solution de l'équation <math><mi>x</mi><mo>+</mo><mn>9</mn><mo>=</mo><mn>5</mn></math>\u00a0?",
+    "right": "<math><mi>x</mi><mo>=</mo><mo>-</mo><mn>4</mn></math>",
+    "wrong": [
+      "<math><mi>x</mi><mo>=</mo><mn>4</mn></math>",
+      "<math><mi>x</mi><mo>=</mo><mn>14</mn></math>",
+      "<math><mi>x</mi><mo>=</mo><mo>-</mo><mn>14</mn></math>"
+    ],
+    "comment": "On soustrait 9 à chaque membre : x = 5 - 9 = -4."
+  },
+  {
+    "id": "maths-3e-nombres-calculs-0058",
+    "question": "Quelle est la solution de l'équation <math><mn>7</mn><mi>x</mi><mo>=</mo><mn>5</mn></math>\u00a0?",
+    "right": "<math><mi>x</mi><mo>=</mo><mfrac><mn>5</mn><mn>7</mn></mfrac></math>",
+    "wrong": [
+      "<math><mi>x</mi><mo>=</mo><mfrac><mn>7</mn><mn>5</mn></mfrac></math>",
+      "<math><mi>x</mi><mo>=</mo><mo>-</mo><mn>2</mn></math>",
+      "<math><mi>x</mi><mo>=</mo><mn>35</mn></math>"
+    ],
+    "comment": "On divise par 7 : x = 5/7 (attention à ne pas inverser numérateur et dénominateur)."
+  },
+  {
+    "id": "maths-3e-nombres-calculs-0059",
+    "question": "Quelle est la solution de l'équation <math><mn>4</mn><mi>x</mi><mo>-</mo><mn>8</mn><mo>=</mo><mn>7</mn><mi>x</mi><mo>+</mo><mn>4</mn></math>\u00a0?",
+    "right": "<math><mi>x</mi><mo>=</mo><mo>-</mo><mn>4</mn></math>",
+    "wrong": [
+      "<math><mi>x</mi><mo>=</mo><mn>4</mn></math>",
+      "<math><mi>x</mi><mo>=</mo><mo>-</mo><mfrac><mn>4</mn><mn>11</mn></mfrac></math>",
+      "<math><mi>x</mi><mo>=</mo><mfrac><mn>12</mn><mn>11</mn></mfrac></math>"
+    ],
+    "comment": "On regroupe les x et les nombres : -8 - 4 = 7x - 4x, soit -12 = 3x, donc x = -4."
+  },
+  {
+    "id": "maths-3e-nombres-calculs-0060",
+    "question": "Quelles sont les solutions de l'équation produit <math><mrow><mo>(</mo><mn>2</mn><mi>x</mi><mo>-</mo><mn>6</mn><mo>)</mo></mrow><mrow><mo>(</mo><mi>x</mi><mo>+</mo><mn>5</mn><mo>)</mo></mrow><mo>=</mo><mn>0</mn></math>\u00a0?",
+    "right": "<math><mi>x</mi><mo>=</mo><mn>3</mn></math> ou <math><mi>x</mi><mo>=</mo><mo>-</mo><mn>5</mn></math>",
+    "wrong": [
+      "<math><mi>x</mi><mo>=</mo><mo>-</mo><mn>3</mn></math> ou <math><mi>x</mi><mo>=</mo><mn>5</mn></math>",
+      "<math><mi>x</mi><mo>=</mo><mn>3</mn></math> et <math><mi>x</mi><mo>=</mo><mo>-</mo><mn>5</mn></math>",
+      "<math><mi>x</mi><mo>=</mo><mn>6</mn></math> ou <math><mi>x</mi><mo>=</mo><mo>-</mo><mn>5</mn></math>"
+    ],
+    "comment": "Un produit est nul si l'un des facteurs est nul : 2x - 6 = 0 donne x = 3, et x + 5 = 0 donne x = -5."
+  },
+  {
+    "id": "maths-3e-nombres-calculs-0061",
+    "question": "Quelles sont les solutions de l'équation <math><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>36</mn></math>\u00a0?",
+    "right": "<math><mi>x</mi><mo>=</mo><mn>6</mn></math> ou <math><mi>x</mi><mo>=</mo><mo>-</mo><mn>6</mn></math>",
+    "wrong": [
+      "<math><mi>x</mi><mo>=</mo><mn>6</mn></math> uniquement",
+      "<math><mi>x</mi><mo>=</mo><mn>18</mn></math> ou <math><mi>x</mi><mo>=</mo><mo>-</mo><mn>18</mn></math>",
+      "<math><mi>x</mi><mo>=</mo><mo>-</mo><mn>6</mn></math> uniquement"
+    ],
+    "comment": "Deux nombres ont pour carré 36 : 6 et son opposé -6 (car 6² = 36 et (-6)² = 36)."
+  },
+  {
+    "id": "maths-3e-nombres-calculs-0062",
+    "question": "Quelles sont les solutions de l'équation <math><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>20</mn></math>\u00a0?",
+    "right": "<math><mi>x</mi><mo>=</mo><msqrt><mn>20</mn></msqrt></math> ou <math><mi>x</mi><mo>=</mo><mo>-</mo><msqrt><mn>20</mn></msqrt></math>",
+    "wrong": [
+      "<math><mi>x</mi><mo>=</mo><msqrt><mn>20</mn></msqrt></math> uniquement",
+      "<math><mi>x</mi><mo>=</mo><mn>10</mn></math> ou <math><mi>x</mi><mo>=</mo><mo>-</mo><mn>10</mn></math>",
+      "<math><mi>x</mi><mo>=</mo><mn>400</mn></math> ou <math><mi>x</mi><mo>=</mo><mo>-</mo><mn>400</mn></math>"
+    ],
+    "comment": "Comme 20 > 0, l'équation x² = 20 admet deux solutions opposées : √20 et -√20."
+  },
+  {
+    "id": "maths-3e-nombres-calculs-0063",
+    "question": "Combien l'équation <math><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mo>-</mo><mn>9</mn></math> a-t-elle de solutions réelles\u00a0?",
+    "right": "Aucune solution",
+    "wrong": [
+      "Deux solutions\u00a0: <math><mn>3</mn></math> et <math><mo>-</mo><mn>3</mn></math>",
+      "Une seule solution\u00a0: <math><mo>-</mo><mn>3</mn></math>",
+      "Une seule solution\u00a0: <math><mn>3</mn></math>"
+    ],
+    "comment": "Le carré d'un nombre réel est toujours positif ou nul : il ne peut jamais être égal à -9."
+  },
+  {
+    "id": "maths-3e-nombres-calculs-0064",
+    "question": "Vrai ou faux\u00a0? Un produit de facteurs est nul si et seulement si l'un au moins des facteurs est nul.",
+    "right": "Vrai",
+    "wrong": ["Faux"],
+    "comment": "C'est la propriété du produit nul : A × B = 0 équivaut à A = 0 ou B = 0."
+  },
+  {
+    "id": "maths-3e-nombres-calculs-0065",
+    "question": "Lequel de ces nombres est égal à <math><mfrac><mn>1</mn><msup><mn>10</mn><mn>2</mn></msup></mfrac></math>\u00a0?",
+    "right": "<math><mn>0,01</mn></math>",
+    "wrong": [
+      "<math><mn>100</mn></math>",
+      "<math><mo>-</mo><mn>100</mn></math>",
+      "<math><mn>0,1</mn></math>"
+    ],
+    "comment": "1 / 10² = 1 / 100 = 0,01 (un centième)."
+  },
+  {
+    "id": "maths-3e-nombres-calculs-0066",
+    "question": "Quel est le résultat de <math><msup><mn>10</mn><mn>5</mn></msup><mo>×</mo><msup><mn>10</mn><mn>3</mn></msup></math>\u00a0?",
+    "right": "<math><msup><mn>10</mn><mn>8</mn></msup></math>",
+    "wrong": [
+      "<math><msup><mn>10</mn><mn>15</mn></msup></math>",
+      "<math><msup><mn>100</mn><mn>8</mn></msup></math>",
+      "<math><msup><mn>10</mn><mn>2</mn></msup></math>"
+    ],
+    "comment": "Pour multiplier deux puissances d'un même nombre, on additionne les exposants : <math><mn>5</mn><mo>+</mo><mn>3</mn><mo>=</mo><mn>8</mn></math>."
+  },
+  {
+    "id": "maths-3e-nombres-calculs-0067",
+    "question": "Quel est le résultat de <math><msup><mn>10</mn><mrow><mo>-</mo><mn>4</mn></mrow></msup><mo>×</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>2</mn></mrow></msup></math>\u00a0?",
+    "right": "<math><msup><mn>10</mn><mrow><mo>-</mo><mn>6</mn></mrow></msup></math>",
+    "wrong": [
+      "<math><msup><mn>10</mn><mn>8</mn></msup></math>",
+      "<math><msup><mn>10</mn><mrow><mo>-</mo><mn>2</mn></mrow></msup></math>",
+      "<math><msup><mn>10</mn><mn>6</mn></msup></math>"
+    ],
+    "comment": "On additionne les exposants négatifs : <math><mo>-</mo><mn>4</mn><mo>+</mo><mrow><mo>(</mo><mo>-</mo><mn>2</mn><mo>)</mo></mrow><mo>=</mo><mo>-</mo><mn>6</mn></math>."
+  },
+  {
+    "id": "maths-3e-nombres-calculs-0068",
+    "question": "Quel est le résultat de <math><mfrac><msup><mn>10</mn><mn>7</mn></msup><msup><mn>10</mn><mrow><mo>-</mo><mn>2</mn></mrow></msup></mfrac></math>\u00a0?",
+    "right": "<math><msup><mn>10</mn><mn>9</mn></msup></math>",
+    "wrong": [
+      "<math><msup><mn>10</mn><mn>5</mn></msup></math>",
+      "<math><msup><mn>10</mn><mrow><mo>-</mo><mn>9</mn></mrow></msup></math>",
+      "<math><msup><mn>10</mn><mrow><mo>-</mo><mn>5</mn></mrow></msup></math>"
+    ],
+    "comment": "Pour diviser deux puissances de même base, on soustrait les exposants : <math><mn>7</mn><mo>-</mo><mrow><mo>(</mo><mo>-</mo><mn>2</mn><mo>)</mo></mrow><mo>=</mo><mn>7</mn><mo>+</mo><mn>2</mn><mo>=</mo><mn>9</mn></math>."
+  },
+  {
+    "id": "maths-3e-nombres-calculs-0069",
+    "question": "Quel est le résultat de <math><mfrac><msup><mn>10</mn><mrow><mo>-</mo><mn>5</mn></mrow></msup><msup><mn>10</mn><mn>3</mn></msup></mfrac></math>\u00a0?",
+    "right": "<math><msup><mn>10</mn><mrow><mo>-</mo><mn>8</mn></mrow></msup></math>",
+    "wrong": [
+      "<math><msup><mn>10</mn><mrow><mo>-</mo><mn>2</mn></mrow></msup></math>",
+      "<math><msup><mn>10</mn><mn>2</mn></msup></math>",
+      "<math><msup><mn>10</mn><mn>8</mn></msup></math>"
+    ],
+    "comment": "On soustrait les exposants : <math><mo>-</mo><mn>5</mn><mo>-</mo><mn>3</mn><mo>=</mo><mo>-</mo><mn>8</mn></math>."
+  },
+  {
+    "id": "maths-3e-nombres-calculs-0070",
+    "question": "Quel est le résultat de <math><msup><mrow><mo>(</mo><msup><mn>10</mn><mn>3</mn></msup><mo>)</mo></mrow><mn>4</mn></msup></math>\u00a0?",
+    "right": "<math><msup><mn>10</mn><mn>12</mn></msup></math>",
+    "wrong": [
+      "<math><msup><mn>10</mn><mn>7</mn></msup></math>",
+      "<math><msup><mn>10</mn><mn>81</mn></msup></math>",
+      "<math><msup><mn>40</mn><mn>3</mn></msup></math>"
+    ],
+    "comment": "Pour la puissance d'une puissance, on multiplie les exposants : <math><mn>3</mn><mo>×</mo><mn>4</mn><mo>=</mo><mn>12</mn></math>."
+  },
+  {
+    "id": "maths-3e-nombres-calculs-0071",
+    "question": "Quel est le résultat de <math><msup><mrow><mo>(</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>2</mn></mrow></msup><mo>)</mo></mrow><mrow><mo>-</mo><mn>5</mn></mrow></msup></math>\u00a0?",
+    "right": "<math><msup><mn>10</mn><mn>10</mn></msup></math>",
+    "wrong": [
+      "<math><msup><mn>10</mn><mrow><mo>-</mo><mn>7</mn></mrow></msup></math>",
+      "<math><msup><mn>10</mn><mrow><mo>-</mo><mn>10</mn></mrow></msup></math>",
+      "<math><msup><mn>10</mn><mn>7</mn></msup></math>"
+    ],
+    "comment": "On multiplie les exposants : <math><mrow><mo>(</mo><mo>-</mo><mn>2</mn><mo>)</mo></mrow><mo>×</mo><mrow><mo>(</mo><mo>-</mo><mn>5</mn><mo>)</mo></mrow><mo>=</mo><mo>+</mo><mn>10</mn></math>."
+  },
+  {
+    "id": "maths-3e-nombres-calculs-0072",
+    "question": "Quelle est l'écriture décimale de <math><msup><mn>10</mn><mrow><mo>-</mo><mn>5</mn></mrow></msup></math>\u00a0?",
+    "right": "<math><mn>0,00001</mn></math>",
+    "wrong": [
+      "<math><mn>0,000001</mn></math>",
+      "<math><mo>-</mo><mn>100000</mn></math>",
+      "<math><mo>-</mo><mn>0,00001</mn></math>"
+    ],
+    "comment": "<math><msup><mn>10</mn><mrow><mo>-</mo><mn>5</mn></mrow></msup><mo>=</mo><mfrac><mn>1</mn><mn>100000</mn></mfrac><mo>=</mo><mn>0,00001</mn></math> (le <math><mn>1</mn></math> est au 5e rang après la virgule)."
+  },
+  {
+    "id": "maths-3e-nombres-calculs-0073",
+    "question": "Comment s'écrit <math><mn>10000000</mn></math> sous la forme d'une puissance de <math><mn>10</mn></math>\u00a0?",
+    "right": "<math><msup><mn>10</mn><mn>7</mn></msup></math>",
+    "wrong": [
+      "<math><msup><mn>10</mn><mn>6</mn></msup></math>",
+      "<math><msup><mn>10</mn><mn>8</mn></msup></math>",
+      "<math><msup><mn>10</mn><mrow><mo>-</mo><mn>7</mn></mrow></msup></math>"
+    ],
+    "comment": "Il y a <math><mn>7</mn></math> zéros après le <math><mn>1</mn></math>, donc l'exposant vaut <math><mn>7</mn></math>."
+  },
+  {
+    "id": "maths-3e-nombres-calculs-0074",
+    "question": "Vrai ou faux\u00a0? <math><msup><mn>10</mn><mn>3</mn></msup><mo>+</mo><msup><mn>10</mn><mn>2</mn></msup><mo>=</mo><msup><mn>10</mn><mn>5</mn></msup></math>.",
+    "right": "Faux",
+    "wrong": ["Vrai"],
+    "comment": "Il n'y a pas de règle pour additionner des puissances : <math><mn>1000</mn><mo>+</mo><mn>100</mn><mo>=</mo><mn>1100</mn></math>, alors que <math><msup><mn>10</mn><mn>5</mn></msup><mo>=</mo><mn>100000</mn></math>."
+  },
+  {
+    "id": "maths-3e-nombres-calculs-0075",
+    "question": "Quelle est la valeur de <math><mfrac><mrow><msup><mn>10</mn><mn>4</mn></msup><mo>×</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>6</mn></mrow></msup></mrow><msup><mn>10</mn><mrow><mo>-</mo><mn>3</mn></mrow></msup></mfrac></math>\u00a0?",
+    "right": "<math><mn>10</mn></math>",
+    "wrong": [
+      "<math><msup><mn>10</mn><mrow><mo>-</mo><mn>5</mn></mrow></msup></math>",
+      "<math><msup><mn>10</mn><mrow><mo>-</mo><mn>1</mn></mrow></msup></math>",
+      "<math><msup><mn>10</mn><mn>5</mn></msup></math>"
+    ],
+    "comment": "Au numérateur on obtient <math><msup><mn>10</mn><mrow><mo>-</mo><mn>2</mn></mrow></msup></math>, puis <math><mo>-</mo><mn>2</mn><mo>-</mo><mrow><mo>(</mo><mo>-</mo><mn>3</mn><mo>)</mo></mrow><mo>=</mo><mn>1</mn></math>, soit <math><msup><mn>10</mn><mn>1</mn></msup><mo>=</mo><mn>10</mn></math>."
+  },
+  {
+    "id": "maths-3e-nombres-calculs-0076",
+    "question": "Parmi ces écritures, laquelle est une écriture scientifique\u00a0?",
+    "right": "<math><mn>6,02</mn><mo>×</mo><msup><mn>10</mn><mn>23</mn></msup></math>",
+    "wrong": [
+      "<math><mn>60,2</mn><mo>×</mo><msup><mn>10</mn><mn>22</mn></msup></math>",
+      "<math><mn>0,602</mn><mo>×</mo><msup><mn>10</mn><mn>24</mn></msup></math>",
+      "<math><mn>10</mn><mo>×</mo><msup><mn>10</mn><mn>22</mn></msup></math>"
+    ],
+    "comment": "En écriture scientifique, le nombre décimal avant <math><mo>×</mo><msup><mn>10</mn><mi>n</mi></msup></math> a un seul chiffre non nul avant la virgule (<math><mn>6,02</mn></math> est bien entre <math><mn>1</mn></math> et <math><mn>10</mn></math> exclu)."
+  },
+  {
+    "id": "maths-3e-nombres-calculs-0077",
+    "question": "Quelle est l'écriture scientifique de <math><mn>78500000</mn></math>\u00a0?",
+    "right": "<math><mn>7,85</mn><mo>×</mo><msup><mn>10</mn><mn>7</mn></msup></math>",
+    "wrong": [
+      "<math><mn>7,85</mn><mo>×</mo><msup><mn>10</mn><mn>5</mn></msup></math>",
+      "<math><mn>78,5</mn><mo>×</mo><msup><mn>10</mn><mn>6</mn></msup></math>",
+      "<math><mn>7,85</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>7</mn></mrow></msup></math>"
+    ],
+    "comment": "On place la virgule après le <math><mn>7</mn></math> (<math><mn>7,85</mn></math>) et on décale de <math><mn>7</mn></math> rangs vers la gauche : exposant <math><mo>+</mo><mn>7</mn></math>."
+  },
+  {
+    "id": "maths-3e-nombres-calculs-0078",
+    "question": "Quelle est l'écriture scientifique de <math><mn>0,0000091</mn></math>\u00a0?",
+    "right": "<math><mn>9,1</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>6</mn></mrow></msup></math>",
+    "wrong": [
+      "<math><mn>9,1</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>5</mn></mrow></msup></math>",
+      "<math><mn>9,1</mn><mo>×</mo><msup><mn>10</mn><mn>6</mn></msup></math>",
+      "<math><mn>91</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>7</mn></mrow></msup></math>"
+    ],
+    "comment": "On place la virgule après le <math><mn>9</mn></math> (<math><mn>9,1</mn></math>) en décalant de <math><mn>6</mn></math> rangs vers la droite : exposant <math><mo>-</mo><mn>6</mn></math>."
+  },
+  {
+    "id": "maths-3e-nombres-calculs-0079",
+    "question": "Quelle est l'écriture décimale du nombre <math><mn>4,08</mn><mo>×</mo><msup><mn>10</mn><mn>5</mn></msup></math>\u00a0?",
+    "right": "<math><mn>408000</mn></math>",
+    "wrong": [
+      "<math><mn>40800000</mn></math>",
+      "<math><mn>40800</mn></math>",
+      "<math><mn>0,0000408</mn></math>"
+    ],
+    "comment": "Multiplier par <math><msup><mn>10</mn><mn>5</mn></msup></math> revient à décaler la virgule de <math><mn>5</mn></math> rangs vers la droite (<math><mn>2</mn></math> chiffres après la virgule + <math><mn>3</mn></math> zéros)."
+  },
+  {
+    "id": "maths-3e-nombres-calculs-0080",
+    "question": "Quelle est l'écriture décimale du nombre <math><mn>5,3</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>4</mn></mrow></msup></math>\u00a0?",
+    "right": "<math><mn>0,00053</mn></math>",
+    "wrong": [
+      "<math><mn>0,000053</mn></math>",
+      "<math><mo>-</mo><mn>53000</mn></math>",
+      "<math><mn>0,0053</mn></math>"
+    ],
+    "comment": "Multiplier par <math><msup><mn>10</mn><mrow><mo>-</mo><mn>4</mn></mrow></msup></math> décale la virgule de <math><mn>4</mn></math> rangs vers la gauche : <math><mn>0,00053</mn></math>."
+  },
+  {
+    "id": "maths-3e-nombres-calculs-0081",
+    "question": "Quelle est l'écriture scientifique de <math><mn>0,042</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>3</mn></mrow></msup></math>\u00a0?",
+    "right": "<math><mn>4,2</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>5</mn></mrow></msup></math>",
+    "wrong": [
+      "<math><mn>4,2</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>1</mn></mrow></msup></math>",
+      "<math><mn>4,2</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>6</mn></mrow></msup></math>",
+      "<math><mn>42</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>6</mn></mrow></msup></math>"
+    ],
+    "comment": "<math><mn>0,042</mn><mo>=</mo><mn>4,2</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>2</mn></mrow></msup></math>, puis <math><mo>-</mo><mn>2</mn><mo>+</mo><mrow><mo>(</mo><mo>-</mo><mn>3</mn><mo>)</mo></mrow><mo>=</mo><mo>-</mo><mn>5</mn></math>."
+  },
+  {
+    "id": "maths-3e-nombres-calculs-0082",
+    "question": "Quelle est l'écriture scientifique du produit <math><mrow><mo>(</mo><mn>4</mn><mo>×</mo><msup><mn>10</mn><mn>5</mn></msup><mo>)</mo></mrow><mo>×</mo><mrow><mo>(</mo><mn>7</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>2</mn></mrow></msup><mo>)</mo></mrow></math>\u00a0?",
+    "right": "<math><mn>2,8</mn><mo>×</mo><msup><mn>10</mn><mn>4</mn></msup></math>",
+    "wrong": [
+      "<math><mn>28</mn><mo>×</mo><msup><mn>10</mn><mn>3</mn></msup></math>",
+      "<math><mn>2,8</mn><mo>×</mo><msup><mn>10</mn><mn>2</mn></msup></math>",
+      "<math><mn>2,8</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>9</mn></mrow></msup></math>"
+    ],
+    "comment": "<math><mn>4</mn><mo>×</mo><mn>7</mn><mo>=</mo><mn>28</mn><mo>=</mo><mn>2,8</mn><mo>×</mo><msup><mn>10</mn><mn>1</mn></msup></math>, et <math><mn>1</mn><mo>+</mo><mn>5</mn><mo>-</mo><mn>2</mn><mo>=</mo><mn>4</mn></math>."
+  },
+  {
+    "id": "maths-3e-nombres-calculs-0083",
+    "question": "Quelle est l'écriture scientifique du quotient <math><mfrac><mrow><mn>6</mn><mo>×</mo><msup><mn>10</mn><mn>4</mn></msup></mrow><mrow><mn>3</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>5</mn></mrow></msup></mrow></mfrac></math>\u00a0?",
+    "right": "<math><mn>2</mn><mo>×</mo><msup><mn>10</mn><mn>9</mn></msup></math>",
+    "wrong": [
+      "<math><mn>2</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>1</mn></mrow></msup></math>",
+      "<math><mn>2</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>9</mn></mrow></msup></math>",
+      "<math><mn>0,5</mn><mo>×</mo><msup><mn>10</mn><mn>9</mn></msup></math>"
+    ],
+    "comment": "<math><mfrac><mn>6</mn><mn>3</mn></mfrac><mo>=</mo><mn>2</mn></math> et <math><mfrac><msup><mn>10</mn><mn>4</mn></msup><msup><mn>10</mn><mrow><mo>-</mo><mn>5</mn></mrow></msup></mfrac><mo>=</mo><msup><mn>10</mn><mrow><mn>4</mn><mo>-</mo><mrow><mo>(</mo><mo>-</mo><mn>5</mn><mo>)</mo></mrow></mrow></msup><mo>=</mo><msup><mn>10</mn><mn>9</mn></msup></math>."
+  },
+  {
+    "id": "maths-3e-nombres-calculs-0084",
+    "question": "Lequel de ces nombres écrits en notation scientifique est le plus grand\u00a0?",
+    "right": "<math><mn>1,9</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>3</mn></mrow></msup></math>",
+    "wrong": [
+      "<math><mn>8,7</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>4</mn></mrow></msup></math>",
+      "<math><mn>9,5</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>5</mn></mrow></msup></math>",
+      "<math><mn>4,2</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>4</mn></mrow></msup></math>"
+    ],
+    "comment": "On compare d'abord les exposants : <math><mo>-</mo><mn>3</mn></math> est plus grand que <math><mo>-</mo><mn>4</mn></math> et <math><mo>-</mo><mn>5</mn></math>."
+  },
+  {
+    "id": "maths-3e-nombres-calculs-0085",
+    "question": "La masse de <math><mn>2</mn><mo>×</mo><msup><mn>10</mn><mn>15</mn></msup></math> atomes de cuivre vaut <math><mn>2,11</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>7</mn></mrow></msup><mtext> g</mtext></math>. Quelle est la masse approximative d'un atome de cuivre\u00a0?",
+    "right": "<math><mn>1,055</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>22</mn></mrow></msup><mtext> g</mtext></math>",
+    "wrong": [
+      "<math><mn>1,055</mn><mo>×</mo><msup><mn>10</mn><mn>8</mn></msup><mtext> g</mtext></math>",
+      "<math><mn>4,22</mn><mo>×</mo><msup><mn>10</mn><mn>8</mn></msup><mtext> g</mtext></math>",
+      "<math><mn>1,055</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>8</mn></mrow></msup><mtext> g</mtext></math>"
+    ],
+    "comment": "On divise la masse totale par le nombre d'atomes : <math><mfrac><mn>2,11</mn><mn>2</mn></mfrac><mo>=</mo><mn>1,055</mn></math> et <math><mo>-</mo><mn>7</mn><mo>-</mo><mn>15</mn><mo>=</mo><mo>-</mo><mn>22</mn></math>."
+  },
+  {
+    "id": "maths-3e-nombres-calculs-0086",
+    "question": "Quelle est la valeur de <math><msup><mn>2</mn><mn>5</mn></msup><mo>×</mo><msup><mn>2</mn><mrow><mo>-</mo><mn>3</mn></mrow></msup></math>\u00a0?",
+    "right": "<math><mn>4</mn></math>",
+    "wrong": [
+      "<math><msup><mn>2</mn><mrow><mo>-</mo><mn>15</mn></mrow></msup></math>",
+      "<math><mn>256</mn></math>",
+      "<math><mfrac><mn>1</mn><mn>4</mn></mfrac></math>"
+    ],
+    "comment": "<math><msup><mn>2</mn><mn>5</mn></msup><mo>×</mo><msup><mn>2</mn><mrow><mo>-</mo><mn>3</mn></mrow></msup><mo>=</mo><msup><mn>2</mn><mrow><mn>5</mn><mo>-</mo><mn>3</mn></mrow></msup><mo>=</mo><msup><mn>2</mn><mn>2</mn></msup><mo>=</mo><mn>4</mn></math>."
+  },
+  {
+    "id": "maths-3e-nombres-calculs-0087",
+    "question": "Quelle est la valeur de <math><mfrac><mn>1</mn><msup><mn>3</mn><mn>2</mn></msup></mfrac><mo>×</mo><mfrac><mn>1</mn><msup><mn>3</mn><mrow><mo>-</mo><mn>4</mn></mrow></msup></mfrac></math>\u00a0?",
+    "right": "<math><mn>9</mn></math>",
+    "wrong": [
+      "<math><mfrac><mn>1</mn><mn>9</mn></mfrac></math>",
+      "<math><mn>729</mn></math>",
+      "<math><mfrac><mn>1</mn><mn>729</mn></mfrac></math>"
+    ],
+    "comment": "Cela vaut <math><msup><mn>3</mn><mrow><mo>-</mo><mn>2</mn></mrow></msup><mo>×</mo><msup><mn>3</mn><mn>4</mn></msup><mo>=</mo><msup><mn>3</mn><mn>2</mn></msup><mo>=</mo><mn>9</mn></math>."
+  },
+  {
+    "id": "maths-3e-nombres-calculs-0088",
+    "question": "À quelle puissance de <math><mn>7</mn></math> est égal le quotient <math><mfrac><msup><mn>7</mn><mn>3</mn></msup><msup><mn>7</mn><mn>8</mn></msup></mfrac></math>\u00a0?",
+    "right": "<math><msup><mn>7</mn><mrow><mo>-</mo><mn>5</mn></mrow></msup></math>",
+    "wrong": [
+      "<math><msup><mn>7</mn><mn>5</mn></msup></math>",
+      "<math><msup><mn>7</mn><mn>11</mn></msup></math>",
+      "<math><msup><mn>1</mn><mrow><mo>-</mo><mn>5</mn></mrow></msup></math>"
+    ],
+    "comment": "On soustrait les exposants : <math><mn>3</mn><mo>-</mo><mn>8</mn><mo>=</mo><mo>-</mo><mn>5</mn></math>."
+  },
+  {
+    "id": "maths-3e-nombres-calculs-0089",
+    "question": "Quelle est la valeur de <math><msup><mn>5</mn><mn>0</mn></msup><mo>+</mo><msup><mn>5</mn><mn>1</mn></msup></math>\u00a0?",
+    "right": "<math><mn>6</mn></math>",
+    "wrong": [
+      "<math><mn>5</mn></math>",
+      "<math><mn>10</mn></math>",
+      "<math><mn>1</mn></math>"
+    ],
+    "comment": "Par convention, <math><msup><mn>5</mn><mn>0</mn></msup><mo>=</mo><mn>1</mn></math> et <math><msup><mn>5</mn><mn>1</mn></msup><mo>=</mo><mn>5</mn></math>, donc <math><mn>1</mn><mo>+</mo><mn>5</mn><mo>=</mo><mn>6</mn></math>."
+  },
+  {
+    "id": "maths-3e-nombres-calculs-0090",
+    "question": "Quelle est la valeur de <math><msup><mn>2</mn><mrow><mo>-</mo><mn>4</mn></mrow></msup></math> sous forme fractionnaire\u00a0?",
+    "right": "<math><mfrac><mn>1</mn><mn>16</mn></mfrac></math>",
+    "wrong": [
+      "<math><mo>-</mo><mn>16</mn></math>",
+      "<math><mo>-</mo><mfrac><mn>1</mn><mn>16</mn></mfrac></math>",
+      "<math><mfrac><mn>1</mn><mn>8</mn></mfrac></math>"
+    ],
+    "comment": "<math><msup><mn>2</mn><mrow><mo>-</mo><mn>4</mn></mrow></msup><mo>=</mo><mfrac><mn>1</mn><msup><mn>2</mn><mn>4</mn></msup></mfrac><mo>=</mo><mfrac><mn>1</mn><mn>16</mn></mfrac></math> (un exposant négatif ne rend pas le résultat négatif)."
+  },
+  {
+    "id": "maths-3e-nombres-calculs-0091",
+    "question": "Comment s'écrit <math><mfrac><mn>1</mn><msup><mn>4</mn><mrow><mo>-</mo><mn>3</mn></mrow></msup></mfrac></math> sous la forme d'une puissance de <math><mn>4</mn></math>\u00a0?",
+    "right": "<math><msup><mn>4</mn><mn>3</mn></msup></math>",
+    "wrong": [
+      "<math><msup><mn>4</mn><mrow><mo>-</mo><mn>3</mn></mrow></msup></math>",
+      "<math><mo>-</mo><msup><mn>4</mn><mn>3</mn></msup></math>",
+      "<math><msup><mrow><mo>(</mo><mo>-</mo><mn>4</mn><mo>)</mo></mrow><mn>3</mn></msup></math>"
+    ],
+    "comment": "L'inverse de <math><msup><mn>4</mn><mrow><mo>-</mo><mn>3</mn></mrow></msup></math> est <math><msup><mn>4</mn><mn>3</mn></msup></math>."
+  },
+  {
+    "id": "maths-3e-nombres-calculs-0092",
+    "question": "Quelle est la valeur de <math><msup><mrow><mo>(</mo><mo>-</mo><mn>2</mn><mo>)</mo></mrow><mn>3</mn></msup><mo>×</mo><msup><mrow><mo>(</mo><mo>-</mo><mn>2</mn><mo>)</mo></mrow><mn>2</mn></msup></math>\u00a0?",
+    "right": "<math><mo>-</mo><mn>32</mn></math>",
+    "wrong": [
+      "<math><mn>32</mn></math>",
+      "<math><mo>-</mo><mn>64</mn></math>",
+      "<math><mn>64</mn></math>"
+    ],
+    "comment": "<math><msup><mrow><mo>(</mo><mo>-</mo><mn>2</mn><mo>)</mo></mrow><mrow><mn>3</mn><mo>+</mo><mn>2</mn></mrow></msup><mo>=</mo><msup><mrow><mo>(</mo><mo>-</mo><mn>2</mn><mo>)</mo></mrow><mn>5</mn></msup><mo>=</mo><mo>-</mo><mn>32</mn></math> (exposant impair : résultat négatif)."
+  },
+  {
+    "id": "maths-3e-nombres-calculs-0093",
+    "question": "Quel est le résultat de <math><mo>-</mo><msup><mn>5</mn><mn>2</mn></msup></math>\u00a0?",
+    "right": "<math><mo>-</mo><mn>25</mn></math>",
+    "wrong": [
+      "<math><mn>25</mn></math>",
+      "<math><mo>-</mo><mn>10</mn></math>",
+      "<math><mn>10</mn></math>"
+    ],
+    "comment": "Sans parenthèses, le carré s'applique uniquement au <math><mn>5</mn></math> : <math><mo>-</mo><msup><mn>5</mn><mn>2</mn></msup><mo>=</mo><mo>-</mo><mrow><mo>(</mo><mn>5</mn><mo>×</mo><mn>5</mn><mo>)</mo></mrow><mo>=</mo><mo>-</mo><mn>25</mn></math>."
+  },
+  {
+    "id": "maths-3e-nombres-calculs-0094",
+    "question": "Quelle est la simplification de <math><mfrac><mrow><msup><mn>3</mn><mn>4</mn></msup><mo>×</mo><msup><mn>3</mn><mrow><mo>-</mo><mn>1</mn></mrow></msup></mrow><msup><mn>3</mn><mn>5</mn></msup></mfrac></math>\u00a0?",
+    "right": "<math><mfrac><mn>1</mn><mn>9</mn></mfrac></math>",
+    "wrong": [
+      "<math><mn>9</mn></math>",
+      "<math><msup><mn>3</mn><mn>8</mn></msup></math>",
+      "<math><msup><mn>3</mn><mrow><mo>-</mo><mn>9</mn></mrow></msup></math>"
+    ],
+    "comment": "On simplifie en <math><msup><mn>3</mn><mrow><mn>4</mn><mo>-</mo><mn>1</mn><mo>-</mo><mn>5</mn></mrow></msup><mo>=</mo><msup><mn>3</mn><mrow><mo>-</mo><mn>2</mn></mrow></msup><mo>=</mo><mfrac><mn>1</mn><msup><mn>3</mn><mn>2</mn></msup></mfrac><mo>=</mo><mfrac><mn>1</mn><mn>9</mn></mfrac></math>."
+  },
+  {
+    "id": "maths-3e-nombres-calculs-0095",
+    "question": "Quelle est la valeur de <math><msup><mrow><mo>(</mo><mfrac><mn>2</mn><mn>3</mn></mfrac><mo>)</mo></mrow><mn>3</mn></msup></math>\u00a0?",
+    "right": "<math><mfrac><mn>8</mn><mn>27</mn></mfrac></math>",
+    "wrong": [
+      "<math><mfrac><mn>6</mn><mn>9</mn></mfrac></math>",
+      "<math><mfrac><mn>8</mn><mn>3</mn></mfrac></math>",
+      "<math><mfrac><mn>2</mn><mn>27</mn></mfrac></math>"
+    ],
+    "comment": "On élève le numérateur et le dénominateur au cube : <math><mfrac><msup><mn>2</mn><mn>3</mn></msup><msup><mn>3</mn><mn>3</mn></msup></mfrac><mo>=</mo><mfrac><mn>8</mn><mn>27</mn></mfrac></math>."
+  }
+]
