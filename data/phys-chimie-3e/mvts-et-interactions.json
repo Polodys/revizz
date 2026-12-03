@@ -7,7 +7,8 @@
       "<math><mi>v</mi><mo>=</mo><mi>d</mi><mo>&times;</mo><mi>t</mi></math>",
       "<math><mi>v</mi><mo>=</mo><mfrac><mi>t</mi><mi>d</mi></mfrac></math>",
       "<math><mi>v</mi><mo>=</mo><mi>d</mi><mo>+</mo><mi>t</mi></math>"
-    ]
+    ],
+    "comment": "La vitesse moyenne est le quotient de la distance parcourue d par la durée t : v = d / t."
   },
   {
     "id": "phys-chimie-3e-mvts-et-interaction-0002",
@@ -17,7 +18,8 @@
       "Le kilomètre par heure (km/h)",
       "Le mètre par minute (m/min)",
       "Le kilomètre par seconde (km/s)"
-    ]
+    ],
+    "comment": "L'unité officielle du Système international est le m/s (même si le km/h est courant)."
   },
   {
     "id": "phys-chimie-3e-mvts-et-interaction-0003",
@@ -27,7 +29,8 @@
       "En divisant par 3,6",
       "En multipliant par 60",
       "En divisant par 1000"
-    ]
+    ],
+    "comment": "1 m/s = 3,6 km/h ; on multiplie donc par 3,6 pour passer de m/s à km/h."
   },
   {
     "id": "phys-chimie-3e-mvts-et-interaction-0004",
@@ -37,24 +40,28 @@
       "Rectiligne accéléré",
       "Circulaire uniforme",
       "Curviligne ralenti"
-    ]
+    ],
+    "comment": "« Rectiligne » indique une trajectoire en ligne droite et « uniforme » une vitesse constante."
   },
   {
     "id": "phys-chimie-3e-mvts-et-interaction-0005",
     "question": "Si la vitesse d'un objet augmente au cours du temps, son mouvement est qualifié d'...\u00a0?",
     "right": "Accéléré",
-    "wrong": ["Uniforme", "Ralenti", "Statique"]
+    "wrong": ["Uniforme", "Ralenti", "Statique"],
+    "comment": "Une vitesse qui augmente correspond à un mouvement accéléré."
   },
   {
     "question": "Quelle est l'unité de mesure d'une force\u00a0?",
     "right": "Le Newton (N)",
-    "wrong": ["Le Kilogramme (kg)", "Le Joule (J)", "Le Watt (W)"]
+    "wrong": ["Le Kilogramme (kg)", "Le Joule (J)", "Le Watt (W)"],
+    "comment": "L'intensité d'une force se mesure en newtons, de symbole N."
   },
   {
     "id": "phys-chimie-3e-mvts-et-interaction-0006",
     "question": "Avec quel appareil mesure-t-on l'intensité d'une force\u00a0?",
     "right": "Un dynamomètre",
-    "wrong": ["Une balance", "Un ampèremètre", "Un manomètre"]
+    "wrong": ["Une balance", "Un ampèremètre", "Un manomètre"],
+    "comment": "Le dynamomètre utilise l'allongement d'un ressort pour mesurer une force en newtons."
   },
   {
     "id": "phys-chimie-3e-mvts-et-interaction-0007",
@@ -64,7 +71,8 @@
       "<math><mi>P</mi><mo>=</mo><mfrac><mi>m</mi><mi>g</mi></mfrac></math>",
       "<math><mi>P</mi><mo>=</mo><mfrac><mi>g</mi><mi>m</mi></mfrac></math>",
       "<math><mi>P</mi><mo>=</mo><mi>m</mi><mo>+</mo><mi>g</mi></math>"
-    ]
+    ],
+    "comment": "Le poids P (en N) est proportionnel à la masse m (en kg) : P = m × g."
   },
   {
     "id": "phys-chimie-3e-mvts-et-interaction-0008",
@@ -74,24 +82,28 @@
       "Le poids ne varie pas, mais la masse varie",
       "La masse s'exprime en Newtons et le poids en kilogrammes",
       "Il n'y a aucune différence"
-    ]
+    ],
+    "comment": "La masse (en kg) est invariable, tandis que le poids (en N) dépend de la pesanteur g du lieu."
   },
   {
     "id": "phys-chimie-3e-mvts-et-interaction-0009",
     "question": "Que vaut approximativement l'intensité de la pesanteur <math><mi>g</mi></math> sur Terre\u00a0?",
     "right": "9,81 N/kg",
-    "wrong": ["1,62 N/kg", "9,81 kg/N", "100 N/kg"]
+    "wrong": ["1,62 N/kg", "9,81 kg/N", "100 N/kg"],
+    "comment": "Sur Terre, g vaut environ 9,81 N/kg (souvent approché à 10 N/kg dans les exercices)."
   },
   {
     "id": "phys-chimie-3e-mvts-et-interaction-0010",
     "question": "Comment appelle-t-on la force d'attraction exercée par la Terre sur tout objet possédant une masse à sa proximité\u00a0?",
     "right": "Le poids",
-    "wrong": ["La masse", "La poussée d'Archimède", "La tension du fil"]
+    "wrong": ["La masse", "La poussée d'Archimède", "La tension du fil"],
+    "comment": "Le poids est l'action à distance exercée par la Terre sur un objet (dirigée vers le bas)."
   },
   {
     "id": "phys-chimie-3e-mvts-et-interaction-0011",
     "question": "Par quel outil mathématique représente-t-on une force en physique\u00a0?",
     "right": "Un vecteur (une flèche)",
-    "wrong": ["Un cercle", "Un tableau de valeurs", "Un histogramme"]
+    "wrong": ["Un cercle", "Un tableau de valeurs", "Un histogramme"],
+    "comment": "Une flèche indique point d'application, direction, sens et longueur proportionnelle à l'intensité."
   }
 ]

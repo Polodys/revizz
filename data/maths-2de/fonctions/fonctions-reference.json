@@ -7,17 +7,15 @@
       "<math><mrow><mo>[</mo><mn>0</mn><mo>\u00a0;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></mrow></math>",
       "<math><mi>ℝ</mi><mo>∖</mo><mrow><mo>{</mo><mn>0</mn><mo>}</mo></mrow></math>",
       "<math><mrow><mo>]</mo><mn>0</mn><mo>\u00a0;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></mrow></math>"
-    ]
+    ],
+    "comment": "On peut calculer le carré de n'importe quel nombre réel, positif, négatif ou nul."
   },
   {
     "id": "maths-2de-fonctions-reference-0002",
     "question": "Comment appelle-t-on la courbe représentative de la fonction carré dans un repère orthogonal\u00a0?",
     "right": "Une parabole",
-    "wrong": [
-      "Une hyperbole",
-      "Une droite",
-      "Une demi-parabole"
-    ]
+    "wrong": ["Une hyperbole", "Une droite", "Une demi-parabole"],
+    "comment": "La courbe de <math><mi>x</mi><mo>↦</mo><msup><mi>x</mi><mn>2</mn></msup></math> est une parabole de sommet <math><mi>O</mi><mrow><mo>(</mo><mn>0</mn><mo>\u00a0;</mo><mn>0</mn><mo>)</mo></mrow></math> tournée vers le haut."
   },
   {
     "id": "maths-2de-fonctions-reference-0003",
@@ -27,7 +25,8 @@
       "Elle est impaire, car <math><msup><mrow><mo>(</mo><mo>-</mo><mi>x</mi><mo>)</mo></mrow><mn>2</mn></msup><mo>=</mo><mo>-</mo><msup><mi>x</mi><mn>2</mn></msup></math>",
       "Elle n'est ni paire ni impaire",
       "Elle est paire uniquement sur <math><mrow><mo>[</mo><mn>0</mn><mo>\u00a0;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></mrow></math>"
-    ]
+    ],
+    "comment": "Deux nombres opposés ont le même carré : graphiquement, la parabole est symétrique par rapport à l'axe des ordonnées."
   },
   {
     "id": "maths-2de-fonctions-reference-0004",
@@ -37,7 +36,8 @@
       "Strictement positif (<math><msup><mi>x</mi><mn>2</mn></msup><mo>&gt;</mo><mn>0</mn></math>) pour tout <math><mi>x</mi></math>",
       "Négatif lorsque <math><mi>x</mi><mo>&lt;</mo><mn>0</mn></math>",
       "Toujours négatif ou nul"
-    ]
+    ],
+    "comment": "Le produit de deux nombres de même signe est positif, et <math><msup><mn>0</mn><mn>2</mn></msup><mo>=</mo><mn>0</mn></math>."
   },
   {
     "id": "maths-2de-fonctions-reference-0005",
@@ -47,7 +47,8 @@
       "<math><msup><mi>a</mi><mn>2</mn></msup><mo>&gt;</mo><msup><mi>b</mi><mn>2</mn></msup></math> (l'ordre est inversé)",
       "<math><msup><mi>a</mi><mn>2</mn></msup><mo>=</mo><msup><mi>b</mi><mn>2</mn></msup></math>",
       "On ne peut pas les comparer sans connaître leurs valeurs"
-    ]
+    ],
+    "comment": "La fonction carré est strictement croissante sur <math><mrow><mo>[</mo><mn>0</mn><mo>\u00a0;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></mrow></math>, donc elle conserve l'ordre."
   },
   {
     "id": "maths-2de-fonctions-reference-0006",
@@ -57,7 +58,8 @@
       "<math><msup><mi>a</mi><mn>2</mn></msup><mo>&lt;</mo><msup><mi>b</mi><mn>2</mn></msup></math> (l'ordre est conservé)",
       "<math><msup><mi>a</mi><mn>2</mn></msup><mo>&lt;</mo><mn>0</mn></math>",
       "<math><msup><mi>a</mi><mn>2</mn></msup><mo>=</mo><msup><mi>b</mi><mn>2</mn></msup></math>"
-    ]
+    ],
+    "comment": "La fonction carré est strictement décroissante sur <math><mrow><mo>]</mo><mo>-</mo><mi>∞</mi><mo>\u00a0;</mo><mn>0</mn><mo>]</mo></mrow></math> : plus un négatif est « loin » de <math><mn>0</mn></math>, plus son carré est grand."
   },
   {
     "id": "maths-2de-fonctions-reference-0007",
@@ -67,7 +69,8 @@
       "<math><msup><mrow><mo>(</mo><mo>-</mo><mn>3,4</mn><mo>)</mo></mrow><mn>2</mn></msup><mo>&lt;</mo><msup><mrow><mo>(</mo><mo>-</mo><mn>3,1</mn><mo>)</mo></mrow><mn>2</mn></msup></math>",
       "<math><msup><mrow><mo>(</mo><mo>-</mo><mn>3,4</mn><mo>)</mo></mrow><mn>2</mn></msup><mo>=</mo><msup><mrow><mo>(</mo><mo>-</mo><mn>3,1</mn><mo>)</mo></mrow><mn>2</mn></msup></math>",
       "Les deux carrés sont négatifs"
-    ]
+    ],
+    "comment": "On a <math><mo>-</mo><mn>3,4</mn><mo>&lt;</mo><mo>-</mo><mn>3,1</mn><mo>≤</mo><mn>0</mn></math> et la fonction carré est décroissante sur <math><mrow><mo>]</mo><mo>-</mo><mi>∞</mi><mo>\u00a0;</mo><mn>0</mn><mo>]</mo></mrow></math>, d'où l'inversion de l'inégalité."
   },
   {
     "id": "maths-2de-fonctions-reference-0008",
@@ -77,7 +80,8 @@
       "<math><mn>4</mn></math> uniquement",
       "<math><mn>8</mn></math> et <math><mo>-</mo><mn>8</mn></math>",
       "<math><mn>256</mn></math>"
-    ]
+    ],
+    "comment": "Pour <math><mi>k</mi><mo>&gt;</mo><mn>0</mn></math>, l'équation <math><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mi>k</mi></math> admet deux solutions opposées : <math><msqrt><mi>k</mi></msqrt></math> et <math><mo>-</mo><msqrt><mi>k</mi></msqrt></math>."
   },
   {
     "id": "maths-2de-fonctions-reference-0009",
@@ -87,7 +91,8 @@
       "<math><mn>1</mn></math> solution (<math><mo>-</mo><mn>3</mn></math>)",
       "<math><mn>2</mn></math> solutions (<math><mn>3</mn></math> et <math><mo>-</mo><mn>3</mn></math>)",
       "Une infinité de solutions"
-    ]
+    ],
+    "comment": "Comme <math><msup><mi>x</mi><mn>2</mn></msup><mo>≥</mo><mn>0</mn></math> pour tout réel <math><mi>x</mi></math>, il ne peut jamais être égal à <math><mo>-</mo><mn>9</mn></math>."
   },
   {
     "id": "maths-2de-fonctions-reference-0010",
@@ -97,7 +102,8 @@
       "<math><mrow><mo>]</mo><mo>-</mo><mi>∞</mi><mo>\u00a0;</mo><mn>3</mn><mo>]</mo></mrow></math>",
       "<math><mrow><mo>]</mo><mo>-</mo><mi>∞</mi><mo>\u00a0;</mo><mo>-</mo><mn>3</mn><mo>]</mo></mrow><mo>∪</mo><mrow><mo>[</mo><mn>3</mn><mo>\u00a0;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></mrow></math>",
       "<math><mrow><mo>[</mo><mn>0</mn><mo>\u00a0;</mo><mn>3</mn><mo>]</mo></mrow></math>"
-    ]
+    ],
+    "comment": "Graphiquement, la parabole est sous la droite <math><mi>y</mi><mo>=</mo><mn>9</mn></math> entre les abscisses <math><mo>-</mo><mn>3</mn></math> et <math><mn>3</mn></math>."
   },
   {
     "id": "maths-2de-fonctions-reference-0011",
@@ -107,7 +113,8 @@
       "<math><mrow><mo>]</mo><mn>2</mn><mo>\u00a0;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></mrow></math>",
       "<math><mrow><mo>]</mo><mo>-</mo><mn>2</mn><mo>\u00a0;</mo><mn>2</mn><mo>[</mo></mrow></math>",
       "<math><mrow><mo>]</mo><mn>16</mn><mo>\u00a0;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></mrow></math>"
-    ]
+    ],
+    "comment": "La parabole est strictement au-dessus de <math><mi>y</mi><mo>=</mo><mn>4</mn></math> à l'extérieur de l'intervalle <math><mrow><mo>[</mo><mo>-</mo><mn>2</mn><mo>\u00a0;</mo><mn>2</mn><mo>]</mo></mrow></math>, avec des crochets ouverts."
   },
   {
     "id": "maths-2de-fonctions-reference-0012",
@@ -117,7 +124,8 @@
       "<math><mn>4</mn><mo>≤</mo><msup><mi>x</mi><mn>2</mn></msup><mo>≤</mo><mn>9</mn></math>",
       "<math><mo>-</mo><mn>4</mn><mo>≤</mo><msup><mi>x</mi><mn>2</mn></msup><mo>≤</mo><mn>9</mn></math>",
       "<math><mn>0</mn><mo>≤</mo><msup><mi>x</mi><mn>2</mn></msup><mo>≤</mo><mn>4</mn></math>"
-    ]
+    ],
+    "comment": "L'intervalle contient <math><mn>0</mn></math>, où <math><msup><mi>x</mi><mn>2</mn></msup></math> atteint son minimum <math><mn>0</mn></math>, et le maximum est <math><msup><mn>3</mn><mn>2</mn></msup><mo>=</mo><mn>9</mn></math>."
   },
   {
     "id": "maths-2de-fonctions-reference-0013",
@@ -127,17 +135,15 @@
       "<math><mi>ℝ</mi></math>",
       "<math><mrow><mo>]</mo><mn>0</mn><mo>\u00a0;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></mrow></math>",
       "<math><mrow><mo>[</mo><mn>0</mn><mo>\u00a0;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></mrow></math>"
-    ]
+    ],
+    "comment": "La division par <math><mn>0</mn></math> est impossible : <math><mn>0</mn></math> est donc une valeur interdite."
   },
   {
     "id": "maths-2de-fonctions-reference-0014",
     "question": "Comment appelle-t-on la courbe représentative de la fonction inverse dans un repère orthogonal\u00a0?",
     "right": "Une hyperbole",
-    "wrong": [
-      "Une parabole",
-      "Une droite",
-      "Une sinusoïde"
-    ]
+    "wrong": ["Une parabole", "Une droite", "Une sinusoïde"],
+    "comment": "La courbe de la fonction inverse est une hyperbole formée de deux branches."
   },
   {
     "id": "maths-2de-fonctions-reference-0015",
@@ -147,15 +153,15 @@
       "Elle est paire",
       "Elle n'est ni paire ni impaire",
       "Elle est définie en <math><mn>0</mn></math>"
-    ]
+    ],
+    "comment": "Comme <math><mi>f</mi><mrow><mo>(</mo><mo>-</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><mo>-</mo><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow></math>, l'hyperbole est symétrique par rapport à l'origine <math><mi>O</mi></math>."
   },
   {
     "id": "maths-2de-fonctions-reference-0016",
     "question": "Vrai ou faux\u00a0? La fonction inverse est décroissante sur <math><msup><mi>ℝ</mi><mo>*</mo></msup></math> tout entier.",
     "right": "Faux",
-    "wrong": [
-      "Vrai"
-    ]
+    "wrong": ["Vrai"],
+    "comment": "Elle est décroissante sur <math><mrow><mo>]</mo><mo>-</mo><mi>∞</mi><mo>\u00a0;</mo><mn>0</mn><mo>[</mo></mrow></math> puis décroissante sur <math><mrow><mo>]</mo><mn>0</mn><mo>\u00a0;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></mrow></math>, mais on ne dit pas « sur <math><msup><mi>ℝ</mi><mo>*</mo></msup></math> » car <math><mo>-</mo><mn>1</mn><mo>&lt;</mo><mn>1</mn></math> et <math><mo>-</mo><mn>1</mn><mo>&lt;</mo><mn>1</mn></math> pour leurs inverses (il y a un saut en <math><mn>0</mn></math>)."
   },
   {
     "id": "maths-2de-fonctions-reference-0017",
@@ -165,7 +171,8 @@
       "<math><mfrac><mn>1</mn><mi>a</mi></mfrac><mo>&lt;</mo><mfrac><mn>1</mn><mi>b</mi></mfrac></math> (l'ordre est conservé)",
       "<math><mfrac><mn>1</mn><mi>a</mi></mfrac><mo>=</mo><mfrac><mn>1</mn><mi>b</mi></mfrac></math>",
       "<math><mfrac><mn>1</mn><mi>a</mi></mfrac><mo>&lt;</mo><mn>0</mn></math>"
-    ]
+    ],
+    "comment": "La fonction inverse est décroissante sur <math><mrow><mo>]</mo><mn>0</mn><mo>\u00a0;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></mrow></math> : diviser par un plus petit nombre positif donne un plus grand quotient."
   },
   {
     "id": "maths-2de-fonctions-reference-0018",
@@ -175,7 +182,8 @@
       "<math><mfrac><mn>1</mn><mi>a</mi></mfrac><mo>&lt;</mo><mfrac><mn>1</mn><mi>b</mi></mfrac></math>",
       "<math><mfrac><mn>1</mn><mi>a</mi></mfrac><mo>&gt;</mo><mn>0</mn></math>",
       "<math><mfrac><mn>1</mn><mi>a</mi></mfrac><mo>=</mo><mo>-</mo><mfrac><mn>1</mn><mi>b</mi></mfrac></math>"
-    ]
+    ],
+    "comment": "La fonction inverse est aussi strictement décroissante sur <math><mrow><mo>]</mo><mo>-</mo><mi>∞</mi><mo>\u00a0;</mo><mn>0</mn><mo>[</mo></mrow></math>, donc l'ordre est inversé."
   },
   {
     "id": "maths-2de-fonctions-reference-0019",
@@ -185,7 +193,8 @@
       "<math><mi>x</mi><mo>=</mo><mn>5</mn></math>",
       "<math><mi>x</mi><mo>=</mo><mo>-</mo><mn>5</mn></math>",
       "<math><mi>x</mi><mo>=</mo><mo>-</mo><mfrac><mn>1</mn><mn>5</mn></mfrac></math>"
-    ]
+    ],
+    "comment": "L'inverse de <math><mfrac><mn>1</mn><mn>5</mn></mfrac></math> est <math><mn>5</mn></math> (on peut aussi faire le produit en croix : <math><mn>5</mn><mi>x</mi><mo>=</mo><mn>1</mn></math>)."
   },
   {
     "id": "maths-2de-fonctions-reference-0020",
@@ -195,7 +204,8 @@
       "<math><mrow><mo>]</mo><mo>-</mo><mi>∞</mi><mo>\u00a0;</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mo>]</mo></mrow></math>",
       "<math><mrow><mo>[</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mo>\u00a0;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></mrow></math>",
       "<math><mrow><mo>[</mo><mn>2</mn><mo>\u00a0;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></mrow></math>"
-    ]
+    ],
+    "comment": "Pour que <math><mfrac><mn>1</mn><mi>x</mi></mfrac><mo>≥</mo><mn>2</mn><mo>&gt;</mo><mn>0</mn></math>, il faut <math><mi>x</mi><mo>&gt;</mo><mn>0</mn></math> ; en inversant, l'inégalité change de sens et donne <math><mi>x</mi><mo>≤</mo><mfrac><mn>1</mn><mn>2</mn></mfrac></math>."
   },
   {
     "id": "maths-2de-fonctions-reference-0021",
@@ -205,7 +215,8 @@
       "<math><mrow><mo>]</mo><mo>-</mo><mi>∞</mi><mo>\u00a0;</mo><mfrac><mn>1</mn><mn>3</mn></mfrac><mo>[</mo></mrow></math>",
       "<math><mrow><mo>]</mo><mn>0</mn><mo>\u00a0;</mo><mfrac><mn>1</mn><mn>3</mn></mfrac><mo>[</mo></mrow></math>",
       "<math><mrow><mo>]</mo><mn>3</mn><mo>\u00a0;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></mrow></math>"
-    ]
+    ],
+    "comment": "Tout <math><mi>x</mi><mo>&lt;</mo><mn>0</mn></math> a un inverse négatif (donc <math><mo>&lt;</mo><mn>3</mn></math>), et pour <math><mi>x</mi><mo>&gt;</mo><mn>0</mn></math> il faut <math><mi>x</mi><mo>&gt;</mo><mfrac><mn>1</mn><mn>3</mn></mfrac></math> ; on exclut <math><mn>0</mn></math>."
   },
   {
     "id": "maths-2de-fonctions-reference-0022",
@@ -215,7 +226,8 @@
       "<math><mi>ℝ</mi></math>",
       "<math><mrow><mo>]</mo><mn>0</mn><mo>\u00a0;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></mrow></math>",
       "<math><mi>ℝ</mi><mo>∖</mo><mrow><mo>{</mo><mn>0</mn><mo>}</mo></mrow></math>"
-    ]
+    ],
+    "comment": "Dans <math><mi>ℝ</mi></math>, la racine carrée n'est définie que pour les nombres positifs ou nuls, et <math><msqrt><mn>0</mn></msqrt><mo>=</mo><mn>0</mn></math>."
   },
   {
     "id": "maths-2de-fonctions-reference-0023",
@@ -225,7 +237,8 @@
       "Elle est paire",
       "Elle est impaire",
       "Elle est paire et impaire"
-    ]
+    ],
+    "comment": "Pour étudier la parité, l'ensemble de définition doit être symétrique par rapport à <math><mn>0</mn></math> : ici <math><mn>4</mn></math> est dans <math><msub><mi>D</mi><mi>f</mi></msub></math>, mais <math><mo>-</mo><mn>4</mn></math> n'y est pas."
   },
   {
     "id": "maths-2de-fonctions-reference-0024",
@@ -235,7 +248,8 @@
       "<math><msqrt><mi>a</mi></msqrt><mo>&gt;</mo><msqrt><mi>b</mi></msqrt></math>",
       "<math><msqrt><mi>a</mi></msqrt><mo>=</mo><msqrt><mi>b</mi></msqrt></math>",
       "L'ordre s'inverse pour <math><mi>a</mi><mo>&gt;</mo><mn>1</mn></math>"
-    ]
+    ],
+    "comment": "La fonction racine carrée est strictement croissante sur <math><mrow><mo>[</mo><mn>0</mn><mo>\u00a0;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></mrow></math>, donc elle conserve l'ordre."
   },
   {
     "id": "maths-2de-fonctions-reference-0025",
@@ -245,7 +259,8 @@
       "<math><mi>x</mi><mo>=</mo><mn>49</mn></math> et <math><mi>x</mi><mo>=</mo><mo>-</mo><mn>49</mn></math>",
       "<math><mi>x</mi><mo>=</mo><msqrt><mn>7</mn></msqrt></math>",
       "<math><mi>x</mi><mo>=</mo><mn>14</mn></math>"
-    ]
+    ],
+    "comment": "Comme <math><mi>x</mi><mo>≥</mo><mn>0</mn></math>, on élève au carré : <math><mi>x</mi><mo>=</mo><msup><mn>7</mn><mn>2</mn></msup><mo>=</mo><mn>49</mn></math>."
   },
   {
     "id": "maths-2de-fonctions-reference-0026",
@@ -255,7 +270,8 @@
       "<math><mn>1</mn></math> solution (<math><mi>x</mi><mo>=</mo><mn>16</mn></math>)",
       "<math><mn>1</mn></math> solution (<math><mi>x</mi><mo>=</mo><mo>-</mo><mn>16</mn></math>)",
       "<math><mn>2</mn></math> solutions (<math><mn>16</mn></math> et <math><mo>-</mo><mn>16</mn></math>)"
-    ]
+    ],
+    "comment": "Par définition, <math><msqrt><mi>x</mi></msqrt></math> est toujours positif ou nul : il ne peut jamais être égal à <math><mo>-</mo><mn>4</mn></math>."
   },
   {
     "id": "maths-2de-fonctions-reference-0027",
@@ -265,7 +281,8 @@
       "<math><mrow><mo>]</mo><mo>-</mo><mi>∞</mi><mo>\u00a0;</mo><mn>9</mn><mo>]</mo></mrow></math>",
       "<math><mrow><mo>[</mo><mo>-</mo><mn>9</mn><mo>\u00a0;</mo><mn>9</mn><mo>]</mo></mrow></math>",
       "<math><mrow><mo>[</mo><mn>0</mn><mo>\u00a0;</mo><msqrt><mn>3</mn></msqrt><mo>]</mo></mrow></math>"
-    ]
+    ],
+    "comment": "Il faut d'abord <math><mi>x</mi><mo>≥</mo><mn>0</mn></math> pour que <math><msqrt><mi>x</mi></msqrt></math> existe, puis <math><mi>x</mi><mo>≤</mo><msup><mn>3</mn><mn>2</mn></msup><mo>=</mo><mn>9</mn></math>."
   },
   {
     "id": "maths-2de-fonctions-reference-0028",
@@ -275,7 +292,8 @@
       "Par la symétrie axiale par rapport à l'axe des abscisses",
       "Par la symétrie centrale de centre <math><mi>O</mi></math>",
       "Par une translation verticale de <math><mn>1</mn></math> unité"
-    ]
+    ],
+    "comment": "Échanger <math><mi>x</mi></math> et <math><mi>y</mi></math> correspond à la symétrie d'axe la première bissectrice d'équation <math><mi>y</mi><mo>=</mo><mi>x</mi></math>."
   },
   {
     "id": "maths-2de-fonctions-reference-0029",
@@ -285,7 +303,8 @@
       "<math><mrow><mo>[</mo><mn>0</mn><mo>\u00a0;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></mrow></math>",
       "<math><mi>ℝ</mi><mo>∖</mo><mrow><mo>{</mo><mn>0</mn><mo>}</mo></mrow></math>",
       "<math><mrow><mo>]</mo><mo>-</mo><mn>1</mn><mo>\u00a0;</mo><mn>1</mn><mo>[</mo></mrow></math>"
-    ]
+    ],
+    "comment": "On peut calculer le cube <math><mi>x</mi><mo>×</mo><mi>x</mi><mo>×</mo><mi>x</mi></math> de n'importe quel nombre réel."
   },
   {
     "id": "maths-2de-fonctions-reference-0030",
@@ -295,7 +314,8 @@
       "Elle est paire",
       "Elle n'est ni paire ni impaire",
       "Elle est toujours positive"
-    ]
+    ],
+    "comment": "Un exposant impair conserve le signe « moins » : <math><mi>f</mi><mrow><mo>(</mo><mo>-</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><mo>-</mo><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow></math>, et la courbe est symétrique par rapport à <math><mi>O</mi></math>."
   },
   {
     "id": "maths-2de-fonctions-reference-0031",
@@ -305,7 +325,8 @@
       "Elle est décroissante sur <math><mrow><mo>]</mo><mo>-</mo><mi>∞</mi><mo>\u00a0;</mo><mn>0</mn><mo>]</mo></mrow></math> puis croissante sur <math><mrow><mo>[</mo><mn>0</mn><mo>\u00a0;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></mrow></math>",
       "Elle est strictement décroissante sur <math><mi>ℝ</mi></math>",
       "Elle est croissante uniquement sur <math><mrow><mo>[</mo><mn>0</mn><mo>\u00a0;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></mrow></math>"
-    ]
+    ],
+    "comment": "Contrairement à la fonction carré, la fonction cube conserve l'ordre sur tout <math><mi>ℝ</mi></math>."
   },
   {
     "id": "maths-2de-fonctions-reference-0032",
@@ -315,7 +336,8 @@
       "Il n'y a pas de solution dans <math><mi>ℝ</mi></math>",
       "<math><mi>x</mi><mo>=</mo><mo>-</mo><mn>2</mn></math> et <math><mi>x</mi><mo>=</mo><mn>2</mn></math>",
       "<math><mi>x</mi><mo>=</mo><mo>-</mo><mfrac><mn>8</mn><mn>3</mn></mfrac></math>"
-    ]
+    ],
+    "comment": "<math><msup><mrow><mo>(</mo><mo>-</mo><mn>2</mn><mo>)</mo></mrow><mn>3</mn></msup><mo>=</mo><mo>-</mo><mn>8</mn></math>, et comme la fonction cube est strictement croissante sur <math><mi>ℝ</mi></math>, cette solution est unique."
   },
   {
     "id": "maths-2de-fonctions-reference-0033",
@@ -325,7 +347,8 @@
       "<math><mrow><mo>]</mo><mo>-</mo><mn>3</mn><mo>\u00a0;</mo><mn>3</mn><mo>[</mo></mrow></math>",
       "<math><mrow><mo>]</mo><mn>0</mn><mo>\u00a0;</mo><mn>3</mn><mo>[</mo></mrow></math>",
       "<math><mrow><mo>]</mo><mn>3</mn><mo>\u00a0;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></mrow></math>"
-    ]
+    ],
+    "comment": "Comme <math><msup><mn>3</mn><mn>3</mn></msup><mo>=</mo><mn>27</mn></math> et que la fonction cube est strictement croissante sur <math><mi>ℝ</mi></math>, <math><msup><mi>x</mi><mn>3</mn></msup><mo>&lt;</mo><mn>27</mn></math> équivaut à <math><mi>x</mi><mo>&lt;</mo><mn>3</mn></math>."
   },
   {
     "id": "maths-2de-fonctions-reference-0034",
@@ -335,7 +358,8 @@
       "<math><mi>x</mi><mo>&lt;</mo><msup><mi>x</mi><mn>2</mn></msup><mo>&lt;</mo><msup><mi>x</mi><mn>3</mn></msup></math>",
       "<math><msup><mi>x</mi><mn>2</mn></msup><mo>&lt;</mo><msup><mi>x</mi><mn>3</mn></msup><mo>&lt;</mo><mi>x</mi></math>",
       "<math><mi>x</mi><mo>&lt;</mo><msup><mi>x</mi><mn>3</mn></msup><mo>&lt;</mo><msup><mi>x</mi><mn>2</mn></msup></math>"
-    ]
+    ],
+    "comment": "Multiplier un nombre strictement positif et inférieur à <math><mn>1</mn></math> par <math><mi>x</mi></math> le rend plus petit (teste avec <math><mi>x</mi><mo>=</mo><mn>0,5</mn></math>)."
   },
   {
     "id": "maths-2de-fonctions-reference-0035",
@@ -345,7 +369,8 @@
       "<math><msup><mi>x</mi><mn>3</mn></msup><mo>&lt;</mo><msup><mi>x</mi><mn>2</mn></msup><mo>&lt;</mo><mi>x</mi></math>",
       "<math><msup><mi>x</mi><mn>2</mn></msup><mo>&lt;</mo><mi>x</mi><mo>&lt;</mo><msup><mi>x</mi><mn>3</mn></msup></math>",
       "Ils sont égaux"
-    ]
+    ],
+    "comment": "Multiplier un nombre strictement supérieur à <math><mn>1</mn></math> par <math><mi>x</mi></math> le rend plus grand (teste avec <math><mi>x</mi><mo>=</mo><mn>2</mn></math>)."
   },
   {
     "id": "maths-2de-fonctions-reference-0036",
@@ -355,7 +380,8 @@
       "Uniquement pour <math><mi>x</mi><mo>=</mo><mn>0</mn></math>",
       "Uniquement pour <math><mi>x</mi><mo>=</mo><mn>1</mn></math>",
       "Pour <math><mi>x</mi><mo>=</mo><mn>0</mn></math>, <math><mi>x</mi><mo>=</mo><mn>1</mn></math> et <math><mi>x</mi><mo>=</mo><mn>2</mn></math>"
-    ]
+    ],
+    "comment": "Pour <math><mi>x</mi><mo>=</mo><mn>0</mn></math> et <math><mi>x</mi><mo>=</mo><mn>1</mn></math>, on a <math><mi>x</mi><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><msup><mi>x</mi><mn>3</mn></msup></math> (seuls nombres égaux à leur carré et à leur cube)."
   },
   {
     "id": "maths-2de-fonctions-reference-0037",
@@ -365,7 +391,8 @@
       "La parabole <math><mi>y</mi><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup></math> est strictement au-dessus de la droite <math><mi>y</mi><mo>=</mo><mi>x</mi></math>",
       "Les deux courbes sont confondues",
       "La parabole est en dessous de l'axe des abscisses"
-    ]
+    ],
+    "comment": "Sur <math><mrow><mo>]</mo><mn>0</mn><mo>\u00a0;</mo><mn>1</mn><mo>[</mo></mrow></math>, on a <math><msup><mi>x</mi><mn>2</mn></msup><mo>&lt;</mo><mi>x</mi></math>, donc l'ordonnée de la parabole est inférieure à celle de la droite."
   },
   {
     "id": "maths-2de-fonctions-reference-0038",
@@ -375,7 +402,8 @@
       "<math><msup><mn>0,7</mn><mn>3</mn></msup></math>",
       "<math><msup><mn>0,7</mn><mn>2</mn></msup></math>",
       "Ils sont tous égaux"
-    ]
+    ],
+    "comment": "Comme <math><mn>0</mn><mo>&lt;</mo><mn>0,7</mn><mo>&lt;</mo><mn>1</mn></math>, on a <math><msup><mn>0,7</mn><mn>3</mn></msup><mo>&lt;</mo><msup><mn>0,7</mn><mn>2</mn></msup><mo>&lt;</mo><mn>0,7</mn></math> : le plus grand est donc <math><mn>0,7</mn></math>."
   },
   {
     "id": "maths-2de-fonctions-reference-0039",
@@ -385,7 +413,8 @@
       "<math><msup><mn>1,3</mn><mn>3</mn></msup></math>",
       "<math><msup><mn>1,3</mn><mn>2</mn></msup></math>",
       "<math><mn>0</mn></math>"
-    ]
+    ],
+    "comment": "Comme <math><mn>1,3</mn><mo>&gt;</mo><mn>1</mn></math>, on a <math><mn>1,3</mn><mo>&lt;</mo><msup><mn>1,3</mn><mn>2</mn></msup><mo>&lt;</mo><msup><mn>1,3</mn><mn>3</mn></msup></math> : le plus petit est donc <math><mn>1,3</mn></math>."
   },
   {
     "id": "maths-2de-fonctions-reference-0040",
@@ -395,23 +424,22 @@
       "<math><msqrt><mi>x</mi></msqrt><mo>&lt;</mo><mi>x</mi></math>",
       "<math><msqrt><mi>x</mi></msqrt><mo>=</mo><mi>x</mi></math>",
       "<math><msqrt><mi>x</mi></msqrt><mo>&gt;</mo><mn>1</mn></math>"
-    ]
+    ],
+    "comment": "Comme <math><mn>0</mn><mo>&lt;</mo><mi>x</mi><mo>&lt;</mo><mn>1</mn></math>, on a <math><msup><mi>x</mi><mn>2</mn></msup><mo>&lt;</mo><mi>x</mi></math> ; en appliquant la racine carrée (croissante), <math><mi>x</mi><mo>&lt;</mo><msqrt><mi>x</mi></msqrt></math>."
   },
   {
     "id": "maths-2de-fonctions-reference-0041",
     "question": "Vrai ou faux\u00a0? Si <math><msup><mi>a</mi><mn>2</mn></msup><mo>=</mo><msup><mi>b</mi><mn>2</mn></msup></math>, alors on a nécessairement <math><mi>a</mi><mo>=</mo><mi>b</mi></math>.",
     "right": "Faux",
-    "wrong": [
-      "Vrai"
-    ]
+    "wrong": ["Vrai"],
+    "comment": "Deux nombres opposés ont le même carré : par exemple <math><msup><mrow><mo>(</mo><mo>-</mo><mn>3</mn><mo>)</mo></mrow><mn>2</mn></msup><mo>=</mo><msup><mn>3</mn><mn>2</mn></msup></math>, mais <math><mo>-</mo><mn>3</mn><mo>≠</mo><mn>3</mn></math> (on a <math><mi>a</mi><mo>=</mo><mi>b</mi></math> ou <math><mi>a</mi><mo>=</mo><mo>-</mo><mi>b</mi></math>)."
   },
   {
     "id": "maths-2de-fonctions-reference-0042",
     "question": "Vrai ou faux\u00a0? Si <math><msup><mi>a</mi><mn>3</mn></msup><mo>=</mo><msup><mi>b</mi><mn>3</mn></msup></math> avec <math><mi>a</mi></math> et <math><mi>b</mi></math> réels, alors on a nécessairement <math><mi>a</mi><mo>=</mo><mi>b</mi></math>.",
     "right": "Vrai",
-    "wrong": [
-      "Faux"
-    ]
+    "wrong": ["Faux"],
+    "comment": "La fonction cube est strictement croissante sur <math><mi>ℝ</mi></math> : deux réels n'ont jamais le même cube s'ils sont distincts."
   },
   {
     "id": "maths-2de-fonctions-reference-0043",
@@ -421,7 +449,8 @@
       "<math><mo>-</mo><mn>5</mn></math>",
       "<math><mn>25</mn></math>",
       "Ce nombre n'existe pas"
-    ]
+    ],
+    "comment": "<math><msup><mrow><mo>(</mo><mo>-</mo><mn>5</mn><mo>)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>25</mn></math>, et <math><msqrt><mn>25</mn></msqrt><mo>=</mo><mn>5</mn></math> car une racine carrée est toujours positive."
   },
   {
     "id": "maths-2de-fonctions-reference-0044",
@@ -431,7 +460,8 @@
       "<math><mi>x</mi><mo>=</mo><mn>1</mn></math> uniquement",
       "<math><mi>x</mi><mo>=</mo><mn>0</mn></math>",
       "Il n'y a aucune solution"
-    ]
+    ],
+    "comment": "En multipliant par <math><mi>x</mi><mo>≠</mo><mn>0</mn></math>, on obtient <math><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>1</mn></math>, dont les solutions sont <math><mn>1</mn></math> et <math><mo>-</mo><mn>1</mn></math>."
   },
   {
     "id": "maths-2de-fonctions-reference-0045",
@@ -441,7 +471,8 @@
       "Le point <math><mrow><mo>(</mo><mn>0</mn><mo>\u00a0;</mo><mn>1</mn><mo>)</mo></mrow></math>",
       "Le point <math><mrow><mo>(</mo><mn>1</mn><mo>\u00a0;</mo><mn>0</mn><mo>)</mo></mrow></math>",
       "Elle ne coupe pas l'axe des ordonnées"
-    ]
+    ],
+    "comment": "L'axe des ordonnées a pour équation <math><mi>x</mi><mo>=</mo><mn>0</mn></math>, et <math><msup><mn>0</mn><mn>2</mn></msup><mo>=</mo><mn>0</mn></math>."
   },
   {
     "id": "maths-2de-fonctions-reference-0046",
@@ -451,7 +482,8 @@
       "Oui, elle les coupe à l'origine <math><mi>O</mi><mrow><mo>(</mo><mn>0</mn><mo> ;</mo><mn>0</mn><mo>)</mo></mrow></math>",
       "Elle coupe uniquement l'axe des abscisses en <math><mrow><mo>(</mo><mn>1</mn><mo> ;</mo><mn>0</mn><mo>)</mo></mrow></math>",
       "Elle coupe uniquement l'axe des ordonnées en <math><mrow><mo>(</mo><mn>0</mn><mo> ;</mo><mn>1</mn><mo>)</mo></mrow></math>"
-    ]
+    ],
+    "comment": "Un quotient <math><mfrac><mn>1</mn><mi>x</mi></mfrac></math> n'est jamais nul et <math><mn>0</mn></math> est exclu du domaine de définition : l'hyperbole s'approche des axes sans jamais les toucher."
   },
   {
     "id": "maths-2de-fonctions-reference-0047",
@@ -461,7 +493,8 @@
       "<math><msqrt><mn>7</mn></msqrt><mo>&gt;</mo><msqrt><mn>11</mn></msqrt></math>",
       "<math><msqrt><mn>7</mn></msqrt><mo>=</mo><msqrt><mn>11</mn></msqrt></math>",
       "On ne peut pas le savoir sans décimales"
-    ]
+    ],
+    "comment": "Comme <math><mn>0</mn><mo>≤</mo><mn>7</mn><mo>&lt;</mo><mn>11</mn></math> et que la racine carrée est strictement croissante sur <math><mrow><mo>[</mo><mn>0</mn><mo>\u00a0;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></mrow></math>, l'ordre est conservé."
   },
   {
     "id": "maths-2de-fonctions-reference-0048",
@@ -471,7 +504,8 @@
       "<math><mfrac><mn>1</mn><mn>2</mn></mfrac><mo>≤</mo><mfrac><mn>1</mn><mi>x</mi></mfrac><mo>≤</mo><mfrac><mn>1</mn><mn>5</mn></mfrac></math>",
       "<math><mn>2</mn><mo>≤</mo><mfrac><mn>1</mn><mi>x</mi></mfrac><mo>≤</mo><mn>5</mn></math>",
       "<math><mo>-</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mo>≤</mo><mfrac><mn>1</mn><mi>x</mi></mfrac><mo>≤</mo><mo>-</mo><mfrac><mn>1</mn><mn>5</mn></mfrac></math>"
-    ]
+    ],
+    "comment": "Sur <math><mrow><mo>[</mo><mn>2</mn><mo>\u00a0;</mo><mn>5</mn><mo>]</mo></mrow></math>, la fonction inverse est décroissante : les bornes sont inversées (<math><mfrac><mn>1</mn><mn>5</mn></mfrac></math> est le plus petit)."
   },
   {
     "id": "maths-2de-fonctions-reference-0049",
@@ -481,14 +515,14 @@
       "<math><mn>5</mn><mo>≤</mo><msqrt><mi>x</mi></msqrt><mo>≤</mo><mn>2</mn></math>",
       "<math><mn>16</mn><mo>≤</mo><msqrt><mi>x</mi></msqrt><mo>≤</mo><mn>625</mn></math>",
       "<math><mo>-</mo><mn>5</mn><mo>≤</mo><msqrt><mi>x</mi></msqrt><mo>≤</mo><mn>5</mn></math>"
-    ]
+    ],
+    "comment": "La fonction racine carrée est croissante sur <math><mrow><mo>[</mo><mn>0</mn><mo>\u00a0;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></mrow></math> : on prend directement la racine des bornes (<math><msqrt><mn>4</mn></msqrt><mo>=</mo><mn>2</mn></math> et <math><msqrt><mn>25</mn></msqrt><mo>=</mo><mn>5</mn></math>)."
   },
   {
     "id": "maths-2de-fonctions-reference-0050",
     "question": "Vrai ou faux\u00a0? Sur <math><mrow><mo>]</mo><mo>-</mo><mi>∞</mi><mo>\u00a0;</mo><mn>0</mn><mo>[</mo></mrow></math>, les valeurs prises par la fonction cube <math><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><msup><mi>x</mi><mn>3</mn></msup></math> sont strictement négatives.",
     "right": "Vrai",
-    "wrong": [
-      "Faux"
-    ]
+    "wrong": ["Faux"],
+    "comment": "Le produit de trois nombres strictement négatifs est strictement négatif : si <math><mi>x</mi><mo>&lt;</mo><mn>0</mn></math>, alors <math><msup><mi>x</mi><mn>3</mn></msup><mo>&lt;</mo><mn>0</mn></math>."
   }
 ]

@@ -7,7 +7,8 @@
       "Le déplacement d'électrons libres dans l'air",
       "L'émission de photons infrarouges",
       "Une variation locale de champ magnétique"
-    ]
+    ],
+    "comment": "Tout son naît d'une vibration mécanique (corde, membrane, colonne d'air...) qui comprime et détend le milieu alentour."
   },
   {
     "id": "pc-2de-son-0002",
@@ -17,13 +18,15 @@
       "Augmenter la vitesse de propagation du son dans l'air",
       "Transformer un ultrason en son audible",
       "Supprimer totalement les harmoniques du son"
-    ]
+    ],
+    "comment": "Une corde seule déplace peu d'air ; la caisse vibre à son tour et rayonne davantage d'énergie sonore."
   },
   {
     "id": "pc-2de-son-0003",
     "question": "Vrai ou faux\u00a0? Un signal sonore peut se propager dans le vide.",
     "right": "Faux",
-    "wrong": ["Vrai"]
+    "wrong": ["Vrai"],
+    "comment": "Le son est une onde mécanique : il a besoin d'un milieu matériel (solide, liquide ou gaz) pour se propager."
   },
   {
     "id": "pc-2de-son-0004",
@@ -33,7 +36,8 @@
       "Il transporte les molécules d'air de la source jusqu'à l'oreille",
       "Il convertit l'onde sonore en onde électromagnétique",
       "Il permet au son de se propager à la même vitesse partout"
-    ]
+    ],
+    "comment": "Les particules oscillent autour de leur position moyenne et transmettent la perturbation à leurs voisines."
   },
   {
     "id": "pc-2de-son-0005",
@@ -43,7 +47,8 @@
       "<math><mn>3,0</mn><mo>×</mo><msup><mn>10</mn><mn>8</mn></msup><mtext>\u00a0m/s</mtext></math>",
       "<math><mn>34</mn><mtext>\u00a0m/s</mtext></math>",
       "<math><mn>1\u00a0500</mn><mtext>\u00a0m/s</mtext></math>"
-    ]
+    ],
+    "comment": "Dans l'air à 20 °C, la célérité du son vaut environ 340 m/s (3,0×10⁸ m/s est la vitesse de la lumière)."
   },
   {
     "id": "pc-2de-son-0006",
@@ -53,7 +58,8 @@
       "Le son se propage plus lentement dans l'eau que dans l'air",
       "La vitesse est identique dans l'air et dans l'eau",
       "Le son ne se propage pas dans l'eau"
-    ]
+    ],
+    "comment": "Dans un milieu plus dense et moins compressible comme l'eau, la vibration se transmet plus vite que dans l'air."
   },
   {
     "id": "pc-2de-son-0007",
@@ -63,7 +69,8 @@
       "<math><mi>f</mi><mo>=</mo><mi>T</mi></math>",
       "<math><mi>f</mi><mo>=</mo><mfrac><mi>v</mi><mi>T</mi></mfrac></math>",
       "<math><mi>f</mi><mo>=</mo><msup><mi>T</mi><mn>2</mn></msup></math>"
-    ]
+    ],
+    "comment": "La fréquence est l'inverse de la période, à condition d'exprimer T en secondes (s) pour obtenir f en hertz (Hz)."
   },
   {
     "id": "pc-2de-son-0008",
@@ -73,7 +80,8 @@
       "<math><mn>0,4</mn><mtext>\u00a0Hz</mtext></math>",
       "<math><mn>2\u00a0500</mn><mtext>\u00a0Hz</mtext></math>",
       "<math><mn>25</mn><mtext>\u00a0Hz</mtext></math>"
-    ]
+    ],
+    "comment": "On convertit d'abord T = 2,5 ms = 2,5×10⁻³ s, puis f = 1 / 0,0025 = 400 Hz."
   },
   {
     "id": "pc-2de-son-0009",
@@ -83,7 +91,8 @@
       "<math><mn>440</mn><mtext>\u00a0ms</mtext></math>",
       "<math><mn>0,443</mn><mtext>\u00a0ms</mtext></math>",
       "<math><mn>22,7</mn><mtext>\u00a0ms</mtext></math>"
-    ]
+    ],
+    "comment": "T = 1 / 440 ≈ 2,2727×10⁻³ s, soit environ 2,273 ms."
   },
   {
     "id": "pc-2de-son-0010",
@@ -93,7 +102,8 @@
       "La durée totale d'enregistrement du signal",
       "L'amplitude maximale de la tension mesurée",
       "Le nombre d'oscillations par seconde"
-    ]
+    ],
+    "comment": "La période s'exprime en secondes (s) et correspond à la durée d'un seul motif élémentaire."
   },
   {
     "id": "pc-2de-son-0011",
@@ -103,19 +113,22 @@
       "De <math><mn>0</mn><mtext>\u00a0Hz</mtext></math> à <math><mn>20</mn><mtext>\u00a0Hz</mtext></math>",
       "Au-delà de <math><mn>20\u00a0000</mn><mtext>\u00a0Hz</mtext></math>",
       "De <math><mn>100</mn><mtext>\u00a0Hz</mtext></math> à <math><mn>1\u00a0000</mn><mtext>\u00a0Hz</mtext></math>"
-    ]
+    ],
+    "comment": "L'oreille humaine perçoit en moyenne les fréquences comprises entre 20 Hz et 20 kHz (avec une baisse dans les aigus en vieillissant)."
   },
   {
     "id": "pc-2de-son-0012",
     "question": "Comment appelle-t-on une onde sonore dont la fréquence est supérieure à <math><mn>20</mn><mtext>\u00a0kHz</mtext></math>\u00a0?",
     "right": "Un ultrason",
-    "wrong": ["Un infrason", "Un son grave", "Une onde radio"]
+    "wrong": ["Un infrason", "Un son grave", "Une onde radio"],
+    "comment": "Le préfixe « ultra- » désigne les fréquences au-dessus de la limite supérieure d'audition humaine (20 kHz)."
   },
   {
     "id": "pc-2de-son-0013",
     "question": "Comment appelle-t-on une onde sonore dont la fréquence est inférieure à <math><mn>20</mn><mtext>\u00a0Hz</mtext></math>\u00a0?",
     "right": "Un infrason",
-    "wrong": ["Un ultrason", "Un son aigu", "Une onde lumineuse"]
+    "wrong": ["Un ultrason", "Un son aigu", "Une onde lumineuse"],
+    "comment": "Le préfixe « infra- » désigne les ondes mécaniques de fréquence trop basse (< 20 Hz) pour être entendues par l'humain."
   },
   {
     "id": "pc-2de-son-0014",
@@ -125,13 +138,15 @@
       "Plus la fréquence est élevée, plus le son est grave",
       "La hauteur ne dépend que de l'amplitude du signal",
       "Plus la fréquence est élevée, plus le son est fort en décibels"
-    ]
+    ],
+    "comment": "En physique, la hauteur d'un son est liée à sa fréquence : grande fréquence = son aigu, petite fréquence = son grave."
   },
   {
     "id": "pc-2de-son-0015",
     "question": "Vrai ou faux\u00a0? Deux notes jouées à la même fréquence ont nécessairement le même timbre.",
     "right": "Faux",
-    "wrong": ["Vrai"]
+    "wrong": ["Vrai"],
+    "comment": "Une même fréquence donne la même hauteur (note), mais deux instruments différents produisent des signaux de formes distinctes (timbres différents)."
   },
   {
     "id": "pc-2de-son-0016",
@@ -141,7 +156,8 @@
       "Uniquement à sa période fondamentale",
       "Uniquement à la distance entre la source et le micro",
       "À l'amplitude maximale du signal"
-    ]
+    ],
+    "comment": "Le timbre permet de distinguer deux sons de même hauteur et de même intensité grâce à la forme du motif périodique."
   },
   {
     "id": "pc-2de-son-0017",
@@ -151,7 +167,8 @@
       "Plus l'amplitude est grande, plus l'intensité sonore diminue",
       "L'amplitude ne modifie que la hauteur du son",
       "L'amplitude est inversement proportionnelle au niveau d'intensité sonore"
-    ]
+    ],
+    "comment": "Une vibration de plus grande amplitude transporte plus d'énergie et correspond à un son plus fort."
   },
   {
     "id": "pc-2de-son-0018",
@@ -161,23 +178,26 @@
       "Le hertz (<math><mtext>Hz</mtext></math>)",
       "Le newton (<math><mtext>N</mtext></math>)",
       "Le watt par mètre carré (<math><mtext>W</mtext><mo>⋅</mo><msup><mtext>m</mtext><mn>-2</mn></msup></math>)"
-    ]
+    ],
+    "comment": "Le niveau d'intensité sonore L se mesure en décibels (dB), tandis que l'intensité sonore I s'exprime en W/m²."
   },
   {
     "id": "pc-2de-son-0019",
     "question": "Vrai ou faux\u00a0? L'échelle des niveaux d'intensité sonore en décibels est une échelle linéaire.",
     "right": "Faux",
-    "wrong": ["Vrai"]
+    "wrong": ["Vrai"],
+    "comment": "L'échelle en décibels est logarithmique : doubler l'intensité sonore n'ajoute qu'environ +3 dB."
   },
   {
     "id": "pc-2de-son-0020",
-    "question": "Au même endroit, deux sources sonores identiques et indépendantes produisent chacune un niveau sonore de <math><mn>80</mn><mtext> dB</mtext></math>. Quel est approximativement le niveau sonore total ?",
-    "right": "<math><mn>83</mn><mtext> dB</mtext></math>",
+    "question": "Au même endroit, deux sources sonores identiques et indépendantes produisent chacune un niveau sonore de <math><mn>80</mn><mtext> dB</mtext></math>. Quel est approximativement le niveau sonore total\u00a0?",
+    "right": "<math><mn>83</mn><mtext> dB</mtext></math>",
     "wrong": [
-      "<math><mn>160</mn><mtext> dB</mtext></math>",
-      "<math><mn>40</mn><mtext> dB</mtext></math>",
-      "<math><mn>80</mn><mtext> dB</mtext></math>"
-    ]
+      "<math><mn>160</mn><mtext> dB</mtext></math>",
+      "<math><mn>40</mn><mtext> dB</mtext></math>",
+      "<math><mn>80</mn><mtext> dB</mtext></math>"
+    ],
+    "comment": "Doubler l'intensité sonore (deux sources identiques) augmente le niveau sonore d'environ 3 dB : 80 + 3 = 83 dB."
   },
   {
     "id": "pc-2de-son-0021",
@@ -187,7 +207,8 @@
       "À partir d'environ <math><mn>30</mn><mtext>\u00a0dB</mtext></math>",
       "À partir d'environ <math><mn>60</mn><mtext>\u00a0dB</mtext></math>",
       "À partir d'environ <math><mn>120</mn><mtext>\u00a0dB</mtext></math>"
-    ]
+    ],
+    "comment": "Au-delà d'environ 85 dB sur la durée, les cellules ciliées de l'oreille interne peuvent être endommagées."
   },
   {
     "id": "pc-2de-son-0022",
@@ -197,17 +218,19 @@
       "La couleur de l'appareil et la température de la pièce",
       "La vitesse de la lumière et la masse de l'air",
       "La pression atmosphérique uniquement"
-    ]
+    ],
+    "comment": "Le risque auditif dépend à la fois de l'intensité (en dB) et du temps pendant lequel l'oreille y est exposée."
   },
   {
     "id": "pc-2de-son-0023",
     "question": "Quel danger auditif peut apparaître après une exposition à un son très intense\u00a0?",
     "right": "Des acouphènes, une hyperacousie ou une baisse de l'audition (parfois irréversible)",
     "wrong": [
-    "Une augmentation durable de la sensibilité aux sons très faibles",
-    "Une accélération permanente du rythme cardiaque au repos",
-    "Une déformation du pavillon de l'oreille externe"
-  ]
+      "Une augmentation durable de la sensibilité aux sons très faibles",
+      "Une accélération permanente du rythme cardiaque au repos",
+      "Une déformation du pavillon de l'oreille externe"
+    ],
+    "comment": "Les sifflements/bourdonnements (acouphènes) ou la perte auditive traduisent une fatigue ou une lésion auditive."
   },
   {
     "id": "pc-2de-son-0024",
@@ -217,7 +240,8 @@
       "Une photorésistance",
       "Un thermomètre à mercure",
       "Un prisme en verre"
-    ]
+    ],
+    "comment": "Le microphone convertit les variations de pression acoustique en une tension électrique exploitable."
   },
   {
     "id": "pc-2de-son-0025",
@@ -227,7 +251,8 @@
       "La réfraction d'un faisceau laser dans le vide",
       "La mesure d'une résistance électrique",
       "La diffraction de rayons X"
-    ]
+    ],
+    "comment": "Le sonar émet une salve sonore, capte son écho sur l'obstacle et utilise la durée d'aller-retour et la célérité."
   },
   {
     "id": "pc-2de-son-0026",
@@ -237,7 +262,8 @@
       "<math><mn>300</mn><mtext>\u00a0m</mtext></math>",
       "<math><mn>7\u00a0500</mn><mtext>\u00a0m</mtext></math>",
       "<math><mn>75</mn><mtext>\u00a0m</mtext></math>"
-    ]
+    ],
+    "comment": "L'onde fait un aller-retour : d = v × (Δt / 2) = 1500 × (0,20 / 2) = 150 m."
   },
   {
     "id": "pc-2de-son-0027",
@@ -247,7 +273,8 @@
       "Le son est plus rapide que la lumière dans l'air",
       "Elles ont le même ordre de grandeur",
       "La lumière est environ <math><mn>100</mn></math> fois plus rapide que le son"
-    ]
+    ],
+    "comment": "3,0×10⁸ / 340 ≈ 8,8×10⁵, soit de l'ordre d'un million de fois plus rapide."
   },
   {
     "id": "pc-2de-son-0028",
@@ -257,13 +284,15 @@
       "Parce que le son est émis plusieurs secondes après l'éclair",
       "Parce que l'air bloque le son près des nuages",
       "Parce que la fréquence du son ralentit l'onde"
-    ]
+    ],
+    "comment": "Éclair et tonnerre sont produits quasiment en même temps, mais la lumière arrive presque instantanément alors que le son met plus de temps."
   },
   {
     "id": "pc-2de-son-0029",
     "question": "Vrai ou faux\u00a0? Sur un oscillogramme, si la période <math><mi>T</mi></math> d'un son pur diminue, la fréquence <math><mi>f</mi></math> augmente et le son devient plus aigu.",
     "right": "Vrai",
-    "wrong": ["Faux"]
+    "wrong": ["Faux"],
+    "comment": "Comme f = 1/T, une période plus courte signifie une fréquence plus élevée, donc un son plus aigu."
   },
   {
     "id": "pc-2de-son-0030",
@@ -273,7 +302,8 @@
       "La fréquence en <math><mtext>Hz</mtext></math>",
       "Le niveau sonore en <math><mtext>dB</mtext></math>",
       "La distance en <math><mtext>m</mtext></math>"
-    ]
+    ],
+    "comment": "L'axe horizontal (abscisses) représente l'écoulement du temps, ce qui permet de mesurer la période T."
   },
   {
     "id": "pc-2de-son-0031",
@@ -283,7 +313,8 @@
       "Une fréquence en <math><mtext>Hz</mtext></math>",
       "Une masse en <math><mtext>kg</mtext></math>",
       "Une longueur d'onde en <math><mtext>nm</mtext></math>"
-    ]
+    ],
+    "comment": "L'axe vertical (ordonnées) affiche la tension électrique délivrée par le microphone au cours du temps."
   },
   {
     "id": "pc-2de-son-0032",
@@ -293,7 +324,8 @@
       "<math><mi>s</mi><mrow><mo>(</mo><mi>t</mi><mo>+</mo><mi>T</mi><mo>)</mo></mrow><mo>=</mo><mn>0</mn></math>",
       "<math><mi>s</mi><mrow><mo>(</mo><mi>t</mi><mo>+</mo><mi>T</mi><mo>)</mo></mrow><mo>=</mo><mo>-</mo><mi>s</mi><mrow><mo>(</mo><mi>t</mi><mo>)</mo></mrow></math>",
       "<math><mi>s</mi><mrow><mo>(</mo><mi>T</mi><mo>)</mo></mrow><mo>=</mo><mi>t</mi></math>"
-    ]
+    ],
+    "comment": "Par définition d'une fonction périodique de période T, le signal retrouve exactement la même valeur après chaque durée T."
   },
   {
     "id": "pc-2de-son-0033",
@@ -303,7 +335,8 @@
       "À capter et enregistrer les vibrations sonores de l'air",
       "À mesurer le niveau d'intensité sonore en décibels",
       "À mesurer directement la vitesse de propagation du son sans capteur"
-    ]
+    ],
+    "comment": "Le programme envoyé au microcontrôleur pilote un signal électrique périodique qui fait vibrer le buzzer ou le haut-parleur."
   },
   {
     "id": "pc-2de-son-0034",
@@ -313,7 +346,8 @@
       "<math><mn>1,25</mn><mtext>\u00a0ms</mtext></math>",
       "<math><mn>5,0</mn><mtext>\u00a0ms</mtext></math>",
       "<math><mn>200</mn><mtext>\u00a0ms</mtext></math>"
-    ]
+    ],
+    "comment": "4 motifs de durée T = 5,0 ms occupent une durée totale de 4 × 5,0 ms = 20 ms."
   },
   {
     "id": "pc-2de-son-0035",
@@ -323,6 +357,7 @@
       "La radiographie par rayons X",
       "La thermométrie infrarouge",
       "La spectrophotométrie UV-visible"
-    ]
+    ],
+    "comment": "L'échographie médicale repose sur la réflexion d'ondes ultrasonores sur les différents tissus du corps."
   }
 ]

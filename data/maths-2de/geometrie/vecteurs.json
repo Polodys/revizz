@@ -7,7 +7,8 @@
       "Sa direction, son sens et son point d’application",
       "Sa direction, sa norme et son origine",
       "Son origine, son extrémité et sa norme"
-    ]
+    ],
+    "comment": "Un vecteur n'a pas de position fixe : il est défini par sa direction (la droite), son sens (vers <math><mi>B</mi></math>) et sa norme (la longueur <math><mi>AB</mi></math>)."
   },
   {
     "id": "maths-2de-vecteurs-0002",
@@ -17,7 +18,8 @@
       "Le quadrilatère <math><mi>ABCD</mi></math> est un parallélogramme",
       "Les segments <math><mrow><mo>[</mo><mi>AB</mi><mo>]</mo></mrow></math> et <math><mrow><mo>[</mo><mi>CD</mi><mo>]</mo></mrow></math> sont perpendiculaires",
       "Les points <math><mi>A</mi></math> et <math><mi>C</mi></math> sont confondus"
-    ]
+    ],
+    "comment": "Attention à l'ordre des sommets : <math><mover><mi>AB</mi><mo>→</mo></mover><mo>=</mo><mover><mi>CD</mi><mo>→</mo></mover></math> équivaut à <math><mi>ABDC</mi></math> parallélogramme (on tourne dans le sens de la flèche)."
   },
   {
     "id": "maths-2de-vecteurs-0003",
@@ -27,15 +29,15 @@
       "<math><mover><mi>AI</mi><mo>→</mo></mover><mo>=</mo><mover><mi>BI</mi><mo>→</mo></mover></math>",
       "<math><mover><mi>IA</mi><mo>→</mo></mover><mo>=</mo><mover><mi>IB</mi><mo>→</mo></mover></math>",
       "<math><mover><mi>AB</mi><mo>→</mo></mover><mo>=</mo><mover><mi>AI</mi><mo>→</mo></mover></math>"
-    ]
+    ],
+    "comment": "Si <math><mi>I</mi></math> est le milieu de <math><mrow><mo>[</mo><mi>AB</mi><mo>]</mo></mrow></math>, alors <math><mover><mi>AI</mi><mo>→</mo></mover></math> et <math><mover><mi>IB</mi><mo>→</mo></mover></math> ont même direction, même sens et même longueur."
   },
   {
     "id": "maths-2de-vecteurs-0004",
     "question": "Vrai ou faux\u00a0? Deux vecteurs opposés ont la même direction, la même norme, mais des sens contraires.",
     "right": "Vrai",
-    "wrong": [
-      "Faux"
-    ]
+    "wrong": ["Faux"],
+    "comment": "Deux vecteurs opposés s'écrivent <math><mover><mi>u</mi><mo>→</mo></mover></math> et <math><mo>-</mo><mover><mi>u</mi><mo>→</mo></mover></math> : même droite support et même longueur, mais sens opposé."
   },
   {
     "id": "maths-2de-vecteurs-0005",
@@ -45,7 +47,8 @@
       "Au nombre <math><mn>0</mn></math>",
       "Au vecteur <math><mn>2</mn><mover><mi>AB</mi><mo>→</mo></mover></math>",
       "Au vecteur <math><mover><mi>AA</mi><mo>→</mo></mover></math> non nul"
-    ]
+    ],
+    "comment": "La somme de deux vecteurs opposés est le vecteur nul <math><mover><mn>0</mn><mo>→</mo></mover></math> (et non le nombre <math><mn>0</mn></math>)."
   },
   {
     "id": "maths-2de-vecteurs-0006",
@@ -55,7 +58,8 @@
       "<math><mover><mi>BA</mi><mo>→</mo></mover></math>",
       "<math><mover><mi>MM</mi><mo>→</mo></mover></math>",
       "<math><mn>2</mn><mover><mi>AB</mi><mo>→</mo></mover></math>"
-    ]
+    ],
+    "comment": "La lettre intermédiaire <math><mi>M</mi></math> se « rejoint » : <math><mover><mi>AM</mi><mo>→</mo></mover><mo>+</mo><mover><mi>MB</mi><mo>→</mo></mover><mo>=</mo><mover><mi>AB</mi><mo>→</mo></mover></math>."
   },
   {
     "id": "maths-2de-vecteurs-0007",
@@ -65,7 +69,8 @@
       "<math><mover><mi>CA</mi><mo>→</mo></mover></math>",
       "<math><mover><mi>BB</mi><mo>→</mo></mover></math>",
       "On ne peut pas simplifier cette somme"
-    ]
+    ],
+    "comment": "L'addition vectorielle est commutative : <math><mover><mi>BC</mi><mo>→</mo></mover><mo>+</mo><mover><mi>AB</mi><mo>→</mo></mover><mo>=</mo><mover><mi>AB</mi><mo>→</mo></mover><mo>+</mo><mover><mi>BC</mi><mo>→</mo></mover><mo>=</mo><mover><mi>AC</mi><mo>→</mo></mover></math>."
   },
   {
     "id": "maths-2de-vecteurs-0008",
@@ -75,7 +80,8 @@
       "<math><mover><mi>BD</mi><mo>→</mo></mover></math>",
       "<math><mover><mi>DB</mi><mo>→</mo></mover></math>",
       "<math><mover><mi>CA</mi><mo>→</mo></mover></math>"
-    ]
+    ],
+    "comment": "Comme <math><mover><mi>AD</mi><mo>→</mo></mover><mo>=</mo><mover><mi>BC</mi><mo>→</mo></mover></math>, on a <math><mover><mi>AB</mi><mo>→</mo></mover><mo>+</mo><mover><mi>AD</mi><mo>→</mo></mover><mo>=</mo><mover><mi>AB</mi><mo>→</mo></mover><mo>+</mo><mover><mi>BC</mi><mo>→</mo></mover><mo>=</mo><mover><mi>AC</mi><mo>→</mo></mover></math> (la diagonale)."
   },
   {
     "id": "maths-2de-vecteurs-0009",
@@ -85,7 +91,8 @@
       "<math><mover><mi>CA</mi><mo>→</mo></mover></math>",
       "<math><mover><mn>0</mn><mo>→</mo></mover></math>",
       "<math><mover><mi>AB</mi><mo>→</mo></mover><mo>+</mo><mover><mi>CB</mi><mo>→</mo></mover></math>"
-    ]
+    ],
+    "comment": "Soustraire un vecteur revient à ajouter son opposé : <math><mover><mi>AB</mi><mo>→</mo></mover><mo>-</mo><mover><mi>CB</mi><mo>→</mo></mover><mo>=</mo><mover><mi>AB</mi><mo>→</mo></mover><mo>+</mo><mover><mi>BC</mi><mo>→</mo></mover><mo>=</mo><mover><mi>AC</mi><mo>→</mo></mover></math>."
   },
   {
     "id": "maths-2de-vecteurs-0010",
@@ -95,7 +102,8 @@
       "<math><mover><mi>HE</mi><mo>→</mo></mover></math>",
       "<math><mover><mn>0</mn><mo>→</mo></mover></math>",
       "<math><mover><mi>EG</mi><mo>→</mo></mover></math>"
-    ]
+    ],
+    "comment": "<math><mover><mi>EF</mi><mo>→</mo></mover><mo>-</mo><mover><mi>GF</mi><mo>→</mo></mover><mo>+</mo><mover><mi>GH</mi><mo>→</mo></mover><mo>=</mo><mover><mi>EF</mi><mo>→</mo></mover><mo>+</mo><mover><mi>FG</mi><mo>→</mo></mover><mo>+</mo><mover><mi>GH</mi><mo>→</mo></mover><mo>=</mo><mover><mi>EH</mi><mo>→</mo></mover></math> par Chasles."
   },
   {
     "id": "maths-2de-vecteurs-0011",
@@ -105,7 +113,8 @@
       "<math><mrow><mo>(</mo><mo>-</mo><mn>5</mn><mo>\u00a0;</mo><mn>3</mn><mo>)</mo></mrow></math>",
       "<math><mrow><mo>(</mo><mn>3</mn><mo>\u00a0;</mo><mn>5</mn><mo>)</mo></mrow></math>",
       "<math><mo>-</mo><mn>2</mn></math>"
-    ]
+    ],
+    "comment": "Dans <math><mi>x</mi><mover><mi>i</mi><mo>→</mo></mover><mo>+</mo><mi>y</mi><mover><mi>j</mi><mo>→</mo></mover></math>, l'abscisse est <math><mn>3</mn></math> et l'ordonnée est <math><mo>-</mo><mn>5</mn></math>."
   },
   {
     "id": "maths-2de-vecteurs-0012",
@@ -115,7 +124,8 @@
       "<math><mover><mi>v</mi><mo>→</mo></mover><mo>=</mo><mo>-</mo><mn>4</mn><mover><mi>i</mi><mo>→</mo></mover></math>",
       "<math><mover><mi>v</mi><mo>→</mo></mover><mo>=</mo><mover><mi>i</mi><mo>→</mo></mover><mo>-</mo><mn>4</mn><mover><mi>j</mi><mo>→</mo></mover></math>",
       "<math><mover><mi>v</mi><mo>→</mo></mover><mo>=</mo><mover><mn>0</mn><mo>→</mo></mover></math>"
-    ]
+    ],
+    "comment": "L'abscisse vaut <math><mn>0</mn></math> (pas de <math><mover><mi>i</mi><mo>→</mo></mover></math>) et l'ordonnée vaut <math><mo>-</mo><mn>4</mn></math>, d'où <math><mn>0</mn><mover><mi>i</mi><mo>→</mo></mover><mo>-</mo><mn>4</mn><mover><mi>j</mi><mo>→</mo></mover><mo>=</mo><mo>-</mo><mn>4</mn><mover><mi>j</mi><mo>→</mo></mover></math>."
   },
   {
     "id": "maths-2de-vecteurs-0013",
@@ -125,7 +135,8 @@
       "<math><mrow><mo>(</mo><msub><mi>x</mi><mi>A</mi></msub><mo>-</mo><msub><mi>x</mi><mi>B</mi></msub><mo>\u00a0;</mo><msub><mi>y</mi><mi>A</mi></msub><mo>-</mo><msub><mi>y</mi><mi>B</mi></msub><mo>)</mo></mrow></math>",
       "<math><mrow><mo>(</mo><msub><mi>x</mi><mi>A</mi></msub><mo>+</mo><msub><mi>x</mi><mi>B</mi></msub><mo>\u00a0;</mo><msub><mi>y</mi><mi>A</mi></msub><mo>+</mo><msub><mi>y</mi><mi>B</mi></msub><mo>)</mo></mrow></math>",
       "<math><mrow><mo>(</mo><mfrac><mrow><msub><mi>x</mi><mi>A</mi></msub><mo>+</mo><msub><mi>x</mi><mi>B</mi></msub></mrow><mn>2</mn></mfrac><mo>\u00a0;</mo><mfrac><mrow><msub><mi>y</mi><mi>A</mi></msub><mo>+</mo><msub><mi>y</mi><mi>B</mi></msub></mrow><mn>2</mn></mfrac><mo>)</mo></mrow></math>"
-    ]
+    ],
+    "comment": "Pour <math><mover><mi>AB</mi><mo>→</mo></mover></math>, on fait toujours « extrémité moins origine » : <math><msub><mi>x</mi><mi>B</mi></msub><mo>-</mo><msub><mi>x</mi><mi>A</mi></msub></math> et <math><msub><mi>y</mi><mi>B</mi></msub><mo>-</mo><msub><mi>y</mi><mi>A</mi></msub></math>."
   },
   {
     "id": "maths-2de-vecteurs-0014",
@@ -135,7 +146,8 @@
       "<math><mrow><mo>(</mo><mo>-</mo><mn>5</mn><mo>\u00a0;</mo><mn>4</mn><mo>)</mo></mrow></math>",
       "<math><mrow><mo>(</mo><mn>9</mn><mo>\u00a0;</mo><mn>6</mn><mo>)</mo></mrow></math>",
       "<math><mrow><mo>(</mo><mn>5</mn><mo>\u00a0;</mo><mn>4</mn><mo>)</mo></mrow></math>"
-    ]
+    ],
+    "comment": "<math><mn>7</mn><mo>-</mo><mn>2</mn><mo>=</mo><mn>5</mn></math> et <math><mn>1</mn><mo>-</mo><mn>5</mn><mo>=</mo><mo>-</mo><mn>4</mn></math>."
   },
   {
     "id": "maths-2de-vecteurs-0015",
@@ -145,7 +157,8 @@
       "<math><mrow><mo>(</mo><mo>-</mo><mn>1</mn><mo>\u00a0;</mo><mo>-</mo><mn>2</mn><mo>)</mo></mrow></math>",
       "<math><mrow><mo>(</mo><mo>-</mo><mn>5</mn><mo>\u00a0;</mo><mn>10</mn><mo>)</mo></mrow></math>",
       "<math><mrow><mo>(</mo><mn>1</mn><mo>\u00a0;</mo><mo>-</mo><mn>2</mn><mo>)</mo></mrow></math>"
-    ]
+    ],
+    "comment": "<math><mn>2</mn><mo>-</mo><mrow><mo>(</mo><mo>-</mo><mn>3</mn><mo>)</mo></mrow><mo>=</mo><mn>5</mn></math> et <math><mo>-</mo><mn>6</mn><mo>-</mo><mn>4</mn><mo>=</mo><mo>-</mo><mn>10</mn></math>."
   },
   {
     "id": "maths-2de-vecteurs-0016",
@@ -155,7 +168,8 @@
       "<math><mrow><mo>(</mo><mo>-</mo><mn>4</mn><mo>\u00a0;</mo><mn>7</mn><mo>)</mo></mrow></math>",
       "<math><mrow><mo>(</mo><mn>7</mn><mo>\u00a0;</mo><mo>-</mo><mn>4</mn><mo>)</mo></mrow></math>",
       "<math><mrow><mo>(</mo><mo>-</mo><mn>7</mn><mo>\u00a0;</mo><mn>4</mn><mo>)</mo></mrow></math>"
-    ]
+    ],
+    "comment": "<math><mover><mi>BA</mi><mo>→</mo></mover><mo>=</mo><mo>-</mo><mover><mi>AB</mi><mo>→</mo></mover></math> : on change le signe des deux coordonnées."
   },
   {
     "id": "maths-2de-vecteurs-0017",
@@ -165,7 +179,8 @@
       "<math><mrow><mo>(</mo><mn>3</mn><mo>\u00a0;</mo><mn>8</mn><mo>)</mo></mrow></math>",
       "<math><mrow><mo>(</mo><mo>-</mo><mn>3</mn><mo>\u00a0;</mo><mo>-</mo><mn>8</mn><mo>)</mo></mrow></math>",
       "<math><mrow><mo>(</mo><mn>4</mn><mo>\u00a0;</mo><mo>-</mo><mn>12</mn><mo>)</mo></mrow></math>"
-    ]
+    ],
+    "comment": "<math><msub><mi>x</mi><mi>B</mi></msub><mo>=</mo><mn>1</mn><mo>+</mo><mn>4</mn><mo>=</mo><mn>5</mn></math> et <math><msub><mi>y</mi><mi>B</mi></msub><mo>=</mo><mo>-</mo><mn>2</mn><mo>+</mo><mn>6</mn><mo>=</mo><mn>4</mn></math>."
   },
   {
     "id": "maths-2de-vecteurs-0018",
@@ -175,7 +190,8 @@
       "<math><mrow><mo>(</mo><mn>1</mn><mo>\u00a0;</mo><mn>9</mn><mo>)</mo></mrow></math>",
       "<math><mrow><mo>(</mo><mo>-</mo><mn>5</mn><mo>\u00a0;</mo><mo>-</mo><mn>1</mn><mo>)</mo></mrow></math>",
       "<math><mrow><mo>(</mo><mo>-</mo><mn>1</mn><mo>\u00a0;</mo><mo>-</mo><mn>9</mn><mo>)</mo></mrow></math>"
-    ]
+    ],
+    "comment": "<math><msub><mi>x</mi><mi>A</mi></msub><mo>=</mo><msub><mi>x</mi><mi>B</mi></msub><mo>-</mo><msub><mi>x</mi><mover><mi>AB</mi><mo>→</mo></mover></msub><mo>=</mo><mn>3</mn><mo>-</mo><mrow><mo>(</mo><mo>-</mo><mn>2</mn><mo>)</mo></mrow><mo>=</mo><mn>5</mn></math> et <math><msub><mi>y</mi><mi>A</mi></msub><mo>=</mo><mn>5</mn><mo>-</mo><mn>4</mn><mo>=</mo><mn>1</mn></math>."
   },
   {
     "id": "maths-2de-vecteurs-0019",
@@ -185,7 +201,8 @@
       "<math><mrow><mo>(</mo><mn>8</mn><mo>\u00a0;</mo><mo>-</mo><mn>8</mn><mo>)</mo></mrow></math>",
       "<math><mrow><mo>(</mo><mo>-</mo><mn>15</mn><mo>\u00a0;</mo><mo>-</mo><mn>12</mn><mo>)</mo></mrow></math>",
       "<math><mrow><mo>(</mo><mn>1</mn><mo>\u00a0;</mo><mn>1</mn><mo>)</mo></mrow></math>"
-    ]
+    ],
+    "comment": "On additionne coordonnée par coordonnée : <math><mn>3</mn><mo>+</mo><mrow><mo>(</mo><mo>-</mo><mn>5</mn><mo>)</mo></mrow><mo>=</mo><mo>-</mo><mn>2</mn></math> et <math><mo>-</mo><mn>2</mn><mo>+</mo><mn>6</mn><mo>=</mo><mn>4</mn></math>."
   },
   {
     "id": "maths-2de-vecteurs-0020",
@@ -195,7 +212,8 @@
       "<math><mrow><mo>(</mo><mo>-</mo><mn>12</mn><mo>\u00a0;</mo><mo>-</mo><mn>9</mn><mo>)</mo></mrow></math>",
       "<math><mrow><mo>(</mo><mo>-</mo><mn>7</mn><mo>\u00a0;</mo><mn>0</mn><mo>)</mo></mrow></math>",
       "<math><mrow><mo>(</mo><mn>12</mn><mo>\u00a0;</mo><mn>9</mn><mo>)</mo></mrow></math>"
-    ]
+    ],
+    "comment": "On multiplie chaque coordonnée par <math><mo>-</mo><mn>3</mn></math> : <math><mo>-</mo><mn>3</mn><mo>×</mo><mrow><mo>(</mo><mo>-</mo><mn>4</mn><mo>)</mo></mrow><mo>=</mo><mn>12</mn></math> et <math><mo>-</mo><mn>3</mn><mo>×</mo><mn>3</mn><mo>=</mo><mo>-</mo><mn>9</mn></math>."
   },
   {
     "id": "maths-2de-vecteurs-0021",
@@ -205,7 +223,8 @@
       "<math><mrow><mo>(</mo><mn>7</mn><mo>\u00a0;</mo><mn>10</mn><mo>)</mo></mrow></math>",
       "<math><mrow><mo>(</mo><mn>1</mn><mo>\u00a0;</mo><mn>10</mn><mo>)</mo></mrow></math>",
       "<math><mrow><mo>(</mo><mo>-</mo><mn>1</mn><mo>\u00a0;</mo><mo>-</mo><mn>14</mn><mo>)</mo></mrow></math>"
-    ]
+    ],
+    "comment": "Abscisse : <math><mn>2</mn><mo>×</mo><mn>2</mn><mo>-</mo><mn>3</mn><mo>×</mo><mn>1</mn><mo>=</mo><mn>1</mn></math> ; ordonnée : <math><mn>2</mn><mo>×</mo><mrow><mo>(</mo><mo>-</mo><mn>1</mn><mo>)</mo></mrow><mo>-</mo><mn>3</mn><mo>×</mo><mn>4</mn><mo>=</mo><mo>-</mo><mn>14</mn></math>."
   },
   {
     "id": "maths-2de-vecteurs-0022",
@@ -215,7 +234,8 @@
       "<math><mrow><mo>‖</mo><mover><mi>u</mi><mo>→</mo></mover><mo>‖</mo></mrow><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><msup><mi>y</mi><mn>2</mn></msup></math>",
       "<math><mrow><mo>‖</mo><mover><mi>u</mi><mo>→</mo></mover><mo>‖</mo></mrow><mo>=</mo><mi>x</mi><mo>+</mo><mi>y</mi></math>",
       "<math><mrow><mo>‖</mo><mover><mi>u</mi><mo>→</mo></mover><mo>‖</mo></mrow><mo>=</mo><msqrt><msup><mi>x</mi><mn>2</mn></msup><mo>-</mo><msup><mi>y</mi><mn>2</mn></msup></msqrt></math>"
-    ]
+    ],
+    "comment": "C'est une application directe du théorème de Pythagore dans un repère orthonormé."
   },
   {
     "id": "maths-2de-vecteurs-0023",
@@ -225,7 +245,8 @@
       "<math><mo>-</mo><mn>2</mn></math>",
       "<math><mn>100</mn></math>",
       "<math><mn>14</mn></math>"
-    ]
+    ],
+    "comment": "<math><msqrt><msup><mn>6</mn><mn>2</mn></msup><mo>+</mo><msup><mrow><mo>(</mo><mo>-</mo><mn>8</mn><mo>)</mo></mrow><mn>2</mn></msup></msqrt><mo>=</mo><msqrt><mn>36</mn><mo>+</mo><mn>64</mn></msqrt><mo>=</mo><msqrt><mn>100</mn></msqrt><mo>=</mo><mn>10</mn></math>."
   },
   {
     "id": "maths-2de-vecteurs-0024",
@@ -235,7 +256,8 @@
       "<math><mn>7</mn></math>",
       "<math><mn>17</mn></math>",
       "<math><mn>169</mn></math>"
-    ]
+    ],
+    "comment": "<math><msqrt><msup><mrow><mo>(</mo><mo>-</mo><mn>5</mn><mo>)</mo></mrow><mn>2</mn></msup><mo>+</mo><msup><mn>12</mn><mn>2</mn></msup></msqrt><mo>=</mo><msqrt><mn>25</mn><mo>+</mo><mn>144</mn></msqrt><mo>=</mo><msqrt><mn>169</mn></msqrt><mo>=</mo><mn>13</mn></math>."
   },
   {
     "id": "maths-2de-vecteurs-0025",
@@ -245,15 +267,15 @@
       "<math><mn>5</mn></math>",
       "<math><mn>13</mn></math>",
       "<math><msqrt><mn>5</mn></msqrt></math>"
-    ]
+    ],
+    "comment": "<math><msqrt><msup><mn>2</mn><mn>2</mn></msup><mo>+</mo><msup><mn>3</mn><mn>2</mn></msup></msqrt><mo>=</mo><msqrt><mn>4</mn><mo>+</mo><mn>9</mn></msqrt><mo>=</mo><msqrt><mn>13</mn></msqrt></math> (qui ne se simplifie pas)."
   },
   {
     "id": "maths-2de-vecteurs-0026",
     "question": "Vrai ou faux\u00a0? Si <math><mover><mi>v</mi><mo>→</mo></mover><mo>=</mo><mo>-</mo><mn>3</mn><mover><mi>u</mi><mo>→</mo></mover></math>, alors la norme de <math><mover><mi>v</mi><mo>→</mo></mover></math> est égale à <math><mo>-</mo><mn>3</mn><mrow><mo>‖</mo><mover><mi>u</mi><mo>→</mo></mover><mo>‖</mo></mrow></math>.",
     "right": "Faux",
-    "wrong": [
-      "Vrai"
-    ]
+    "wrong": ["Vrai"],
+    "comment": "Une norme (longueur) est toujours positive : <math><mrow><mo>‖</mo><mo>-</mo><mn>3</mn><mover><mi>u</mi><mo>→</mo></mover><mo>‖</mo></mrow><mo>=</mo><mrow><mo>|</mo><mo>-</mo><mn>3</mn><mo>|</mo></mrow><mrow><mo>‖</mo><mover><mi>u</mi><mo>→</mo></mover><mo>‖</mo></mrow><mo>=</mo><mn>3</mn><mrow><mo>‖</mo><mover><mi>u</mi><mo>→</mo></mover><mo>‖</mo></mrow></math>."
   },
   {
     "id": "maths-2de-vecteurs-0027",
@@ -263,7 +285,8 @@
       "Lorsqu'ils ont exactement la même norme et le même sens",
       "Lorsqu'ils sont orthogonaux",
       "Lorsque leur somme est égale au vecteur nul"
-    ]
+    ],
+    "comment": "Deux vecteurs colinéaires ont la même direction (même sens ou sens contraire, longueurs quelconques)."
   },
   {
     "id": "maths-2de-vecteurs-0028",
@@ -273,7 +296,8 @@
       "<math><mi>x</mi><mi>x'</mi><mo>+</mo><mi>y</mi><mi>y'</mi></math>",
       "<math><mi>x</mi><mi>y</mi><mo>-</mo><mi>x'</mi><mi>y'</mi></math>",
       "<math><mi>x</mi><mi>y'</mi><mo>+</mo><mi>y</mi><mi>x'</mi></math>"
-    ]
+    ],
+    "comment": "Produit en croix avec un signe moins : <math><mi>det</mi><mrow><mo>(</mo><mover><mi>u</mi><mo>→</mo></mover><mo>\u00a0;</mo><mover><mi>v</mi><mo>→</mo></mover><mo>)</mo></mrow><mo>=</mo><mi>x</mi><mi>y'</mi><mo>-</mo><mi>y</mi><mi>x'</mi></math>."
   },
   {
     "id": "maths-2de-vecteurs-0029",
@@ -283,7 +307,8 @@
       "<math><mi>det</mi><mrow><mo>(</mo><mover><mi>u</mi><mo>→</mo></mover><mo>\u00a0;</mo><mover><mi>v</mi><mo>→</mo></mover><mo>)</mo></mrow><mo>=</mo><mn>1</mn></math>",
       "<math><mi>det</mi><mrow><mo>(</mo><mover><mi>u</mi><mo>→</mo></mover><mo>\u00a0;</mo><mover><mi>v</mi><mo>→</mo></mover><mo>)</mo></mrow><mo>&gt;</mo><mn>0</mn></math>",
       "<math><mi>det</mi><mrow><mo>(</mo><mover><mi>u</mi><mo>→</mo></mover><mo>\u00a0;</mo><mover><mi>v</mi><mo>→</mo></mover><mo>)</mo></mrow><mo>≠</mo><mn>0</mn></math>"
-    ]
+    ],
+    "comment": "Deux vecteurs sont colinéaires si et seulement si leur déterminant est nul (<math><mi>x</mi><mi>y'</mi><mo>-</mo><mi>y</mi><mi>x'</mi><mo>=</mo><mn>0</mn></math>)."
   },
   {
     "id": "maths-2de-vecteurs-0030",
@@ -293,7 +318,8 @@
       "<math><mn>26</mn></math>",
       "<math><mn>23</mn></math>",
       "<math><mn>2</mn></math>"
-    ]
+    ],
+    "comment": "<math><mn>4</mn><mo>×</mo><mn>5</mn><mo>-</mo><mn>3</mn><mo>×</mo><mn>2</mn><mo>=</mo><mn>20</mn><mo>-</mo><mn>6</mn><mo>=</mo><mn>14</mn></math>."
   },
   {
     "id": "maths-2de-vecteurs-0031",
@@ -303,7 +329,8 @@
       "<math><mn>26</mn></math>",
       "<math><mo>-</mo><mn>26</mn></math>",
       "<math><mo>-</mo><mn>23</mn></math>"
-    ]
+    ],
+    "comment": "<math><mrow><mo>(</mo><mo>-</mo><mn>2</mn><mo>)</mo></mrow><mo>×</mo><mrow><mo>(</mo><mo>-</mo><mn>3</mn><mo>)</mo></mrow><mo>-</mo><mn>5</mn><mo>×</mo><mn>4</mn><mo>=</mo><mn>6</mn><mo>-</mo><mn>20</mn><mo>=</mo><mo>-</mo><mn>14</mn></math>."
   },
   {
     "id": "maths-2de-vecteurs-0032",
@@ -313,7 +340,8 @@
       "Non, car leurs signes sont opposés",
       "Non, car leur déterminant vaut <math><mo>-</mo><mn>72</mn></math>",
       "Non, car <math><mo>-</mo><mn>4</mn></math> n'est pas un multiple entier de <math><mn>6</mn></math>"
-    ]
+    ],
+    "comment": "<math><mn>6</mn><mo>×</mo><mn>6</mn><mo>-</mo><mrow><mo>(</mo><mo>-</mo><mn>9</mn><mo>)</mo></mrow><mo>×</mo><mrow><mo>(</mo><mo>-</mo><mn>4</mn><mo>)</mo></mrow><mo>=</mo><mn>36</mn><mo>-</mo><mn>36</mn><mo>=</mo><mn>0</mn></math> (d'ailleurs <math><mover><mi>v</mi><mo>→</mo></mover><mo>=</mo><mo>-</mo><mfrac><mn>2</mn><mn>3</mn></mfrac><mover><mi>u</mi><mo>→</mo></mover></math>)."
   },
   {
     "id": "maths-2de-vecteurs-0033",
@@ -323,7 +351,8 @@
       "<math><mi>m</mi><mo>=</mo><mn>4,5</mn></math>",
       "<math><mi>m</mi><mo>=</mo><mn>7</mn></math>",
       "<math><mi>m</mi><mo>=</mo><mo>-</mo><mn>8</mn></math>"
-    ]
+    ],
+    "comment": "<math><mn>3</mn><mi>m</mi><mo>-</mo><mn>4</mn><mo>×</mo><mn>6</mn><mo>=</mo><mn>0</mn><mo>⇔</mo><mn>3</mn><mi>m</mi><mo>=</mo><mn>24</mn><mo>⇔</mo><mi>m</mi><mo>=</mo><mn>8</mn></math> (l'abscisse est multipliée par <math><mn>2</mn></math>, l'ordonnée aussi)."
   },
   {
     "id": "maths-2de-vecteurs-0034",
@@ -333,7 +362,8 @@
       "<math><mi>x</mi><mo>=</mo><mn>2</mn></math>",
       "<math><mi>x</mi><mo>=</mo><mo>-</mo><mn>18</mn></math>",
       "<math><mi>x</mi><mo>=</mo><mo>-</mo><mn>16</mn></math>"
-    ]
+    ],
+    "comment": "<math><mn>15</mn><mi>x</mi><mo>-</mo><mn>5</mn><mo>×</mo><mrow><mo>(</mo><mo>-</mo><mn>6</mn><mo>)</mo></mrow><mo>=</mo><mn>0</mn><mo>⇔</mo><mn>15</mn><mi>x</mi><mo>+</mo><mn>30</mn><mo>=</mo><mn>0</mn><mo>⇔</mo><mi>x</mi><mo>=</mo><mo>-</mo><mn>2</mn></math>."
   },
   {
     "id": "maths-2de-vecteurs-0035",
@@ -343,7 +373,8 @@
       "En montrant que <math><mover><mi>AB</mi><mo>→</mo></mover><mo>=</mo><mover><mi>AC</mi><mo>→</mo></mover></math>",
       "En montrant que <math><mrow><mo>‖</mo><mover><mi>AB</mi><mo>→</mo></mover><mo>‖</mo></mrow><mo>=</mo><mrow><mo>‖</mo><mover><mi>AC</mi><mo>→</mo></mover><mo>‖</mo></mrow></math>",
       "En montrant que <math><mi>det</mi><mrow><mo>(</mo><mover><mi>AB</mi><mo>→</mo></mover><mo>\u00a0;</mo><mover><mi>AC</mi><mo>→</mo></mover><mo>)</mo></mrow><mo>=</mo><mn>1</mn></math>"
-    ]
+    ],
+    "comment": "La colinéarité de <math><mover><mi>AB</mi><mo>→</mo></mover></math> et <math><mover><mi>AC</mi><mo>→</mo></mover></math> indique que les droites <math><mrow><mo>(</mo><mi>AB</mi><mo>)</mo></mrow></math> et <math><mrow><mo>(</mo><mi>AC</mi><mo>)</mo></mrow></math> sont parallèles et ont le point <math><mi>A</mi></math> en commun : elles sont confondues."
   },
   {
     "id": "maths-2de-vecteurs-0036",
@@ -353,7 +384,8 @@
       "Non, car les distances <math><mi>AB</mi></math> et <math><mi>AC</mi></math> sont différentes",
       "Non, car <math><mi>det</mi><mrow><mo>(</mo><mover><mi>AB</mi><mo>→</mo></mover><mo>\u00a0;</mo><mover><mi>AC</mi><mo>→</mo></mover><mo>)</mo></mrow><mo>=</mo><mn>8</mn></math>",
       "Oui, car <math><mover><mi>AB</mi><mo>→</mo></mover><mo>+</mo><mover><mi>AC</mi><mo>→</mo></mover><mo>=</mo><mover><mn>0</mn><mo>→</mo></mover></math>"
-    ]
+    ],
+    "comment": "<math><mover><mi>AB</mi><mo>→</mo></mover><mrow><mo>(</mo><mn>2</mn><mo>\u00a0;</mo><mn>4</mn><mo>)</mo></mrow></math> et <math><mover><mi>AC</mi><mo>→</mo></mover><mrow><mo>(</mo><mn>4</mn><mo>\u00a0;</mo><mn>8</mn><mo>)</mo></mrow></math>, donc <math><mover><mi>AC</mi><mo>→</mo></mover><mo>=</mo><mn>2</mn><mover><mi>AB</mi><mo>→</mo></mover></math> : les points sont alignés."
   },
   {
     "id": "maths-2de-vecteurs-0037",
@@ -363,7 +395,8 @@
       "En montrant que <math><mover><mi>AB</mi><mo>→</mo></mover><mo>=</mo><mover><mi>CD</mi><mo>→</mo></mover></math> obligatoirement",
       "En montrant que <math><mover><mi>AB</mi><mo>→</mo></mover><mo>+</mo><mover><mi>CD</mi><mo>→</mo></mover><mo>=</mo><mover><mn>0</mn><mo>→</mo></mover></math> obligatoirement",
       "En montrant que <math><mrow><mo>‖</mo><mover><mi>AB</mi><mo>→</mo></mover><mo>‖</mo></mrow><mo>=</mo><mrow><mo>‖</mo><mover><mi>CD</mi><mo>→</mo></mover><mo>‖</mo></mrow></math>"
-    ]
+    ],
+    "comment": "Deux vecteurs non nuls colinéaires ont la même direction, donc les droites <math><mrow><mo>(</mo><mi>AB</mi><mo>)</mo></mrow></math> et <math><mrow><mo>(</mo><mi>CD</mi><mo>)</mo></mrow></math> sont parallèles (ou confondues)."
   },
   {
     "id": "maths-2de-vecteurs-0038",
@@ -373,15 +406,15 @@
       "Elles sont perpendiculaires",
       "Elles sont sécantes en un point unique",
       "Elles forment un angle de <math><mn>60</mn><mtext>\u00a0</mtext><mo>°</mo></math>"
-    ]
+    ],
+    "comment": "Les vecteurs <math><mover><mi>EF</mi><mo>→</mo></mover></math> et <math><mover><mi>GH</mi><mo>→</mo></mover></math> sont colinéaires (de sens contraires à cause du signe <math><mo>-</mo></math>), donc les droites sont parallèles."
   },
   {
     "id": "maths-2de-vecteurs-0039",
     "question": "Vrai ou faux\u00a0? Le vecteur nul <math><mover><mn>0</mn><mo>→</mo></mover></math> est colinéaire à tout vecteur du plan.",
     "right": "Vrai",
-    "wrong": [
-      "Faux"
-    ]
+    "wrong": ["Faux"],
+    "comment": "Pour tout vecteur <math><mover><mi>u</mi><mo>→</mo></mover></math>, on a <math><mover><mn>0</mn><mo>→</mo></mover><mo>=</mo><mn>0</mn><mo>×</mo><mover><mi>u</mi><mo>→</mo></mover></math> : <math><mover><mn>0</mn><mo>→</mo></mover></math> est donc colinéaire à n'importe quel vecteur."
   },
   {
     "id": "maths-2de-vecteurs-0040",
@@ -391,7 +424,8 @@
       "<math><mover><mi>AB</mi><mo>→</mo></mover><mo>=</mo><mover><mi>CD</mi><mo>→</mo></mover></math>",
       "<math><mover><mi>AC</mi><mo>→</mo></mover><mo>=</mo><mover><mi>BD</mi><mo>→</mo></mover></math>",
       "<math><mover><mi>AD</mi><mo>→</mo></mover><mo>=</mo><mover><mi>CB</mi><mo>→</mo></mover></math>"
-    ]
+    ],
+    "comment": "Dans le parallélogramme <math><mi>ABCD</mi></math>, les côtés opposés <math><mrow><mo>[</mo><mi>AB</mi><mo>]</mo></mrow></math> et <math><mrow><mo>[</mo><mi>CD</mi><mo>]</mo></mrow></math> sont parallèles et de même longueur, dans le même sens : <math><mover><mi>AB</mi><mo>→</mo></mover><mo>=</mo><mover><mi>DC</mi><mo>→</mo></mover></math>."
   },
   {
     "id": "maths-2de-vecteurs-0041",
@@ -401,7 +435,8 @@
       "<math><mrow><mo>(</mo><mn>8</mn><mo>\u00a0;</mo><mn>6</mn><mo>)</mo></mrow></math>",
       "<math><mrow><mo>(</mo><mn>0</mn><mo>\u00a0;</mo><mo>-</mo><mn>2</mn><mo>)</mo></mrow></math>",
       "<math><mrow><mo>(</mo><mn>4</mn><mo>\u00a0;</mo><mn>2</mn><mo>)</mo></mrow></math>"
-    ]
+    ],
+    "comment": "<math><mover><mi>AB</mi><mo>→</mo></mover><mrow><mo>(</mo><mn>3</mn><mo>\u00a0;</mo><mn>1</mn><mo>)</mo></mrow></math> et <math><mover><mi>DC</mi><mo>→</mo></mover><mo>=</mo><mover><mi>AB</mi><mo>→</mo></mover></math>, donc <math><msub><mi>x</mi><mi>D</mi></msub><mo>=</mo><mn>5</mn><mo>-</mo><mn>3</mn><mo>=</mo><mn>2</mn></math> et <math><msub><mi>y</mi><mi>D</mi></msub><mo>=</mo><mn>5</mn><mo>-</mo><mn>1</mn><mo>=</mo><mn>4</mn></math>."
   },
   {
     "id": "maths-2de-vecteurs-0042",
@@ -411,7 +446,8 @@
       "Sur le segment <math><mrow><mo>[</mo><mi>AB</mi><mo>]</mo></mrow></math>, au tiers de la longueur en partant de <math><mi>B</mi></math>",
       "À l'extérieur du segment <math><mrow><mo>[</mo><mi>AB</mi><mo>]</mo></mrow></math>, du côté de <math><mi>A</mi></math>",
       "À l'extérieur du segment <math><mrow><mo>[</mo><mi>AB</mi><mo>]</mo></mrow></math>, du côté de <math><mi>B</mi></math>"
-    ]
+    ],
+    "comment": "Le coefficient <math><mfrac><mn>1</mn><mn>3</mn></mfrac></math> est positif et compris entre <math><mn>0</mn></math> et <math><mn>1</mn></math> : <math><mi>M</mi></math> est sur <math><mrow><mo>[</mo><mi>AB</mi><mo>]</mo></mrow></math> à <math><mfrac><mn>1</mn><mn>3</mn></mfrac><mi>AB</mi></math> de <math><mi>A</mi></math>."
   },
   {
     "id": "maths-2de-vecteurs-0043",
@@ -421,7 +457,8 @@
       "<math><mover><mi>MB</mi><mo>→</mo></mover><mo>=</mo><mo>-</mo><mover><mi>AB</mi><mo>→</mo></mover></math>",
       "<math><mover><mi>MB</mi><mo>→</mo></mover><mo>=</mo><mo>-</mo><mn>3</mn><mover><mi>AB</mi><mo>→</mo></mover></math>",
       "<math><mover><mi>MB</mi><mo>→</mo></mover><mo>=</mo><mover><mi>AB</mi><mo>→</mo></mover></math>"
-    ]
+    ],
+    "comment": "Par Chasles : <math><mover><mi>MB</mi><mo>→</mo></mover><mo>=</mo><mover><mi>MA</mi><mo>→</mo></mover><mo>+</mo><mover><mi>AB</mi><mo>→</mo></mover><mo>=</mo><mn>2</mn><mover><mi>AB</mi><mo>→</mo></mover><mo>+</mo><mover><mi>AB</mi><mo>→</mo></mover><mo>=</mo><mn>3</mn><mover><mi>AB</mi><mo>→</mo></mover></math>."
   },
   {
     "id": "maths-2de-vecteurs-0044",
@@ -431,7 +468,8 @@
       "<math><mover><mi>u</mi><mo>→</mo></mover><mo>-</mo><mn>8</mn><mover><mi>v</mi><mo>→</mo></mover></math>",
       "<math><mover><mi>u</mi><mo>→</mo></mover><mo>-</mo><mn>4</mn><mover><mi>v</mi><mo>→</mo></mover></math>",
       "<math><mn>5</mn><mover><mi>u</mi><mo>→</mo></mover><mo>+</mo><mn>8</mn><mover><mi>v</mi><mo>→</mo></mover></math>"
-    ]
+    ],
+    "comment": "On développe : <math><mn>3</mn><mover><mi>u</mi><mo>→</mo></mover><mo>-</mo><mn>2</mn><mover><mi>u</mi><mo>→</mo></mover><mo>+</mo><mn>8</mn><mover><mi>v</mi><mo>→</mo></mover><mo>=</mo><mover><mi>u</mi><mo>→</mo></mover><mo>+</mo><mn>8</mn><mover><mi>v</mi><mo>→</mo></mover></math> (attention au signe <math><mo>+</mo></math> devant <math><mn>8</mn><mover><mi>v</mi><mo>→</mo></mover></math>)."
   },
   {
     "id": "maths-2de-vecteurs-0045",
@@ -441,7 +479,8 @@
       "Une masse en kilogrammes",
       "Une température en degrés Celsius",
       "Une durée en secondes"
-    ]
+    ],
+    "comment": "Une force ou une vitesse possèdent une direction, un sens et une intensité (norme), contrairement à une masse, une température ou une durée."
   },
   {
     "id": "maths-2de-vecteurs-0046",
@@ -451,7 +490,8 @@
       "La translation de vecteur <math><mover><mi>u</mi><mo>→</mo></mover><mo>-</mo><mover><mi>v</mi><mo>→</mo></mover></math>",
       "La translation de vecteur nul",
       "Une rotation d'angle <math><mn>90</mn><mtext>\u00a0</mtext><mo>°</mo></math>"
-    ]
+    ],
+    "comment": "Enchaîner deux translations de vecteurs <math><mover><mi>u</mi><mo>→</mo></mover></math> et <math><mover><mi>v</mi><mo>→</mo></mover></math> revient à appliquer la translation de vecteur somme <math><mover><mi>u</mi><mo>→</mo></mover><mo>+</mo><mover><mi>v</mi><mo>→</mo></mover></math>."
   },
   {
     "id": "maths-2de-vecteurs-0047",
@@ -461,15 +501,15 @@
       "<math><mrow><mo>‖</mo><mover><mi>i</mi><mo>→</mo></mover><mo>‖</mo></mrow><mo>=</mo><mn>0</mn></math> et <math><mrow><mo>‖</mo><mover><mi>j</mi><mo>→</mo></mover><mo>‖</mo></mrow><mo>=</mo><mn>0</mn></math>",
       "<math><mrow><mo>‖</mo><mover><mi>i</mi><mo>→</mo></mover><mo>‖</mo></mrow><mo>=</mo><mn>1</mn></math> et <math><mrow><mo>‖</mo><mover><mi>j</mi><mo>→</mo></mover><mo>‖</mo></mrow><mo>=</mo><mn>2</mn></math>",
       "Elles peuvent prendre n'importe quelle valeur"
-    ]
+    ],
+    "comment": "Dans « orthonormée », le terme « normée » signifie justement que les vecteurs de base sont unitaires (leur norme vaut <math><mn>1</mn></math>)."
   },
   {
     "id": "maths-2de-vecteurs-0048",
     "question": "Vrai ou faux\u00a0? Si <math><mrow><mo>‖</mo><mover><mi>AB</mi><mo>→</mo></mover><mo>‖</mo></mrow><mo>=</mo><mrow><mo>‖</mo><mover><mi>CD</mi><mo>→</mo></mover><mo>‖</mo></mrow></math>, alors on a nécessairement <math><mover><mi>AB</mi><mo>→</mo></mover><mo>=</mo><mover><mi>CD</mi><mo>→</mo></mover></math>.",
     "right": "Faux",
-    "wrong": [
-      "Vrai"
-    ]
+    "wrong": ["Vrai"],
+    "comment": "Deux vecteurs peuvent avoir la même norme (la même longueur) sans avoir la même direction ni le même sens."
   },
   {
     "id": "maths-2de-vecteurs-0049",
@@ -479,7 +519,8 @@
       "<math><mover><mn>0</mn><mo>→</mo></mover></math>",
       "<math><mover><mi>AB</mi><mo>→</mo></mover></math>",
       "<math><mfrac><mn>1</mn><mn>2</mn></mfrac><mover><mi>MI</mi><mo>→</mo></mover></math>"
-    ]
+    ],
+    "comment": "Avec la relation de Chasles : <math><mover><mi>MA</mi><mo>→</mo></mover><mo>+</mo><mover><mi>MB</mi><mo>→</mo></mover><mo>=</mo><mo>(</mo><mover><mi>MI</mi><mo>→</mo></mover><mo>+</mo><mover><mi>IA</mi><mo>→</mo></mover><mo>)</mo><mo>+</mo><mo>(</mo><mover><mi>MI</mi><mo>→</mo></mover><mo>+</mo><mover><mi>IB</mi><mo>→</mo></mover><mo>)</mo><mo>=</mo><mn>2</mn><mover><mi>MI</mi><mo>→</mo></mover></math> car <math><mover><mi>IA</mi><mo>→</mo></mover><mo>+</mo><mover><mi>IB</mi><mo>→</mo></mover><mo>=</mo><mover><mn>0</mn><mo>→</mo></mover></math>."
   },
   {
     "id": "maths-2de-vecteurs-0050",
@@ -489,6 +530,7 @@
       "<math><mover><mi>MM'</mi><mo>→</mo></mover><mo>=</mo><mi>k</mi><mover><mi>OM</mi><mo>→</mo></mover></math>",
       "<math><mover><mi>OM</mi><mo>→</mo></mover><mo>=</mo><mi>k</mi><mover><mi>OM'</mi><mo>→</mo></mover></math>",
       "<math><mover><mi>OM'</mi><mo>→</mo></mover><mo>=</mo><mover><mi>OM</mi><mo>→</mo></mover><mo>+</mo><mi>k</mi></math>"
-    ]
+    ],
+    "comment": "C'est la définition vectorielle de l'homothétie : les vecteurs partent tous les deux du centre <math><mi>O</mi></math>, et la distance à <math><mi>O</mi></math> est multipliée par <math><mrow><mo>|</mo><mi>k</mi><mo>|</mo></mrow></math>."
   }
 ]

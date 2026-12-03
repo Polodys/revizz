@@ -7,7 +7,8 @@
       "Uniquement dans un milieu opaque",
       "Uniquement à la surface d'un miroir",
       "Uniquement dans le verre"
-    ]
+    ],
+    "comment": "C'est le principe de propagation rectiligne de la lumière dans un milieu transparent et homogène (comme l'air ou le vide)."
   },
   {
     "id": "pc-2de-vision-0002",
@@ -17,7 +18,8 @@
       "<math><mn>340</mn><mtext>\u00a0m/s</mtext></math>",
       "<math><mn>3,00</mn><mo>×</mo><msup><mn>10</mn><mn>5</mn></msup><mtext>\u00a0m/s</mtext></math>",
       "<math><mn>1,50</mn><mo>×</mo><msup><mn>10</mn><mn>8</mn></msup><mtext>\u00a0km/s</mtext></math>"
-    ]
+    ],
+    "comment": "La célérité <math><mi>c</mi></math> vaut environ <math><mn>3,00</mn><mo>×</mo><msup><mn>10</mn><mn>8</mn></msup><mtext>\u00a0m/s</mtext></math> (soit <math><mn>300\u00a0000\u00a0km/s</mtext></math>). <math><mn>340\u00a0m/s</mn></math> est l'ordre de grandeur de la vitesse du son dans l'air."
   },
   {
     "id": "pc-2de-vision-0003",
@@ -27,7 +29,8 @@
       "Un rayonnement composé de toutes les couleurs de l'arc-en-ciel",
       "Un rayonnement invisible dans le vide",
       "Un rayonnement réfléchi par une surface matte"
-    ]
+    ],
+    "comment": "«\u00a0Mono\u00a0» signifie un seul : un rayonnement monochromatique possède une unique longueur d'onde dans le vide."
   },
   {
     "id": "pc-2de-vision-0004",
@@ -37,7 +40,8 @@
       "De <math><mn>1</mn><mtext>\u00a0nm</mtext></math> à <math><mn>10</mn><mtext>\u00a0nm</mtext></math>",
       "De <math><mn>1</mn><mtext>\u00a0mm</mtext></math> à <math><mn>1</mn><mtext>\u00a0m</mtext></math>",
       "De <math><mn>800</mn><mtext>\u00a0nm</mtext></math> à <math><mn>2\u00a0000</mn><mtext>\u00a0nm</mtext></math>"
-    ]
+    ],
+    "comment": "L'œil humain perçoit les longueurs d'onde d'environ <math><mn>400\u00a0nm</mn></math> (violet) à <math><mn>800\u00a0nm</mn></math> (rouge) ; en dessous c'est l'ultraviolet, au-dessus l'infrarouge."
   },
   {
     "id": "pc-2de-vision-0005",
@@ -47,7 +51,8 @@
       "Un spectre uniquement composé de raies d'émission",
       "Un spectre uniquement composé de raies d'absorption",
       "Un spectre formé d'une seule raie fine"
-    ]
+    ],
+    "comment": "Tout corps chaud (solide, liquide ou gaz sous pression) émet un spectre continu sans interruption de couleur."
   },
   {
     "id": "pc-2de-vision-0006",
@@ -57,7 +62,8 @@
       "Il se déplace vers les grandes longueurs d'onde et l'intensité du rayonnement émis augmente",
       "Il devient un spectre de raies",
       "Il se déplace vers les grandes longueurs d'onde et l'intensité du rayonnement émis diminue"
-    ]
+    ],
+    "comment": "Quand la température monte, l'émission est plus intense et la longueur d'onde maximale diminue (la couleur vire du rouge vers le blanc puis le bleu)."
   },
   {
     "id": "pc-2de-vision-0007",
@@ -67,13 +73,15 @@
       "Un dégradé continu de toutes les couleurs visibles",
       "Un spectre obtenu uniquement avec la lumière du Soleil",
       "Un spectre sans longueur d'onde définie"
-    ]
+    ],
+    "comment": "Les gaz excités émettent seulement certaines longueurs d'onde précises, visibles sous forme de raies lumineuses sur fond noir."
   },
   {
     "id": "pc-2de-vision-0008",
     "question": "Vrai ou faux\u00a0? Deux éléments chimiques différents émettent exactement le même spectre de raies d'émission.",
     "right": "Faux",
-    "wrong": ["Vrai"]
+    "wrong": ["Vrai"],
+    "comment": "Chaque élément chimique possède un spectre de raies qui lui est propre : c'est une véritable «\u00a0carte d'identité\u00a0» permettant de l'identifier."
   },
   {
     "id": "pc-2de-vision-0009",
@@ -83,7 +91,8 @@
       "Par rapport à la surface de séparation elle-même",
       "Par rapport à l'axe optique d'une lentille",
       "Par rapport au rayon réfléchi uniquement"
-    ]
+    ],
+    "comment": "Par convention, les angles d'incidence et de réfraction sont toujours mesurés entre le rayon et la normale (droite perpendiculaire à la surface)."
   },
   {
     "id": "pc-2de-vision-0010",
@@ -93,7 +102,8 @@
       "Les rayons incident et réfléchi sont perpendiculaires entre eux, quel que soit l'angle d'incidence",
       "Les rayons incident et réfléchi sont dans deux plans perpendiculaires, avec des angles opposés",
       "Les rayons incident et réfléchi sont dans le plan d'incidence, avec un angle de réflexion toujours égal à 90\u00a0°"
-    ]
+    ],
+    "comment": "Les lois de la réflexion imposent la coplanarité (même plan d'incidence) et l'égalité des angles mesurés par rapport à la normale."
   },
   {
     "id": "pc-2de-vision-0011",
@@ -103,7 +113,8 @@
       "<math><msub><mi>n</mi><mn>1</mn></msub><mo>×</mo><msub><mi>i</mi><mn>1</mn></msub><mo>=</mo><msub><mi>n</mi><mn>2</mn></msub><mo>×</mo><msub><mi>i</mi><mn>2</mn></msub></math>",
       "<math><msub><mi>n</mi><mn>1</mn></msub><mo>×</mo><mi>cos</mi><mrow><mo>(</mo><msub><mi>i</mi><mn>1</mn></msub><mo>)</mo></mrow><mo>=</mo><msub><mi>n</mi><mn>2</mn></msub><mo>×</mo><mi>cos</mi><mrow><mo>(</mo><msub><mi>i</mi><mn>2</mn></msub><mo>)</mo></mrow></math>",
       "<math><mfrac><msub><mi>n</mi><mn>1</mn></msub><mrow><mi>sin</mi><mrow><mo>(</mo><msub><mi>i</mi><mn>1</mn></msub><mo>)</mo></mrow></mrow></mfrac><mo>=</mo><msub><mi>n</mi><mn>2</mn></msub><mo>×</mo><mi>sin</mi><mrow><mo>(</mo><msub><mi>i</mi><mn>2</mn></msub><mo>)</mo></mrow></math>"
-    ]
+    ],
+    "comment": "La relation de Snell-Descartes relie les indices de réfraction et les sinus des angles : <math><msub><mi>n</mi><mn>1</mn></msub><mi>sin</mi><mo>(</mo><msub><mi>i</mi><mn>1</mn></msub><mo>)</mo><mo>=</mo><msub><mi>n</mi><mn>2</mn></msub><mi>sin</mi><mo>(</mo><msub><mi>i</mi><mn>2</mn></msub><mo>)</mo></math>."
   },
   {
     "id": "pc-2de-vision-0012",
@@ -113,13 +124,15 @@
       "<math><mi>n</mi><mo>≈</mo><mn>0,00</mn></math>",
       "<math><mi>n</mi><mo>≈</mo><mn>1,50</mn></math>",
       "<math><mi>n</mi><mo>≈</mo><mn>3,00</mn></math>"
-    ]
+    ],
+    "comment": "Par définition, <math><mi>n</mi><mo>=</mo><mn>1,00</mn></math> dans le vide et vaut environ <math><mn>1,00</mn></math> dans l'air aux conditions usuelles."
   },
   {
     "id": "pc-2de-vision-0013",
     "question": "Vrai ou faux\u00a0? Dans les milieux transparents usuels étudiés en optique dans le domaine visible (air, eau, verre), l'indice de réfraction est supérieur ou égal à 1.",
     "right": "Vrai",
-    "wrong": ["Faux"]
+    "wrong": ["Faux"],
+    "comment": "Comme <math><mi>n</mi><mo>=</mo><mfrac><mi>c</mi><mi>v</mi></mfrac></math> et que la lumière va au plus vite dans le vide (<math><mi>v</mi><mo>≤</mo><mi>c</mi></math>), on a toujours <math><mi>n</mi><mo>≥</mo><mn>1</mn></math>."
   },
   {
     "id": "pc-2de-vision-0014",
@@ -129,7 +142,8 @@
       "<math><msub><mi>i</mi><mn>2</mn></msub><mo>&gt;</mo><msub><mi>i</mi><mn>1</mn></msub></math> (le rayon s'écarte de la normale)",
       "<math><msub><mi>i</mi><mn>2</mn></msub><mo>=</mo><msub><mi>i</mi><mn>1</mn></msub></math>",
       "<math><msub><mi>i</mi><mn>2</mn></msub><mo>=</mo><mn>0</mn><mtext>\u00a0°</mtext></math>"
-    ]
+    ],
+    "comment": "Comme <math><msub><mi>n</mi><mn>2</mn></msub><mo>&gt;</mo><msub><mi>n</mi><mn>1</mn></msub></math>, on a <math><mi>sin</mi><mo>(</mo><msub><mi>i</mi><mn>2</mn></msub><mo>)</mo><mo>&lt;</mo><mi>sin</mi><mo>(</mo><msub><mi>i</mi><mn>1</mn></msub><mo>)</mo></math>, donc <math><msub><mi>i</mi><mn>2</mn></msub><mo>&lt;</mo><msub><mi>i</mi><mn>1</mn></msub></math> : le rayon se rapproche de la normale."
   },
   {
     "id": "pc-2de-vision-0015",
@@ -139,7 +153,8 @@
       "L'absorption totale de toutes les couleurs sauf le vert",
       "La réflexion spéculaire sur une face plane",
       "L'augmentation de la vitesse de la lumière dans le verre"
-    ]
+    ],
+    "comment": "Chaque couleur n'est pas déviée du même angle car l'indice de réfraction du verre varie légèrement selon la longueur d'onde."
   },
   {
     "id": "pc-2de-vision-0016",
@@ -149,7 +164,8 @@
       "La lumière rouge",
       "Elles sont déviées exactement du même angle",
       "Aucune des deux n'est déviée"
-    ]
+    ],
+    "comment": "L'indice du verre est plus grand pour les courtes longueurs d'onde : la lumière bleue est donc plus déviée que la lumière rouge."
   },
   {
     "id": "pc-2de-vision-0017",
@@ -159,7 +175,8 @@
       "Par un trait vertical muni de deux pointes de flèches dirigées vers le centre",
       "Par un trait vertical terminé par deux cercles pleins",
       "Par deux traits verticaux parallèles en pointillés"
-    ]
+    ],
+    "comment": "Le symbole d'une lentille convergente comporte des pointes orientées vers l'extérieur (à l'image de ses bords plus minces que le centre)."
   },
   {
     "id": "pc-2de-vision-0018",
@@ -169,7 +186,8 @@
       "Le foyer image, noté <math><mi>F'</mi></math>",
       "Le foyer objet, noté <math><mi>F</mi></math>",
       "La distance focale"
-    ]
+    ],
+    "comment": "Le centre optique <math><mi>O</mi></math> est le centre de la lentille, situé sur l'axe optique."
   },
   {
     "id": "pc-2de-vision-0019",
@@ -179,7 +197,8 @@
       "Il passe par le foyer image <math><mi>F'</mi></math>",
       "Il ressort parallèle à l'axe optique",
       "Il est réfléchi vers la source"
-    ]
+    ],
+    "comment": "Tout rayon passant par le centre optique <math><mi>O</mi></math> d'une lentille mince traverse celle-ci sans être dévié."
   },
   {
     "id": "pc-2de-vision-0020",
@@ -189,7 +208,8 @@
       "Il passe par le foyer objet <math><mi>F</mi></math> après la lentille",
       "Il n'est pas dévié",
       "Il ressort perpendiculaire à l'axe optique"
-    ]
+    ],
+    "comment": "Un faisceau incident parallèle à l'axe optique converge au foyer image <math><mi>F'</mi></math> : c'est la définition même de <math><mi>F'</mi></math>."
   },
   {
     "id": "pc-2de-vision-0021",
@@ -199,7 +219,8 @@
       "Il n'est pas dévié",
       "Il passe par le foyer image <math><mi>F'</mi></math>",
       "Il est renvoyé vers <math><mi>F</mi></math>"
-    ]
+    ],
+    "comment": "Par retour inverse de la lumière, un rayon passant par le foyer objet <math><mi>F</mi></math> ressort parallèle à l'axe optique."
   },
   {
     "id": "pc-2de-vision-0022",
@@ -209,7 +230,8 @@
       "La hauteur de l'image formée sur l'écran",
       "Le diamètre de la lentille",
       "La distance entre l'objet et l'écran"
-    ]
+    ],
+    "comment": "La distance focale image est la distance positive <math><mi>O</mi><msup><mi>F</mi><mo>'</mo></msup></math> (souvent notée <math><msup><mi>f</mi><mo>'</mo></msup></math>)."
   },
   {
     "id": "pc-2de-vision-0023",
@@ -219,7 +241,8 @@
       "<math><mi>γ</mi><mo>=</mo><mover><msup><mi>A'B'</mi><mo>¯</mo></mover></math><mo>-</mo><mover><msup><mi>AB</mi><mo>¯</mo></mover></math></math>",
       "<math><mi>γ</mi><mo>=</mo><mover><msup><mi>OA'</mi><mo>¯</mo></mover></math><mo>+</mo><mover><msup><mi>OA</mi><mo>¯</mo></mover></math></math>",
       "<math><mi>γ</mi><mo>=</mo><mfrac><mover><msup><mi>AB</mi><mo>¯</mo></mover></math><mover><msup><mi>A'B'</mi><mo>¯</mo></mover></math></math>"
-    ]
+    ],
+    "comment": "Le grandissement est le rapport entre la taille de l'image et celle de l'objet (avec signes algébriques pour indiquer le sens)."
   },
   {
     "id": "pc-2de-vision-0024",
@@ -229,7 +252,8 @@
       "<math><mi>γ</mi><mo>=</mo><mfrac><mrow><mi>A</mi><mi>B</mi></mrow><mrow><msup><mi>A</mi><mo>'</mo></msup><msup><mi>B</mi><mo>'</mo></msup></mrow></mfrac></math>",
       "<math><mi>γ</mi><mo>=</mo><msup><mi>A</mi><mo>'</mo></msup><msup><mi>B</mi><mo>'</mo></msup><mo>×</mo><mi>A</mi><mi>B</mi></math>",
       "<math><mi>γ</mi><mo>=</mo><msup><mi>A</mi><mo>'</mo></msup><msup><mi>B</mi><mo>'</mo></msup><mo>−</mo><mi>A</mi><mi>B</mi></math>"
-    ]
+    ],
+    "comment": "En grandeur (sans signe), le grandissement correspond au quotient de la taille de l'image par la taille de l'objet."
   },
   {
     "id": "pc-2de-vision-0025",
@@ -239,7 +263,8 @@
       "Par un miroir plan et un prisme",
       "Par une lentille divergente sans écran",
       "Par un simple filtre coloré"
-    ]
+    ],
+    "comment": "Dans le modèle de l'œil réduit, le système optique (cornée + cristallin) est assimilé à une lentille convergente et la rétine joue le rôle d'écran."
   },
   {
     "id": "pc-2de-vision-0026",
@@ -249,13 +274,15 @@
       "Devant la rétine systématiquement",
       "Derrière la rétine systématiquement",
       "Au niveau de l'iris"
-    ]
+    ],
+    "comment": "Une vision est nette lorsque les rayons lumineux convergent exactement sur la rétine."
   },
   {
     "id": "pc-2de-vision-0027",
     "question": "Vrai ou faux\u00a0? On peut recueillir une image réelle sur un écran.",
     "right": "Vrai",
-    "wrong": ["Faux"]
+    "wrong": ["Faux"],
+    "comment": "Une image réelle se forme là où les rayons lumineux convergent effectivement : on peut donc la recueillir sur un écran."
   },
   {
     "id": "pc-2de-vision-0028",
@@ -265,7 +292,8 @@
       "Le théorème de Pythagore uniquement",
       "La relation de Chasles",
       "Le théorème d'Al-Kashi"
-    ]
+    ],
+    "comment": "Les rayons passant par <math><mi>O</mi></math> et les droites parallèles à l'axe optique forment des configurations de Thalès permettant de relier tailles et positions."
   },
   {
     "id": "pc-2de-vision-0029",
@@ -275,7 +303,8 @@
       "<math><mn>33</mn><mtext>\u00a0°</mtext></math>",
       "<math><mn>90</mn><mtext>\u00a0°</mtext></math>",
       "<math><mn>45</mn><mtext>\u00a0°</mtext></math>"
-    ]
+    ],
+    "comment": "Si <math><msub><mi>i</mi><mn>1</mn></msub><mo>=</mo><mn>0</mn><mtext>\u00a0°</mtext></math>, alors <math><mi>sin</mi><mo>(</mo><msub><mi>i</mi><mn>2</mn></msub><mo>)</mo><mo>=</mo><mn>0</mn></math> : le rayon arrive perpendiculairement à la surface et n'est pas dévié (<math><msub><mi>i</mi><mn>2</mn></msub><mo>=</mo><mn>0</mn><mtext>\u00a0°</mtext></math>)."
   },
   {
     "id": "pc-2de-vision-0030",
@@ -285,13 +314,15 @@
       "<math><mn>0,27</mn></math>",
       "<math><mn>1,90</mn></math>",
       "<math><mn>0,15</mn></math>"
-    ]
+    ],
+    "comment": "D'après <math><msub><mi>n</mi><mn>1</mn></msub><mi>sin</mi><mo>(</mo><msub><mi>i</mi><mn>1</mn></msub><mo>)</mo><mo>=</mo><msub><mi>n</mi><mn>2</mn></msub><mi>sin</mi><mo>(</mo><msub><mi>i</mi><mn>2</mn></msub><mo>)</mo></math>, on a <math><mn>1,00</mn><mo>×</mo><mi>sin</mi><mo>(</mo><msub><mi>i</mi><mn>1</mn></msub><mo>)</mo><mo>=</mo><mn>1,50</mn><mo>×</mo><mn>0,40</mn><mo>=</mo><mn>0,60</mn></math>."
   },
   {
     "id": "pc-2de-vision-0031",
     "question": "Quel dispositif optique, en plus du prisme, permet de décomposer une lumière polychromatique en ses différentes radiations ?",
     "right": "Un réseau",
-    "wrong": ["Une lentille convergente", "Un miroir plan", "Un diaphragme"]
+    "wrong": ["Une lentille convergente", "Un miroir plan", "Un diaphragme"],
+    "comment": "Un réseau de diffraction (comme un prisme) sépare les différentes longueurs d'onde d'une lumière polychromatique."
   },
   {
     "id": "pc-2de-vision-0032",
@@ -301,13 +332,15 @@
       "<math><mn>1</mn><mtext>\u00a0nm</mtext><mo>=</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>3</mn></mrow></msup><mtext>\u00a0m</mtext></math>",
       "<math><mn>1</mn><mtext>\u00a0nm</mtext><mo>=</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>6</mn></mrow></msup><mtext>\u00a0m</mtext></math>",
       "<math><mn>1</mn><mtext>\u00a0nm</mtext><mo>=</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>12</mn></mrow></msup><mtext>\u00a0m</mtext></math>"
-    ]
+    ],
+    "comment": "Le préfixe «\u00a0nano\u00a0» correspond au facteur <math><msup><mn>10</mn><mrow><mo>-</mo><mn>9</mn></mrow></msup></math> : <math><mn>1\u00a0nm</mn><mo>=</mo><mn>0,000\u00a0000\u00a001\u00a0m</mn></math>."
   },
   {
     "id": "pc-2de-vision-0033",
     "question": "Vrai ou faux\u00a0? La lumière blanche est un rayonnement monochromatique.",
     "right": "Faux",
-    "wrong": ["Vrai"]
+    "wrong": ["Vrai"],
+    "comment": "La lumière blanche est polychromatique : elle résulte de la superposition d'une infinité de radiations monochromatiques."
   },
   {
     "id": "pc-2de-vision-0034",
@@ -317,7 +350,8 @@
       "<math><mo>+</mo><mn>3,0</mn></math>",
       "<math><mo>-</mo><mfrac><mn>1</mn><mn>3</mn></mfrac></math>",
       "<math><mn>4,0</mn></math>"
-    ]
+    ],
+    "comment": "L'image est trois fois plus grande (<math><mfrac><mn>6,0</mn><mn>2,0</mn></mfrac><mo>=</mo><mn>3,0</mn></math>) et renversée par rapport à l'objet, d'où le signe négatif : <math><mi>γ</mi><mo>=</mo><mo>-</mo><mn>3,0</mn></math>."
   },
   {
     "id": "pc-2de-vision-0035",
@@ -327,6 +361,7 @@
       "La lumière se propage plus vite dans le milieu transparent que dans le vide",
       "La vitesse est identique dans tous les milieux transparents",
       "La lumière s'arrête totalement dès qu'elle entre dans le milieu"
-    ]
+    ],
+    "comment": "Comme <math><mi>n</mi><mo>&gt;</mo><mn>1</mn></math>, la relation <math><mi>v</mi><mo>=</mo><mfrac><mi>c</mi><mi>n</mi></mfrac></math> montre que la vitesse <math><mi>v</mi></math> dans le milieu est inférieure à <math><mi>c</mi></math>."
   }
 ]

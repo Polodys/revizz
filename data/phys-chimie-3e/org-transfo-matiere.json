@@ -7,33 +7,36 @@
       "De protons et d'électrons",
       "De neutrons et d'électrons",
       "D'électrons uniquement"
-    ]
+    ],
+    "comment": "Le noyau central regroupe les protons (chargés +) et les neutrons (neutres) ; les électrons gravitent autour."
   },
   {
     "id": "phys-chimie-3e-orga-transfo-matiere-0002",
     "question": "Quelle est la charge électrique d'un électron\u00a0?",
     "right": "Négative",
-    "wrong": ["Positive", "Neutre", "Variable"]
+    "wrong": ["Positive", "Neutre", "Variable"],
+    "comment": "Un électron porte une charge électrique négative (une charge élémentaire négative)."
   },
   {
     "id": "phys-chimie-3e-orga-transfo-matiere-0003",
     "question": "Quelle est la charge électrique globale d'un atome\u00a0?",
     "right": "Neutre",
-    "wrong": ["Positive", "Négative", "Dépend de la température"]
+    "wrong": ["Positive", "Négative", "Dépend de la température"],
+    "comment": "Un atome possède autant d'électrons (charges -) que de protons (charges +) : il est électriquement neutre."
   },
   {
     "id": "phys-chimie-3e-orga-transfo-matiere-0004",
-    "question":
-      "Comment appelle-t-on un atome qui a gagné un ou plusieurs électrons\u00a0?",
+    "question": "Comment appelle-t-on un atome qui a gagné un ou plusieurs électrons\u00a0?",
     "right": "Un anion",
-    "wrong": ["Un cation", "une molécule", "Un isotope"]
+    "wrong": ["Un cation", "une molécule", "Un isotope"],
+    "comment": "En gagnant des électrons (-), l'ion devient négatif : c'est un anion."
   },
   {
     "id": "phys-chimie-3e-orga-transfo-matiere-0005",
-    "question":
-      "Comment appelle-t-on un atome qui a perdu un ou plusieurs électrons\u00a0?",
+    "question": "Comment appelle-t-on un atome qui a perdu un ou plusieurs électrons\u00a0?",
     "right": "Un cation",
-    "wrong": ["Un anion", "Un électron", "Un neutron"]
+    "wrong": ["Un anion", "Un électron", "Un neutron"],
+    "comment": "En perdant des électrons (-), l'ion a un excès de charges + : c'est un cation."
   },
   {
     "id": "phys-chimie-3e-orga-transfo-matiere-0006",
@@ -43,7 +46,8 @@
       "<math><msup><mi>Cl</mi><mo>+</mo></msup></math>",
       "<math><msup><mi>Na</mi><mo>+</mo></msup></math>",
       "<math><msup><mi>C</mi><mo>-</mo></msup></math>"
-    ]
+    ],
+    "comment": "L'atome de chlore Cl gagne un électron pour former l'ion chlorure Cl⁻."
   },
   {
     "id": "phys-chimie-3e-orga-transfo-matiere-0007",
@@ -53,41 +57,44 @@
       "L'ion hydroxyde <math><msup><mi>OH</mi><mo>-</mo></msup></math>",
       "L'ion sodium <math><msup><mi>Na</mi><mo>+</mo></msup></math>",
       "L'ion cuivre <math><msup><mi>Cu</mi><mrow><mn>2</mn><mo>+</mo></mrow></msup></math>"
-    ]
+    ],
+    "comment": "Plus la concentration en ions hydrogène H⁺ est élevée, plus la solution est acide (pH bas)."
   },
   {
     "id": "phys-chimie-3e-orga-transfo-matiere-0008",
     "question": "Une solution dont le pH est égal à 7 est dite...\u00a0?",
     "right": "Neutre",
-    "wrong": ["Acide", "Basique", "Concentrée"]
+    "wrong": ["Acide", "Basique", "Concentrée"],
+    "comment": "À 25 °C, un pH égal à 7 caractérise une solution neutre (comme l'eau pure)."
   },
   {
     "id": "phys-chimie-3e-orga-transfo-matiere-0009",
     "question": "Une solution dont le pH est inférieur à 7 est dite...\u00a0?",
     "right": "Acide",
-    "wrong": ["Basique", "Neutre", "Alcaline"]
+    "wrong": ["Basique", "Neutre", "Alcaline"],
+    "comment": "Un pH compris entre 0 et 7 (strictement inférieur à 7) correspond à une solution acide."
   },
   {
     "id": "phys-chimie-3e-orga-transfo-matiere-0010",
-    "question":
-      "Que se passe-t-il pour le pH d'une solution acide lorsqu'on la dilue en ajoutant de l'eau\u00a0?",
+    "question": "Que se passe-t-il pour le pH d'une solution acide lorsqu'on la dilue en ajoutant de l'eau\u00a0?",
     "right": "Il augmente et se rapproche de 7",
     "wrong": [
       "Il diminue et se rapproche de 0",
       "Il reste strictement identique",
       "Il dépasse immédiatement 14"
-    ]
+    ],
+    "comment": "Diluer un acide diminue son acidité : le pH monte et tend vers 7 sans jamais le dépasser."
   },
   {
     "id": "phys-chimie-3e-orga-transfo-matiere-0011",
-    "question":
-      "Quel test permet d'identifier la présence de dioxyde de carbone (<math><msub><mi>CO</mi><mn>2</mn></msub></math>)\u00a0?",
+    "question": "Quel test permet d'identifier la présence de dioxyde de carbone (<math><msub><mi>CO</mi><mn>2</mn></msub></math>)\u00a0?",
     "right": "L'eau de chaux qui se trouble",
     "wrong": [
       "La détonation au contact d'une flamme",
       "Le sulfate de cuivre anhydre qui bleuit",
       "La réinflammation d'une buchette incandescente"
-    ]
+    ],
+    "comment": "Au contact du dioxyde de carbone CO₂, l'eau de chaux limpide se trouble (précipité blanc)."
   },
   {
     "id": "phys-chimie-3e-orga-transfo-matiere-0012",
@@ -97,36 +104,37 @@
       "L'eau de chaux qui se trouble",
       "Le papier pH qui devient rouge",
       "La liqueur de Fehling qui rougit"
-    ]
+    ],
+    "comment": "Blanc à l'état anhydre, le sulfate de cuivre devient bleu en présence d'eau."
   },
   {
     "id": "phys-chimie-3e-orga-transfo-matiere-0013",
-    "question":
-      "Quel réactif forme un précipité bleu en présence d'ions cuivre II (<math><msup><mi>Cu</mi><mrow><mn>2</mn><mo>+</mo></mrow></msup></math>)\u00a0?",
+    "question": "Quel réactif forme un précipité bleu en présence d'ions cuivre II (<math><msup><mi>Cu</mi><mrow><mn>2</mn><mo>+</mo></mrow></msup></math>)\u00a0?",
     "right": "La soude (hydroxyde de sodium)",
     "wrong": [
       "Le nitrate d'argent",
       "Le chlorure de baryum",
       "L'acide chlorhydrique"
-    ]
+    ],
+    "comment": "L'ajout de soude dans une solution contenant des ions Cu²⁺ forme un précipité bleu d'hydroxyde de cuivre."
   },
   {
     "id": "phys-chimie-3e-orga-transfo-matiere-0014",
-    "question":
-      "Quel réactif forme un précipité blanc qui noircit à la lumière en présence d'ions chlorure (<math><msup><mi>Cl</mi><mo>-</mo></msup></math>)\u00a0?",
+    "question": "Quel réactif forme un précipité blanc qui noircit à la lumière en présence d'ions chlorure (<math><msup><mi>Cl</mi><mo>-</mo></msup></math>)\u00a0?",
     "right": "Le nitrate d'argent",
-    "wrong": ["La soude", "L'eau de chaux", "Le sulfate de cuivre"]
+    "wrong": ["La soude", "L'eau de chaux", "Le sulfate de cuivre"],
+    "comment": "Le nitrate d'argent réagit avec les ions Cl⁻ pour donner un précipité blanc noircissant à la lumière."
   },
   {
     "id": "phys-chimie-3e-orga-transfo-matiere-0015",
-    "question":
-      "Lors d'une transformation chimique, que font la masse totale et le nombre d'atomes\u00a0?",
+    "question": "Lors d'une transformation chimique, que font la masse totale et le nombre d'atomes\u00a0?",
     "right": "Ils se conservent",
     "wrong": [
       "Ils augmentent",
       "Ils diminuent",
       "La masse augmente mais les atomes diminuent"
-    ]
+    ],
+    "comment": "Rien ne se perd, rien ne se crée : les atomes (en nature et en nombre) et la masse se conservent."
   },
   {
     "id": "phys-chimie-3e-orga-transfo-matiere-0016",
@@ -136,13 +144,14 @@
       "<math><msub><mi>H</mi><mn>2</mn></msub><mi>O</mi></math>",
       "<math><msub><mi>CO</mi><mn>2</mn></msub></math>",
       "<math><msub><mi>N</mi><mn>2</mn></msub></math>"
-    ]
+    ],
+    "comment": "La molécule de dioxygène est formée de deux atomes d'oxygène liés : O₂."
   },
   {
     "id": "phys-chimie-3e-orga-transfo-matiere-0017",
-    "question":
-      "Quel est l'élément chimique représenté par le symbole <math><mi>Fe</mi></math>\u00a0?",
+    "question": "Quel est l'élément chimique représenté par le symbole <math><mi>Fe</mi></math>\u00a0?",
     "right": "Le fer",
-    "wrong": ["Le fluor", "Le francium", "Le phosphore"]
+    "wrong": ["Le fluor", "Le francium", "Le phosphore"],
+    "comment": "Fe est le symbole chimique du fer (F pour le fluor, Fr pour le francium, P pour le phosphore)."
   }
 ]

@@ -7,7 +7,8 @@
       "<math><mn>4</mn></math> (soit <math><mn>400</mn><mtext> %</mtext></math>)",
       "<math><mn>0,10</mn></math> (soit <math><mn>10</mn><mtext> %</mtext></math>)",
       "<math><mn>0,40</mn></math> (soit <math><mn>40</mn><mtext> %</mtext></math>)"
-    ]
+    ],
+    "comment": "Fréquence = effectif de la valeur ÷ effectif total = <math><mfrac><mn>10</mn><mn>40</mn></mfrac><mo>=</mo><mn>0,25</mn></math>, soit <math><mn>25</mn><mtext> %</mtext></math>."
   },
   {
     "id": "maths-3e-donnees-fonctions-0002",
@@ -17,7 +18,8 @@
       "L'effectif total de la série",
       "<math><mn>0</mn></math>",
       "<math><mn>0,5</mn></math> (ou <math><mn>50</mn><mtext> %</mtext></math>)"
-    ]
+    ],
+    "comment": "En additionnant toutes les parts d'une série complète, on retrouve le tout : <math><mn>1</mn></math> sous forme décimale ou <math><mn>100</mn><mtext> %</mtext></math>."
   },
   {
     "id": "maths-3e-donnees-fonctions-0003",
@@ -27,7 +29,8 @@
       "<math><mn>13,5</mn></math>",
       "<math><mn>9</mn></math>",
       "<math><mn>14</mn></math>"
-    ]
+    ],
+    "comment": "Moyenne = <math><mfrac><mrow><mn>8</mn><mo>+</mo><mn>12</mn><mo>+</mo><mn>15</mn><mo>+</mo><mn>17</mn></mrow><mn>4</mn></mfrac><mo>=</mo><mfrac><mn>52</mn><mn>4</mn></mfrac><mo>=</mo><mn>13</mn></math>."
   },
   {
     "id": "maths-3e-donnees-fonctions-0004",
@@ -37,7 +40,8 @@
       "<math><mn>2</mn></math>",
       "<math><mn>13,4</mn></math>",
       "<math><mn>14</mn></math>"
-    ]
+    ],
+    "comment": "Étendue = valeur maximale − valeur minimale = <math><mn>19</mn><mo>-</mo><mn>7</mn><mo>=</mo><mn>12</mn></math>."
   },
   {
     "id": "maths-3e-donnees-fonctions-0005",
@@ -47,7 +51,8 @@
       "<math><mn>11</mn></math>",
       "<math><mn>17</mn></math>",
       "<math><mn>12</mn></math>"
-    ]
+    ],
+    "comment": "Il y a <math><mn>5</mn></math> valeurs : la médiane est la <math><mn>3</mn><mtext>e</mtext></math> valeur, soit <math><mn>9</mn></math> (autant de valeurs avant qu'après)."
   },
   {
     "id": "maths-3e-donnees-fonctions-0006",
@@ -57,7 +62,8 @@
       "<math><mn>8</mn></math>",
       "<math><mn>12</mn></math>",
       "<math><mn>10,25</mn></math>"
-    ]
+    ],
+    "comment": "Avec <math><mn>4</mn></math> valeurs, on prend la moyenne des <math><mn>2</mn><mtext>e</mtext></math> et <math><mn>3</mn><mtext>e</mtext></math> valeurs : <math><mfrac><mrow><mn>8</mn><mo>+</mo><mn>12</mn></mrow><mn>2</mn></mfrac><mo>=</mo><mn>10</mn></math>."
   },
   {
     "id": "maths-3e-donnees-fonctions-0007",
@@ -67,17 +73,15 @@
       "<math><mn>14,5</mn></math>",
       "<math><mn>12,5</mn></math>",
       "<math><mn>16</mn></math>"
-    ]
+    ],
+    "comment": "Moyenne pondérée = <math><mfrac><mrow><mn>10</mn><mo>×</mo><mn>12</mn><mo>+</mo><mn>15</mn><mo>×</mo><mn>17</mn></mrow><mrow><mn>10</mn><mo>+</mo><mn>15</mn></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>120</mn><mo>+</mo><mn>255</mn></mrow><mn>25</mn></mfrac><mo>=</mo><mfrac><mn>375</mn><mn>25</mn></mfrac><mo>=</mo><mn>15</mn></math>."
   },
   {
     "id": "maths-3e-donnees-fonctions-0008",
     "question": "Quel indicateur statistique mesure la dispersion des valeurs d'une série\u00a0?",
     "right": "L'étendue",
-    "wrong": [
-      "La médiane",
-      "La moyenne",
-      "L'effectif total"
-    ]
+    "wrong": ["La médiane", "La moyenne", "L'effectif total"],
+    "comment": "L'étendue indique l'écart entre les valeurs extrêmes ; moyenne et médiane sont des indicateurs de position."
   },
   {
     "id": "maths-3e-donnees-fonctions-0009",
@@ -87,7 +91,8 @@
       "La <math><mn>12</mn><mtext>e</mtext></math> valeur",
       "La <math><mn>12,5</mn><mtext>e</mtext></math> valeur",
       "La <math><mn>14</mn><mtext>e</mtext></math> valeur"
-    ]
+    ],
+    "comment": "Avant la <math><mn>13</mn><mtext>e</mtext></math> valeur se trouvent <math><mn>12</mn></math> valeurs, et après se trouvent aussi <math><mn>12</mn></math> valeurs (<math><mn>12</mn><mo>+</mo><mn>1</mn><mo>+</mo><mn>12</mn><mo>=</mo><mn>25</mn></math>)."
   },
   {
     "id": "maths-3e-donnees-fonctions-0010",
@@ -97,15 +102,15 @@
       "À la moyenne de la classe",
       "À l'étendue de la série",
       "À la borne supérieure de la classe"
-    ]
+    ],
+    "comment": "À largeur (amplitude) égale, la hauteur du rectangle est directement proportionnelle à l'effectif ou à la fréquence."
   },
   {
     "id": "maths-3e-donnees-fonctions-0011",
     "question": "Vrai ou faux\u00a0? Si on ajoute <math><mn>5</mn></math> à toutes les valeurs d'une série statistique, son étendue augmente de <math><mn>5</mn></math>.",
     "right": "Faux",
-    "wrong": [
-      "Vrai"
-    ]
+    "wrong": ["Vrai"],
+    "comment": "Le max et le min augmentent tous deux de <math><mn>5</mn></math>, donc leur différence (l'étendue) reste inchangée."
   },
   {
     "id": "maths-3e-donnees-fonctions-0012",
@@ -115,7 +120,8 @@
       "<math><mn>20</mn><mo>°</mo></math>",
       "<math><mn>36</mn><mo>°</mo></math>",
       "<math><mn>18</mn><mo>°</mo></math>"
-    ]
+    ],
+    "comment": "Un cercle complet mesure <math><mn>360</mn><mo>°</mo></math> : <math><mn>20</mn><mtext> %</mtext></math> de <math><mn>360</mn><mo>°</mo></math> vaut <math><mn>0,20</mn><mo>×</mo><mn>360</mn><mo>=</mo><mn>72</mn><mo>°</mo></math>."
   },
   {
     "id": "maths-3e-donnees-fonctions-0013",
@@ -125,7 +131,8 @@
       "<math><mn>0,11</mn></math> (soit <math><mn>11</mn><mtext> %</mtext></math>)",
       "<math><mn>2,27</mn></math>",
       "<math><mn>0,25</mn></math> (soit <math><mn>25</mn><mtext> %</mtext></math>)"
-    ]
+    ],
+    "comment": "Fréquence = <math><mfrac><mn>1100</mn><mn>2500</mn></mfrac><mo>=</mo><mfrac><mn>11</mn><mn>25</mn></mfrac><mo>=</mo><mn>0,44</mn></math>, soit <math><mn>44</mn><mtext> %</mtext></math>."
   },
   {
     "id": "maths-3e-donnees-fonctions-0014",
@@ -135,7 +142,8 @@
       "<math><mo>-</mo><mn>0,35</mn></math>",
       "<math><mfrac><mn>1</mn><mrow><mn>0,35</mn></mrow></mfrac></math>",
       "<math><mn>0,35</mn></math>"
-    ]
+    ],
+    "comment": "<math><mi>P</mi><mrow><mo>(</mo><mover><mi>A</mi><mo>¯</mo></mover><mo>)</mo></mrow><mo>=</mo><mn>1</mn><mo>-</mo><mi>P</mi><mrow><mo>(</mo><mi>A</mi><mo>)</mo></mrow><mo>=</mo><mn>1</mn><mo>-</mo><mn>0,35</mn><mo>=</mo><mn>0,65</mn></math>."
   },
   {
     "id": "maths-3e-donnees-fonctions-0015",
@@ -145,7 +153,8 @@
       "<math><mn>1</mn></math>",
       "<math><mo>-</mo><mn>1</mn></math>",
       "<math><mn>0,5</mn></math>"
-    ]
+    ],
+    "comment": "Un événement impossible ne peut jamais se réaliser : sa probabilité est égale à <math><mn>0</mn></math>."
   },
   {
     "id": "maths-3e-donnees-fonctions-0016",
@@ -155,7 +164,8 @@
       "<math><mn>0</mn></math>",
       "<math><mn>10</mn></math>",
       "<math><mn>0,5</mn></math>"
-    ]
+    ],
+    "comment": "Un événement certain se réalise à coup sûr : sa probabilité est égale à <math><mn>1</mn></math>."
   },
   {
     "id": "maths-3e-donnees-fonctions-0017",
@@ -165,7 +175,8 @@
       "<math><mfrac><mn>1</mn><mn>6</mn></mfrac></math>",
       "<math><mfrac><mn>1</mn><mn>2</mn></mfrac></math>",
       "<math><mfrac><mn>2</mn><mn>3</mn></mfrac></math>"
-    ]
+    ],
+    "comment": "Les multiples de <math><mn>3</mn></math> sur le dé sont <math><mn>3</mn></math> et <math><mn>6</mn></math> (<math><mn>2</mn></math> issues sur <math><mn>6</mn></math>) : <math><mfrac><mn>2</mn><mn>6</mn></mfrac><mo>=</mo><mfrac><mn>1</mn><mn>3</mn></mfrac></math>."
   },
   {
     "id": "maths-3e-donnees-fonctions-0018",
@@ -175,7 +186,8 @@
       "<math><mfrac><mn>3</mn><mn>10</mn></mfrac></math>",
       "<math><mfrac><mn>2</mn><mn>5</mn></mfrac></math>",
       "<math><mfrac><mn>1</mn><mn>5</mn></mfrac></math>"
-    ]
+    ],
+    "comment": "Il y a <math><mn>3</mn><mo>+</mo><mn>2</mn><mo>=</mo><mn>5</mn></math> boules non bleues sur <math><mn>10</mn></math> au total : <math><mfrac><mn>5</mn><mn>10</mn></mfrac><mo>=</mo><mfrac><mn>1</mn><mn>2</mn></mfrac></math>."
   },
   {
     "id": "maths-3e-donnees-fonctions-0019",
@@ -185,7 +197,8 @@
       "<math><mfrac><mn>1</mn><mn>2</mn></mfrac></math>",
       "<math><mfrac><mn>1</mn><mn>3</mn></mfrac></math>",
       "<math><mfrac><mn>3</mn><mn>4</mn></mfrac></math>"
-    ]
+    ],
+    "comment": "Les <math><mn>4</mn></math> issues équiprobables sont (G, G), (G, F), (F, G) et (F, F) : une seule convient, soit <math><mfrac><mn>1</mn><mn>4</mn></mfrac></math>."
   },
   {
     "id": "maths-3e-donnees-fonctions-0020",
@@ -195,7 +208,8 @@
       "<math><mfrac><mn>1</mn><mn>2</mn></mfrac></math>",
       "<math><mfrac><mn>1</mn><mn>4</mn></mfrac></math>",
       "<math><mfrac><mn>2</mn><mn>3</mn></mfrac></math>"
-    ]
+    ],
+    "comment": "« Au moins une fille » est l'événement contraire de « deux garçons » : <math><mn>1</mn><mo>-</mo><mfrac><mn>1</mn><mn>4</mn></mfrac><mo>=</mo><mfrac><mn>3</mn><mn>4</mn></mfrac></math>."
   },
   {
     "id": "maths-3e-donnees-fonctions-0021",
@@ -205,7 +219,8 @@
       "<math><mfrac><mn>2</mn><mn>3</mn></mfrac></math>",
       "<math><mfrac><mn>1</mn><mn>3</mn></mfrac></math>",
       "<math><mfrac><mn>2</mn><mn>9</mn></mfrac></math>"
-    ]
+    ],
+    "comment": "Avec remise, chaque tirage a une probabilité <math><mfrac><mn>2</mn><mn>3</mn></mfrac></math> d'être violet : <math><mfrac><mn>2</mn><mn>3</mn></mfrac><mo>×</mo><mfrac><mn>2</mn><mn>3</mn></mfrac><mo>=</mo><mfrac><mn>4</mn><mn>9</mn></mfrac></math>."
   },
   {
     "id": "maths-3e-donnees-fonctions-0022",
@@ -215,15 +230,15 @@
       "<math><mfrac><mn>1</mn><mn>4</mn></mfrac></math>",
       "<math><mfrac><mn>1</mn><mn>3</mn></mfrac></math>",
       "<math><mfrac><mn>3</mn><mn>4</mn></mfrac></math>"
-    ]
+    ],
+    "comment": "Sur <math><mn>4</mn></math> issues équiprobables (P, P), (P, F), (F, P) et (F, F), <math><mn>2</mn></math> conviennent : <math><mfrac><mn>2</mn><mn>4</mn></mfrac><mo>=</mo><mfrac><mn>1</mn><mn>2</mn></mfrac></math>."
   },
   {
     "id": "maths-3e-donnees-fonctions-0023",
     "question": "Vrai ou faux\u00a0? Lorsqu'on répète un très grand nombre de fois une expérience aléatoire, la fréquence d'apparition d'une issue se stabilise autour de sa probabilité théorique.",
     "right": "Vrai",
-    "wrong": [
-      "Faux"
-    ]
+    "wrong": ["Faux"],
+    "comment": "C'est la loi des grands nombres : la fréquence expérimentale se rapproche de la probabilité quand le nombre d'essais augmente."
   },
   {
     "id": "maths-3e-donnees-fonctions-0024",
@@ -233,7 +248,8 @@
       "Oui, si l'événement est très probable",
       "Oui, si l'expérience est répétée plusieurs fois",
       "Oui, cela correspond à <math><mn>12</mn><mtext> %</mtext></math>"
-    ]
+    ],
+    "comment": "Une probabilité vérifie toujours <math><mn>0</mn><mo>≤</mo><mi>p</mi><mo>≤</mo><mn>1</mn></math> ; elle ne peut jamais dépasser <math><mn>1</mn></math> (ni être négative)."
   },
   {
     "id": "maths-3e-donnees-fonctions-0025",
@@ -243,7 +259,8 @@
       "<math><mfrac><mn>12</mn><mn>32</mn></mfrac></math>",
       "<math><mfrac><mn>4</mn><mn>32</mn></mfrac></math>",
       "<math><mfrac><mn>8</mn><mn>32</mn></mfrac></math>"
-    ]
+    ],
+    "comment": "Il y a <math><mn>4</mn></math> rois et <math><mn>8</mn></math> cœurs, mais le roi de cœur est compté deux fois : <math><mn>4</mn><mo>+</mo><mn>8</mn><mo>-</mo><mn>1</mn><mo>=</mo><mn>11</mn></math> cartes sur <math><mn>32</mn></math>."
   },
   {
     "id": "maths-3e-donnees-fonctions-0026",
@@ -253,7 +270,8 @@
       "<math><mn>20</mn></math>",
       "<math><mn>28</mn></math>",
       "<math><mn>40</mn></math>"
-    ]
+    ],
+    "comment": "Coefficient de proportionnalité : <math><mfrac><mn>14</mn><mn>4</mn></mfrac><mo>=</mo><mn>3,5</mn></math> ; pour <math><mn>10</mn></math>, on calcule <math><mn>10</mn><mo>×</mo><mn>3,5</mn><mo>=</mo><mn>35</mn></math>."
   },
   {
     "id": "maths-3e-donnees-fonctions-0027",
@@ -263,7 +281,8 @@
       "<math><mfrac><mi>a</mi><mn>3</mn></mfrac><mo>=</mo><mfrac><mi>b</mi><mn>2</mn></mfrac></math>",
       "<math><mi>a</mi><mo>+</mo><mi>b</mi><mo>=</mo><mn>5</mn></math>",
       "<math><mi>a</mi><mo>-</mo><mi>b</mi><mo>=</mo><mn>2</mn></math>"
-    ]
+    ],
+    "comment": "Un ratio <math><mn>2</mn><mo>:</mo><mn>3</mn></math> signifie que <math><mi>a</mi></math> et <math><mi>b</mi></math> sont proportionnels respectivement à <math><mn>2</mn></math> et <math><mn>3</mn></math>, soit <math><mfrac><mi>a</mi><mn>2</mn></mfrac><mo>=</mo><mfrac><mi>b</mi><mn>3</mn></mfrac></math>."
   },
   {
     "id": "maths-3e-donnees-fonctions-0028",
@@ -273,7 +292,8 @@
       "<math><mn>75</mn><mtext> €</mtext></math>",
       "<math><mn>50</mn><mtext> €</mtext></math>",
       "<math><mn>90</mn><mtext> €</mtext></math>"
-    ]
+    ],
+    "comment": "Il y a <math><mn>2</mn><mo>+</mo><mn>3</mn><mo>=</mo><mn>5</mn></math> parts de <math><mfrac><mn>150</mn><mn>5</mn></mfrac><mo>=</mo><mn>30</mn><mtext> €</mtext></math> ; Léa reçoit <math><mn>2</mn></math> parts, soit <math><mn>2</mn><mo>×</mo><mn>30</mn><mo>=</mo><mn>60</mn><mtext> €</mtext></math>."
   },
   {
     "id": "maths-3e-donnees-fonctions-0029",
@@ -283,7 +303,8 @@
       "<math><mn>50</mn><mtext> mL</mtext></math>",
       "<math><mn>66,7</mn><mtext> mL</mtext></math>",
       "<math><mn>100</mn><mtext> mL</mtext></math>"
-    ]
+    ],
+    "comment": "Au total il y a <math><mn>3</mn><mo>+</mo><mn>1</mn><mo>=</mo><mn>4</mn></math> parts de <math><mfrac><mn>200</mn><mn>4</mn></mfrac><mo>=</mo><mn>50</mn><mtext> mL</mtext></math> ; l'huile représente <math><mn>3</mn></math> parts, soit <math><mn>150</mn><mtext> mL</mtext></math>."
   },
   {
     "id": "maths-3e-donnees-fonctions-0030",
@@ -293,7 +314,8 @@
       "<math><mn>120</mn><mtext> €</mtext></math>",
       "<math><mn>168</mn><mtext> €</mtext></math>",
       "<math><mn>70</mn><mtext> €</mtext></math>"
-    ]
+    ],
+    "comment": "Somme des parts : <math><mn>2</mn><mo>+</mo><mn>3</mn><mo>+</mo><mn>7</mn><mo>=</mo><mn>12</mn></math> parts de <math><mfrac><mn>240</mn><mn>12</mn></mfrac><mo>=</mo><mn>20</mn><mtext> €</mtext></math> ; la plus grande part en a <math><mn>7</mn></math> : <math><mn>7</mn><mo>×</mo><mn>20</mn><mo>=</mo><mn>140</mn><mtext> €</mtext></math>."
   },
   {
     "id": "maths-3e-donnees-fonctions-0031",
@@ -303,7 +325,8 @@
       "<math><mn>1,5</mn></math>",
       "<math><mn>0,05</mn></math>",
       "<math><mn>0,95</mn></math>"
-    ]
+    ],
+    "comment": "Augmenter de <math><mn>5</mn><mtext> %</mtext></math> revient à multiplier par <math><mn>1</mn><mo>+</mo><mfrac><mn>5</mn><mn>100</mn></mfrac><mo>=</mo><mn>1</mn><mo>+</mo><mn>0,05</mn><mo>=</mo><mn>1,05</mn></math>."
   },
   {
     "id": "maths-3e-donnees-fonctions-0032",
@@ -313,7 +336,8 @@
       "<math><mn>0,2</mn></math>",
       "<math><mn>1,2</mn></math>",
       "<math><mo>-</mo><mn>0,2</mn></math>"
-    ]
+    ],
+    "comment": "Diminuer de <math><mn>20</mn><mtext> %</mtext></math> revient à multiplier par <math><mn>1</mn><mo>-</mo><mfrac><mn>20</mn><mn>100</mn></mfrac><mo>=</mo><mn>1</mn><mo>-</mo><mn>0,2</mn><mo>=</mo><mn>0,8</mn></math>."
   },
   {
     "id": "maths-3e-donnees-fonctions-0033",
@@ -323,7 +347,8 @@
       "<math><mn>65</mn><mtext> €</mtext></math>",
       "<math><mn>12</mn><mtext> €</mtext></math>",
       "<math><mn>92</mn><mtext> €</mtext></math>"
-    ]
+    ],
+    "comment": "Remise de <math><mn>15</mn><mtext> %</mtext></math> : on multiplie par <math><mn>0,85</mn></math>, soit <math><mn>80</mn><mo>×</mo><mn>0,85</mn><mo>=</mo><mn>68</mn><mtext> €</mtext></math> (ou <math><mn>80</mn><mo>-</mo><mn>12</mn><mo>=</mo><mn>68</mn><mtext> €</mtext></math>)."
   },
   {
     "id": "maths-3e-donnees-fonctions-0034",
@@ -333,7 +358,8 @@
       "Une augmentation de <math><mn>135</mn><mtext> %</mtext></math>",
       "Une diminution de <math><mn>35</mn><mtext> %</mtext></math>",
       "Une augmentation de <math><mn>3,5</mn><mtext> %</mtext></math>"
-    ]
+    ],
+    "comment": "<math><mn>1,35</mn><mo>=</mo><mn>1</mn><mo>+</mo><mn>0,35</mn></math>, ce qui correspond à une hausse de <math><mn>35</mn><mtext> %</mtext></math>."
   },
   {
     "id": "maths-3e-donnees-fonctions-0035",
@@ -343,15 +369,15 @@
       "Une diminution de <math><mn>72</mn><mtext> %</mtext></math>",
       "Une augmentation de <math><mn>72</mn><mtext> %</mtext></math>",
       "Une diminution de <math><mn>2,8</mn><mtext> %</mtext></math>"
-    ]
+    ],
+    "comment": "<math><mn>0,72</mn><mo>=</mo><mn>1</mn><mo>-</mo><mn>0,28</mn></math>, ce qui correspond à une baisse de <math><mn>28</mn><mtext> %</mtext></math>."
   },
   {
     "id": "maths-3e-donnees-fonctions-0036",
     "question": "Vrai ou faux\u00a0? Augmenter un prix de <math><mn>10</mn><mtext> %</mtext></math> puis le diminuer de <math><mn>10</mn><mtext> %</mtext></math> permet de retrouver le prix initial.",
     "right": "Faux",
-    "wrong": [
-      "Vrai"
-    ]
+    "wrong": ["Vrai"],
+    "comment": "On multiplie par <math><mn>1,1</mn><mo>×</mo><mn>0,9</mn><mo>=</mo><mn>0,99</mn></math> : le prix final a baissé de <math><mn>1</mn><mtext> %</mtext></math> par rapport au départ."
   },
   {
     "id": "maths-3e-donnees-fonctions-0037",
@@ -361,7 +387,8 @@
       "<math><mn>10</mn><mtext> %</mtext></math>",
       "<math><mn>16,7</mn><mtext> %</mtext></math>",
       "<math><mn>120</mn><mtext> %</mtext></math>"
-    ]
+    ],
+    "comment": "Hausse de <math><mn>10</mn><mtext> €</mtext></math> sur <math><mn>50</mn><mtext> €</mtext></math> : <math><mfrac><mn>10</mn><mn>50</mn></mfrac><mo>=</mo><mn>0,20</mn></math>, soit <math><mn>20</mn><mtext> %</mtext></math>."
   },
   {
     "id": "maths-3e-donnees-fonctions-0038",
@@ -371,7 +398,8 @@
       "<math><mn>100</mn><mtext> m</mtext></math>",
       "<math><mn>10</mn><mtext> km</mtext></math>",
       "<math><mn>6,25</mn><mtext> km</mtext></math>"
-    ]
+    ],
+    "comment": "Distance réelle : <math><mn>4</mn><mo>×</mo><mn>25000</mn><mo>=</mo><mn>100000</mn><mtext> cm</mtext></math>, soit <math><mn>1000</mn><mtext> m</mtext><mo>=</mo><mn>1</mn><mtext> km</mtext></math>."
   },
   {
     "id": "maths-3e-donnees-fonctions-0039",
@@ -381,7 +409,8 @@
       "<math><mn>9</mn><mtext> km</mtext></math>",
       "<math><mn>36</mn><mtext> km</mtext></math>",
       "<math><mn>90</mn><mtext> km</mtext></math>"
-    ]
+    ],
+    "comment": "<math><mn>20</mn><mtext> min</mtext><mo>=</mo><mfrac><mn>1</mn><mn>3</mn></mfrac><mtext> h</mtext></math> ; distance parcourue : <math><mn>180</mn><mo>×</mo><mfrac><mn>1</mn><mn>3</mn></mfrac><mo>=</mo><mn>60</mn><mtext> km</mtext></math>."
   },
   {
     "id": "maths-3e-donnees-fonctions-0040",
@@ -391,7 +420,8 @@
       "<math><mn>3</mn></math> est l'image de <math><mn>15</mn></math> par la fonction <math><mi>g</mi></math>",
       "<math><mn>15</mn></math> est un antécédent de <math><mn>3</mn></math> par la fonction <math><mi>g</mi></math>",
       "<math><mi>g</mi></math> est la variable et <math><mn>3</mn></math> est la fonction"
-    ]
+    ],
+    "comment": "Dans <math><mi>g</mi><mrow><mo>(</mo><mn>3</mn><mo>)</mo></mrow><mo>=</mo><mn>15</mn></math>, <math><mn>3</mn></math> est le nombre de départ et <math><mn>15</mn></math> est son image (et <math><mn>3</mn></math> est un antécédent de <math><mn>15</mn></math>)."
   },
   {
     "id": "maths-3e-donnees-fonctions-0041",
@@ -401,7 +431,8 @@
       "<math><mo>-</mo><mn>19</mn></math>",
       "<math><mn>29</mn></math>",
       "<math><mo>-</mo><mn>1</mn></math>"
-    ]
+    ],
+    "comment": "<math><mi>f</mi><mrow><mo>(</mo><mo>-</mo><mn>2</mn><mo>)</mo></mrow><mo>=</mo><mn>3</mn><mo>×</mo><msup><mrow><mo>(</mo><mo>-</mo><mn>2</mn><mo>)</mo></mrow><mn>2</mn></msup><mo>-</mo><mn>7</mn><mo>=</mo><mn>3</mn><mo>×</mo><mn>4</mn><mo>-</mo><mn>7</mn><mo>=</mo><mn>12</mn><mo>-</mo><mn>7</mn><mo>=</mo><mn>5</mn></math>."
   },
   {
     "id": "maths-3e-donnees-fonctions-0042",
@@ -411,7 +442,8 @@
       "<math><mn>29</mn></math>",
       "<math><mn>1</mn></math>",
       "<math><mo>-</mo><mn>29</mn></math>"
-    ]
+    ],
+    "comment": "<math><mi>h</mi><mrow><mo>(</mo><mn>5</mn><mo>)</mo></mrow><mo>=</mo><mo>-</mo><mn>4</mn><mo>×</mo><mn>5</mn><mo>+</mo><mn>9</mn><mo>=</mo><mo>-</mo><mn>20</mn><mo>+</mo><mn>9</mn><mo>=</mo><mo>-</mo><mn>11</mn></math>."
   },
   {
     "id": "maths-3e-donnees-fonctions-0043",
@@ -421,7 +453,8 @@
       "<math><mo>-</mo><mn>34</mn></math>",
       "<math><mo>-</mo><mn>2</mn></math>",
       "<math><mn>2</mn></math>"
-    ]
+    ],
+    "comment": "On résout <math><mo>-</mo><mn>3</mn><mi>x</mi><mo>-</mo><mn>4</mn><mo>=</mo><mn>10</mn></math>, soit <math><mo>-</mo><mn>3</mn><mi>x</mi><mo>=</mo><mn>14</mn></math>, d'où <math><mi>x</mi><mo>=</mo><mo>-</mo><mfrac><mn>14</mn><mn>3</mn></mfrac></math>."
   },
   {
     "id": "maths-3e-donnees-fonctions-0044",
@@ -431,15 +464,15 @@
       "<math><mn>2</mn></math> et <math><mo>-</mo><mn>9</mn></math>",
       "<math><mo>-</mo><mn>54</mn></math>",
       "<math><mo>-</mo><mn>6</mn></math> et <math><mn>9</mn></math>"
-    ]
+    ],
+    "comment": "Un produit est nul si l'un des facteurs est nul : <math><mn>3</mn><mi>x</mi><mo>+</mo><mn>6</mn><mo>=</mo><mn>0</mn></math> donne <math><mi>x</mi><mo>=</mo><mo>-</mo><mn>2</mn></math>, et <math><mi>x</mi><mo>-</mo><mn>9</mn><mo>=</mo><mn>0</mn></math> donne <math><mi>x</mi><mo>=</mo><mn>9</mn></math>."
   },
   {
     "id": "maths-3e-donnees-fonctions-0045",
     "question": "Vrai ou faux\u00a0? Un nombre peut avoir plusieurs antécédents par une fonction, mais il a au plus une seule image.",
     "right": "Vrai",
-    "wrong": [
-      "Faux"
-    ]
+    "wrong": ["Faux"],
+    "comment": "Par définition d'une fonction, chaque nombre <math><mi>x</mi></math> possède au plus une image, mais peut être atteint depuis plusieurs antécédents."
   },
   {
     "id": "maths-3e-donnees-fonctions-0046",
@@ -449,7 +482,8 @@
       "Sur l'axe des abscisses (horizontal)",
       "Uniquement à l'origine du repère",
       "À l'intersection avec l'axe des abscisses"
-    ]
+    ],
+    "comment": "On repère <math><mi>x</mi></math> sur l'axe horizontal (abscisses), on rejoint la courbe, puis on lit l'image sur l'axe vertical (ordonnées)."
   },
   {
     "id": "maths-3e-donnees-fonctions-0047",
@@ -459,7 +493,8 @@
       "<math><mi>f</mi><mrow><mo>(</mo><mn>7</mn><mo>)</mo></mrow><mo>=</mo><mo>-</mo><mn>2</mn></math>",
       "<math><mi>f</mi><mrow><mo>(</mo><mo>-</mo><mn>2</mn><mo>)</mo></mrow><mo>=</mo><mo>-</mo><mn>7</mn></math>",
       "<math><mi>f</mi><mrow><mo>(</mo><mn>2</mn><mo>)</mo></mrow><mo>=</mo><mn>7</mn></math>"
-    ]
+    ],
+    "comment": "Les points de la courbe ont pour coordonnées <math><mrow><mo>(</mo><mi>x</mi><mo>\u00a0;</mo><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>)</mo></mrow></math>, donc <math><mi>f</mi><mrow><mo>(</mo><mo>-</mo><mn>2</mn><mo>)</mo></mrow><mo>=</mo><mn>7</mn></math>."
   },
   {
     "id": "maths-3e-donnees-fonctions-0048",
@@ -469,7 +504,8 @@
       "<math><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><mi>a</mi><mi>x</mi><mo>+</mo><mi>b</mi></math> avec <math><mi>b</mi><mo>≠</mo><mn>0</mn></math>",
       "<math><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><mi>a</mi><msup><mi>x</mi><mn>2</mn></msup></math>",
       "<math><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><mfrac><mi>a</mi><mi>x</mi></mfrac></math>"
-    ]
+    ],
+    "comment": "Une fonction linéaire modélise une situation de proportionnalité sous la forme <math><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><mi>a</mi><mi>x</mi></math>."
   },
   {
     "id": "maths-3e-donnees-fonctions-0049",
@@ -479,7 +515,8 @@
       "<math><mi>g</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>1</mn></math>",
       "<math><mi>h</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><mn>5</mn><msup><mi>x</mi><mn>2</mn></msup></math>",
       "<math><mi>k</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><mn>4</mn></math>"
-    ]
+    ],
+    "comment": "Seule <math><mi>f</mi></math> est de la forme <math><mi>a</mi><mi>x</mi></math> (avec <math><mi>a</mi><mo>=</mo><mo>-</mo><mfrac><mn>3</mn><mn>4</mn></mfrac></math>) ; <math><mi>g</mi></math> est affine, <math><mi>h</mi></math> est au carré et <math><mi>k</mi></math> est constante."
   },
   {
     "id": "maths-3e-donnees-fonctions-0050",
@@ -489,7 +526,8 @@
       "Une droite ne passant pas par l'origine",
       "Une parabole passant par l'origine",
       "Une droite horizontale"
-    ]
+    ],
+    "comment": "Comme <math><mi>f</mi><mrow><mo>(</mo><mn>0</mn><mo>)</mo></mrow><mo>=</mo><mi>a</mi><mo>×</mo><mn>0</mn><mo>=</mo><mn>0</mn></math>, la droite passe toujours par l'origine <math><mrow><mo>(</mo><mn>0</mn><mo>\u00a0;</mo><mn>0</mn><mo>)</mo></mrow></math>."
   },
   {
     "id": "maths-3e-donnees-fonctions-0051",
@@ -499,7 +537,8 @@
       "<math><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><mo>-</mo><mfrac><mn>1</mn><mn>3</mn></mfrac><mi>x</mi></math>",
       "<math><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><mi>x</mi><mo>-</mo><mn>16</mn></math>",
       "<math><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><mn>3</mn><mi>x</mi></math>"
-    ]
+    ],
+    "comment": "On a <math><mi>a</mi><mo>=</mo><mfrac><mrow><mi>f</mi><mrow><mo>(</mo><mn>4</mn><mo>)</mo></mrow></mrow><mn>4</mn></mfrac><mo>=</mo><mfrac><mrow><mo>-</mo><mn>12</mn></mrow><mn>4</mn></mfrac><mo>=</mo><mo>-</mo><mn>3</mn></math>, d'où <math><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><mo>-</mo><mn>3</mn><mi>x</mi></math>."
   },
   {
     "id": "maths-3e-donnees-fonctions-0052",
@@ -509,7 +548,8 @@
       "Le coefficient directeur",
       "L'antécédent de <math><mn>0</mn></math>",
       "La variable"
-    ]
+    ],
+    "comment": "Dans <math><mi>a</mi><mi>x</mi><mo>+</mo><mi>b</mi></math>, <math><mi>b</mi><mo>=</mo><mo>-</mo><mn>1</mn></math> est l'ordonnée à l'origine (valeur pour <math><mi>x</mi><mo>=</mo><mn>0</mn></math>) ; <math><mn>5</mn></math> est le coefficient directeur."
   },
   {
     "id": "maths-3e-donnees-fonctions-0053",
@@ -519,7 +559,8 @@
       "<math><mn>7</mn></math>",
       "<math><mn>2</mn></math>",
       "<math><mfrac><mn>7</mn><mn>2</mn></mfrac></math>"
-    ]
+    ],
+    "comment": "Le coefficient directeur est le nombre qui multiplie <math><mi>x</mi></math> : ici <math><mo>-</mo><mn>2</mn></math>."
   },
   {
     "id": "maths-3e-donnees-fonctions-0054",
@@ -529,7 +570,8 @@
       "<math><mrow><mo>(</mo><mo>-</mo><mn>3</mn><mo>\u00a0;</mo><mn>0</mn><mo>)</mo></mrow></math>",
       "<math><mrow><mo>(</mo><mn>0</mn><mo>\u00a0;</mo><mn>4</mn><mo>)</mo></mrow></math>",
       "<math><mrow><mo>(</mo><mn>0</mn><mo>\u00a0;</mo><mn>0</mn><mo>)</mo></mrow></math>"
-    ]
+    ],
+    "comment": "Pour <math><mi>x</mi><mo>=</mo><mn>0</mn></math>, on calcule <math><mi>f</mi><mrow><mo>(</mo><mn>0</mn><mo>)</mo></mrow><mo>=</mo><mn>4</mn><mo>×</mo><mn>0</mn><mo>-</mo><mn>3</mn><mo>=</mo><mo>-</mo><mn>3</mn></math>, soit le point <math><mrow><mo>(</mo><mn>0</mn><mo>\u00a0;</mo><mo>-</mo><mn>3</mn><mo>)</mo></mrow></math>."
   },
   {
     "id": "maths-3e-donnees-fonctions-0055",
@@ -539,15 +581,15 @@
       "<math><mi>a</mi><mo>&gt;</mo><mn>0</mn></math> et <math><mi>b</mi><mo>&lt;</mo><mn>0</mn></math>",
       "<math><mi>a</mi><mo>&lt;</mo><mn>0</mn></math> et <math><mi>b</mi><mo>&lt;</mo><mn>0</mn></math>",
       "<math><mi>a</mi><mo>&gt;</mo><mn>0</mn></math> et <math><mi>b</mi><mo>&gt;</mo><mn>0</mn></math>"
-    ]
+    ],
+    "comment": "La droite descend donc <math><mi>a</mi><mo>&lt;</mo><mn>0</mn></math>, et elle coupe l'axe vertical au-dessus de <math><mn>0</mn></math> donc <math><mi>b</mi><mo>&gt;</mo><mn>0</mn></math>."
   },
   {
     "id": "maths-3e-donnees-fonctions-0056",
     "question": "Vrai ou faux\u00a0? Toute fonction linéaire est un cas particulier de fonction affine.",
     "right": "Vrai",
-    "wrong": [
-      "Faux"
-    ]
+    "wrong": ["Faux"],
+    "comment": "Une fonction linéaire <math><mi>a</mi><mi>x</mi></math> est une fonction affine <math><mi>a</mi><mi>x</mi><mo>+</mo><mi>b</mi></math> dont l'ordonnée à l'origine <math><mi>b</mi></math> vaut <math><mn>0</mn></math>."
   },
   {
     "id": "maths-3e-donnees-fonctions-0057",
@@ -557,7 +599,8 @@
       "Une droite parallèle à l'axe des ordonnées passant par <math><mrow><mo>(</mo><mn>6</mn><mo>\u00a0;</mo><mn>0</mn><mo>)</mo></mrow></math>",
       "Une droite passant par l'origine et <math><mrow><mo>(</mo><mn>1</mn><mo>\u00a0;</mo><mn>6</mn><mo>)</mo></mrow></math>",
       "Un point unique de coordonnées <math><mrow><mo>(</mo><mn>0</mn><mo>\u00a0;</mo><mn>6</mn><mo>)</mo></mrow></math>"
-    ]
+    ],
+    "comment": "Quel que soit <math><mi>x</mi></math>, l'ordonnée vaut toujours <math><mn>6</mn></math> : c'est une droite horizontale passant par <math><mrow><mo>(</mo><mn>0</mn><mo>\u00a0;</mo><mn>6</mn><mo>)</mo></mrow></math>."
   },
   {
     "id": "maths-3e-donnees-fonctions-0058",
@@ -567,7 +610,8 @@
       "<math><mi>d</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><mfrac><mn>5</mn><mi>x</mi></mfrac></math>",
       "<math><mi>d</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><mi>x</mi><mo>+</mo><mn>5</mn></math>",
       "<math><mi>d</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><mfrac><mi>x</mi><mn>5</mn></mfrac></math>"
-    ]
+    ],
+    "comment": "Distance = vitesse × temps, soit <math><mn>5</mn><mo>×</mo><mi>x</mi><mo>=</mo><mn>5</mn><mi>x</mi></math>."
   },
   {
     "id": "maths-3e-donnees-fonctions-0059",
@@ -577,7 +621,8 @@
       "<math><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><mn>12</mn><mi>x</mi><mo>+</mo><mn>0,10</mn></math>",
       "<math><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><mn>12,10</mn><mi>x</mi></math>",
       "<math><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><mn>0,10</mn><mi>x</mi><mo>-</mo><mn>12</mn></math>"
-    ]
+    ],
+    "comment": "Le coût variable est <math><mn>0,10</mn><mi>x</mi></math> et le forfait fixe est <math><mn>12</mn><mtext> €</mtext></math>, d'où <math><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><mn>0,10</mn><mi>x</mi><mo>+</mo><mn>12</mn></math>."
   },
   {
     "id": "maths-3e-donnees-fonctions-0060",
@@ -587,7 +632,8 @@
       "<math><mi>A</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><mi>x</mi><mrow><mo>(</mo><mn>30</mn><mo>-</mo><mi>x</mi><mo>)</mo></mrow></math>",
       "<math><mi>A</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>2</mn><mrow><mo>(</mo><mn>15</mn><mo>-</mo><mi>x</mi><mo>)</mo></mrow></math>",
       "<math><mi>A</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><mn>15</mn><mi>x</mi></math>"
-    ]
+    ],
+    "comment": "Le demi-périmètre vaut <math><mn>15</mn><mtext> cm</mtext></math>, donc l'autre côté mesure <math><mn>15</mn><mo>-</mo><mi>x</mi></math> et l'aire vaut <math><mi>x</mi><mrow><mo>(</mo><mn>15</mn><mo>-</mo><mi>x</mi><mo>)</mo></mrow></math>."
   },
   {
     "id": "maths-3e-donnees-fonctions-0061",
@@ -597,7 +643,8 @@
       "<math><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><mn>4</mn><mrow><mo>(</mo><mi>x</mi><mo>-</mo><mn>7</mn><mo>)</mo></mrow></math>",
       "<math><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><mn>7</mn><mo>-</mo><mn>4</mn><mi>x</mi></math>",
       "<math><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><mo>-</mo><mn>3</mn><mi>x</mi></math>"
-    ]
+    ],
+    "comment": "On suit l'ordre des opérations : multiplier <math><mi>x</mi></math> par <math><mn>4</mn></math> donne <math><mn>4</mn><mi>x</mi></math>, puis soustraire <math><mn>7</mn></math> donne <math><mn>4</mn><mi>x</mi><mo>-</mo><mn>7</mn></math>."
   },
   {
     "id": "maths-3e-donnees-fonctions-0062",
@@ -607,7 +654,8 @@
       "Non, car <math><mi>π</mi></math> n'est pas un nombre décimal",
       "Oui, modélisée par une fonction affine non linéaire",
       "Non, car le périmètre dépend du carré du rayon"
-    ]
+    ],
+    "comment": "Une fonction de la forme <math><mi>x</mi><mo>↦</mo><mi>a</mi><mi>x</mi></math> est linéaire (donc proportionnelle), même si le coefficient <math><mn>2</mn><mi>π</mi></math> n'est pas décimal."
   },
   {
     "id": "maths-3e-donnees-fonctions-0063",
@@ -617,7 +665,8 @@
       "Oui, le coefficient de proportionnalité est <math><mi>π</mi></math>",
       "Oui, car si on double le rayon, l'aire double aussi",
       "Oui, c'est une fonction affine"
-    ]
+    ],
+    "comment": "À cause de <math><msup><mi>r</mi><mn>2</mn></msup></math>, doubler le rayon multiplie l'aire par <math><msup><mn>2</mn><mn>2</mn></msup><mo>=</mo><mn>4</mn></math> : il n'y a pas proportionnalité."
   },
   {
     "id": "maths-3e-donnees-fonctions-0064",
@@ -627,7 +676,8 @@
       "<math><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><mn>260</mn><mo>-</mo><msup><mi>x</mi><mn>2</mn></msup></math>",
       "<math><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><mn>66</mn><mo>-</mo><mn>8</mn><mi>x</mi></math>",
       "<math><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><mn>260</mn><mo>-</mo><mn>16</mn><mi>x</mi></math>"
-    ]
+    ],
+    "comment": "L'aire du rectangle vaut <math><mn>20</mn><mo>×</mo><mn>13</mn><mo>=</mo><mn>260</mn></math>, et chaque carré a pour aire <math><msup><mi>x</mi><mn>2</mn></msup></math> ; on enlève donc <math><mn>4</mn><msup><mi>x</mi><mn>2</mn></msup></math>."
   },
   {
     "id": "maths-3e-donnees-fonctions-0065",
@@ -637,7 +687,8 @@
       "<math><mn>6</mn></math>",
       "<math><mn>2</mn></math>",
       "<math><mfrac><mn>1</mn><mn>3</mn></mfrac></math>"
-    ]
+    ],
+    "comment": "<math><mi>a</mi><mo>=</mo><mfrac><mrow><mi>f</mi><mrow><mo>(</mo><mn>3</mn><mo>)</mo></mrow><mo>-</mo><mi>f</mi><mrow><mo>(</mo><mn>1</mn><mo>)</mo></mrow></mrow><mrow><mn>3</mn><mo>-</mo><mn>1</mn></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>11</mn><mo>-</mo><mn>5</mn></mrow><mn>2</mn></mfrac><mo>=</mo><mfrac><mn>6</mn><mn>2</mn></mfrac><mo>=</mo><mn>3</mn></math>."
   },
   {
     "id": "maths-3e-donnees-fonctions-0066",
@@ -647,7 +698,8 @@
       "<math><mi>x</mi><mo>=</mo><mo>-</mo><mn>8</mn></math>",
       "<math><mi>x</mi><mo>=</mo><mo>-</mo><mn>4</mn></math>",
       "<math><mi>x</mi><mo>=</mo><mn>2</mn></math>"
-    ]
+    ],
+    "comment": "Sur l'axe des abscisses, l'ordonnée est nulle : on résout <math><mn>2</mn><mi>x</mi><mo>-</mo><mn>8</mn><mo>=</mo><mn>0</mn></math>, d'où <math><mn>2</mn><mi>x</mi><mo>=</mo><mn>8</mn></math> et <math><mi>x</mi><mo>=</mo><mn>4</mn></math>."
   },
   {
     "id": "maths-3e-donnees-fonctions-0067",
@@ -657,7 +709,8 @@
       "<math><mn>3</mn></math>",
       "<math><mn>6</mn></math>",
       "<math><mn>27</mn></math>"
-    ]
+    ],
+    "comment": "Pour un agrandissement ou une réduction de rapport <math><mi>k</mi></math>, les aires sont multipliées par <math><msup><mi>k</mi><mn>2</mn></msup></math>, soit <math><msup><mn>3</mn><mn>2</mn></msup><mo>=</mo><mn>9</mn></math>."
   },
   {
     "id": "maths-3e-donnees-fonctions-0068",
@@ -667,7 +720,8 @@
       "<math><mn>0,5</mn></math> (soit <math><mfrac><mn>1</mn><mn>2</mn></mfrac></math>)",
       "<math><mn>0,25</mn></math> (soit <math><mfrac><mn>1</mn><mn>4</mn></mfrac></math>)",
       "<math><mn>1,5</mn></math>"
-    ]
+    ],
+    "comment": "Les volumes sont multipliés par <math><msup><mi>k</mi><mn>3</mn></msup></math> : <math><msup><mrow><mn>0,5</mn></mrow><mn>3</mn></msup><mo>=</mo><mn>0,125</mn></math>, ce qui correspond à <math><msup><mrow><mo>(</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mo>)</mo></mrow><mn>3</mn></msup><mo>=</mo><mfrac><mn>1</mn><mn>8</mn></mfrac></math>."
   },
   {
     "id": "maths-3e-donnees-fonctions-0069",
@@ -677,14 +731,14 @@
       "<math><mn>250</mn><mtext> V</mtext></math>",
       "<math><mn>100</mn><mtext> V</mtext></math>",
       "<math><mn>0,004</mn><mtext> V</mtext></math>"
-    ]
+    ],
+    "comment": "On calcule <math><mi>U</mi><mo>=</mo><mn>50</mn><mo>×</mo><mn>0,2</mn><mo>=</mo><mn>10</mn><mtext> V</mtext></math> (multiplier par <math><mn>0,2</mn></math> revient à diviser par <math><mn>5</mn></math>)."
   },
   {
     "id": "maths-3e-donnees-fonctions-0070",
     "question": "Vrai ou faux\u00a0? Si une fonction linéaire vérifie <math><mi>f</mi><mrow><mo>(</mo><mn>2</mn><mo>)</mo></mrow><mo>=</mo><mn>5</mn></math> et <math><mi>f</mi><mrow><mo>(</mo><mn>3</mn><mo>)</mo></mrow><mo>=</mo><mn>7,5</mn></math>, alors <math><mi>f</mi><mrow><mo>(</mo><mn>5</mn><mo>)</mo></mrow><mo>=</mo><mn>12,5</mn></math>.",
     "right": "Vrai",
-    "wrong": [
-      "Faux"
-    ]
+    "wrong": ["Faux"],
+    "comment": "Le coefficient linéaire est <math><mfrac><mn>5</mn><mn>2</mn></mfrac><mo>=</mo><mn>2,5</mn></math> (et <math><mn>2</mn><mo>+</mo><mn>3</mn><mo>=</mo><mn>5</mn></math>), donc <math><mi>f</mi><mrow><mo>(</mo><mn>5</mn><mo>)</mo></mrow><mo>=</mo><mn>5</mn><mo>+</mo><mn>7,5</mn><mo>=</mo><mn>12,5</mn></math>."
   }
 ]

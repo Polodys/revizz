@@ -7,7 +7,8 @@
       "Un vecteur perpendiculaire à la droite <math><mi>d</mi></math>",
       "Un vecteur de norme égale à <math><mn>1</mn></math> parallèle à <math><mi>d</mi></math>",
       "Un vecteur reliant l'origine du repère à la droite <math><mi>d</mi></math>"
-    ]
+    ],
+    "comment": "Un vecteur directeur indique uniquement la direction de la droite (il n'est pas forcément unitaire et ne passe pas obligatoirement par l'origine)."
   },
   {
     "id": "maths-2de-droites-plan-0002",
@@ -15,7 +16,8 @@
     "right": "Vrai",
     "wrong": [
       "Faux"
-    ]
+    ],
+    "comment": "Tout multiple non nul d'un vecteur directeur est aussi un vecteur directeur de la même droite, d'où une infinité de vecteurs tous colinéaires."
   },
   {
     "id": "maths-2de-droites-plan-0003",
@@ -25,7 +27,8 @@
       "<math><mi>y</mi><mo>=</mo><mi>a</mi><mi>x</mi><mo>+</mo><mi>b</mi></math> uniquement",
       "<math><mi>a</mi><mi>x</mi><mo>+</mo><mi>b</mi><mi>y</mi><mo>=</mo><mn>1</mn></math> uniquement",
       "<math><mi>a</mi><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mi>b</mi><mi>y</mi><mo>+</mo><mi>c</mi><mo>=</mo><mn>0</mn></math>"
-    ]
+    ],
+    "comment": "Toute droite du plan admet une équation de la forme <math><mi>a</mi><mi>x</mi><mo>+</mo><mi>b</mi><mi>y</mi><mo>+</mo><mi>c</mi><mo>=</mo><mn>0</mn></math>, avec <math><mi>a</mi></math> et <math><mi>b</mi></math> non tous deux nuls."
   },
   {
     "id": "maths-2de-droites-plan-0004",
@@ -35,7 +38,8 @@
       "<math><mover><mi>u</mi><mo>→</mo></mover><mrow><mo>(</mo><mi>a</mi><mo>\u00a0;</mo><mi>b</mi><mo>)</mo></mrow></math>",
       "<math><mover><mi>u</mi><mo>→</mo></mover><mrow><mo>(</mo><mi>b</mi><mo>\u00a0;</mo><mi>a</mi><mo>)</mo></mrow></math>",
       "<math><mover><mi>u</mi><mo>→</mo></mover><mrow><mo>(</mo><mo>-</mo><mi>a</mi><mo>\u00a0;</mo><mi>b</mi><mo>)</mo></mrow></math>"
-    ]
+    ],
+    "comment": "On inverse l'ordre des coefficients <math><mi>a</mi></math> et <math><mi>b</mi></math> et on change le signe du premier\u00a0: <math><mover><mi>u</mi><mo>→</mo></mover><mrow><mo>(</mo><mo>-</mo><mi>b</mi><mo>\u00a0;</mo><mi>a</mi><mo>)</mo></mrow></math>."
   },
   {
     "id": "maths-2de-droites-plan-0005",
@@ -45,7 +49,8 @@
       "<math><mrow><mo>(</mo><mn>3</mn><mo>\u00a0;</mo><mo>-</mo><mn>2</mn><mo>)</mo></mrow></math>",
       "<math><mrow><mo>(</mo><mo>-</mo><mn>3</mn><mo>\u00a0;</mo><mo>-</mo><mn>2</mn><mo>)</mo></mrow></math>",
       "<math><mrow><mo>(</mo><mn>3</mn><mo>\u00a0;</mo><mn>2</mn><mo>)</mo></mrow></math>"
-    ]
+    ],
+    "comment": "Ici <math><mi>a</mi><mo>=</mo><mn>3</mn></math> et <math><mi>b</mi><mo>=</mo><mo>-</mo><mn>2</mn></math>, donc <math><mrow><mo>(</mo><mo>-</mo><mi>b</mi><mo>\u00a0;</mo><mi>a</mi><mo>)</mo></mrow><mo>=</mo><mrow><mo>(</mo><mn>2</mn><mo>\u00a0;</mo><mn>3</mn><mo>)</mo></mrow></math>."
   },
   {
     "id": "maths-2de-droites-plan-0006",
@@ -55,7 +60,8 @@
       "<math><mrow><mo>(</mo><mn>4</mn><mo>\u00a0;</mo><mn>1</mn><mo>)</mo></mrow></math>",
       "<math><mrow><mo>(</mo><mn>1</mn><mo>\u00a0;</mo><mn>4</mn><mo>)</mo></mrow></math>",
       "<math><mrow><mo>(</mo><mo>-</mo><mn>4</mn><mo>\u00a0;</mo><mn>1</mn><mo>)</mo></mrow></math>"
-    ]
+    ],
+    "comment": "Ici <math><mi>a</mi><mo>=</mo><mn>4</mn></math> et <math><mi>b</mi><mo>=</mo><mn>1</mn></math>, donc <math><mrow><mo>(</mo><mo>-</mo><mi>b</mi><mo>\u00a0;</mo><mi>a</mi><mo>)</mo></mrow><mo>=</mo><mrow><mo>(</mo><mo>-</mo><mn>1</mn><mo>\u00a0;</mo><mn>4</mn><mo>)</mo></mrow></math>."
   },
   {
     "id": "maths-2de-droites-plan-0007",
@@ -65,7 +71,8 @@
       "<math><mi>x</mi><mo>=</mo><mi>c</mi></math>",
       "<math><mi>a</mi><mi>x</mi><mo>+</mo><mi>b</mi><mi>y</mi><mo>+</mo><mi>c</mi><mo>=</mo><mn>0</mn></math>",
       "<math><mi>y</mi><mo>=</mo><mi>m</mi><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mi>p</mi></math>"
-    ]
+    ],
+    "comment": "Quand la droite n'est pas verticale, on peut isoler <math><mi>y</mi></math> sous la forme <math><mi>y</mi><mo>=</mo><mi>m</mi><mi>x</mi><mo>+</mo><mi>p</mi></math>."
   },
   {
     "id": "maths-2de-droites-plan-0008",
@@ -75,7 +82,8 @@
       "L'ordonnée à l'origine de la droite",
       "L'abscisse à l'origine de la droite",
       "La norme d'un vecteur directeur"
-    ]
+    ],
+    "comment": "Le coefficient <math><mi>m</mi></math> devant <math><mi>x</mi></math> mesure l'inclinaison de la droite\u00a0: c'est sa pente (ou coefficient directeur)."
   },
   {
     "id": "maths-2de-droites-plan-0009",
@@ -85,7 +93,8 @@
       "La pente de la droite",
       "L'abscisse du point d'intersection avec l'axe des abscisses",
       "Le pas de graduation du repère"
-    ]
+    ],
+    "comment": "En remplaçant <math><mi>x</mi></math> par <math><mn>0</mn></math>, on obtient <math><mi>y</mi><mo>=</mo><mi>p</mi></math>\u00a0: <math><mi>p</mi></math> est l'ordonnée du point d'abscisse <math><mn>0</mn></math>."
   },
   {
     "id": "maths-2de-droites-plan-0010",
@@ -95,7 +104,8 @@
       "Son équation réduite est <math><mi>y</mi><mo>=</mo><mi>c</mi></math>",
       "Sa pente est égale à <math><mn>0</mn></math>",
       "Elle n'a pas d'équation cartésienne"
-    ]
+    ],
+    "comment": "Tous les points d'une droite verticale ont la même abscisse <math><mi>c</mi></math>, et la pente n'est pas définie."
   },
   {
     "id": "maths-2de-droites-plan-0011",
@@ -105,7 +115,8 @@
       "<math><mi>y</mi><mo>=</mo><mn>2</mn><mi>x</mi><mo>-</mo><mn>3</mn></math>",
       "<math><mi>y</mi><mo>=</mo><mo>-</mo><mn>2</mn><mi>x</mi><mo>-</mo><mn>3</mn></math>",
       "<math><mi>y</mi><mo>=</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>x</mi><mo>+</mo><mn>3</mn></math>"
-    ]
+    ],
+    "comment": "On isole <math><mi>y</mi></math>\u00a0: <math><mi>y</mi><mo>=</mo><mo>-</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>3</mn></math>."
   },
   {
     "id": "maths-2de-droites-plan-0012",
@@ -115,7 +126,8 @@
       "<math><mn>7</mn></math>",
       "<math><mn>4</mn></math>",
       "<math><mo>-</mo><mn>7</mn></math>"
-    ]
+    ],
+    "comment": "Dans <math><mi>y</mi><mo>=</mo><mi>m</mi><mi>x</mi><mo>+</mo><mi>p</mi></math>, la pente est <math><mi>m</mi><mo>=</mo><mo>-</mo><mn>4</mn></math> (tandis que <math><mn>7</mn></math> est l'ordonnée à l'origine)."
   },
   {
     "id": "maths-2de-droites-plan-0013",
@@ -125,7 +137,8 @@
       "<math><mover><mi>u</mi><mo>→</mo></mover><mrow><mo>(</mo><mn>3</mn><mo>\u00a0;</mo><mn>1</mn><mo>)</mo></mrow></math>",
       "<math><mover><mi>u</mi><mo>→</mo></mover><mrow><mo>(</mo><mo>-</mo><mn>3</mn><mo>\u00a0;</mo><mn>1</mn><mo>)</mo></mrow></math>",
       "<math><mover><mi>u</mi><mo>→</mo></mover><mrow><mo>(</mo><mn>0</mn><mo>\u00a0;</mo><mn>3</mn><mo>)</mo></mrow></math>"
-    ]
+    ],
+    "comment": "Pour une droite de pente <math><mi>m</mi></math>, <math><mover><mi>u</mi><mo>→</mo></mover><mrow><mo>(</mo><mn>1</mn><mo>\u00a0;</mo><mi>m</mi><mo>)</mo></mrow></math> est un vecteur directeur\u00a0: quand <math><mi>x</mi></math> augmente de <math><mn>1</mn></math>, <math><mi>y</mi></math> augmente de <math><mn>3</mn></math>."
   },
   {
     "id": "maths-2de-droites-plan-0014",
@@ -135,7 +148,8 @@
       "<math><mi>m</mi><mo>=</mo><mfrac><mrow><msub><mi>x</mi><mi>B</mi></msub><mo>-</mo><msub><mi>x</mi><mi>A</mi></msub></mrow><mrow><msub><mi>y</mi><mi>B</mi></msub><mo>-</mo><msub><mi>y</mi><mi>A</mi></msub></mrow></mfrac></math>",
       "<math><mi>m</mi><mo>=</mo><mfrac><mrow><msub><mi>y</mi><mi>B</mi></msub><mo>+</mo><msub><mi>y</mi><mi>A</mi></msub></mrow><mrow><msub><mi>x</mi><mi>B</mi></msub><mo>+</mo><msub><mi>x</mi><mi>A</mi></msub></mrow></mfrac></math>",
       "<math><mi>m</mi><mo>=</mo><mrow><mo>(</mo><msub><mi>y</mi><mi>B</mi></msub><mo>-</mo><msub><mi>y</mi><mi>A</mi></msub><mo>)</mo></mrow><mrow><mo>(</mo><msub><mi>x</mi><mi>B</mi></msub><mo>-</mo><msub><mi>x</mi><mi>A</mi></msub><mo>)</mo></mrow></math>"
-    ]
+    ],
+    "comment": "La pente est le quotient de la différence des ordonnées par la différence des abscisses (dans le même ordre)."
   },
   {
     "id": "maths-2de-droites-plan-0015",
@@ -145,7 +159,8 @@
       "<math><mfrac><mn>1</mn><mn>3</mn></mfrac></math>",
       "<math><mn>5</mn></math>",
       "<math><mo>-</mo><mn>3</mn></math>"
-    ]
+    ],
+    "comment": "<math><mi>m</mi><mo>=</mo><mfrac><mrow><mn>8</mn><mo>-</mo><mn>2</mn></mrow><mrow><mn>3</mn><mo>-</mo><mn>1</mn></mrow></mfrac><mo>=</mo><mfrac><mn>6</mn><mn>2</mn></mfrac><mo>=</mo><mn>3</mn></math>."
   },
   {
     "id": "maths-2de-droites-plan-0016",
@@ -155,7 +170,8 @@
       "<math><mn>2</mn></math>",
       "<math><mo>-</mo><mfrac><mn>1</mn><mn>2</mn></mfrac></math>",
       "<math><mo>-</mo><mn>8</mn></math>"
-    ]
+    ],
+    "comment": "<math><mi>m</mi><mo>=</mo><mfrac><mrow><mo>-</mo><mn>3</mn><mo>-</mo><mn>5</mn></mrow><mrow><mn>2</mn><mo>-</mo><mrow><mo>(</mo><mo>-</mo><mn>2</mn><mo>)</mo></mrow></mrow></mfrac><mo>=</mo><mfrac><mrow><mo>-</mo><mn>8</mn></mrow><mn>4</mn></mfrac><mo>=</mo><mo>-</mo><mn>2</mn></math>."
   },
   {
     "id": "maths-2de-droites-plan-0017",
@@ -165,7 +181,8 @@
       "Non, car le calcul donne <math><mn>8</mn></math>",
       "Non, car l'abscisse est positive et l'ordonnée est inférieure",
       "Oui, car <math><mn>3</mn><mo>×</mo><mn>1</mn><mo>-</mo><mn>2</mn><mo>×</mo><mn>2</mn><mo>-</mo><mn>4</mn><mo>=</mo><mn>0</mn></math>"
-    ]
+    ],
+    "comment": "En remplaçant <math><mi>x</mi></math> par <math><mn>2</mn></math> et <math><mi>y</mi></math> par <math><mn>1</mn></math>, on trouve <math><mn>6</mn><mo>-</mo><mn>2</mn><mo>-</mo><mn>4</mn><mo>=</mo><mn>0</mn></math>\u00a0: l'égalité est vérifiée."
   },
   {
     "id": "maths-2de-droites-plan-0018",
@@ -175,7 +192,8 @@
       "Oui, car <math><mn>2</mn><mo>+</mo><mn>1</mn><mo>=</mo><mn>3</mn></math> est proche de <math><mn>4</mn></math>",
       "Oui, car <math><mi>x</mi><mo>=</mo><mn>1</mn></math> est positif",
       "Non, car la pente est négative"
-    ]
+    ],
+    "comment": "Pour <math><mi>x</mi><mo>=</mo><mn>1</mn></math>, l'équation donne <math><mi>y</mi><mo>=</mo><mn>2</mn><mo>×</mo><mn>1</mn><mo>+</mo><mn>1</mn><mo>=</mo><mn>3</mn></math>, ce qui diffère de l'ordonnée <math><mn>4</mn></math> de <math><mi>P</mi></math>."
   },
   {
     "id": "maths-2de-droites-plan-0019",
@@ -183,7 +201,8 @@
     "right": "Vrai",
     "wrong": [
       "Faux"
-    ]
+    ],
+    "comment": "Deux droites non verticales ont la même direction si et seulement si elles ont la même pente <math><mi>m</mi></math>."
   },
   {
     "id": "maths-2de-droites-plan-0020",
@@ -193,7 +212,8 @@
       "Non, car leurs ordonnées à l'origine sont différentes",
       "Non, elles sont perpendiculaires",
       "Elles sont confondues"
-    ]
+    ],
+    "comment": "La pente commune vaut <math><mn>3</mn></math> et <math><mo>-</mo><mn>2</mn><mo>≠</mo><mn>7</mn></math>\u00a0: les droites sont donc strictement parallèles."
   },
   {
     "id": "maths-2de-droites-plan-0021",
@@ -203,7 +223,8 @@
       "Lorsque <math><mover><mi>u</mi><mo>→</mo></mover></math> et <math><mover><mi>v</mi><mo>→</mo></mover></math> ont la même norme",
       "Lorsque <math><mover><mi>u</mi><mo>→</mo></mover><mo>=</mo><mo>-</mo><mover><mi>v</mi><mo>→</mo></mover></math> obligatoirement",
       "Lorsque leur déterminant vaut <math><mn>1</mn></math>"
-    ]
+    ],
+    "comment": "Deux droites sont parallèles si et seulement si leurs vecteurs directeurs sont colinéaires (déterminant nul)."
   },
   {
     "id": "maths-2de-droites-plan-0022",
@@ -213,7 +234,8 @@
       "Non, car les constantes <math><mn>1</mn></math> et <math><mn>5</mn></math> sont différentes",
       "Non, elles sont sécantes",
       "Non, car <math><mn>2</mn></math> et <math><mn>4</mn></math> sont de même signe"
-    ]
+    ],
+    "comment": "<math><mover><mi>v</mi><mo>→</mo></mover><mo>=</mo><mn>2</mn><mover><mi>u</mi><mo>→</mo></mover></math>, donc les vecteurs directeurs sont colinéaires et les droites sont parallèles."
   },
   {
     "id": "maths-2de-droites-plan-0023",
@@ -223,7 +245,8 @@
       "<math><mi>y</mi><mo>=</mo><mo>-</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>5</mn></math>",
       "<math><mi>y</mi><mo>=</mo><mn>5</mn><mi>x</mi><mo>+</mo><mn>2</mn></math>",
       "<math><mi>y</mi><mo>=</mo><mo>-</mo><mn>5</mn><mi>x</mi><mo>-</mo><mn>2</mn></math>"
-    ]
+    ],
+    "comment": "La pente est <math><mi>m</mi><mo>=</mo><mn>5</mn></math> et le point <math><mi>A</mi><mrow><mo>(</mo><mn>0</mn><mo>\u00a0;</mo><mo>-</mo><mn>2</mn><mo>)</mo></mrow></math> donne l'ordonnée à l'origine <math><mi>p</mi><mo>=</mo><mo>-</mo><mn>2</mn></math>."
   },
   {
     "id": "maths-2de-droites-plan-0024",
@@ -233,7 +256,8 @@
       "<math><mi>y</mi><mo>=</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>4</mn></math>",
       "<math><mi>y</mi><mo>=</mo><mn>2</mn><mi>x</mi><mo>-</mo><mn>2</mn></math>",
       "<math><mi>y</mi><mo>=</mo><mn>4</mn><mi>x</mi><mo>+</mo><mn>2</mn></math>"
-    ]
+    ],
+    "comment": "On a <math><mi>y</mi><mo>=</mo><mn>2</mn><mi>x</mi><mo>+</mo><mi>p</mi></math>. En remplaçant par <math><mi>A</mi><mrow><mo>(</mo><mn>1</mn><mo>\u00a0;</mo><mn>4</mn><mo>)</mo></mrow></math>\u00a0: <math><mn>4</mn><mo>=</mo><mn>2</mn><mo>×</mo><mn>1</mn><mo>+</mo><mi>p</mi></math>, d'où <math><mi>p</mi><mo>=</mo><mn>2</mn></math>."
   },
   {
     "id": "maths-2de-droites-plan-0025",
@@ -243,7 +267,8 @@
       "<math><mi>y</mi><mo>-</mo><mn>1</mn><mo>=</mo><mn>0</mn></math>",
       "<math><mi>x</mi><mo>+</mo><mi>y</mi><mo>-</mo><mn>4</mn><mo>=</mo><mn>0</mn></math>",
       "<math><mi>x</mi><mo>-</mo><mn>1</mn><mo>=</mo><mn>0</mn></math>"
-    ]
+    ],
+    "comment": "Parallèle à l'axe des ordonnées et passant par <math><mi>x</mi><mo>=</mo><mn>3</mn></math>\u00a0: l'équation s'écrit <math><mi>x</mi><mo>=</mo><mn>3</mn></math>, soit <math><mi>x</mi><mo>-</mo><mn>3</mn><mo>=</mo><mn>0</mn></math>."
   },
   {
     "id": "maths-2de-droites-plan-0026",
@@ -253,7 +278,8 @@
       "<math><mi>x</mi><mo>=</mo><mn>2</mn></math>",
       "<math><mi>y</mi><mo>=</mo><mn>2</mn><mi>x</mi><mo>-</mo><mn>5</mn></math>",
       "<math><mi>y</mi><mo>=</mo><mo>-</mo><mn>5</mn><mi>x</mi><mo>+</mo><mn>2</mn></math>"
-    ]
+    ],
+    "comment": "Une droite horizontale passant par <math><mi>y</mi><mo>=</mo><mo>-</mo><mn>5</mn></math> a une pente nulle et pour équation <math><mi>y</mi><mo>=</mo><mo>-</mo><mn>5</mn></math>."
   },
   {
     "id": "maths-2de-droites-plan-0027",
@@ -261,7 +287,8 @@
     "right": "Faux",
     "wrong": [
       "Vrai"
-    ]
+    ],
+    "comment": "Multiplier tous les coefficients d'une équation cartésienne par un même nombre non nul donne une autre équation de la même droite."
   },
   {
     "id": "maths-2de-droites-plan-0028",
@@ -271,7 +298,8 @@
       "Non, car les coefficients ne sont pas identiques",
       "Non, elles sont parallèles distinctes",
       "Non, elles sont sécantes"
-    ]
+    ],
+    "comment": "En multipliant chaque terme de <math><mn>2</mn><mi>x</mi><mo>-</mo><mn>3</mn><mi>y</mi><mo>+</mo><mn>1</mn><mo>=</mo><mn>0</mn></math> par <math><mn>2</mn></math>, on retrouve exactement la première équation."
   },
   {
     "id": "maths-2de-droites-plan-0029",
@@ -281,7 +309,8 @@
       "En montrant que <math><mover><mi>AM</mi><mo>→</mo></mover><mo>=</mo><mover><mi>u</mi><mo>→</mo></mover></math> obligatoirement",
       "En montrant que <math><mrow><mo>‖</mo><mover><mi>AM</mi><mo>→</mo></mover><mo>‖</mo></mrow><mo>=</mo><mrow><mo>‖</mo><mover><mi>u</mi><mo>→</mo></mover><mo>‖</mo></mrow></math>",
       "En montrant que la pente de <math><mrow><mo>(</mo><mi>AM</mi><mo>)</mo></mrow></math> est nulle"
-    ]
+    ],
+    "comment": "<math><mi>M</mi></math> est sur la droite si et seulement si <math><mover><mi>AM</mi><mo>→</mo></mover></math> a la même direction que <math><mover><mi>u</mi><mo>→</mo></mover></math>, donc s'ils sont colinéaires."
   },
   {
     "id": "maths-2de-droites-plan-0030",
@@ -291,7 +320,8 @@
       "<math><mrow><mo>(</mo><mn>5</mn><mo>\u00a0;</mo><mn>2</mn><mo>)</mo></mrow></math>",
       "<math><mrow><mo>(</mo><mn>3</mn><mo>\u00a0;</mo><mn>7</mn><mo>)</mo></mrow></math>",
       "<math><mrow><mo>(</mo><mo>-</mo><mn>2</mn><mo>\u00a0;</mo><mo>-</mo><mn>3</mn><mo>)</mo></mrow></math>"
-    ]
+    ],
+    "comment": "On résout <math><mn>2</mn><mi>x</mi><mo>+</mo><mn>1</mn><mo>=</mo><mo>-</mo><mi>x</mi><mo>+</mo><mn>7</mn></math>, soit <math><mn>3</mn><mi>x</mi><mo>=</mo><mn>6</mn></math> donc <math><mi>x</mi><mo>=</mo><mn>2</mn></math>, puis <math><mi>y</mi><mo>=</mo><mn>2</mn><mo>×</mo><mn>2</mn><mo>+</mo><mn>1</mn><mo>=</mo><mn>5</mn></math>."
   },
   {
     "id": "maths-2de-droites-plan-0031",
@@ -301,7 +331,8 @@
       "Au calcul de l'aire d'un triangle formé par deux droites",
       "À la détermination de la pente d'une unique droite",
       "Au calcul de la distance entre deux points"
-    ]
+    ],
+    "comment": "Chaque équation représente une droite\u00a0: résoudre le système revient à trouver les points communs aux deux droites."
   },
   {
     "id": "maths-2de-droites-plan-0032",
@@ -311,7 +342,8 @@
       "<math><mn>1</mn></math> unique solution",
       "<math><mn>2</mn></math> solutions distinctes",
       "Une infinité de solutions"
-    ]
+    ],
+    "comment": "Deux droites strictement parallèles n'ont aucun point commun\u00a0: le système n'a donc aucune solution."
   },
   {
     "id": "maths-2de-droites-plan-0033",
@@ -321,7 +353,8 @@
       "<math><mn>0</mn></math> solution",
       "<math><mn>1</mn></math> unique solution",
       "<math><mn>2</mn></math> solutions"
-    ]
+    ],
+    "comment": "Deux droites confondues sont une seule et même droite\u00a0: tous leurs points sont communs, soit une infinité de solutions."
   },
   {
     "id": "maths-2de-droites-plan-0034",
@@ -331,7 +364,8 @@
       "<math><mi>x</mi><mo>=</mo><mn>2</mn></math> et <math><mi>y</mi><mo>=</mo><mn>3</mn></math>",
       "<math><mi>x</mi><mo>=</mo><mn>4</mn></math> et <math><mi>y</mi><mo>=</mo><mn>1</mn></math>",
       "<math><mi>x</mi><mo>=</mo><mn>6</mn></math> et <math><mi>y</mi><mo>=</mo><mo>-</mo><mn>1</mn></math>"
-    ]
+    ],
+    "comment": "En additionnant les deux équations, on obtient <math><mn>2</mn><mi>x</mi><mo>=</mo><mn>6</mn></math> donc <math><mi>x</mi><mo>=</mo><mn>3</mn></math>, puis <math><mi>y</mi><mo>=</mo><mn>5</mn><mo>-</mo><mn>3</mn><mo>=</mo><mn>2</mn></math>."
   },
   {
     "id": "maths-2de-droites-plan-0035",
@@ -341,7 +375,8 @@
       "<math><mi>x</mi><mo>=</mo><mn>3</mn></math> et <math><mi>y</mi><mo>=</mo><mn>2</mn></math>",
       "<math><mi>x</mi><mo>=</mo><mn>5</mn></math> et <math><mi>y</mi><mo>=</mo><mn>3</mn></math>",
       "<math><mi>x</mi><mo>=</mo><mn>4</mn></math> et <math><mi>y</mi><mo>=</mo><mn>3</mn></math>"
-    ]
+    ],
+    "comment": "On remplace <math><mi>y</mi></math> par <math><mn>3</mn></math> dans la première équation\u00a0: <math><mn>2</mn><mi>x</mi><mo>+</mo><mn>3</mn><mo>=</mo><mn>7</mn></math>, soit <math><mn>2</mn><mi>x</mi><mo>=</mo><mn>4</mn></math> et <math><mi>x</mi><mo>=</mo><mn>2</mn></math>."
   },
   {
     "id": "maths-2de-droites-plan-0036",
@@ -351,7 +386,8 @@
       "Non, car leurs abscisses sont consécutives",
       "Non, car leurs ordonnées sont impaires",
       "Oui, car <math><mn>0</mn><mo>+</mo><mn>2</mn><mo>+</mo><mn>3</mn><mo>=</mo><mn>5</mn></math>"
-    ]
+    ],
+    "comment": "<math><msub><mi>m</mi><mi>AB</mi></msub><mo>=</mo><mfrac><mrow><mn>5</mn><mo>-</mo><mn>1</mn></mrow><mrow><mn>2</mn><mo>-</mo><mn>0</mn></mrow></mfrac><mo>=</mo><mn>2</mn></math> et <math><msub><mi>m</mi><mi>AC</mi></msub><mo>=</mo><mfrac><mrow><mn>7</mn><mo>-</mo><mn>1</mn></mrow><mrow><mn>3</mn><mo>-</mo><mn>0</mn></mrow></mfrac><mo>=</mo><mn>2</mn></math>\u00a0: les droites <math><mrow><mo>(</mo><mi>AB</mi><mo>)</mo></mrow></math> et <math><mrow><mo>(</mo><mi>AC</mi><mo>)</mo></mrow></math> ont la même pente et un point commun <math><mi>A</mi></math>."
   },
   {
     "id": "maths-2de-droites-plan-0037",
@@ -361,7 +397,8 @@
       "Strictement croissante sur <math><mi>ℝ</mi></math>",
       "Constante sur <math><mi>ℝ</mi></math>",
       "Croissante puis décroissante"
-    ]
+    ],
+    "comment": "Pour une fonction affine <math><mi>x</mi><mo>↦</mo><mi>m</mi><mi>x</mi><mo>+</mo><mi>p</mi></math>, si <math><mi>m</mi><mo>&lt;</mo><mn>0</mn></math> (ici <math><mi>m</mi><mo>=</mo><mo>-</mo><mn>2</mn></math>), la fonction est strictement décroissante sur <math><mi>ℝ</mi></math>."
   },
   {
     "id": "maths-2de-droites-plan-0038",
@@ -371,7 +408,8 @@
       "<math><mrow><mo>(</mo><mo>-</mo><mn>6</mn><mo>\u00a0;</mo><mn>0</mn><mo>)</mo></mrow></math>",
       "<math><mrow><mo>(</mo><mn>2</mn><mo>\u00a0;</mo><mn>0</mn><mo>)</mo></mrow></math>",
       "<math><mrow><mo>(</mo><mn>0</mn><mo>\u00a0;</mo><mn>3</mn><mo>)</mo></mrow></math>"
-    ]
+    ],
+    "comment": "L'axe des ordonnées a pour équation <math><mi>x</mi><mo>=</mo><mn>0</mn></math>\u00a0: on obtient <math><mi>y</mi><mo>=</mo><mn>3</mn><mo>×</mo><mn>0</mn><mo>-</mo><mn>6</mn><mo>=</mo><mo>-</mo><mn>6</mn></math>, soit le point <math><mrow><mo>(</mo><mn>0</mn><mo>\u00a0;</mo><mo>-</mo><mn>6</mn><mo>)</mo></mrow></math>."
   },
   {
     "id": "maths-2de-droites-plan-0039",
@@ -381,7 +419,8 @@
       "<math><mrow><mo>(</mo><mn>0</mn><mo>\u00a0;</mo><mo>-</mo><mn>6</mn><mo>)</mo></mrow></math>",
       "<math><mrow><mo>(</mo><mo>-</mo><mn>3</mn><mo>\u00a0;</mo><mn>0</mn><mo>)</mo></mrow></math>",
       "<math><mrow><mo>(</mo><mn>6</mn><mo>\u00a0;</mo><mn>0</mn><mo>)</mo></mrow></math>"
-    ]
+    ],
+    "comment": "L'axe des abscisses correspond à <math><mi>y</mi><mo>=</mo><mn>0</mn></math>\u00a0: <math><mn>2</mn><mi>x</mi><mo>-</mo><mn>6</mn><mo>=</mo><mn>0</mn></math> donne <math><mi>x</mi><mo>=</mo><mn>3</mn></math>, soit le point <math><mrow><mo>(</mo><mn>3</mn><mo>\u00a0;</mo><mn>0</mn><mo>)</mo></mrow></math>."
   },
   {
     "id": "maths-2de-droites-plan-0040",
@@ -389,7 +428,8 @@
     "right": "Vrai",
     "wrong": [
       "Faux"
-    ]
+    ],
+    "comment": "Elle s'écrit <math><mn>1</mn><mi>x</mi><mo>+</mo><mn>0</mn><mi>y</mi><mo>-</mo><mn>4</mn><mo>=</mo><mn>0</mn></math>, ce qui correspond bien à une équation cartésienne."
   },
   {
     "id": "maths-2de-droites-plan-0041",
@@ -399,7 +439,8 @@
       "<math><mover><mi>u</mi><mo>→</mo></mover><mrow><mo>(</mo><mn>1</mn><mo>\u00a0;</mo><mn>0</mn><mo>)</mo></mrow></math>",
       "<math><mover><mi>u</mi><mo>→</mo></mover><mrow><mo>(</mo><mo>-</mo><mn>3</mn><mo>\u00a0;</mo><mn>0</mn><mo>)</mo></mrow></math>",
       "<math><mover><mi>u</mi><mo>→</mo></mover><mrow><mo>(</mo><mo>-</mo><mn>3</mn><mo>\u00a0;</mo><mn>1</mn><mo>)</mo></mrow></math>"
-    ]
+    ],
+    "comment": "La droite est verticale (parallèle à l'axe des ordonnées)\u00a0: un vecteur directeur est donc <math><mover><mi>u</mi><mo>→</mo></mover><mrow><mo>(</mo><mn>0</mn><mo>\u00a0;</mo><mn>1</mn><mo>)</mo></mrow></math>."
   },
   {
     "id": "maths-2de-droites-plan-0042",
@@ -409,7 +450,8 @@
       "<math><mover><mi>u</mi><mo>→</mo></mover><mrow><mo>(</mo><mn>0</mn><mo>\u00a0;</mo><mn>1</mn><mo>)</mo></mrow></math>",
       "<math><mover><mi>u</mi><mo>→</mo></mover><mrow><mo>(</mo><mn>0</mn><mo>\u00a0;</mo><mn>5</mn><mo>)</mo></mrow></math>",
       "<math><mover><mi>u</mi><mo>→</mo></mover><mrow><mo>(</mo><mn>1</mn><mo>\u00a0;</mo><mn>5</mn><mo>)</mo></mrow></math>"
-    ]
+    ],
+    "comment": "La droite est horizontale (parallèle à l'axe des abscisses)\u00a0: un vecteur directeur est donc <math><mover><mi>u</mi><mo>→</mo></mover><mrow><mo>(</mo><mn>1</mn><mo>\u00a0;</mo><mn>0</mn><mo>)</mo></mrow></math>."
   },
   {
     "id": "maths-2de-droites-plan-0043",
@@ -419,7 +461,8 @@
       "<math><mi>y</mi><mo>=</mo><mfrac><mn>1</mn><mn>3</mn></mfrac><mi>x</mi></math>",
       "<math><mi>y</mi><mo>=</mo><mn>3</mn><mi>x</mi><mo>+</mo><mn>2</mn></math>",
       "<math><mi>y</mi><mo>=</mo><mo>-</mo><mn>3</mn><mi>x</mi></math>"
-    ]
+    ],
+    "comment": "La droite passe par l'origine (<math><mi>p</mi><mo>=</mo><mn>0</mn></math>) et sa pente vaut <math><mi>m</mi><mo>=</mo><mfrac><mrow><mn>6</mn><mo>-</mo><mn>0</mn></mrow><mrow><mn>2</mn><mo>-</mo><mn>0</mn></mrow></mfrac><mo>=</mo><mn>3</mn></math>, d'où <math><mi>y</mi><mo>=</mo><mn>3</mn><mi>x</mi></math>."
   },
   {
     "id": "maths-2de-droites-plan-0044",
@@ -429,7 +472,8 @@
       "<math><mover><mi>u</mi><mo>→</mo></mover><mrow><mo>(</mo><mn>2</mn><mo>\u00a0;</mo><mn>5</mn><mo>)</mo></mrow></math>",
       "<math><mover><mi>u</mi><mo>→</mo></mover><mrow><mo>(</mo><mn>5</mn><mo>\u00a0;</mo><mo>-</mo><mn>1</mn><mo>)</mo></mrow></math>",
       "<math><mover><mi>u</mi><mo>→</mo></mover><mrow><mo>(</mo><mo>-</mo><mn>2</mn><mo>\u00a0;</mo><mn>5</mn><mo>)</mo></mrow></math>"
-    ]
+    ],
+    "comment": "<math><mover><mi>v</mi><mo>→</mo></mover><mrow><mo>(</mo><mn>1</mn><mo>\u00a0;</mo><mfrac><mn>2</mn><mn>5</mn></mfrac><mo>)</mo></mrow></math> est un vecteur directeur\u00a0; en multipliant par <math><mn>5</mn></math>, on obtient <math><mover><mi>u</mi><mo>→</mo></mover><mrow><mo>(</mo><mn>5</mn><mo>\u00a0;</mo><mn>2</mn><mo>)</mo></mrow></math>."
   },
   {
     "id": "maths-2de-droites-plan-0045",
@@ -439,7 +483,8 @@
       "<math><mn>2</mn></math>",
       "<math><mo>-</mo><mfrac><mn>1</mn><mn>2</mn></mfrac></math>",
       "<math><mn>3</mn></math>"
-    ]
+    ],
+    "comment": "Pour un vecteur directeur <math><mover><mi>u</mi><mo>→</mo></mover><mrow><mo>(</mo><msub><mi>x</mi><mi>u</mi></msub><mo>\u00a0;</mo><msub><mi>y</mi><mi>u</mi></msub><mo>)</mo></mrow></math> avec <math><msub><mi>x</mi><mi>u</mi></msub><mo>≠</mo><mn>0</mn></math>, la pente vaut <math><mfrac><msub><mi>y</mi><mi>u</mi></msub><msub><mi>x</mi><mi>u</mi></msub></mfrac><mo>=</mo><mfrac><mrow><mo>-</mo><mn>6</mn></mrow><mn>3</mn></mfrac><mo>=</mo><mo>-</mo><mn>2</mn></math>."
   },
   {
     "id": "maths-2de-droites-plan-0046",
@@ -449,7 +494,8 @@
       "Elle est parallèle à l'axe des abscisses",
       "Elle passe par l'origine",
       "Elle a une pente égale à <math><mn>4</mn></math>"
-    ]
+    ],
+    "comment": "Un vecteur directeur d'abscisse nulle est vertical\u00a0: la droite est donc parallèle à l'axe des ordonnées."
   },
   {
     "id": "maths-2de-droites-plan-0047",
@@ -459,7 +505,8 @@
       "Euclide",
       "Archimède",
       "Pythagore"
-    ]
+    ],
+    "comment": "René Descartes (1596–1650) a relié géométrie et algèbre grâce aux coordonnées (d'où le terme de géométrie cartésienne)."
   },
   {
     "id": "maths-2de-droites-plan-0048",
@@ -469,7 +516,8 @@
       "<math><mi>k</mi><mo>=</mo><mn>2</mn></math>",
       "<math><mi>k</mi><mo>=</mo><mn>3</mn></math>",
       "<math><mi>k</mi><mo>=</mo><mo>-</mo><mn>1</mn></math>"
-    ]
+    ],
+    "comment": "Les vecteurs directeurs sont <math><mover><mi>u</mi><mo>→</mo></mover><mrow><mo>(</mo><mo>-</mo><mn>3</mn><mo>\u00a0;</mo><mi>k</mi><mo>)</mo></mrow></math> et <math><mover><mi>v</mi><mo>→</mo></mover><mrow><mo>(</mo><mo>-</mo><mn>6</mn><mo>\u00a0;</mo><mn>2</mn><mo>)</mo></mrow></math>\u00a0: ils sont colinéaires si <math><mo>-</mo><mn>3</mn><mo>×</mo><mn>2</mn><mo>-</mo><mi>k</mi><mo>×</mo><mrow><mo>(</mo><mo>-</mo><mn>6</mn><mo>)</mo></mrow><mo>=</mo><mn>0</mn></math>, soit <math><mn>6</mn><mi>k</mi><mo>=</mo><mn>6</mn></math> et <math><mi>k</mi><mo>=</mo><mn>1</mn></math>."
   },
   {
     "id": "maths-2de-droites-plan-0049",
@@ -479,7 +527,8 @@
       "<math><mi>y</mi><mo>=</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>5</mn></math>",
       "<math><mi>y</mi><mo>=</mo><mn>4</mn><mi>x</mi><mo>-</mo><mn>1</mn></math>",
       "<math><mi>y</mi><mo>=</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>x</mi><mo>+</mo><mfrac><mn>5</mn><mn>2</mn></mfrac></math>"
-    ]
+    ],
+    "comment": "La pente vaut <math><mi>m</mi><mo>=</mo><mfrac><mrow><mn>7</mn><mo>-</mo><mn>3</mn></mrow><mrow><mn>3</mn><mo>-</mo><mn>1</mn></mrow></mfrac><mo>=</mo><mn>2</mn></math>, puis avec <math><mi>A</mi><mrow><mo>(</mo><mn>1</mn><mo>\u00a0;</mo><mn>3</mn><mo>)</mo></mrow></math>\u00a0: <math><mn>3</mn><mo>=</mo><mn>2</mn><mo>×</mo><mn>1</mn><mo>+</mo><mi>p</mi></math>, donc <math><mi>p</mi><mo>=</mo><mn>1</mn></math>."
   },
   {
     "id": "maths-2de-droites-plan-0050",
@@ -487,6 +536,7 @@
     "right": "Faux",
     "wrong": [
       "Vrai"
-    ]
+    ],
+    "comment": "Les deux points ont la même abscisse <math><mn>2</mn></math>\u00a0: la droite <math><mrow><mo>(</mo><mi>AB</mi><mo>)</mo></mrow></math> est verticale (équation <math><mi>x</mi><mo>=</mo><mn>2</mn></math>) et n'a pas de pente."
   }
 ]

@@ -7,7 +7,8 @@
       "Lorsque pour tous réels <math><mi>a</mi></math> et <math><mi>b</mi></math> de <math><mi>I</mi></math> tels que <math><mi>a</mi><mo>≤</mo><mi>b</mi></math>, on a <math><mi>f</mi><mrow><mo>(</mo><mi>a</mi><mo>)</mo></mrow><mo>≥</mo><mi>f</mi><mrow><mo>(</mo><mi>b</mi><mo>)</mo></mrow></math>",
       "Lorsque <math><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>≥</mo><mn>0</mn></math> pour tout <math><mi>x</mi></math> de <math><mi>I</mi></math>",
       "Lorsque sa courbe représentative est située au-dessus de l'axe des abscisses"
-    ]
+    ],
+    "comment": "Une fonction croissante conserve l'ordre : si <math><mi>a</mi><mo>≤</mo><mi>b</mi></math>, alors leurs images vérifient <math><mi>f</mi><mrow><mo>(</mo><mi>a</mi><mo>)</mo></mrow><mo>≤</mo><mi>f</mi><mrow><mo>(</mo><mi>b</mi><mo>)</mo></mrow></math>."
   },
   {
     "id": "maths-2de-fonctions-variations-0002",
@@ -17,7 +18,8 @@
       "Lorsque pour tous réels <math><mi>a</mi></math> et <math><mi>b</mi></math> de <math><mi>I</mi></math> tels que <math><mi>a</mi><mo>≤</mo><mi>b</mi></math>, on a <math><mi>f</mi><mrow><mo>(</mo><mi>a</mi><mo>)</mo></mrow><mo>≤</mo><mi>f</mi><mrow><mo>(</mo><mi>b</mi><mo>)</mo></mrow></math>",
       "Lorsque <math><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>≤</mo><mn>0</mn></math> pour tout <math><mi>x</mi></math> de <math><mi>I</mi></math>",
       "Lorsque la fonction s'annule sur <math><mi>I</mi></math>"
-    ]
+    ],
+    "comment": "Une fonction décroissante inverse l'ordre : quand <math><mi>x</mi></math> augmente, les images <math><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow></math> diminuent ou restent égales."
   },
   {
     "id": "maths-2de-fonctions-variations-0003",
@@ -27,23 +29,22 @@
       "La fonction est constante sur tout l'intervalle <math><mi>I</mi></math>",
       "La fonction admet un minimum sur <math><mi>I</mi></math>",
       "La fonction est paire sur <math><mi>I</mi></math>"
-    ]
+    ],
+    "comment": "« Monotone » signifie qu'il n'y a pas de changement de sens de variation (ni montée puis descente, ni l'inverse) sur l'intervalle."
   },
   {
     "id": "maths-2de-fonctions-variations-0004",
     "question": "Vrai ou faux\u00a0? Une fonction positive sur un intervalle est nécessairement croissante sur cet intervalle.",
     "right": "Faux",
-    "wrong": [
-      "Vrai"
-    ]
+    "wrong": ["Vrai"],
+    "comment": "Le signe de <math><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow></math> (au-dessus ou au-dessous de l'axe des abscisses) est distinct de ses variations (montée ou descente)."
   },
   {
     "id": "maths-2de-fonctions-variations-0005",
     "question": "Vrai ou faux\u00a0? Si une fonction <math><mi>f</mi></math> est décroissante sur <math><mrow><mo>[</mo><mo>-</mo><mn>3</mn><mo>\u00a0;</mo><mn>4</mn><mo>]</mo></mrow></math>, alors <math><mi>f</mi><mrow><mo>(</mo><mo>-</mo><mn>1</mn><mo>)</mo></mrow><mo>≥</mo><mi>f</mi><mrow><mo>(</mo><mn>2</mn><mo>)</mo></mrow></math>.",
     "right": "Vrai",
-    "wrong": [
-      "Faux"
-    ]
+    "wrong": ["Faux"],
+    "comment": "Comme <math><mo>-</mo><mn>1</mn><mo>≤</mo><mn>2</mn></math> et que <math><mi>f</mi></math> est décroissante sur l'intervalle, l'ordre des images est inversé."
   },
   {
     "id": "maths-2de-fonctions-variations-0006",
@@ -53,7 +54,8 @@
       "La valeur de <math><mi>x</mi></math> pour laquelle <math><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow></math> est la plus grande",
       "La longueur de l'intervalle <math><mi>I</mi></math>",
       "La valeur de <math><mi>f</mi><mrow><mo>(</mo><mn>0</mn><mo>)</mo></mrow></math>"
-    ]
+    ],
+    "comment": "Un extremum est une image (une valeur de <math><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow></math>), à ne pas confondre avec l'abscisse <math><msub><mi>x</mi><mn>0</mn></msub></math> où il est atteint."
   },
   {
     "id": "maths-2de-fonctions-variations-0007",
@@ -63,7 +65,8 @@
       "L'abscisse <math><msub><mi>x</mi><mn>0</mn></msub></math> où la fonction est minimale",
       "Toujours égal à <math><mn>0</mn></math>",
       "La valeur la plus petite de <math><mi>x</mi></math> dans l'intervalle <math><mi>I</mi></math>"
-    ]
+    ],
+    "comment": "Le minimum est la plus petite image atteinte sur <math><mi>I</mi></math> : toutes les autres images vérifient <math><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>≥</mo><mi>f</mi><mrow><mo>(</mo><msub><mi>x</mi><mn>0</mn></msub><mo>)</mo></mrow></math>."
   },
   {
     "id": "maths-2de-fonctions-variations-0008",
@@ -73,7 +76,8 @@
       "Le minimum vaut <math><mn>0</mn></math> et est atteint en <math><mi>x</mi><mo>=</mo><mn>1</mn></math>",
       "La fonction carré n'admet pas de minimum sur <math><mi>ℝ</mi></math>",
       "Le minimum vaut <math><mo>-</mo><mi>∞</mi></math>"
-    ]
+    ],
+    "comment": "Un carré est toujours positif ou nul (<math><msup><mi>x</mi><mn>2</mn></msup><mo>≥</mo><mn>0</mn></math>) et vaut <math><mn>0</mn></math> uniquement pour <math><mi>x</mi><mo>=</mo><mn>0</mn></math>."
   },
   {
     "id": "maths-2de-fonctions-variations-0009",
@@ -83,7 +87,8 @@
       "Oui, il vaut <math><mn>1</mn></math>",
       "Oui, il vaut <math><mn>0</mn></math>",
       "Oui, il vaut <math><mn>100</mn></math>"
-    ]
+    ],
+    "comment": "Sur <math><mi>ℝ</mi></math>, la parabole monte indéfiniment des deux côtés : aucune valeur ne dépasse toutes les autres."
   },
   {
     "id": "maths-2de-fonctions-variations-0010",
@@ -93,7 +98,8 @@
       "Strictement croissante",
       "Constante",
       "Croissante puis décroissante"
-    ]
+    ],
+    "comment": "Pour des nombres négatifs, élever au carré inverse l'ordre (par exemple <math><mo>-</mo><mn>3</mn><mo>&lt;</mo><mo>-</mo><mn>1</mn></math> mais <math><mn>9</mn><mo>&gt;</mo><mn>1</mn></math>)."
   },
   {
     "id": "maths-2de-fonctions-variations-0011",
@@ -103,7 +109,8 @@
       "Strictement décroissante",
       "Constante",
       "Décroissante puis croissante"
-    ]
+    ],
+    "comment": "Sur <math><mrow><mo>[</mo><mn>0</mn><mo>\u00a0;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></mrow></math>, plus <math><mi>x</mi></math> est grand, plus son carré <math><msup><mi>x</mi><mn>2</mn></msup></math> est grand."
   },
   {
     "id": "maths-2de-fonctions-variations-0012",
@@ -113,7 +120,8 @@
       "Strictement croissante",
       "Constante",
       "Croissante sur <math><mrow><mo>]</mo><mn>0</mn><mo>\u00a0;</mo><mn>1</mn><mo>]</mo></mrow></math> puis décroissante"
-    ]
+    ],
+    "comment": "Diviser <math><mn>1</mn></math> par un nombre positif plus grand donne un résultat plus petit (ex. : <math><mfrac><mn>1</mn><mn>2</mn></mfrac><mo>&gt;</mo><mfrac><mn>1</mn><mn>5</mn></mfrac></math>)."
   },
   {
     "id": "maths-2de-fonctions-variations-0013",
@@ -123,7 +131,8 @@
       "Strictement croissante",
       "Constante",
       "Décroissante puis croissante"
-    ]
+    ],
+    "comment": "La fonction inverse est strictement décroissante sur chacun des deux intervalles <math><mrow><mo>]</mo><mo>-</mo><mi>∞</mi><mo>\u00a0;</mo><mn>0</mn><mo>[</mo></mrow></math> et <math><mrow><mo>]</mo><mn>0</mn><mo>\u00a0;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></mrow></math>."
   },
   {
     "id": "maths-2de-fonctions-variations-0014",
@@ -133,7 +142,8 @@
       "Strictement décroissante",
       "Constante",
       "Croissante puis décroissante"
-    ]
+    ],
+    "comment": "Sur <math><mrow><mo>[</mo><mn>0</mn><mo>\u00a0;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></mrow></math>, si <math><mn>0</mn><mo>≤</mo><mi>a</mi><mo>&lt;</mo><mi>b</mi></math>, alors <math><msqrt><mi>a</mi></msqrt><mo>&lt;</mo><msqrt><mi>b</mi></msqrt></math>."
   },
   {
     "id": "maths-2de-fonctions-variations-0015",
@@ -143,7 +153,8 @@
       "Strictement décroissante sur <math><mi>ℝ</mi></math>",
       "Décroissante sur <math><mrow><mo>]</mo><mo>-</mo><mi>∞</mi><mo>\u00a0;</mo><mn>0</mn><mo>]</mo></mrow></math> et croissante sur <math><mrow><mo>[</mo><mn>0</mn><mo>\u00a0;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></mrow></math>",
       "Constante"
-    ]
+    ],
+    "comment": "Contrairement au carré, le cube conserve l'ordre sur tout <math><mi>ℝ</mi></math>, y compris pour les nombres négatifs."
   },
   {
     "id": "maths-2de-fonctions-variations-0016",
@@ -153,7 +164,8 @@
       "Il vaut toujours <math><mi>p</mi></math>",
       "Il vaut <math><mi>f</mi><mrow><mo>(</mo><mi>b</mi><mo>)</mo></mrow><mo>-</mo><mi>f</mi><mrow><mo>(</mo><mi>a</mi><mo>)</mo></mrow></math>",
       "Il dépend de <math><mi>a</mi></math> et <math><mi>b</mi></math>"
-    ]
+    ],
+    "comment": "Pour une fonction affine, <math><mi>f</mi><mrow><mo>(</mo><mi>b</mi><mo>)</mo></mrow><mo>-</mo><mi>f</mi><mrow><mo>(</mo><mi>a</mi><mo>)</mo></mrow><mo>=</mo><mi>m</mi><mrow><mo>(</mo><mi>b</mi><mo>-</mo><mi>a</mi><mo>)</mo></mrow></math>, donc le quotient vaut toujours le coefficient directeur <math><mi>m</mi></math>."
   },
   {
     "id": "maths-2de-fonctions-variations-0017",
@@ -163,7 +175,8 @@
       "Décroissante si <math><mi>m</mi><mo>&gt;</mo><mn>0</mn></math>, croissante si <math><mi>m</mi><mo>&lt;</mo><mn>0</mn></math>",
       "Toujours croissante quel que soit le signe de <math><mi>m</mi></math>",
       "Dépend du signe de <math><mi>p</mi></math>"
-    ]
+    ],
+    "comment": "Le sens de variation d'une fonction affine ne dépend que du signe de <math><mi>m</mi></math>, jamais de l'ordonnée à l'origine <math><mi>p</mi></math>."
   },
   {
     "id": "maths-2de-fonctions-variations-0018",
@@ -173,7 +186,8 @@
       "Strictement croissante sur <math><mi>ℝ</mi></math>",
       "Constante sur <math><mi>ℝ</mi></math>",
       "Croissante puis décroissante"
-    ]
+    ],
+    "comment": "Ici le coefficient directeur est <math><mi>m</mi><mo>=</mo><mo>-</mo><mn>3</mn></math>, qui est strictement négatif."
   },
   {
     "id": "maths-2de-fonctions-variations-0019",
@@ -183,7 +197,8 @@
       "Pour <math><mi>x</mi><mo>≤</mo><mn>3</mn></math>",
       "Pour <math><mi>x</mi><mo>≥</mo><mo>-</mo><mn>6</mn></math>",
       "Pour tout réel <math><mi>x</mi></math>"
-    ]
+    ],
+    "comment": "On résout <math><mn>2</mn><mi>x</mi><mo>-</mo><mn>6</mn><mo>≥</mo><mn>0</mn></math>, soit <math><mn>2</mn><mi>x</mi><mo>≥</mo><mn>6</mn></math>, donc <math><mi>x</mi><mo>≥</mo><mn>3</mn></math>."
   },
   {
     "id": "maths-2de-fonctions-variations-0020",
@@ -193,7 +208,8 @@
       "Que la fonction est décroissante sur l'intervalle correspondant",
       "Que la fonction est positive sur l'intervalle correspondant",
       "Que la courbe est située au-dessus de l'axe des abscisses"
-    ]
+    ],
+    "comment": "Une flèche montante indique que <math><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow></math> augmente lorsque <math><mi>x</mi></math> croît de la borne gauche vers la borne droite."
   },
   {
     "id": "maths-2de-fonctions-variations-0021",
@@ -203,15 +219,15 @@
       "Que la fonction est croissante sur l'intervalle correspondant",
       "Que la fonction est négative sur l'intervalle correspondant",
       "Que la pente de la courbe est positive"
-    ]
+    ],
+    "comment": "Une flèche descendante indique que <math><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow></math> diminue lorsque <math><mi>x</mi></math> augmente."
   },
   {
     "id": "maths-2de-fonctions-variations-0022",
     "question": "Vrai ou faux\u00a0? Un tableau de variations donne directement le signe exact de <math><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow></math> pour chaque valeur de <math><mi>x</mi></math>.",
     "right": "Faux",
-    "wrong": [
-      "Vrai"
-    ]
+    "wrong": ["Vrai"],
+    "comment": "Un tableau de variations indique l'évolution de <math><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow></math>, pas directement où la courbe coupe l'axe des abscisses (sauf cas particulier)."
   },
   {
     "id": "maths-2de-fonctions-variations-0023",
@@ -221,7 +237,8 @@
       "Minimum <math><mi>f</mi><mrow><mo>(</mo><mn>5</mn><mo>)</mo></mrow></math> et maximum <math><mi>f</mi><mrow><mo>(</mo><mn>1</mn><mo>)</mo></mrow></math>",
       "Minimum <math><mn>1</mn></math> et maximum <math><mn>5</mn></math>",
       "Minimum <math><mi>f</mi><mrow><mo>(</mo><mn>3</mn><mo>)</mo></mrow></math> et maximum <math><mi>f</mi><mrow><mo>(</mo><mn>5</mn><mo>)</mo></mrow></math>"
-    ]
+    ],
+    "comment": "En croissant de <math><mn>1</mn></math> à <math><mn>5</mn></math>, la fonction part de sa plus petite valeur <math><mi>f</mi><mrow><mo>(</mo><mn>1</mn><mo>)</mo></mrow></math> pour atteindre sa plus grande <math><mi>f</mi><mrow><mo>(</mo><mn>5</mn><mo>)</mo></mrow></math>."
   },
   {
     "id": "maths-2de-fonctions-variations-0024",
@@ -231,7 +248,8 @@
       "Maximum <math><mi>f</mi><mrow><mo>(</mo><mn>3</mn><mo>)</mo></mrow></math> et minimum <math><mi>f</mi><mrow><mo>(</mo><mo>-</mo><mn>2</mn><mo>)</mo></mrow></math>",
       "Maximum <math><mn>3</mn></math> et minimum <math><mo>-</mo><mn>2</mn></math>",
       "Il n'y a ni maximum ni minimum"
-    ]
+    ],
+    "comment": "En décroissant de <math><mo>-</mo><mn>2</mn></math> à <math><mn>3</mn></math>, la plus grande image est au début (<math><mi>f</mi><mrow><mo>(</mo><mo>-</mo><mn>2</mn><mo>)</mo></mrow></math>) et la plus petite à la fin (<math><mi>f</mi><mrow><mo>(</mo><mn>3</mn><mo>)</mo></mrow></math>)."
   },
   {
     "id": "maths-2de-fonctions-variations-0025",
@@ -241,7 +259,8 @@
       "<math><mi>f</mi><mrow><mo>(</mo><mo>-</mo><mn>4</mn><mo>)</mo></mrow></math>",
       "<math><mi>f</mi><mrow><mo>(</mo><mn>6</mn><mo>)</mo></mrow></math>",
       "<math><mn>1</mn></math>"
-    ]
+    ],
+    "comment": "La courbe descend jusqu'en <math><mi>x</mi><mo>=</mo><mn>1</mn></math> puis remonte : le creux en <math><mi>x</mi><mo>=</mo><mn>1</mn></math> donne la plus petite valeur <math><mi>f</mi><mrow><mo>(</mo><mn>1</mn><mo>)</mo></mrow></math>."
   },
   {
     "id": "maths-2de-fonctions-variations-0026",
@@ -251,7 +270,8 @@
       "Toujours en <math><mi>x</mi><mo>=</mo><mn>1</mn></math>",
       "Toujours en <math><mi>x</mi><mo>=</mo><mo>-</mo><mn>4</mn></math>",
       "Toujours en <math><mi>x</mi><mo>=</mo><mn>6</mn></math>"
-    ]
+    ],
+    "comment": "Comme la fonction descend puis remonte, le sommet le plus haut est nécessairement à l'une des deux extrémités de l'intervalle."
   },
   {
     "id": "maths-2de-fonctions-variations-0027",
@@ -261,7 +281,8 @@
       "À diviser l'intervalle en deux à chaque étape comme dans un dictionnaire",
       "À tracer la courbe à main levée sans calcul",
       "À remplacer la fonction par une droite horizontale"
-    ]
+    ],
+    "comment": "Le balayage parcourt l'intervalle pas à pas (avec un tableur ou un algorithme) pour repérer l'extremum approché."
   },
   {
     "id": "maths-2de-fonctions-variations-0028",
@@ -271,7 +292,8 @@
       "À tester des valeurs régulièrement espacées de gauche à droite avec un pas constant",
       "À conserver systématiquement la moitié gauche de l’intervalle, quel que soit le signe des images",
       "À calculer uniquement la moyenne des images aux deux bornes de l’intervalle"
-    ]
+    ],
+    "comment": "La dichotomie coupe l'intervalle en deux au milieu et garde la sous-partie où <math><mi>f</mi></math> change de signe."
   },
   {
     "id": "maths-2de-fonctions-variations-0029",
@@ -281,15 +303,15 @@
       "<math><mn>2</mn></math>",
       "<math><mn>4</mn></math>",
       "<math><mn>0,5</mn></math>"
-    ]
+    ],
+    "comment": "À chaque étape, la longueur est divisée par <math><mn>2</mn></math> : <math><mn>8</mn><mo>→</mo><mn>4</mn><mo>→</mo><mn>2</mn><mo>→</mo><mn>1</mn></math>."
   },
   {
     "id": "maths-2de-fonctions-variations-0030",
     "question": "Vrai ou faux ? Dans un tableau de variations, les valeurs inscrites au-dessus ou au-dessous des flèches indiquent les images des abscisses correspondantes lorsque celles-ci appartiennent à l’ensemble de définition de la fonction.",
     "right": "Vrai",
-    "wrong": [
-      "Faux"
-    ]
+    "wrong": ["Faux"],
+    "comment": "Les extrémités des flèches correspondent aux valeurs <math><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow></math> associées aux abscisses inscrites sur la première ligne."
   },
   {
     "id": "maths-2de-fonctions-variations-0031",
@@ -299,7 +321,8 @@
       "<math><mi>f</mi><mrow><mo>(</mo><mn>3</mn><mo>)</mo></mrow><mo>&gt;</mo><mi>f</mi><mrow><mo>(</mo><mn>5</mn><mo>)</mo></mrow></math>",
       "<math><mi>f</mi><mrow><mo>(</mo><mn>3</mn><mo>)</mo></mrow><mo>=</mo><mi>f</mi><mrow><mo>(</mo><mn>5</mn><mo>)</mo></mrow></math>",
       "<math><mi>f</mi><mrow><mo>(</mo><mn>3</mn><mo>)</mo></mrow><mo>&lt;</mo><mn>0</mn></math>"
-    ]
+    ],
+    "comment": "Une fonction strictement croissante conserve strictement l'ordre des nombres."
   },
   {
     "id": "maths-2de-fonctions-variations-0032",
@@ -309,7 +332,8 @@
       "<math><mi>a</mi><mo>&lt;</mo><mi>b</mi></math>",
       "<math><mi>a</mi><mo>=</mo><mi>b</mi></math>",
       "<math><mi>a</mi><mo>+</mo><mi>b</mi><mo>=</mo><mn>10</mn></math>"
-    ]
+    ],
+    "comment": "Comme <math><mi>f</mi></math> est strictement décroissante, l'ordre des antécédents est l'inverse de celui des images."
   },
   {
     "id": "maths-2de-fonctions-variations-0033",
@@ -319,7 +343,8 @@
       "Strictement décroissante sur <math><mrow><mo>[</mo><mn>0</mn><mo>\u00a0;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></mrow></math>",
       "Constante sur <math><mrow><mo>[</mo><mn>0</mn><mo>\u00a0;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></mrow></math>",
       "Décroissante sur <math><mrow><mo>[</mo><mn>0</mn><mo>\u00a0;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></mrow></math>"
-    ]
+    ],
+    "comment": "Multiplier une fonction strictement croissante positive par un réel strictement positif (<math><mn>5</mn></math>) conserve le sens de variation."
   },
   {
     "id": "maths-2de-fonctions-variations-0034",
@@ -329,7 +354,8 @@
       "Strictement croissante sur <math><mrow><mo>[</mo><mn>0</mn><mo>\u00a0;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></mrow></math>",
       "Constante sur <math><mrow><mo>[</mo><mn>0</mn><mo>\u00a0;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></mrow></math>",
       "Strictement décroissante sur <math><mrow><mo>]</mo><mo>-</mo><mi>∞</mi><mo>\u00a0;</mo><mn>0</mn><mo>]</mo></mrow></math>"
-    ]
+    ],
+    "comment": "Multiplier par <math><mo>-</mo><mn>1</mn></math> inverse le sens de variation : la fonction carré étant croissante sur <math><mrow><mo>[</mo><mn>0</mn><mo>\u00a0;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></mrow></math>, <math><mo>-</mo><msup><mi>x</mi><mn>2</mn></msup></math> y est décroissante."
   },
   {
     "id": "maths-2de-fonctions-variations-0035",
@@ -339,7 +365,8 @@
       "<math><mn>0</mn></math> (atteint en <math><mi>x</mi><mo>=</mo><mn>2</mn></math>)",
       "<math><mo>-</mo><mn>4</mn></math>",
       "Il n'y a pas de maximum"
-    ]
+    ],
+    "comment": "Comme <math><mo>-</mo><msup><mi>x</mi><mn>2</mn></msup><mo>≤</mo><mn>0</mn></math>, on a <math><mi>g</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>≤</mo><mn>4</mn></math>, avec égalité pour <math><mi>x</mi><mo>=</mo><mn>0</mn></math>."
   },
   {
     "id": "maths-2de-fonctions-variations-0036",
@@ -349,15 +376,15 @@
       "<math><mn>21</mn></math>",
       "<math><mfrac><mn>3</mn><mn>21</mn></mfrac></math>",
       "<math><mn>3</mn></math>"
-    ]
+    ],
+    "comment": "On calcule <math><mfrac><mrow><mi>f</mi><mrow><mo>(</mo><mn>5</mn><mo>)</mo></mrow><mo>-</mo><mi>f</mi><mrow><mo>(</mo><mn>2</mn><mo>)</mo></mrow></mrow><mrow><mn>5</mn><mo>-</mo><mn>2</mn></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>25</mn><mo>-</mo><mn>4</mn></mrow><mn>3</mn></mfrac><mo>=</mo><mn>7</mn></math>."
   },
   {
     "id": "maths-2de-fonctions-variations-0037",
     "question": "Vrai ou faux\u00a0? Le taux d'accroissement d'une fonction quelconque est le même entre n'importe quels deux points.",
     "right": "Faux",
-    "wrong": [
-      "Vrai"
-    ]
+    "wrong": ["Vrai"],
+    "comment": "Il n'est constant que pour les fonctions affines ; pour la fonction carré par exemple, il dépend des points choisis."
   },
   {
     "id": "maths-2de-fonctions-variations-0038",
@@ -367,7 +394,8 @@
       "Négatif ou nul (<math><mo>≤</mo><mn>0</mn></math>)",
       "Toujours égal à <math><mn>1</mn></math>",
       "Toujours nul"
-    ]
+    ],
+    "comment": "Pour <math><msub><mi>x</mi><mn>1</mn></msub><mo>&lt;</mo><msub><mi>x</mi><mn>2</mn></msub></math>, le dénominateur est positif et <math><mi>f</mi><mrow><mo>(</mo><msub><mi>x</mi><mn>2</mn></msub><mo>)</mo></mrow><mo>-</mo><mi>f</mi><mrow><mo>(</mo><msub><mi>x</mi><mn>1</mn></msub><mo>)</mo></mrow><mo>≥</mo><mn>0</mn></math>, donc le quotient est <math><mo>≥</mo><mn>0</mn></math>."
   },
   {
     "id": "maths-2de-fonctions-variations-0039",
@@ -377,7 +405,8 @@
       "Positif ou nul (<math><mo>≥</mo><mn>0</mn></math>)",
       "Toujours strictement positif",
       "Toujours nul"
-    ]
+    ],
+    "comment": "Pour <math><msub><mi>x</mi><mn>1</mn></msub><mo>&lt;</mo><msub><mi>x</mi><mn>2</mn></msub></math>, le numérateur <math><mi>f</mi><mrow><mo>(</mo><msub><mi>x</mi><mn>2</mn></msub><mo>)</mo></mrow><mo>-</mo><mi>f</mi><mrow><mo>(</mo><msub><mi>x</mi><mn>1</mn></msub><mo>)</mo></mrow></math> est négatif ou nul tandis que le dénominateur est positif."
   },
   {
     "id": "maths-2de-fonctions-variations-0040",
@@ -387,7 +416,8 @@
       "Strictement décroissante sur <math><mrow><mo>[</mo><mn>0</mn><mo>\u00a0;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></mrow></math>",
       "Constante sur <math><mrow><mo>[</mo><mn>0</mn><mo>\u00a0;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></mrow></math>",
       "Décroissante sur <math><mrow><mo>[</mo><mn>0</mn><mo>\u00a0;</mo><mn>1</mn><mo>]</mo></mrow></math> puis croissante"
-    ]
+    ],
+    "comment": "La fonction racine carrée est strictement croissante sur <math><mrow><mo>[</mo><mn>0</mn><mo>\u00a0;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></mrow></math> et multiplier par <math><mn>3</mn><mo>&gt;</mo><mn>0</mn></math> conserve ce sens de variation."
   },
   {
     "id": "maths-2de-fonctions-variations-0041",
@@ -397,7 +427,8 @@
       "Strictement croissante sur <math><mrow><mo>]</mo><mn>0</mn><mo>\u00a0;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></mrow></math>",
       "Constante sur <math><mrow><mo>]</mo><mn>0</mn><mo>\u00a0;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></mrow></math>",
       "Croissante puis décroissante"
-    ]
+    ],
+    "comment": "Multiplier la fonction inverse (strictement décroissante sur <math><mrow><mo>]</mo><mn>0</mn><mo>\u00a0;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></mrow></math>) par <math><mn>4</mn><mo>&gt;</mo><mn>0</mn></math> garde la fonction strictement décroissante."
   },
   {
     "id": "maths-2de-fonctions-variations-0042",
@@ -407,7 +438,8 @@
       "<math><mo>-</mo><mn>5</mn><mo>≤</mo><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>≤</mo><mn>2</mn></math>",
       "<math><mn>8</mn><mo>≤</mo><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>≤</mo><mo>-</mo><mn>3</mn></math>",
       "<math><mn>0</mn><mo>≤</mo><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>≤</mo><mn>11</mn></math>"
-    ]
+    ],
+    "comment": "Comme <math><mi>f</mi></math> est croissante, <math><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow></math> est compris entre <math><mi>f</mi><mrow><mo>(</mo><mo>-</mo><mn>5</mn><mo>)</mo></mrow><mo>=</mo><mo>-</mo><mn>3</mn></math> et <math><mi>f</mi><mrow><mo>(</mo><mn>2</mn><mo>)</mo></mrow><mo>=</mo><mn>8</mn></math>."
   },
   {
     "id": "maths-2de-fonctions-variations-0043",
@@ -417,7 +449,8 @@
       "<math><mn>10</mn><mo>≤</mo><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>≤</mo><mn>1</mn></math>",
       "<math><mn>1</mn><mo>≤</mo><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>≤</mo><mn>4</mn></math>",
       "<math><mo>-</mo><mn>9</mn><mo>≤</mo><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>≤</mo><mn>0</mn></math>"
-    ]
+    ],
+    "comment": "Dans un encadrement, la plus petite valeur est toujours à gauche (<math><mn>1</mn></math>) et la plus grande à droite (<math><mn>10</mn></math>)."
   },
   {
     "id": "maths-2de-fonctions-variations-0044",
@@ -427,23 +460,22 @@
       "Calculer la valeur numérique d'une intégrale",
       "Transformer une courbe en droite",
       "Remplacer le signe égal par une multiplication"
-    ]
+    ],
+    "comment": "« Pour tout » impose une condition universelle, tandis qu'« il existe » garantit la présence d'au moins une valeur qui réalise l'extremum."
   },
   {
     "id": "maths-2de-fonctions-variations-0045",
     "question": "Vrai ou faux\u00a0? Si une fonction <math><mi>f</mi></math> est croissante sur <math><mrow><mo>[</mo><mn>0</mn><mo>\u00a0;</mo><mn>2</mn><mo>]</mo></mrow></math> et croissante sur <math><mrow><mo>[</mo><mn>2</mn><mo>\u00a0;</mo><mn>5</mn><mo>]</mo></mrow></math>, alors elle est croissante sur <math><mrow><mo>[</mo><mn>0</mn><mo>\u00a0;</mo><mn>5</mn><mo>]</mo></mrow></math>.",
     "right": "Vrai",
-    "wrong": [
-      "Faux"
-    ]
+    "wrong": ["Faux"],
+    "comment": "Si <math><mi>a</mi><mo>≤</mo><mi>b</mi></math> dans <math><mrow><mo>[</mo><mn>0</mn><mo>\u00a0;</mo><mn>5</mn><mo>]</mo></mrow></math>, l'inégalité <math><mi>f</mi><mrow><mo>(</mo><mi>a</mi><mo>)</mo></mrow><mo>≤</mo><mi>f</mi><mrow><mo>(</mo><mi>b</mi><mo>)</mo></mrow></math> reste vraie même si <math><mi>a</mi></math> et <math><mi>b</mi></math> sont de part et d'autre de <math><mn>2</mn></math>."
   },
   {
     "id": "maths-2de-fonctions-variations-0046",
     "question": "Vrai ou faux ? Savoir qu’une fonction est croissante sur <math><mrow><mo>[</mo><mn>0</mn><mo> ;</mo><mn>2</mn><mo>]</mo></mrow></math> puis décroissante sur <math><mrow><mo>[</mo><mn>2</mn><mo> ;</mo><mn>5</mn><mo>]</mo></mrow></math> suffit à garantir qu’elle est croissante sur <math><mrow><mo>[</mo><mn>0</mn><mo> ;</mo><mn>5</mn><mo>]</mo></mrow></math>.",
     "right": "Faux",
-    "wrong": [
-      "Vrai"
-    ]
+    "wrong": ["Vrai"],
+    "comment": "Puisqu'elle décroît à partir de <math><mn>2</mn></math>, elle n'est pas croissante sur tout l'intervalle <math><mrow><mo>[</mo><mn>0</mn><mo> ;</mo><mn>5</mn><mo>]</mo></mrow></math> (elle y admet un maximum en <math><mn>2</mn></math>)."
   },
   {
     "id": "maths-2de-fonctions-variations-0047",
@@ -453,7 +485,8 @@
       "À la résolution de l'équation <math><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><mn>0</mn></math>",
       "Au calcul de l'image de <math><mn>0</mn></math> uniquement",
       "À la détermination d'une asymptote verticale"
-    ]
+    ],
+    "comment": "La fonction <math><mi>f</mi></math> modélisant l'aire, la plus grande aire possible correspond directement à la plus grande valeur prise par <math><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow></math>, soit son maximum."
   },
   {
     "id": "maths-2de-fonctions-variations-0048",
@@ -463,7 +496,8 @@
       "Elle inverse systématiquement le sens de variation",
       "Elle rend la fonction constante",
       "Elle annule les extremums"
-    ]
+    ],
+    "comment": "Graphiquement, la courbe est simplement décalée vers le haut de <math><mi>c</mi></math> unités : son sens de variation ne change donc pas."
   },
   {
     "id": "maths-2de-fonctions-variations-0049",
@@ -473,7 +507,8 @@
       "Elle conserve exactement le même sens de variation",
       "Elle rend la fonction paire",
       "Elle ne modifie jamais les extremums"
-    ]
+    ],
+    "comment": "Multiplier par un nombre strictement négatif inverse l'ordre des inégalités, ce qui inverse le sens de variation de la fonction."
   },
   {
     "id": "maths-2de-fonctions-variations-0050",
@@ -483,6 +518,7 @@
       "Un tableur utilisé uniquement comme traitement de texte",
       "Un compas",
       "Une équerre"
-    ]
+    ],
+    "comment": "Un logiciel de géométrie dynamique (comme GeoGebra) permet de créer un curseur pour faire varier un paramètre et voir la courbe se déformer en temps réel."
   }
 ]

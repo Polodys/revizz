@@ -7,7 +7,8 @@
       "Environ <math><mn>4\u00a0000</mn><mtext>\u00a0km</mtext></math>",
       "Environ <math><mn>400\u00a0000</mn><mtext>\u00a0km</mtext></math>",
       "Environ <math><mn>12\u00a0700</mn><mtext>\u00a0km</mtext></math>"
-    ]
+    ],
+    "comment": "La circonférence terrestre vaut environ <math><mn>40\u00a0000</mn><mtext>\u00a0km</mtext></math> (le diamètre vaut environ <math><mn>12\u00a0700</mn><mtext>\u00a0km</mtext></math>)."
   },
   {
     "id": "maths-3e-grandeurs-mesures-0002",
@@ -17,7 +18,8 @@
       "<math><mn>1</mn><mtext>\u00a0L</mtext><mo>=</mo><mn>1</mn><msup><mtext>\u00a0cm</mtext><mn>3</mn></msup></math>",
       "<math><mn>1</mn><mtext>\u00a0L</mtext><mo>=</mo><mn>1</mn><msup><mtext>\u00a0m</mtext><mn>3</mn></msup></math>",
       "<math><mn>1</mn><mtext>\u00a0L</mtext><mo>=</mo><mn>10</mn><msup><mtext>\u00a0dm</mtext><mn>3</mn></msup></math>"
-    ]
+    ],
+    "comment": "Par définition, <math><mn>1</mn><mtext>\u00a0L</mtext></math> correspond exactement au volume d'un cube de <math><mn>1</mn><mtext>\u00a0dm</mtext></math> de côté, soit <math><mn>1</mn><msup><mtext>\u00a0dm</mtext><mn>3</mn></msup></math>."
   },
   {
     "id": "maths-3e-grandeurs-mesures-0003",
@@ -27,7 +29,8 @@
       "<math><mn>100</mn><mtext>\u00a0L</mtext></math>",
       "<math><mn>10</mn><mtext>\u00a0L</mtext></math>",
       "<math><mn>10\u00a0000</mn><mtext>\u00a0L</mtext></math>"
-    ]
+    ],
+    "comment": "<math><mn>1</mn><msup><mtext>\u00a0m</mtext><mn>3</mn></msup><mo>=</mo><mn>1\u00a0000</mn><msup><mtext>\u00a0dm</mtext><mn>3</mn></msup></math> et <math><mn>1</mn><msup><mtext>\u00a0dm</mtext><mn>3</mn></msup><mo>=</mo><mn>1</mn><mtext>\u00a0L</mtext></math>, donc <math><mn>1\u00a0000</mn><mtext>\u00a0L</mtext></math>."
   },
   {
     "id": "maths-3e-grandeurs-mesures-0004",
@@ -37,7 +40,8 @@
       "<math><mn>250</mn><msup><mtext>\u00a0dm</mtext><mn>3</mn></msup></math>",
       "<math><mn>25\u00a0000</mn><msup><mtext>\u00a0dm</mtext><mn>3</mn></msup></math>",
       "<math><mn>0,0025</mn><msup><mtext>\u00a0dm</mtext><mn>3</mn></msup></math>"
-    ]
+    ],
+    "comment": "Pour les volumes, chaque colonne vaut <math><mn>1\u00a0000</mn></math> fois la suivante\u00a0: <math><mn>2,5</mn><mo>×</mo><mn>1\u00a0000</mn><mo>=</mo><mn>2\u00a0500</mn></math>."
   },
   {
     "id": "maths-3e-grandeurs-mesures-0005",
@@ -47,7 +51,8 @@
       "<math><mn>450</mn><mtext>\u00a0cL</mtext></math>",
       "<math><mn>4,5</mn><mtext>\u00a0cL</mtext></math>",
       "<math><mn>4\u00a0500</mn><mtext>\u00a0cL</mtext></math>"
-    ]
+    ],
+    "comment": "<math><mn>1</mn><mtext>\u00a0mL</mtext><mo>=</mo><mn>1</mn><msup><mtext>\u00a0cm</mtext><mn>3</mn></msup></math>, donc <math><mn>450</mn><msup><mtext>\u00a0cm</mtext><mn>3</mn></msup><mo>=</mo><mn>450</mn><mtext>\u00a0mL</mtext><mo>=</mo><mn>45</mn><mtext>\u00a0cL</mtext></math>."
   },
   {
     "id": "maths-3e-grandeurs-mesures-0006",
@@ -57,13 +62,15 @@
       "<math><mn>18</mn><msup><mtext>\u00a0dm</mtext><mn>2</mn></msup></math>",
       "<math><mn>1\u00a0800</mn><msup><mtext>\u00a0dm</mtext><mn>2</mn></msup></math>",
       "<math><mn>0,18</mn><msup><mtext>\u00a0dm</mtext><mn>2</mn></msup></math>"
-    ]
+    ],
+    "comment": "Pour les aires, chaque colonne vaut <math><mn>100</mn></math> fois la suivante\u00a0: <math><mn>1,8</mn><mo>×</mo><mn>100</mn><mo>=</mo><mn>180</mn></math>."
   },
   {
     "id": "maths-3e-grandeurs-mesures-0007",
     "question": "Vrai ou faux\u00a0? <math><mn>3,4</mn><msup><mtext>\u00a0km</mtext><mn>2</mn></msup><mo>=</mo><mn>340</mn><msup><mtext>\u00a0hm</mtext><mn>2</mn></msup></math>.",
     "right": "Vrai",
-    "wrong": ["Faux"]
+    "wrong": ["Faux"],
+    "comment": "On passe des <math><msup><mtext>\u00a0km</mtext><mn>2</mn></msup></math> aux <math><msup><mtext>\u00a0hm</mtext><mn>2</mn></msup></math> en multipliant par <math><mn>100</mn></math>\u00a0: <math><mn>3,4</mn><mo>×</mo><mn>100</mn><mo>=</mo><mn>340</mn></math>."
   },
   {
     "id": "maths-3e-grandeurs-mesures-0008",
@@ -73,7 +80,8 @@
       "<math><mn>18</mn><msup><mtext>\u00a0cm</mtext><mn>2</mn></msup></math>",
       "<math><mn>26</mn><msup><mtext>\u00a0cm</mtext><mn>2</mn></msup></math>",
       "<math><mn>13</mn><msup><mtext>\u00a0cm</mtext><mn>2</mn></msup></math>"
-    ]
+    ],
+    "comment": "L'aire d'un parallélogramme est <math><mtext>base</mtext><mo>×</mo><mtext>hauteur</mtext></math>, soit <math><mn>9</mn><mo>×</mo><mn>4</mn><mo>=</mo><mn>36</mn><msup><mtext>\u00a0cm</mtext><mn>2</mn></msup></math>."
   },
   {
     "id": "maths-3e-grandeurs-mesures-0009",
@@ -83,7 +91,8 @@
       "<math><mn>60</mn><msup><mtext>\u00a0cm</mtext><mn>2</mn></msup></math>",
       "<math><mn>16</mn><msup><mtext>\u00a0cm</mtext><mn>2</mn></msup></math>",
       "<math><mn>120</mn><msup><mtext>\u00a0cm</mtext><mn>2</mn></msup></math>"
-    ]
+    ],
+    "comment": "L'aire d'un triangle vaut <math><mfrac><mrow><mtext>base</mtext><mo>×</mo><mtext>hauteur</mtext></mrow><mn>2</mn></mfrac><mo>=</mo><mfrac><mrow><mn>10</mn><mo>×</mo><mn>6</mn></mrow><mn>2</mn></mfrac><mo>=</mo><mn>30</mn><msup><mtext>\u00a0cm</mtext><mn>2</mn></msup></math>."
   },
   {
     "id": "maths-3e-grandeurs-mesures-0010",
@@ -93,7 +102,8 @@
       "<math><mi>V</mi><mo>=</mo><mfrac><mn>4</mn><mn>3</mn></mfrac><mi>π</mi><msup><mi>R</mi><mn>2</mn></msup></math>",
       "<math><mi>V</mi><mo>=</mo><mn>4</mn><mi>π</mi><msup><mi>R</mi><mn>2</mn></msup></math>",
       "<math><mi>V</mi><mo>=</mo><mfrac><mn>1</mn><mn>3</mn></mfrac><mi>π</mi><msup><mi>R</mi><mn>3</mn></msup></math>"
-    ]
+    ],
+    "comment": "Un volume s'exprime en unités cubes, d'où le cube sur le rayon\u00a0: <math><mi>V</mi><mo>=</mo><mfrac><mn>4</mn><mn>3</mn></mfrac><mi>π</mi><msup><mi>R</mi><mn>3</mn></msup></math>."
   },
   {
     "id": "maths-3e-grandeurs-mesures-0011",
@@ -103,7 +113,8 @@
       "<math><mn>12</mn><mi>π</mi><msup><mtext>\u00a0cm</mtext><mn>3</mn></msup></math>",
       "<math><mn>108</mn><mi>π</mi><msup><mtext>\u00a0cm</mtext><mn>3</mn></msup></math>",
       "<math><mn>36</mn><msup><mtext>\u00a0cm</mtext><mn>3</mn></msup></math>"
-    ]
+    ],
+    "comment": "<math><mfrac><mn>4</mn><mn>3</mn></mfrac><mi>π</mi><mo>×</mo><msup><mn>3</mn><mn>3</mn></msup><mo>=</mo><mfrac><mn>4</mn><mn>3</mn></mfrac><mi>π</mi><mo>×</mo><mn>27</mn><mo>=</mo><mn>36</mn><mi>π</mi><msup><mtext>\u00a0cm</mtext><mn>3</mn></msup></math>."
   },
   {
     "id": "maths-3e-grandeurs-mesures-0012",
@@ -113,7 +124,8 @@
       "<math><mi>V</mi><mo>=</mo><mi>B</mi><mo>×</mo><mi>h</mi></math>",
       "<math><mi>V</mi><mo>=</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mo>×</mo><mi>B</mi><mo>×</mo><mi>h</mi></math>",
       "<math><mi>V</mi><mo>=</mo><mfrac><mn>4</mn><mn>3</mn></mfrac><mo>×</mo><mi>B</mi><mo>×</mo><mi>h</mi></math>"
-    ]
+    ],
+    "comment": "Le volume d'une pyramide ou d'un cône est le tiers de <math><mtext>aire de base</mtext><mo>×</mo><mtext>hauteur</mtext></math>."
   },
   {
     "id": "maths-3e-grandeurs-mesures-0013",
@@ -123,7 +135,8 @@
       "<math><mn>144</mn><msup><mtext>\u00a0cm</mtext><mn>3</mn></msup></math>",
       "<math><mn>36</mn><msup><mtext>\u00a0cm</mtext><mn>3</mn></msup></math>",
       "<math><mn>108</mn><msup><mtext>\u00a0cm</mtext><mn>3</mn></msup></math>"
-    ]
+    ],
+    "comment": "L'aire de base vaut <math><msup><mn>4</mn><mn>2</mn></msup><mo>=</mo><mn>16</mn><msup><mtext>\u00a0cm</mtext><mn>2</mn></msup></math>, donc <math><mi>V</mi><mo>=</mo><mfrac><mn>1</mn><mn>3</mn></mfrac><mo>×</mo><mn>16</mn><mo>×</mo><mn>9</mn><mo>=</mo><mn>48</mn><msup><mtext>\u00a0cm</mtext><mn>3</mn></msup></math>."
   },
   {
     "id": "maths-3e-grandeurs-mesures-0014",
@@ -133,7 +146,8 @@
       "<math><mn>10</mn><mi>π</mi><msup><mtext>\u00a0cm</mtext><mn>3</mn></msup></math>",
       "<math><mn>40</mn><mi>π</mi><msup><mtext>\u00a0cm</mtext><mn>3</mn></msup></math>",
       "<math><mfrac><mn>20</mn><mn>3</mn></mfrac><mi>π</mi><msup><mtext>\u00a0cm</mtext><mn>3</mn></msup></math>"
-    ]
+    ],
+    "comment": "L'aire du disque de base est <math><mi>π</mi><mo>×</mo><msup><mn>2</mn><mn>2</mn></msup><mo>=</mo><mn>4</mn><mi>π</mi></math>, multipliée par la hauteur <math><mn>5</mn></math>\u00a0: <math><mn>20</mn><mi>π</mi><msup><mtext>\u00a0cm</mtext><mn>3</mn></msup></math>."
   },
   {
     "id": "maths-3e-grandeurs-mesures-0015",
@@ -143,7 +157,8 @@
       "<math><mn>54</mn><mi>π</mi><msup><mtext>\u00a0cm</mtext><mn>3</mn></msup></math>",
       "<math><mn>36</mn><mi>π</mi><msup><mtext>\u00a0cm</mtext><mn>3</mn></msup></math>",
       "<math><mn>12</mn><mi>π</mi><msup><mtext>\u00a0cm</mtext><mn>3</mn></msup></math>"
-    ]
+    ],
+    "comment": "<math><mi>V</mi><mo>=</mo><mfrac><mn>1</mn><mn>3</mn></mfrac><mo>×</mo><mi>π</mi><mo>×</mo><msup><mn>3</mn><mn>2</mn></msup><mo>×</mo><mn>6</mn><mo>=</mo><mfrac><mn>1</mn><mn>3</mn></mfrac><mo>×</mo><mn>54</mn><mi>π</mi><mo>=</mo><mn>18</mn><mi>π</mi><msup><mtext>\u00a0cm</mtext><mn>3</mn></msup></math>."
   },
   {
     "id": "maths-3e-grandeurs-mesures-0016",
@@ -153,7 +168,8 @@
       "<math><mn>40</mn><msup><mtext>\u00a0cm</mtext><mn>3</mn></msup></math>",
       "<math><mn>60</mn><msup><mtext>\u00a0cm</mtext><mn>3</mn></msup></math>",
       "<math><mn>23</mn><msup><mtext>\u00a0cm</mtext><mn>3</mn></msup></math>"
-    ]
+    ],
+    "comment": "Le volume d'un prisme droit vaut <math><mtext>aire de base</mtext><mo>×</mo><mtext>hauteur</mtext></math>, soit <math><mn>15</mn><mo>×</mo><mn>8</mn><mo>=</mo><mn>120</mn><msup><mtext>\u00a0cm</mtext><mn>3</mn></msup></math>."
   },
   {
     "id": "maths-3e-grandeurs-mesures-0017",
@@ -163,7 +179,8 @@
       "<math><mn>288</mn><mi>π</mi><msup><mtext>\u00a0cm</mtext><mn>3</mn></msup></math>",
       "<math><mn>72</mn><mi>π</mi><msup><mtext>\u00a0cm</mtext><mn>3</mn></msup></math>",
       "<math><mn>48</mn><mi>π</mi><msup><mtext>\u00a0cm</mtext><mn>3</mn></msup></math>"
-    ]
+    ],
+    "comment": "La boule entière vaut <math><mfrac><mn>4</mn><mn>3</mn></mfrac><mi>π</mi><mo>×</mo><msup><mn>6</mn><mn>3</mn></msup><mo>=</mo><mn>288</mn><mi>π</mi></math>, donc la demi-boule vaut <math><mn>144</mn><mi>π</mi><msup><mtext>\u00a0cm</mtext><mn>3</mn></msup></math>."
   },
   {
     "id": "maths-3e-grandeurs-mesures-0018",
@@ -173,7 +190,8 @@
       "<math><mn>150</mn><mi>π</mi><msup><mtext>\u00a0cm</mtext><mn>3</mn></msup></math>",
       "<math><mn>250</mn><mi>π</mi><msup><mtext>\u00a0cm</mtext><mn>3</mn></msup></math>",
       "<math><mn>300</mn><mi>π</mi><msup><mtext>\u00a0cm</mtext><mn>3</mn></msup></math>"
-    ]
+    ],
+    "comment": "<math><mi>V</mi><mo>=</mo><mi>π</mi><mo>×</mo><msup><mn>5</mn><mn>2</mn></msup><mo>×</mo><mn>30</mn><mo>=</mo><mn>25</mn><mi>π</mi><mo>×</mo><mn>30</mn><mo>=</mo><mn>750</mn><mi>π</mi><msup><mtext>\u00a0cm</mtext><mn>3</mn></msup></math>."
   },
   {
     "id": "maths-3e-grandeurs-mesures-0019",
@@ -183,13 +201,15 @@
       "<math><mn>1\u00a0250</mn><mi>π</mi><msup><mtext>\u00a0cm</mtext><mn>3</mn></msup></math>",
       "<math><mn>500</mn><mi>π</mi><msup><mtext>\u00a0cm</mtext><mn>3</mn></msup></math>",
       "<math><mn>150</mn><mi>π</mi><msup><mtext>\u00a0cm</mtext><mn>3</mn></msup></math>"
-    ]
+    ],
+    "comment": "On soustrait le volume des boules à celui de la boîte\u00a0: <math><mn>750</mn><mi>π</mi><mo>-</mo><mn>500</mn><mi>π</mi><mo>=</mo><mn>250</mn><mi>π</mi><msup><mtext>\u00a0cm</mtext><mn>3</mn></msup></math>."
   },
   {
     "id": "maths-3e-grandeurs-mesures-0020",
     "question": "Vrai ou faux\u00a0? Le volume d'un cône est le tiers du volume d'un cylindre de même base et de même hauteur.",
     "right": "Vrai",
-    "wrong": ["Faux"]
+    "wrong": ["Faux"],
+    "comment": "Le cône a pour volume <math><mfrac><mn>1</mn><mn>3</mn></mfrac><mi>B</mi><mi>h</mi></math> et le cylindre <math><mi>B</mi><mi>h</mi></math>\u00a0; le rapport est bien d'un tiers."
   },
   {
     "id": "maths-3e-grandeurs-mesures-0021",
@@ -199,7 +219,8 @@
       "L'énergie électrique (en <math><mtext>kWh</mtext></math>)",
       "L'aire d'un rectangle (en <math><msup><mtext>m</mtext><mn>2</mn></msup></math>)",
       "Le volume d'un cube (en <math><msup><mtext>m</mtext><mn>3</mn></msup></math>)"
-    ]
+    ],
+    "comment": "Une grandeur quotient s'obtient par une division\u00a0: la vitesse est le quotient <math><mfrac><mtext>distance</mtext><mtext>temps</mtext></mfrac></math>."
   },
   {
     "id": "maths-3e-grandeurs-mesures-0022",
@@ -209,7 +230,8 @@
       "Le débit d'une rivière (en <math><msup><mtext>m</mtext><mn>3</mn></msup><mtext>/s</mtext></math>)",
       "La masse volumique (en <math><msup><mtext>g/cm</mtext><mn>3</mn></msup></math>)",
       "La vitesse moyenne (en <math><mtext>m/s</mtext></math>)"
-    ]
+    ],
+    "comment": "Une grandeur produit s'obtient en multipliant deux grandeurs\u00a0: <math><mi>E</mi><mo>=</mo><mi>P</mi><mo>×</mo><mi>t</mi></math>."
   },
   {
     "id": "maths-3e-grandeurs-mesures-0023",
@@ -219,7 +241,8 @@
       "<math><mn>72</mn><mtext>\u00a0m/s</mtext></math>",
       "<math><mn>259,2</mn><mtext>\u00a0m/s</mtext></math>",
       "<math><mn>12</mn><mtext>\u00a0m/s</mtext></math>"
-    ]
+    ],
+    "comment": "Pour passer de <math><mtext>km/h</mtext></math> à <math><mtext>m/s</mtext></math>, on divise par <math><mn>3,6</mn></math>\u00a0: <math><mn>72</mn><mo>÷</mo><mn>3,6</mn><mo>=</mo><mn>20</mn><mtext>\u00a0m/s</mtext></math>."
   },
   {
     "id": "maths-3e-grandeurs-mesures-0024",
@@ -229,7 +252,8 @@
       "<math><mn>4,17</mn><mtext>\u00a0km/h</mtext></math>",
       "<math><mn>900</mn><mtext>\u00a0km/h</mtext></math>",
       "<math><mn>27</mn><mtext>\u00a0km/h</mtext></math>"
-    ]
+    ],
+    "comment": "Pour passer de <math><mtext>m/s</mtext></math> à <math><mtext>km/h</mtext></math>, on multiplie par <math><mn>3,6</mn></math>\u00a0: <math><mn>15</mn><mo>×</mo><mn>3,6</mn><mo>=</mo><mn>54</mn><mtext>\u00a0km/h</mtext></math>."
   },
   {
     "id": "maths-3e-grandeurs-mesures-0025",
@@ -239,7 +263,8 @@
       "Environ <math><mn>80</mn><mtext>\u00a0m</mtext></math>",
       "Environ <math><mn>288</mn><mtext>\u00a0m</mtext></math>",
       "Environ <math><mn>1,33</mn><mtext>\u00a0m</mtext></math>"
-    ]
+    ],
+    "comment": "<math><mn>80</mn><mtext>\u00a0km/h</mtext><mo>≈</mo><mn>22,2</mn><mtext>\u00a0m/s</mtext></math>\u00a0; en <math><mn>1</mn><mtext>\u00a0s</mtext></math>, il parcourt environ <math><mn>22,2</mn><mtext>\u00a0m</mtext></math>."
   },
   {
     "id": "maths-3e-grandeurs-mesures-0026",
@@ -249,7 +274,8 @@
       "<math><mn>103,8</mn><mtext>\u00a0km/h</mtext></math>",
       "<math><mn>202,5</mn><mtext>\u00a0km/h</mtext></math>",
       "<math><mn>75</mn><mtext>\u00a0km/h</mtext></math>"
-    ]
+    ],
+    "comment": "<math><mn>1</mn><mtext>\u00a0h\u00a0</mtext><mn>30</mn><mtext>\u00a0min</mtext><mo>=</mo><mn>1,5</mn><mtext>\u00a0h</mtext></math>, donc <math><mi>v</mi><mo>=</mo><mfrac><mn>135</mn><mn>1,5</mn></mfrac><mo>=</mo><mn>90</mn><mtext>\u00a0km/h</mtext></math>."
   },
   {
     "id": "maths-3e-grandeurs-mesures-0027",
@@ -259,7 +285,8 @@
       "<math><mn>1</mn><mtext>\u00a0h </mtext><mn>20</mn><mtext>\u00a0min</mtext></math>",
       "<math><mn>30</mn><mtext>\u00a0min</mtext></math>",
       "<math><mn>75</mn><mtext>\u00a0min</mtext></math>"
-    ]
+    ],
+    "comment": "<math><mi>t</mi><mo>=</mo><mfrac><mn>18</mn><mn>24</mn></mfrac><mo>=</mo><mn>0,75</mn><mtext>\u00a0h</mtext></math>, et <math><mn>0,75</mn><mo>×</mo><mn>60</mn><mo>=</mo><mn>45</mn><mtext>\u00a0min</mtext></math>."
   },
   {
     "id": "maths-3e-grandeurs-mesures-0028",
@@ -269,7 +296,8 @@
       "<math><mn>2,4</mn><mtext>\u00a0L</mtext></math>",
       "<math><mn>720</mn><mtext>\u00a0L</mtext></math>",
       "<math><mn>17</mn><mtext>\u00a0L</mtext></math>"
-    ]
+    ],
+    "comment": "<math><mi>V</mi><mo>=</mo><mtext>débit</mtext><mo>×</mo><mtext>durée</mtext><mo>=</mo><mn>12</mn><mo>×</mo><mn>5</mn><mo>=</mo><mn>60</mn><mtext>\u00a0L</mtext></math>."
   },
   {
     "id": "maths-3e-grandeurs-mesures-0029",
@@ -279,7 +307,8 @@
       "<math><mn>900</mn><msup><mtext>\u00a0m</mtext><mn>3</mn></msup></math>",
       "<math><mn>10\u00a0000</mn><msup><mtext>\u00a0m</mtext><mn>3</mn></msup></math>",
       "<math><mn>90\u00a0000\u00a0000</mn><msup><mtext>\u00a0m</mtext><mn>3</mn></msup></math>"
-    ]
+    ],
+    "comment": "<math><mn>3</mn><mtext>\u00a0min</mtext><mo>=</mo><mn>180</mn><mtext>\u00a0s</mtext></math>, donc <math><mi>V</mi><mo>=</mo><mn>300</mn><mo>×</mo><mn>180</mn><mo>=</mo><mn>54\u00a0000</mn><msup><mtext>\u00a0m</mtext><mn>3</mn></msup></math>."
   },
   {
     "id": "maths-3e-grandeurs-mesures-0030",
@@ -289,7 +318,8 @@
       "<math><mn>2</mn><mtext>\u00a0h\u00a0</mtext><mn>50</mn><mtext>\u00a0min</mtext></math>",
       "<math><mn>2</mn><mtext>\u00a0h\u00a0</mtext><mn>05</mn><mtext>\u00a0min</mtext></math>",
       "<math><mn>15</mn><mtext>\u00a0min</mtext></math>"
-    ]
+    ],
+    "comment": "<math><mn>0,5</mn><mtext>\u00a0h</mtext><mo>=</mo><mn>0,5</mn><mo>×</mo><mn>60</mn><mo>=</mo><mn>30</mn><mtext>\u00a0min</mtext></math>, soit <math><mn>2</mn><mtext>\u00a0h\u00a0</mtext><mn>30</mn><mtext>\u00a0min</mtext></math>."
   },
   {
     "id": "maths-3e-grandeurs-mesures-0031",
@@ -299,7 +329,8 @@
       "<math><mn>0,67</mn><mtext>\u00a0kWh</mtext></math>",
       "<math><mn>5</mn><mtext>\u00a0kWh</mtext></math>",
       "<math><mn>1,5</mn><mtext>\u00a0kWh</mtext></math>"
-    ]
+    ],
+    "comment": "<math><mi>E</mi><mo>=</mo><mi>P</mi><mo>×</mo><mi>t</mi><mo>=</mo><mn>2</mn><mo>×</mo><mn>3</mn><mo>=</mo><mn>6</mn><mtext>\u00a0kWh</mtext></math>."
   },
   {
     "id": "maths-3e-grandeurs-mesures-0032",
@@ -309,13 +340,15 @@
       "<math><mn>27\u00a0000</mn><msup><mtext>\u00a0g/cm</mtext><mn>3</mn></msup></math>",
       "<math><mn>0,37</mn><msup><mtext>\u00a0g/cm</mtext><mn>3</mn></msup></math>",
       "<math><mn>370</mn><msup><mtext>\u00a0g/cm</mtext><mn>3</mn></msup></math>"
-    ]
+    ],
+    "comment": "La masse volumique vaut <math><mfrac><mtext>masse</mtext><mtext>volume</mtext></mfrac><mo>=</mo><mfrac><mn>270</mn><mn>100</mn></mfrac><mo>=</mo><mn>2,7</mn><msup><mtext>\u00a0g/cm</mtext><mn>3</mn></msup></math>."
   },
   {
     "id": "maths-3e-grandeurs-mesures-0033",
     "question": "Vrai ou faux\u00a0? Une vitesse de <math><mn>36</mn><mtext>&nbsp;km/h</mtext></math> est égale à une vitesse de <math><mn>10</mn><mtext>&nbsp;m/s</mtext></math>.",
     "right": "Vrai",
-    "wrong": ["Faux"]
+    "wrong": ["Faux"],
+    "comment": "<math><mn>36</mn><mtext>\u00a0km</mtext><mo>=</mo><mn>36\u00a0000</mn><mtext>\u00a0m</mtext></math> et <math><mn>1</mn><mtext>\u00a0h</mtext><mo>=</mo><mn>3\u00a0600</mn><mtext>\u00a0s</mtext></math>\u00a0; <math><mfrac><mrow><mn>36\u00a0000</mn></mrow><mrow><mn>3\u00a0600</mn></mrow></mfrac><mo>=</mo><mn>10</mn><mtext>\u00a0m/s</mtext></math>."
   },
   {
     "id": "maths-3e-grandeurs-mesures-0034",
@@ -325,7 +358,8 @@
       "<math><mn>36</mn><mtext>\u00a0cm</mtext></math>",
       "<math><mn>9</mn><mtext>\u00a0cm</mtext></math>",
       "<math><mn>12</mn><mtext>\u00a0cm</mtext></math>"
-    ]
+    ],
+    "comment": "La symétrie axiale conserve les longueurs\u00a0: le périmètre reste donc égal à <math><mn>18</mn><mtext>\u00a0cm</mtext></math>."
   },
   {
     "id": "maths-3e-grandeurs-mesures-0035",
@@ -335,7 +369,8 @@
       "La multiplication des longueurs par le rapport de transformation",
       "La multiplication des aires par le carré du rapport",
       "Uniquement la conservation des angles"
-    ]
+    ],
+    "comment": "Translations, rotations et symétries sont des isométries\u00a0: elles ne déforment ni ne redimensionnent les figures."
   },
   {
     "id": "maths-3e-grandeurs-mesures-0036",
@@ -345,7 +380,8 @@
       "<math><mn>16</mn></math>",
       "<math><mn>64</mn></math>",
       "<math><mn>8</mn></math>"
-    ]
+    ],
+    "comment": "Dans un agrandissement de rapport <math><mi>k</mi></math>, les longueurs sont multipliées par <math><mi>k</mi></math>, ici <math><mn>4</mn></math>."
   },
   {
     "id": "maths-3e-grandeurs-mesures-0037",
@@ -355,7 +391,8 @@
       "<math><mn>4</mn></math>",
       "<math><mn>64</mn></math>",
       "<math><mn>8</mn></math>"
-    ]
+    ],
+    "comment": "Les aires sont multipliées par <math><msup><mi>k</mi><mn>2</mn></msup></math>\u00a0: <math><msup><mn>4</mn><mn>2</mn></msup><mo>=</mo><mn>16</mn></math>."
   },
   {
     "id": "maths-3e-grandeurs-mesures-0038",
@@ -365,7 +402,8 @@
       "<math><mn>16</mn></math>",
       "<math><mn>4</mn></math>",
       "<math><mn>12</mn></math>"
-    ]
+    ],
+    "comment": "Les volumes sont multipliés par <math><msup><mi>k</mi><mn>3</mn></msup></math>\u00a0: <math><msup><mn>4</mn><mn>3</mn></msup><mo>=</mo><mn>64</mn></math>."
   },
   {
     "id": "maths-3e-grandeurs-mesures-0039",
@@ -375,7 +413,8 @@
       "<math><mn>18</mn><msup><mtext>\u00a0cm</mtext><mn>3</mn></msup></math>",
       "<math><mn>6</mn><msup><mtext>\u00a0cm</mtext><mn>3</mn></msup></math>",
       "<math><mn>162</mn><msup><mtext>\u00a0cm</mtext><mn>3</mn></msup></math>"
-    ]
+    ],
+    "comment": "Le volume est multiplié par <math><msup><mfenced><mfrac><mn>1</mn><mn>3</mn></mfrac></mfenced><mn>3</mn></msup><mo>=</mo><mfrac><mn>1</mn><mn>27</mn></mfrac></math>\u00a0: <math><mn>54</mn><mo>÷</mo><mn>27</mn><mo>=</mo><mn>2</mn><msup><mtext>\u00a0cm</mtext><mn>3</mn></msup></math>."
   },
   {
     "id": "maths-3e-grandeurs-mesures-0040",
@@ -385,13 +424,15 @@
       "<math><mn>3\u00a0000</mn><mtext>\u00a0km</mtext></math>",
       "<math><mn>300</mn><mtext>\u00a0km</mtext></math>",
       "<math><mn>3</mn><mtext>\u00a0km</mtext></math>"
-    ]
+    ],
+    "comment": "<math><mn>12</mn><mo>×</mo><mn>250\u00a0000</mn><mo>=</mo><mn>3\u00a0000\u00a0000</mn><mtext>\u00a0cm</mtext><mo>=</mo><mn>30\u00a0000</mn><mtext>\u00a0m</mtext><mo>=</mo><mn>30</mn><mtext>\u00a0km</mtext></math>."
   },
   {
     "id": "maths-3e-grandeurs-mesures-0041",
     "question": "Vrai ou faux\u00a0? Lors d'un agrandissement de rapport <math><mi>k</mi><mo>=</mo><mn>2,5</mn></math>, la mesure d'un angle de <math><mn>60</mn><mtext>\u00a0</mtext><mo>°</mo></math> devient <math><mn>150</mn><mtext>\u00a0</mtext><mo>°</mo></math>.",
     "right": "Faux",
-    "wrong": ["Vrai"]
+    "wrong": ["Vrai"],
+    "comment": "Un agrandissement conserve les mesures d'angles\u00a0: l'angle reste égal à <math><mn>60</mn><mtext>\u00a0</mtext><mo>°</mo></math>."
   },
   {
     "id": "maths-3e-grandeurs-mesures-0042",
@@ -401,7 +442,8 @@
       "<math><mn>2\u00a0800</mn><mtext>\u00a0m</mtext></math>",
       "<math><mn>7</mn><mtext>\u00a0m</mtext></math>",
       "<math><mn>2,8</mn><mtext>\u00a0m</mtext></math>"
-    ]
+    ],
+    "comment": "<math><mn>14</mn><mo>×</mo><mn>200</mn><mo>=</mo><mn>2\u00a0800</mn><mtext>\u00a0cm</mtext><mo>=</mo><mn>28</mn><mtext>\u00a0m</mtext></math>."
   },
   {
     "id": "maths-3e-grandeurs-mesures-0043",
@@ -411,7 +453,8 @@
       "<math><mn>24</mn><msup><mtext>\u00a0m</mtext><mn>2</mn></msup></math>",
       "<math><mn>480\u00a0000</mn><msup><mtext>\u00a0m</mtext><mn>2</mn></msup></math>",
       "<math><mn>0,24</mn><msup><mtext>\u00a0m</mtext><mn>2</mn></msup></math>"
-    ]
+    ],
+    "comment": "L'aire est multipliée par <math><msup><mn>200</mn><mn>2</mn></msup><mo>=</mo><mn>40\u00a0000</mn></math>\u00a0: <math><mn>12</mn><mo>×</mo><mn>40\u00a0000</mn><mo>=</mo><mn>480\u00a0000</mn><msup><mtext>\u00a0cm</mtext><mn>2</mn></msup><mo>=</mo><mn>48</mn><msup><mtext>\u00a0m</mtext><mn>2</mn></msup></math>."
   },
   {
     "id": "maths-3e-grandeurs-mesures-0044",
@@ -421,7 +464,8 @@
       "<math><mn>4</mn><mtext>\u00a0cm</mtext></math>",
       "<math><mn>13,5</mn><mtext>\u00a0cm</mtext></math>",
       "<math><mn>7,5</mn><mtext>\u00a0cm</mtext></math>"
-    ]
+    ],
+    "comment": "Une homothétie de rapport <math><mi>k</mi><mo>=</mo><mn>1,5</mn></math> multiplie les longueurs par <math><mn>1,5</mn></math>\u00a0: <math><mn>6</mn><mo>×</mo><mn>1,5</mn><mo>=</mo><mn>9</mn><mtext>\u00a0cm</mtext></math>."
   },
   {
     "id": "maths-3e-grandeurs-mesures-0045",
@@ -431,7 +475,8 @@
       "<math><mn>750</mn><mtext>\u00a0m</mtext></math>",
       "<math><mn>7,5</mn><mtext>\u00a0m</mtext></math>",
       "<math><mn>7\u00a0500</mn><mtext>\u00a0m</mtext></math>"
-    ]
+    ],
+    "comment": "<math><mn>1</mn><mtext>\u00a0km</mtext><mo>=</mo><mn>1\u00a0000</mn><mtext>\u00a0m</mtext></math>, donc <math><mn>0,075</mn><mo>×</mo><mn>1\u00a0000</mn><mo>=</mo><mn>75</mn><mtext>\u00a0m</mtext></math>."
   },
   {
     "id": "maths-3e-grandeurs-mesures-0046",
@@ -441,7 +486,8 @@
       "<math><mn>650</mn><msup><mtext>\u00a0dm</mtext><mn>3</mn></msup></math>",
       "<math><mn>6,5</mn><msup><mtext>\u00a0dm</mtext><mn>3</mn></msup></math>",
       "<math><mn>0,065</mn><msup><mtext>\u00a0dm</mtext><mn>3</mn></msup></math>"
-    ]
+    ],
+    "comment": "<math><mn>650</mn><mtext>\u00a0mL</mtext><mo>=</mo><mn>0,65</mn><mtext>\u00a0L</mtext></math>, et <math><mn>1</mn><mtext>\u00a0L</mtext><mo>=</mo><mn>1</mn><msup><mtext>\u00a0dm</mtext><mn>3</mn></msup></math>, soit <math><mn>0,65</mn><msup><mtext>\u00a0dm</mtext><mn>3</mn></msup></math>."
   },
   {
     "id": "maths-3e-grandeurs-mesures-0047",
@@ -451,7 +497,8 @@
       "<math><mn>450</mn><msup><mtext>\u00a0cm</mtext><mn>2</mn></msup></math>",
       "<math><mn>4\u00a0500</mn><msup><mtext>\u00a0cm</mtext><mn>2</mn></msup></math>",
       "<math><mn>450\u00a0000</mn><msup><mtext>\u00a0cm</mtext><mn>2</mn></msup></math>"
-    ]
+    ],
+    "comment": "De <math><msup><mtext>\u00a0m</mtext><mn>2</mn></msup></math> à <math><msup><mtext>\u00a0cm</mtext><mn>2</mn></msup></math> (deux colonnes), on multiplie par <math><mn>10\u00a0000</mn></math>\u00a0: <math><mn>4,5</mn><mo>×</mo><mn>10\u00a0000</mn><mo>=</mo><mn>45\u00a0000</mn></math>."
   },
   {
     "id": "maths-3e-grandeurs-mesures-0048",
@@ -461,7 +508,8 @@
       "<math><mn>2</mn><mtext>\u00a0h\u00a0</mtext><mn>40</mn><mtext>\u00a0min</mtext></math>",
       "<math><mn>2</mn><mtext>\u00a0h\u00a0</mtext><mn>04</mn><mtext>\u00a0min</mtext></math>",
       "<math><mn>2</mn><mtext>\u00a0h\u00a0</mtext><mn>14</mn><mtext>\u00a0min</mtext></math>"
-    ]
+    ],
+    "comment": "<math><mn>0,4</mn><mo>×</mo><mn>60</mn><mo>=</mo><mn>24</mn><mtext>\u00a0min</mtext></math>, donc <math><mn>2</mn><mtext>\u00a0h\u00a0</mtext><mn>24</mn><mtext>\u00a0min</mtext></math>."
   },
   {
     "id": "maths-3e-grandeurs-mesures-0049",
@@ -471,7 +519,8 @@
       "<math><mn>3,5</mn><mtext>\u00a0L</mtext></math>",
       "<math><mn>35</mn><mtext>\u00a0L</mtext></math>",
       "<math><mn>0,035</mn><mtext>\u00a0L</mtext></math>"
-    ]
+    ],
+    "comment": "<math><mn>350</mn><msup><mtext>\u00a0cm</mtext><mn>3</mn></msup><mo>=</mo><mn>350</mn><mtext>\u00a0mL</mtext><mo>=</mo><mn>0,35</mn><mtext>\u00a0L</mtext></math>."
   },
   {
     "id": "maths-3e-grandeurs-mesures-0050",
@@ -481,7 +530,8 @@
       "<math><mn>180</mn><mtext>\u00a0kg</mtext></math>",
       "<math><mn>18\u00a0000</mn><mtext>\u00a0kg</mtext></math>",
       "<math><mn>18</mn><mtext>\u00a0kg</mtext></math>"
-    ]
+    ],
+    "comment": "<math><mn>1</mn><mtext>\u00a0t</mtext><mo>=</mo><mn>1\u00a0000</mn><mtext>\u00a0kg</mtext></math>, donc <math><mn>1,8</mn><mo>×</mo><mn>1\u00a0000</mn><mo>=</mo><mn>1\u00a0800</mn><mtext>\u00a0kg</mtext></math>."
   },
   {
     "id": "maths-3e-grandeurs-mesures-0051",
@@ -491,7 +541,8 @@
       "<math><mn>4</mn><mtext>\u00a0L</mtext></math>",
       "<math><mn>400</mn><mtext>\u00a0L</mtext></math>",
       "<math><mn>0,4</mn><mtext>\u00a0L</mtext></math>"
-    ]
+    ],
+    "comment": "<math><mn>0,04</mn><msup><mtext>\u00a0m</mtext><mn>3</mn></msup><mo>=</mo><mn>40</mn><msup><mtext>\u00a0dm</mtext><mn>3</mn></msup><mo>=</mo><mn>40</mn><mtext>\u00a0L</mtext></math>."
   },
   {
     "id": "maths-3e-grandeurs-mesures-0052",
@@ -501,7 +552,8 @@
       "<math><mn>25</mn><msup><mtext>\u00a0cm</mtext><mn>2</mn></msup></math>",
       "<math><mn>0,25</mn><msup><mtext>\u00a0cm</mtext><mn>2</mn></msup></math>",
       "<math><mn>2\u00a0500</mn><msup><mtext>\u00a0cm</mtext><mn>2</mn></msup></math>"
-    ]
+    ],
+    "comment": "<math><mn>1</mn><msup><mtext>\u00a0cm</mtext><mn>2</mn></msup><mo>=</mo><mn>100</mn><msup><mtext>\u00a0mm</mtext><mn>2</mn></msup></math>, donc <math><mn>250</mn><mo>÷</mo><mn>100</mn><mo>=</mo><mn>2,5</mn><msup><mtext>\u00a0cm</mtext><mn>2</mn></msup></math>."
   },
   {
     "id": "maths-3e-grandeurs-mesures-0053",
@@ -511,7 +563,8 @@
       "<math><mn>1,45</mn><mtext>\u00a0h</mtext></math>",
       "<math><mn>1,25</mn><mtext>\u00a0h</mtext></math>",
       "<math><mn>1,5</mn><mtext>\u00a0h</mtext></math>"
-    ]
+    ],
+    "comment": "<math><mn>45</mn><mtext>\u00a0min</mtext><mo>=</mo><mfrac><mn>45</mn><mn>60</mn></mfrac><mo>=</mo><mn>0,75</mn><mtext>\u00a0h</mtext></math>, d'où <math><mn>1,75</mn><mtext>\u00a0h</mtext></math>."
   },
   {
     "id": "maths-3e-grandeurs-mesures-0054",
@@ -521,7 +574,8 @@
       "<math><mn>3\u00a0200</mn><msup><mtext>\u00a0m</mtext><mn>2</mn></msup></math>",
       "<math><mn>320</mn><msup><mtext>\u00a0m</mtext><mn>2</mn></msup></math>",
       "<math><mn>320\u00a0000</mn><msup><mtext>\u00a0m</mtext><mn>2</mn></msup></math>"
-    ]
+    ],
+    "comment": "<math><mn>1</mn><mtext>\u00a0ha</mtext><mo>=</mo><mn>1</mn><msup><mtext>\u00a0hm</mtext><mn>2</mn></msup><mo>=</mo><mn>10\u00a0000</mn><msup><mtext>\u00a0m</mtext><mn>2</mn></msup></math>\u00a0; <math><mn>3,2</mn><mo>×</mo><mn>10\u00a0000</mn><mo>=</mo><mn>32\u00a0000</mn><msup><mtext>\u00a0m</mtext><mn>2</mn></msup></math>."
   },
   {
     "id": "maths-3e-grandeurs-mesures-0055",
@@ -531,7 +585,8 @@
       "<math><mn>4,5</mn><mtext>\u00a0g</mtext></math>",
       "<math><mn>45</mn><mtext>\u00a0g</mtext></math>",
       "<math><mn>0,045</mn><mtext>\u00a0g</mtext></math>"
-    ]
+    ],
+    "comment": "<math><mn>1</mn><mtext>\u00a0g</mtext><mo>=</mo><mn>1\u00a0000</mn><mtext>\u00a0mg</mtext></math>, donc <math><mn>450</mn><mo>÷</mo><mn>1\u00a0000</mn><mo>=</mo><mn>0,45</mn><mtext>\u00a0g</mtext></math>."
   },
   {
     "id": "maths-3e-grandeurs-mesures-0056",
@@ -541,7 +596,8 @@
       "<math><mn>150</mn><msup><mtext>\u00a0cm</mtext><mn>3</mn></msup></math>",
       "<math><mn>15</mn><msup><mtext>\u00a0cm</mtext><mn>3</mn></msup></math>",
       "<math><mn>15\u00a0000</mn><msup><mtext>\u00a0cm</mtext><mn>3</mn></msup></math>"
-    ]
+    ],
+    "comment": "<math><mn>1</mn><msup><mtext>\u00a0dm</mtext><mn>3</mn></msup><mo>=</mo><mn>1\u00a0000</mn><msup><mtext>\u00a0cm</mtext><mn>3</mn></msup></math>, donc <math><mn>1,5</mn><mo>×</mo><mn>1\u00a0000</mn><mo>=</mo><mn>1\u00a0500</mn><msup><mtext>\u00a0cm</mtext><mn>3</mn></msup></math>."
   },
   {
     "id": "maths-3e-grandeurs-mesures-0057",
@@ -551,7 +607,8 @@
       "<math><mn>20</mn><mi>π</mi><mtext>\u00a0cm</mtext></math>",
       "<math><mn>25</mn><mi>π</mi><mtext>\u00a0cm</mtext></math>",
       "<math><mn>100</mn><mi>π</mi><mtext>\u00a0cm</mtext></math>"
-    ]
+    ],
+    "comment": "Le périmètre d'un cercle vaut <math><mi>π</mi><mo>×</mo><mtext>diamètre</mtext></math>, soit <math><mn>10</mn><mi>π</mi><mtext>\u00a0cm</mtext></math>."
   },
   {
     "id": "maths-3e-grandeurs-mesures-0058",
@@ -561,7 +618,8 @@
       "<math><mn>14</mn><mi>π</mi><msup><mtext>\u00a0cm</mtext><mn>2</mn></msup></math>",
       "<math><mn>28</mn><mi>π</mi><msup><mtext>\u00a0cm</mtext><mn>2</mn></msup></math>",
       "<math><mn>49</mn><msup><mtext>\u00a0cm</mtext><mn>2</mn></msup></math>"
-    ]
+    ],
+    "comment": "L'aire d'un disque est <math><mi>π</mi><mo>×</mo><msup><mi>R</mi><mn>2</mn></msup></math>\u00a0: <math><mi>π</mi><mo>×</mo><msup><mn>7</mn><mn>2</mn></msup><mo>=</mo><mn>49</mn><mi>π</mi><msup><mtext>\u00a0cm</mtext><mn>2</mn></msup></math>."
   },
   {
     "id": "maths-3e-grandeurs-mesures-0059",
@@ -571,7 +629,8 @@
       "<math><mn>12</mn><msup><mtext>\u00a0cm</mtext><mn>3</mn></msup></math>",
       "<math><mn>47</mn><msup><mtext>\u00a0cm</mtext><mn>3</mn></msup></math>",
       "<math><mn>94</mn><msup><mtext>\u00a0cm</mtext><mn>3</mn></msup></math>"
-    ]
+    ],
+    "comment": "Le volume d'un pavé droit vaut <math><mtext>Longueur</mtext><mo>×</mo><mtext>largeur</mtext><mo>×</mo><mtext>hauteur</mtext></math>\u00a0: <math><mn>5</mn><mo>×</mo><mn>4</mn><mo>×</mo><mn>3</mn><mo>=</mo><mn>60</mn><msup><mtext>\u00a0cm</mtext><mn>3</mn></msup></math>."
   },
   {
     "id": "maths-3e-grandeurs-mesures-0060",
@@ -581,7 +640,8 @@
       "<math><mn>360</mn><mi>π</mi><msup><mtext>\u00a0cm</mtext><mn>3</mn></msup></math>",
       "<math><mn>60</mn><mi>π</mi><msup><mtext>\u00a0cm</mtext><mn>3</mn></msup></math>",
       "<math><mn>30</mn><mi>π</mi><msup><mtext>\u00a0cm</mtext><mn>3</mn></msup></math>"
-    ]
+    ],
+    "comment": "Le rayon vaut <math><mn>3</mn><mtext>\u00a0cm</mtext></math>, donc <math><mi>V</mi><mo>=</mo><mi>π</mi><mo>×</mo><msup><mn>3</mn><mn>2</mn></msup><mo>×</mo><mn>10</mn><mo>=</mo><mn>90</mn><mi>π</mi><msup><mtext>\u00a0cm</mtext><mn>3</mn></msup></math>."
   },
   {
     "id": "maths-3e-grandeurs-mesures-0061",
@@ -591,13 +651,15 @@
       "<math><mn>102</mn><mi>π</mi><msup><mtext>\u00a0cm</mtext><mn>3</mn></msup></math>",
       "<math><mn>156</mn><mi>π</mi><msup><mtext>\u00a0cm</mtext><mn>3</mn></msup></math>",
       "<math><mn>138</mn><msup><mtext>\u00a0cm</mtext><mn>3</mn></msup></math>"
-    ]
+    ],
+    "comment": "On additionne les deux volumes\u00a0: <math><mn>120</mn><mi>π</mi><mo>+</mo><mn>18</mn><mi>π</mi><mo>=</mo><mn>138</mn><mi>π</mi><msup><mtext>\u00a0cm</mtext><mn>3</mn></msup></math>."
   },
   {
     "id": "maths-3e-grandeurs-mesures-0062",
     "question": "Vrai ou faux\u00a0? Si on double le rayon d'une boule, son volume est multiplié par <math><mn>8</mn></math>.",
     "right": "Vrai",
-    "wrong": ["Faux"]
+    "wrong": ["Faux"],
+    "comment": "Doubler le rayon revient à multiplier par <math><mi>k</mi><mo>=</mo><mn>2</mn></math>, donc le volume est multiplié par <math><msup><mn>2</mn><mn>3</mn></msup><mo>=</mo><mn>8</mn></math>."
   },
   {
     "id": "maths-3e-grandeurs-mesures-0063",
@@ -607,7 +669,8 @@
       "<math><mn>8</mn><mtext>\u00a0L</mtext></math>",
       "<math><mn>6\u00a0000</mn><mtext>\u00a0L</mtext></math>",
       "<math><mn>12\u00a0000</mn><mtext>\u00a0L</mtext></math>"
-    ]
+    ],
+    "comment": "Son volume vaut <math><msup><mn>2</mn><mn>3</mn></msup><mo>=</mo><mn>8</mn><msup><mtext>\u00a0m</mtext><mn>3</mn></msup><mo>=</mo><mn>8\u00a0000</mn><msup><mtext>\u00a0dm</mtext><mn>3</mn></msup></math>, soit <math><mn>8\u00a0000</mn><mtext>\u00a0L</mtext></math>."
   },
   {
     "id": "maths-3e-grandeurs-mesures-0064",
@@ -617,7 +680,8 @@
       "<math><mfrac><mn>42</mn><mn>100</mn></mfrac><mtext>\u00a0h</mtext></math>",
       "<math><mfrac><mn>10</mn><mn>7</mn></mfrac><mtext>\u00a0h</mtext></math>",
       "<math><mfrac><mn>3</mn><mn>5</mn></mfrac><mtext>\u00a0h</mtext></math>"
-    ]
+    ],
+    "comment": "<math><mn>42</mn><mtext>\u00a0min</mtext><mo>=</mo><mfrac><mn>42</mn><mn>60</mn></mfrac><mtext>\u00a0h</mtext></math>, que l'on simplifie par <math><mn>6</mn></math> pour obtenir <math><mfrac><mn>7</mn><mn>10</mn></mfrac><mtext>\u00a0h</mtext></math>."
   },
   {
     "id": "maths-3e-grandeurs-mesures-0065",
@@ -627,7 +691,8 @@
       "<math><mn>5</mn><mtext>\u00a0km/h</mtext></math>",
       "<math><mn>20</mn><mtext>\u00a0km/h</mtext></math>",
       "<math><mn>8,33</mn><mtext>\u00a0km/h</mtext></math>"
-    ]
+    ],
+    "comment": "<math><mn>50</mn><mtext>\u00a0min</mtext><mo>=</mo><mfrac><mn>5</mn><mn>6</mn></mfrac><mtext>\u00a0h</mtext></math>, donc <math><mi>v</mi><mo>=</mo><mn>10</mn><mo>÷</mo><mfrac><mn>5</mn><mn>6</mn></mfrac><mo>=</mo><mn>12</mn><mtext>\u00a0km/h</mtext></math>."
   },
   {
     "id": "maths-3e-grandeurs-mesures-0066",
@@ -637,7 +702,8 @@
       "<math><mn>216</mn><mtext>\u00a0h</mtext></math>",
       "<math><mn>30</mn><mtext>\u00a0h</mtext></math>",
       "<math><mn>0,17</mn><mtext>\u00a0h</mtext></math>"
-    ]
+    ],
+    "comment": "La durée vaut le volume divisé par le débit\u00a0: <math><mn>36</mn><mo>÷</mo><mn>6</mn><mo>=</mo><mn>6</mn><mtext>\u00a0h</mtext></math>."
   },
   {
     "id": "maths-3e-grandeurs-mesures-0067",
@@ -647,7 +713,8 @@
       "<math><mn>7\u00a0215</mn><mtext>\u00a0s</mtext></math>",
       "<math><mn>7\u00a0650</mn><mtext>\u00a0s</mtext></math>",
       "<math><mn>135</mn><mtext>\u00a0s</mtext></math>"
-    ]
+    ],
+    "comment": "<math><mn>2</mn><mo>×</mo><mn>3\u00a0600</mn><mo>+</mo><mn>15</mn><mo>×</mo><mn>60</mn><mo>=</mo><mn>7\u00a0200</mn><mo>+</mo><mn>900</mn><mo>=</mo><mn>8\u00a0100</mn><mtext>\u00a0s</mtext></math>."
   },
   {
     "id": "maths-3e-grandeurs-mesures-0068",
@@ -657,7 +724,8 @@
       "<math><mn>3</mn><mtext>\u00a0cm</mtext></math>",
       "<math><mn>0,5</mn><mtext>\u00a0cm</mtext></math>",
       "<math><mn>4</mn><mtext>\u00a0cm</mtext></math>"
-    ]
+    ],
+    "comment": "On multiplie la largeur initiale par <math><mn>0,25</mn></math>\u00a0: <math><mn>8</mn><mo>×</mo><mn>0,25</mn><mo>=</mo><mn>2</mn><mtext>\u00a0cm</mtext></math>."
   },
   {
     "id": "maths-3e-grandeurs-mesures-0069",
@@ -667,13 +735,15 @@
       "<math><mn>24</mn><msup><mtext>\u00a0cm</mtext><mn>2</mn></msup></math>",
       "<math><mn>1,5</mn><msup><mtext>\u00a0cm</mtext><mn>2</mn></msup></math>",
       "<math><mn>48</mn><msup><mtext>\u00a0cm</mtext><mn>2</mn></msup></math>"
-    ]
-},
+    ],
+    "comment": "L'aire est multipliée par <math><msup><mi>k</mi><mn>2</mn></msup><mo>=</mo><msup><mn>0,25</mn><mn>2</mn></msup><mo>=</mo><mn>0,0625</mn></math>, soit <math><mn>64</mn><mo>×</mo><mn>0,0625</mn><mo>=</mo><mn>4</mn><msup><mtext>\u00a0cm</mtext><mn>2</mn></msup></math>."
+  },
   {
     "id": "maths-3e-grandeurs-mesures-0070",
     "question": "Vrai ou faux\u00a0? Si une homothétie a un rapport <math><mi>k</mi><mo>=</mo><mo>-</mo><mn>2</mn></math>, les longueurs sont multipliées par <math><mn>2</mn></math> (et non par <math><mo>-</mo><mn>2</mn></math>).",
     "right": "Vrai",
-    "wrong": ["Faux"]
+    "wrong": ["Faux"],
+    "comment": "Une longueur est positive\u00a0: elle est multipliée par <math><mo>|</mo><mo>-</mo><mn>2</mn><mo>|</mo><mo>=</mo><mn>2</mn></math>, le signe moins indiquant un sens opposé."
   },
   {
     "id": "maths-3e-grandeurs-mesures-0071",
@@ -683,7 +753,8 @@
       "<math><mn>60</mn><msup><mtext>\u00a0cm</mtext><mn>3</mn></msup></math>",
       "<math><mn>180</mn><msup><mtext>\u00a0cm</mtext><mn>3</mn></msup></math>",
       "<math><mn>120</mn><msup><mtext>\u00a0cm</mtext><mn>3</mn></msup></math>"
-    ]
+    ],
+    "comment": "Le volume est multiplié par <math><msup><mi>k</mi><mn>3</mn></msup><mo>=</mo><msup><mn>3</mn><mn>3</mn></msup><mo>=</mo><mn>27</mn></math>, donc <math><mn>20</mn><mo>×</mo><mn>27</mn><mo>=</mo><mn>540</mn><msup><mtext>\u00a0cm</mtext><mn>3</mn></msup></math>."
   },
   {
     "id": "maths-3e-grandeurs-mesures-0072",
@@ -691,9 +762,10 @@
     "right": "<math><mn>4</mn><mtext>\u00a0cm</mtext></math>",
     "wrong": [
       "<math><mn>8</mn><mtext>\u00a0cm</mtext></math>",
-      "<math><mn>196</mn><mtext>\u00a0cm</mtext></math>",
+      "<math><mn>196</mn><msup><mtext>\u00a0cm</mtext><mn>2</mn></msup></math>",
       "<math><mn>21</mn><mtext>\u00a0cm</mtext></math>"
-    ]
+    ],
+    "comment": "Comme <math><mi>Aire</mi><mo>=</mo><mi>base</mi><mo>×</mo><mi>hauteur</mi></math>, on a <math><mn>28</mn><mo>÷</mo><mn>7</mn><mo>=</mo><mn>4</mn><mtext>\u00a0cm</mtext></math>."
   },
   {
     "id": "maths-3e-grandeurs-mesures-0073",
@@ -703,7 +775,8 @@
       "<math><mn>320</mn><msup><mtext>\u00a0cm</mtext><mn>3</mn></msup></math>",
       "<math><mn>3,2</mn><msup><mtext>\u00a0cm</mtext><mn>3</mn></msup></math>",
       "<math><mn>32\u00a0000</mn><msup><mtext>\u00a0cm</mtext><mn>3</mn></msup></math>"
-    ]
+    ],
+    "comment": "<math><mn>1</mn><mtext>\u00a0L</mtext><mo>=</mo><mn>1</mn><msup><mtext>\u00a0dm</mtext><mn>3</mn></msup><mo>=</mo><mn>1\u00a0000</mn><msup><mtext>\u00a0cm</mtext><mn>3</mn></msup></math>, donc <math><mn>3,2</mn><mtext>\u00a0L</mtext><mo>=</mo><mn>3\u00a0200</mn><msup><mtext>\u00a0cm</mtext><mn>3</mn></msup></math>."
   },
   {
     "id": "maths-3e-grandeurs-mesures-0074",
@@ -713,7 +786,8 @@
       "<math><mn>288</mn><mi>π</mi><msup><mtext>\u00a0cm</mtext><mn>3</mn></msup></math>",
       "<math><mn>72</mn><mi>π</mi><msup><mtext>\u00a0cm</mtext><mn>3</mn></msup></math>",
       "<math><mn>18</mn><mi>π</mi><msup><mtext>\u00a0cm</mtext><mn>3</mn></msup></math>"
-    ]
+    ],
+    "comment": "Le rayon vaut <math><mn>3</mn><mtext>\u00a0cm</mtext></math>\u00a0: <math><mi>V</mi><mo>=</mo><mfrac><mn>4</mn><mn>3</mn></mfrac><mi>π</mi><mo>×</mo><msup><mn>3</mn><mn>3</mn></msup><mo>=</mo><mfrac><mn>4</mn><mn>3</mn></mfrac><mo>×</mo><mn>27</mn><mi>π</mi><mo>=</mo><mn>36</mn><mi>π</mi><msup><mtext>\u00a0cm</mtext><mn>3</mn></msup></math>."
   },
   {
     "id": "maths-3e-grandeurs-mesures-0075",
@@ -723,7 +797,8 @@
       "<math><mn>120</mn><msup><mtext>\u00a0cm</mtext><mn>3</mn></msup></math>",
       "<math><mn>4\u00a0500</mn><msup><mtext>\u00a0cm</mtext><mn>3</mn></msup></math>",
       "<math><mn>160</mn><msup><mtext>\u00a0cm</mtext><mn>3</mn></msup></math>"
-    ]
+    ],
+    "comment": "On additionne les deux volumes\u00a0: <math><mn>150</mn><mo>+</mo><mn>30</mn><mo>=</mo><mn>180</mn><msup><mtext>\u00a0cm</mtext><mn>3</mn></msup></math>."
   },
   {
     "id": "maths-3e-grandeurs-mesures-0076",
@@ -733,7 +808,8 @@
       "Le kilomètre (<math><mtext>km</mtext></math>)",
       "Le centimètre (<math><mtext>cm</mtext></math>)",
       "Le décimètre (<math><mtext>dm</mtext></math>)"
-    ]
+    ],
+    "comment": "Dans le Système international d'unités (SI), l'unité de base des longueurs est le mètre (<math><mtext>m</mtext></math>)."
   },
   {
     "id": "maths-3e-grandeurs-mesures-0077",
@@ -743,7 +819,8 @@
       "<math><mn>1\u00a0120</mn><mtext>\u00a0km</mtext></math>",
       "<math><mn>37\u00a0800</mn><mtext>\u00a0km</mtext></math>",
       "<math><mn>420</mn><mtext>\u00a0km</mtext></math>"
-    ]
+    ],
+    "comment": "<math><mn>45</mn><mtext>\u00a0min</mtext><mo>=</mo><mn>0,75</mn><mtext>\u00a0h</mtext></math>, donc <math><mi>d</mi><mo>=</mo><mn>840</mn><mo>×</mo><mn>0,75</mn><mo>=</mo><mn>630</mn><mtext>\u00a0km</mtext></math>."
   },
   {
     "id": "maths-3e-grandeurs-mesures-0078",
@@ -753,13 +830,15 @@
       "<math><mn>4</mn></math>",
       "<math><mn>20</mn></math>",
       "<math><mn>0,5</mn></math>"
-    ]
+    ],
+    "comment": "L'aire initiale vaut <math><msup><mn>5</mn><mn>2</mn></msup><mo>=</mo><mn>25</mn><msup><mtext>\u00a0cm</mtext><mn>2</mn></msup></math>, donc <math><msup><mi>k</mi><mn>2</mn></msup><mo>=</mo><mfrac><mn>100</mn><mn>25</mn></mfrac><mo>=</mo><mn>4</mn></math> et <math><mi>k</mi><mo>=</mo><mn>2</mn></math>."
   },
   {
     "id": "maths-3e-grandeurs-mesures-0079",
     "question": "Vrai ou faux\u00a0? <math><mn>1</mn><mtext>\u00a0mL</mtext><mo>=</mo><mn>1</mn><msup><mtext>\u00a0cm</mtext><mn>3</mn></msup></math>.",
     "right": "Vrai",
-    "wrong": ["Faux"]
+    "wrong": ["Faux"],
+    "comment": "C'est une équivalence à connaître\u00a0: <math><mn>1</mn><mtext>\u00a0mL</mtext></math> correspond exactement à <math><mn>1</mn><msup><mtext>\u00a0cm</mtext><mn>3</mn></msup></math>."
   },
   {
     "id": "maths-3e-grandeurs-mesures-0080",
@@ -769,6 +848,7 @@
       "<math><mn>400</mn><mtext>\u00a0L</mtext></math>",
       "<math><mn>4</mn><mtext>\u00a0L</mtext></math>",
       "<math><mn>0,04</mn><mtext>\u00a0L</mtext></math>"
-    ]
+    ],
+    "comment": "<math><mn>0,04</mn><msup><mtext>\u00a0m</mtext><mn>3</mn></msup><mo>=</mo><mn>40</mn><msup><mtext>\u00a0dm</mtext><mn>3</mn></msup><mo>=</mo><mn>40</mn><mtext>\u00a0L</mtext></math>."
   }
 ]

@@ -7,7 +7,8 @@
       "Un logiciel spécifique de dessin géométrique",
       "Une case mémoire contenant un nombre fixe",
       "Un composant électronique d'un ordinateur"
-    ]
+    ],
+    "comment": "Un algorithme est une méthode étape par étape, claire et finie, indépendante d'un langage ou d'un logiciel précis."
   },
   {
     "id": "maths-3e-algorithmique-programmation-0002",
@@ -17,7 +18,8 @@
       "À déclencher automatiquement le programme au démarrage",
       "À arrêter définitivement toutes les boucles en cours",
       "À dessiner uniquement des polygones réguliers"
-    ]
+    ],
+    "comment": "Une variable agit comme une boîte étiquetée dont le contenu peut changer pendant l'exécution."
   },
   {
     "id": "maths-3e-algorithmique-programmation-0003",
@@ -27,7 +29,8 @@
       "<math><mn>11</mn></math>",
       "<math><mn>10</mn></math>",
       "<math><mn>24</mn></math>"
-    ]
+    ],
+    "comment": "On suit les étapes : <math><mi>x</mi></math> vaut <math><mn>4</mn></math>, passe à <math><mn>4</mn><mo>+</mo><mn>3</mn><mo>=</mo><mn>7</mn></math>, puis à <math><mn>7</mn><mo>×</mo><mn>2</mn><mo>=</mo><mn>14</mn></math>."
   },
   {
     "id": "maths-3e-algorithmique-programmation-0004",
@@ -37,7 +40,8 @@
       "L'instruction «\u00a0mettre\u00a0» additionne <math><mn>5</mn></math>, alors que «\u00a0ajouter\u00a0» multiplie par <math><mn>5</mn></math>",
       "Il n'y a aucune différence entre ces deux instructions",
       "L'instruction «\u00a0ajouter\u00a0» crée une nouvelle variable nommée <math><mn>5</mn></math>"
-    ]
+    ],
+    "comment": "«\u00a0Mettre\u00a0» écrase la valeur précédente, tandis que «\u00a0ajouter\u00a0» l'incrémente de <math><mn>5</mn></math>."
   },
   {
     "id": "maths-3e-algorithmique-programmation-0005",
@@ -47,7 +51,8 @@
       "<math><mi>a</mi><mo>=</mo><mn>3</mn></math> et <math><mi>b</mi><mo>=</mo><mn>10</mn></math>",
       "<math><mi>a</mi><mo>=</mo><mn>10</mn></math> et <math><mi>b</mi><mo>=</mo><mn>10</mn></math>",
       "<math><mi>a</mi><mo>=</mo><mn>13</mn></math> et <math><mi>b</mi><mo>=</mo><mn>13</mn></math>"
-    ]
+    ],
+    "comment": "En mettant <math><mi>b</mi></math> dans <math><mi>a</mi></math>, la valeur <math><mn>10</mn></math> est écrasée : <math><mi>a</mi></math> vaut <math><mn>3</mn></math>, puis <math><mi>b</mi></math> reçoit cette nouvelle valeur <math><mn>3</mn></math>."
   },
   {
     "id": "maths-3e-algorithmique-programmation-0006",
@@ -57,7 +62,8 @@
       "D'une boucle «\u00a0répéter <math><mn>2</mn></math> fois\u00a0»",
       "D'une instruction «\u00a0si … alors\u00a0»",
       "De remettre <math><mi>A</mi></math> et <math><mi>B</mi></math> à <math><mn>0</mn></math>"
-    ]
+    ],
+    "comment": "Une variable temporaire sauvegarde la valeur de <math><mi>A</mi></math> avant de la remplacer par celle de <math><mi>B</mi></math>."
   },
   {
     "id": "maths-3e-algorithmique-programmation-0007",
@@ -67,7 +73,8 @@
       "«\u00a0avancer de <math><mn>10</mn></math> pas\u00a0»",
       "«\u00a0répéter <math><mn>4</mn></math> fois\u00a0»",
       "«\u00a0ajouter <math><mn>1</mn></math> à points\u00a0»"
-    ]
+    ],
+    "comment": "Les blocs d'événement (en haut d'un script, souvent jaunes) lancent l'exécution lorsqu'une action se produit."
   },
   {
     "id": "maths-3e-algorithmique-programmation-0008",
@@ -77,7 +84,8 @@
       "<math><mrow><mo>(</mo><mo>-</mo><mn>30</mn><mo>\u00a0;</mo><mn>70</mn><mo>)</mo></mrow></math>",
       "<math><mrow><mo>(</mo><mn>40</mn><mo>\u00a0;</mo><mn>50</mn><mo>)</mo></mrow></math>",
       "<math><mrow><mo>(</mo><mo>-</mo><mn>20</mn><mo>\u00a0;</mo><mn>70</mn><mo>)</mo></mrow></math>"
-    ]
+    ],
+    "comment": "L'abscisse devient <math><mn>10</mn><mo>+</mo><mrow><mo>(</mo><mo>-</mo><mn>30</mn><mo>)</mo></mrow><mo>=</mo><mo>-</mo><mn>20</mn></math> ; l'ordonnée est fixée directement à <math><mn>50</mn></math>."
   },
   {
     "id": "maths-3e-algorithmique-programmation-0009",
@@ -87,7 +95,8 @@
       "«\u00a0relever le stylo\u00a0»",
       "«\u00a0effacer tout\u00a0»",
       "«\u00a0estampiller\u00a0»"
-    ]
+    ],
+    "comment": "Poser le stylo («\u00a0en position d'écriture\u00a0») active le tracé pendant les déplacements suivants."
   },
   {
     "id": "maths-3e-algorithmique-programmation-0010",
@@ -97,7 +106,8 @@
       "Vers le bas (<math><mn>180</mn><mtext>\u00a0</mtext><mo>°</mo></math>)",
       "Vers la gauche (<math><mo>-</mo><mn>90</mn><mtext>\u00a0</mtext><mo>°</mo></math>)",
       "Toujours vers la droite (<math><mn>90</mn><mtext>\u00a0</mtext><mo>°</mo></math>)"
-    ]
+    ],
+    "comment": "En partant de la droite (<math><mn>90</mn><mo>°</mo></math>), un quart de tour vers la gauche (sens antihoraire) mène vers le haut (<math><mn>0</mn><mo>°</mo></math>)."
   },
   {
     "id": "maths-3e-algorithmique-programmation-0011",
@@ -107,7 +117,8 @@
       "«\u00a0avancer de <math><mn>100</mn></math>\u00a0» puis «\u00a0tourner de <math><mn>45</mn></math> degrés\u00a0»",
       "«\u00a0avancer de <math><mn>25</mn></math>\u00a0» puis «\u00a0tourner de <math><mn>90</mn></math> degrés\u00a0»",
       "«\u00a0avancer de <math><mn>100</mn></math>\u00a0» puis «\u00a0tourner de <math><mn>60</mn></math> degrés\u00a0»"
-    ]
+    ],
+    "comment": "Un carré a <math><mn>4</mn></math> côtés égaux de longueur <math><mn>100</mn></math> et on tourne de <math><mfrac><mrow><mn>360</mn><mo>°</mo></mrow><mn>4</mn></mfrac><mo>=</mo><mn>90</mn><mo>°</mo></math> à chaque sommet."
   },
   {
     "id": "maths-3e-algorithmique-programmation-0012",
@@ -117,7 +128,8 @@
       "<math><mn>60</mn><mtext>\u00a0</mtext><mo>°</mo></math>",
       "<math><mn>90</mn><mtext>\u00a0</mtext><mo>°</mo></math>",
       "<math><mn>30</mn><mtext>\u00a0</mtext><mo>°</mo></math>"
-    ]
+    ],
+    "comment": "L'angle de rotation est l'angle extérieur : <math><mfrac><mrow><mn>360</mn><mo>°</mo></mrow><mn>3</mn></mfrac><mo>=</mo><mn>120</mn><mo>°</mo></math> (supplémentaire de l'angle intérieur de <math><mn>60</mn><mo>°</mo></math>)."
   },
   {
     "id": "maths-3e-algorithmique-programmation-0013",
@@ -127,7 +139,8 @@
       "Un triangle équilatéral",
       "Un pentagone régulier",
       "Un octogone régulier"
-    ]
+    ],
+    "comment": "Avec <math><mn>6</mn></math> répétitions et un angle de rotation de <math><mfrac><mrow><mn>360</mn><mo>°</mo></mrow><mn>6</mn></mfrac><mo>=</mo><mn>60</mn><mo>°</mo></math>, on obtient un polygone régulier à <math><mn>6</mn></math> côtés."
   },
   {
     "id": "maths-3e-algorithmique-programmation-0014",
@@ -137,7 +150,8 @@
       "Un hexagone régulier",
       "Un carré",
       "Un cercle"
-    ]
+    ],
+    "comment": "<math><mn>5</mn></math> côtés égaux et un angle de <math><mfrac><mrow><mn>360</mn><mo>°</mo></mrow><mn>5</mn></mfrac><mo>=</mo><mn>72</mn><mo>°</mo></math> correspondent à un pentagone régulier."
   },
   {
     "id": "maths-3e-algorithmique-programmation-0015",
@@ -147,7 +161,8 @@
       "<math><mn>180</mn><mtext>\u00a0</mtext><mo>°</mo></math>",
       "<math><mn>90</mn><mtext>\u00a0</mtext><mo>°</mo></math>",
       "<math><mn>540</mn><mtext>\u00a0</mtext><mo>°</mo></math>"
-    ]
+    ],
+    "comment": "Pour revenir à son orientation initiale après un tour complet, le lutin effectue une rotation totale de <math><mn>360</mn><mo>°</mo></math>."
   },
   {
     "id": "maths-3e-algorithmique-programmation-0016",
@@ -155,7 +170,8 @@
     "right": "Vrai",
     "wrong": [
       "Faux"
-    ]
+    ],
+    "comment": "Une boucle bornée «\u00a0répéter <math><mi>n</mi></math> fois\u00a0» exécute son corps <math><mi>n</mi></math> fois de suite."
   },
   {
     "id": "maths-3e-algorithmique-programmation-0017",
@@ -165,7 +181,8 @@
       "<math><mn>8</mn></math>",
       "<math><mn>3</mn></math>",
       "<math><mn>243</mn></math>"
-    ]
+    ],
+    "comment": "On ajoute <math><mn>5</mn></math> fois <math><mn>3</mn></math> à <math><mn>0</mn></math> : <math><mi>S</mi><mo>=</mo><mn>5</mn><mo>×</mo><mn>3</mn><mo>=</mo><mn>15</mn></math>."
   },
   {
     "id": "maths-3e-algorithmique-programmation-0018",
@@ -175,7 +192,8 @@
       "<math><mn>8</mn></math>",
       "<math><mn>9</mn></math>",
       "<math><mn>32</mn></math>"
-    ]
+    ],
+    "comment": "<math><mi>n</mi></math> est doublé <math><mn>4</mn></math> fois : <math><mn>1</mn><mo>→</mo><mn>2</mn><mo>→</mo><mn>4</mn><mo>→</mo><mn>8</mn><mo>→</mo><mn>16</mn></math> (soit <math><msup><mn>2</mn><mn>4</mn></msup></math>)."
   },
   {
     "id": "maths-3e-algorithmique-programmation-0019",
@@ -185,7 +203,8 @@
       "Uniquement lorsque le programme ne contient aucune variable",
       "Pour n'exécuter l'instruction qu'une seule fois au maximum",
       "Uniquement pour arrêter le logiciel"
-    ]
+    ],
+    "comment": "La boucle conditionnelle s'arrête dès qu'un critère est atteint, même si le nombre de tours n'est pas connu au départ."
   },
   {
     "id": "maths-3e-algorithmique-programmation-0020",
@@ -195,7 +214,8 @@
       "<math><mn>18</mn></math>",
       "<math><mn>21</mn></math>",
       "<math><mn>6</mn></math>"
-    ]
+    ],
+    "comment": "<math><mi>x</mi></math> passe de <math><mn>2</mn></math> à <math><mn>6</mn></math>, puis <math><mn>18</mn></math> (pas encore <math><mo>&gt;</mo><mn>20</mn></math>), puis <math><mn>18</mn><mo>×</mo><mn>3</mn><mo>=</mo><mn>54</mn></math>, et la boucle s'arrête."
   },
   {
     "id": "maths-3e-algorithmique-programmation-0021",
@@ -205,7 +225,8 @@
       "Seul le Bloc A est exécuté",
       "Les Blocs A et B sont exécutés tous les deux",
       "Aucun des deux blocs n'est exécuté"
-    ]
+    ],
+    "comment": "Si la condition est vraie, on exécute le bloc «\u00a0alors\u00a0» ; sinon, on exécute uniquement le bloc «\u00a0sinon\u00a0»."
   },
   {
     "id": "maths-3e-algorithmique-programmation-0022",
@@ -215,7 +236,8 @@
       "Refusé",
       "Admis puis Refusé",
       "Rien du tout"
-    ]
+    ],
+    "comment": "Le symbole <math><mo>≥</mo></math> signifie «\u00a0supérieur ou égal à\u00a0» : <math><mn>10</mn></math> satisfait donc bien la condition."
   },
   {
     "id": "maths-3e-algorithmique-programmation-0023",
@@ -225,7 +247,8 @@
       "<math><mi>N</mi><mtext>\u00a0modulo\u00a0</mtext><mn>2</mn><mo>=</mo><mn>1</mn></math>",
       "<math><mfrac><mi>N</mi><mn>2</mn></mfrac><mo>=</mo><mn>0</mn></math>",
       "<math><mn>2</mn><mtext>\u00a0modulo\u00a0</mtext><mi>N</mi><mo>=</mo><mn>0</mn></math>"
-    ]
+    ],
+    "comment": "Un entier est pair s'il est divisible par <math><mn>2</mn></math>, c'est-à-dire si le reste de sa division par <math><mn>2</mn></math> vaut <math><mn>0</mn></math>."
   },
   {
     "id": "maths-3e-algorithmique-programmation-0024",
@@ -235,7 +258,8 @@
       "<math><mn>3</mn></math>",
       "<math><mn>3,4</mn></math>",
       "<math><mn>12</mn></math>"
-    ]
+    ],
+    "comment": "Dans la division euclidienne de <math><mn>17</mn></math> par <math><mn>5</mn></math>, on a <math><mn>17</mn><mo>=</mo><mn>5</mn><mo>×</mo><mn>3</mn><mo>+</mo><mn>2</mn></math> : le reste est <math><mn>2</mn></math>."
   },
   {
     "id": "maths-3e-algorithmique-programmation-0025",
@@ -245,7 +269,8 @@
       "<math><mn>5</mn></math>",
       "<math><mn>10</mn></math>",
       "<math><mn>12</mn></math>"
-    ]
+    ],
+    "comment": "Avec «\u00a0et\u00a0», les deux inégalités strictes doivent être vraies en même temps ; <math><mn>7</mn></math> est bien entre <math><mn>5</mn></math> et <math><mn>10</mn></math>."
   },
   {
     "id": "maths-3e-algorithmique-programmation-0026",
@@ -255,7 +280,8 @@
       "<math><mn>0</mn></math>",
       "<math><mn>5</mn></math>",
       "<math><mn>10</mn></math>"
-    ]
+    ],
+    "comment": "Avec «\u00a0ou\u00a0», il suffit qu'au moins une des deux conditions soit vraie : <math><mo>-</mo><mn>3</mn><mo>&lt;</mo><mn>0</mn></math> est vrai."
   },
   {
     "id": "maths-3e-algorithmique-programmation-0027",
@@ -263,7 +289,8 @@
     "right": "Vrai",
     "wrong": [
       "Faux"
-    ]
+    ],
+    "comment": "En logique (et dans Scratch), l'opérateur «\u00a0ou\u00a0» est inclusif : il est vrai dès qu'au moins l'une des deux propositions est vraie."
   },
   {
     "id": "maths-3e-algorithmique-programmation-0028",
@@ -273,7 +300,8 @@
       "Augmenter artificiellement la taille du fichier",
       "Empêcher l'utilisation de variables dans le script",
       "Remplacer obligatoirement toutes les boucles"
-    ]
+    ],
+    "comment": "Un bloc personnalisé rend le programme plus lisible, modulaire et évite de recopier plusieurs fois le même code."
   },
   {
     "id": "maths-3e-algorithmique-programmation-0029",
@@ -283,7 +311,8 @@
       "Un seul triangle agrandi <math><mn>12</mn></math> fois",
       "Une frise rectiligne de <math><mn>12</mn></math> triangles",
       "Un polygone régulier à <math><mn>12</mn></math> côtés"
-    ]
+    ],
+    "comment": "Le motif triangulaire est répété <math><mn>12</mn></math> fois autour du même point de départ avec une rotation totale de <math><mn>12</mn><mo>×</mo><mn>30</mn><mo>°</mo><mo>=</mo><mn>360</mn><mo>°</mo></math>."
   },
   {
     "id": "maths-3e-algorithmique-programmation-0030",
@@ -293,7 +322,8 @@
       "Un nombre décimal quelconque entre <math><mn>1</mn></math> et <math><mn>6</mn></math>",
       "Un nombre entier pris au hasard parmi <math><mn>2</mn><mo>\u00a0;</mo><mn>3</mn><mo>\u00a0;</mo><mn>4</mn><mo>\u00a0;</mo><mn>5</mn></math> uniquement",
       "Toujours la moyenne <math><mn>3,5</mn></math>"
-    ]
+    ],
+    "comment": "Quand les deux bornes sont des entiers, Scratch tire équiprobablement un entier compris entre <math><mn>1</mn></math> et <math><mn>6</mn></math> inclus."
   },
   {
     "id": "maths-3e-algorithmique-programmation-0031",
@@ -303,7 +333,8 @@
       "«\u00a0nombre aléatoire entre <math><mn>2</mn></math> et <math><mn>12</mn></math>\u00a0»",
       "<math><mn>2</mn><mo>×</mo></math> «\u00a0nombre aléatoire entre <math><mn>1</mn></math> et <math><mn>6</mn></math>\u00a0»",
       "«\u00a0nombre aléatoire entre <math><mn>1</mn></math> et <math><mn>12</mn></math>\u00a0»"
-    ]
+    ],
+    "comment": "Chaque dé est un tirage indépendant entre <math><mn>1</mn></math> et <math><mn>6</mn></math> : on additionne deux tirages distincts, pas un seul multiplié par <math><mn>2</mn></math>."
   },
   {
     "id": "maths-3e-algorithmique-programmation-0032",
@@ -313,7 +344,8 @@
       "<math><mfrac><mrow><mn>10\u00a0000</mn></mrow><mi>Pile</mi></mfrac></math>",
       "<math><mi>Pile</mi><mo>×</mo><mn>10\u00a0000</mn></math>",
       "<math><mn>10\u00a0000</mn><mo>-</mo><mi>Pile</mi></math>"
-    ]
+    ],
+    "comment": "Une fréquence est le quotient de l'effectif observé (<math><mi>Pile</mi></math>) par l'effectif total (<math><mn>10\u00a0000</mn></math> lancers)."
   },
   {
     "id": "maths-3e-algorithmique-programmation-0033",
@@ -323,7 +355,8 @@
       "<math><mn>2</mn><mi>x</mi><mo>+</mo><mn>3</mn></math>",
       "<math><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>3</mn></math>",
       "<math><msup><mrow><mo>(</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>3</mn><mo>)</mo></mrow><mn>2</mn></msup></math>"
-    ]
+    ],
+    "comment": "On multiplie l'expression <math><mn>2</mn><mi>x</mi><mo>+</mo><mn>3</mn></math> par <math><mi>x</mi></math>, ce qui donne <math><mi>x</mi><mrow><mo>(</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>3</mn><mo>)</mo></mrow></math> (soit <math><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>3</mn><mi>x</mi></math> une fois développé)."
   },
   {
     "id": "maths-3e-algorithmique-programmation-0034",
@@ -333,7 +366,8 @@
       "<math><mi>c</mi><mo>=</mo><mi>a</mi><mo>+</mo><mi>b</mi></math>",
       "<math><msup><mi>a</mi><mn>2</mn></msup><mo>=</mo><msup><mi>b</mi><mn>2</mn></msup><mo>+</mo><msup><mi>c</mi><mn>2</mn></msup></math>",
       "<math><mi>c</mi><mo>&lt;</mo><mi>a</mi><mo>+</mo><mi>b</mi></math>"
-    ]
+    ],
+    "comment": "D'après la réciproque du théorème de Pythagore, si le carré du plus grand côté <math><mi>c</mi></math> égale la somme des carrés des deux autres, le triangle est rectangle en face de <math><mi>c</mi></math>."
   },
   {
     "id": "maths-3e-algorithmique-programmation-0035",
@@ -343,7 +377,8 @@
       "Supprimer toutes les variables utilisées",
       "Traduire un programme en langue anglaise",
       "Exécuter le programme sans ordinateur"
-    ]
+    ],
+    "comment": "Un «\u00a0bogue\u00a0» est une erreur dans le code ; déboguer consiste à repérer et corriger ces anomalies."
   },
   {
     "id": "maths-3e-algorithmique-programmation-0036",
@@ -351,7 +386,8 @@
     "right": "Vrai",
     "wrong": [
       "Faux"
-    ]
+    ],
+    "comment": "Plusieurs scripts réagissant au même événement démarrent en même temps sur le lutin."
   },
   {
     "id": "maths-3e-algorithmique-programmation-0037",
@@ -361,7 +397,8 @@
       "«\u00a0mettre la couleur du stylo à [noir]\u00a0»",
       "«\u00a0attendre <math><mn>1</mn></math> seconde\u00a0»",
       "«\u00a0montrer la variable mur\u00a0»"
-    ]
+    ],
+    "comment": "C'est un capteur booléen (vrai/faux) qui teste le contact entre le lutin et une couleur donnée."
   },
   {
     "id": "maths-3e-algorithmique-programmation-0038",
@@ -371,7 +408,8 @@
       "Un carré fermé de côté <math><mn>40</mn></math>",
       "Quatre carrés concentriques fermés",
       "Un triangle rectangle"
-    ]
+    ],
+    "comment": "Les rotations à <math><mn>90</mn><mo>°</mo></math> gardent l'orthogonalité, mais comme <math><mi>L</mi></math> augmente de <math><mn>10</mn></math> à chaque tour, la figure ne se referme pas."
   },
   {
     "id": "maths-3e-algorithmique-programmation-0039",
@@ -381,7 +419,8 @@
       "<math><mn>7</mn></math> fois",
       "<math><mn>4</mn></math> fois",
       "<math><mn>81</mn></math> fois"
-    ]
+    ],
+    "comment": "À chacun des <math><mn>4</mn></math> passages de la boucle externe, la boucle interne s'exécute <math><mn>3</mn></math> fois : <math><mn>4</mn><mo>×</mo><mn>3</mn><mo>=</mo><mn>12</mn></math> affichages."
   },
   {
     "id": "maths-3e-algorithmique-programmation-0040",
@@ -391,6 +430,7 @@
       "À afficher une bulle de dialogue à l'écran pendant <math><mn>2</mn></math> secondes",
       "À demander à l'utilisateur de saisir un nombre au clavier",
       "À effacer tous les tracés du stylo"
-    ]
+    ],
+    "comment": "L'envoi d'un message diffuse un signal auquel réagissent les blocs «\u00a0quand je reçois [message1]\u00a0»."
   }
 ]
