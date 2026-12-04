@@ -211,6 +211,13 @@ h1 {
   margin-bottom: 1.25rem;
 }
 
+.right-answer-div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
 /* ******************************************
    MODALE POUR LES PARAMETRES
    ****************************************** */
@@ -323,6 +330,27 @@ h1 {
   background-color: var(--primary-color);
 }
 
+.comment-btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 1.5rem;
+  height: 1.5rem;
+  /* width: 44px;
+  height: 44px; */
+  border-radius: 50%;
+  /* background-color: rgb(255, 255, 220); */
+  background-color: #ffff00;
+  padding: 0.1rem;
+  opacity: 0.5;
+}
+
+.comment-btn:hover {
+  background-color: #ffff00;
+  opacity: 1;
+  box-shadow: 1px 1px 2px var(--btn-bg);
+}
+
 .pressed {
   transform: scale(0.98);
 }
@@ -366,6 +394,13 @@ h1 {
 
 .update-banner .btn:hover {
   background-color: var(--success-bg);
+}
+
+.comment-icon {
+  /* max-width: 1em; */
+  /* text-align: center; */
+  /* margin: 2px; */
+
 }
 
 /* ******************************************
