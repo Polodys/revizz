@@ -8,7 +8,20 @@ let correctAnswersIndex = null; // Stocke l'index de la bonne réponse dans la l
 let quizSize = 5;
 
 // --- Configuration des thèmes et de la session active ---
-const selectedTopicIds = [quizCatalog[0].topics[0].id];
+const selectedTopicIds = quizCatalog
+  .flatMap((subject) => subject.topics ?? [])
+  .filter((topic) => topic.label === "Automatismes")
+  .map((topic) => topic.id);
+
+if (selectedTopicIds.length === 0) {
+  const firstAvailableId = quizCatalog
+    .flatMap((subject) => subject.topics ?? [])
+    .find((topic) => Boolean(topic?.id))?.id;
+  if (firstAvailableId) {
+    selectedTopicIds.push(firstAvailableId);
+  }
+}
+
 const quiz = [];
 
 // --- Eléments du DOM ---
