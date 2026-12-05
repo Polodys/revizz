@@ -439,7 +439,6 @@ async function initApp() {
   createParamsForm();
 
   try {
-    await generateQuiz();
     displayQuestion(index);
     displayAnswers(index);
   } catch (error) {
