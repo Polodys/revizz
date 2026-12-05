@@ -183,6 +183,9 @@ h1 {
 }
 
 .review-item {
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
   box-shadow: 0px 1px 4px #515151;
   padding: 1.25rem 0.7rem;
   list-style-type: none;
@@ -208,7 +211,18 @@ h1 {
 
 .review-question {
   font-weight: bold;
-  margin-bottom: 1.25rem;
+}
+
+.right-answer-div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.comment {
+  color: #414141;
+  font-style: italic;
 }
 
 /* ******************************************
@@ -323,6 +337,24 @@ h1 {
   background-color: var(--primary-color);
 }
 
+.comment-btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background-color: #ffff00;
+  padding: 0.1rem;
+  opacity: 0.4;
+}
+
+.comment-btn:hover {
+  background-color: #ffff00;
+  opacity: 1;
+  box-shadow: 1px 1px 2px var(--btn-bg);
+}
+
 .pressed {
   transform: scale(0.98);
 }
@@ -366,6 +398,13 @@ h1 {
 
 .update-banner .btn:hover {
   background-color: var(--success-bg);
+}
+
+.comment-icon {
+  /* max-width: 1em; */
+  /* text-align: center; */
+  /* margin: 2px; */
+
 }
 
 /* ******************************************
