@@ -9,7 +9,7 @@ Une application web interactive de quiz pour réviser les cours de Maths (3e et 
 - **Thèmes variés** : Maths (3e, 2de), Physique (3e) et SVT (2de).
 - **Paramètres personnalisables** : Choix du nombre de questions (5, 10 ou 20) et sélection des thèmes.
 - **Gestion des états** : Interface dynamique avec des retours visuels immédiats sur les bonnes et mauvaises réponses.
-- **Correction détaillée** : Un récapitulatif complet de la partie est disponible à la fin du quiz.
+- **Correction détaillée** : Un récapitulatif complet de la partie est disponible à la fin du quiz, avec affichage des bonnes réponses et, si besoin, d'une brève explication.
 - **Mode hors ligne (PWA)** : Grâce à l'intégration d'un Service Worker, l'application peut fonctionner sans connexion internet et peut être installée directement sur ordinateur ou mobile.
 - **Notification de mise à jour (PWA)** : Une bannière informe l'utilisateur quand une nouvelle version de l'application est disponible. Il peut choisir de lancer la mise à jour, suivie d'une rechargement automatique de l'application.
 - **Design responsive** : Interface optimisée pour une utilisation fluide sur ordinateur et smartphone.
