@@ -259,7 +259,7 @@ function showAnswers() {
         </svg>`;
 
       pComment.classList.add("comment", "hidden");
-      pComment.textContent = comment;
+      pComment.innerHTML = comment;
       pComment.id = `comment-${i}`;
 
       bComment.setAttribute("aria-controls", pComment.id);
