@@ -8,7 +8,7 @@
       "La moyenne des fréquences observées sur une seule tentative",
       "Le quotient de l'effectif total par la probabilité théorique <math><mi>p</mi></math>"
     ],
-    "comment": "Un échantillon de taille n correspond à n répétitions indépendantes de la même épreuve."
+    "comment": "Un échantillon de taille <math><mi>n</mi></math> correspond à <math><mi>n</mi></math> répétitions indépendantes de la même épreuve."
   },
   {
     "id": "maths-2de-echantillonnage-0002",
@@ -19,7 +19,7 @@
       "<math><mn>0,46</mn></math>",
       "<math><mn>0,108</mn></math>"
     ],
-    "comment": "f = nombre de succès / taille de l'échantillon = 108 / 200 = 0,54."
+    "comment": "<math><mi>f</mi><mo>=</mo><mfrac><mrow><mtext>nombre de succès</mtext></mrow><mrow><mtext>taille de l'échantillon</mtext></mrow></mfrac><mo>=</mo><mfrac><mn>108</mn><mn>200</mn></mfrac><mo>=</mo><mn>0,54</mn></math>."
   },
   {
     "id": "maths-2de-echantillonnage-0003",
@@ -41,7 +41,7 @@
       "Plus la taille <math><mi>n</mi></math> de l'échantillon augmente, plus l'écart entre <math><mi>f</mi></math> et <math><mi>p</mi></math> grandit",
       "La fréquence observée <math><mi>f</mi></math> converge toujours vers <math><mn>0,5</mn></math> quelle que soit l'expérience"
     ],
-    "comment": "La stabilisation des fréquences autour de p se renforce à mesure que la taille n augmente."
+    "comment": "La stabilisation des fréquences autour de <math><mi>p</mi></math> se renforce à mesure que la taille <math><mi>n</mi></math> augmente."
   },
   {
     "id": "maths-2de-echantillonnage-0005",
@@ -52,7 +52,7 @@
       "<math><mn>0,57</mn></math> (soit <math><mn>57</mn><mtext>&#160;%</mtext></math>)",
       "<math><mn>0,043</mn></math> (soit <math><mn>4,3</mn><mtext>&#160;%</mtext></math>)"
     ],
-    "comment": "Lorsque p est inconnue, on l'estime par la fréquence observée f = 430 / 1 000 = 0,43."
+    "comment": "Lorsque <math><mi>p</mi></math> est inconnue, on l'estime par la fréquence observée <math><mi>f</mi><mo>=</mo><mfrac><mn>430</mn><mrow><mn>1</mn><mspace width=\"0.25em\"/><mn>000</mn></mrow></mfrac><mo>=</mo><mn>0,43</mn></math>."
   },
   {
     "id": "maths-2de-echantillonnage-0006",
@@ -63,7 +63,7 @@
       "<math><mn>10</mn></math>",
       "<math><mn>0,5</mn></math>"
     ],
-    "comment": "√100 = 10, donc 1 / √100 = 1 / 10 = 0,1."
+    "comment": "<math><msqrt><mn>100</mn></msqrt><mo>=</mo><mn>10</mn></math>, donc <math><mfrac><mn>1</mn><msqrt><mn>100</mn></msqrt></mfrac><mo>=</mo><mfrac><mn>1</mn><mn>10</mn></mfrac><mo>=</mo><mn>0,1</mn></math>."
   },
   {
     "id": "maths-2de-echantillonnage-0007",
@@ -74,7 +74,7 @@
       "<math><mn>0,2</mn></math>",
       "<math><mn>0,0025</mn></math>"
     ],
-    "comment": "√400 = 20, donc 1 / 20 = 0,05."
+    "comment": "<math><msqrt><mn>400</mn></msqrt><mo>=</mo><mn>20</mn></math>, donc <math><mfrac><mn>1</mn><mn>20</mn></mfrac><mo>=</mo><mn>0,05</mn></math>."
   },
   {
     "id": "maths-2de-echantillonnage-0008",
@@ -85,7 +85,7 @@
       "<math><mn>0,0004</mn></math>",
       "<math><mn>0,5</mn></math>"
     ],
-    "comment": "√2 500 = 50, donc 1 / 50 = 0,02."
+    "comment": "<math><msqrt><mrow><mn>2</mn><mspace width=\"0.25em\"/><mn>500</mn></mrow></msqrt><mo>=</mo><mn>50</mn></math>, donc <math><mfrac><mn>1</mn><mn>50</mn></mfrac><mo>=</mo><mn>0,02</mn></math>."
   },
   {
     "id": "maths-2de-echantillonnage-0009",
@@ -96,7 +96,7 @@
       "Toujours <math><mn>100</mn><mtext>&#160;%</mtext></math> des cas",
       "Moins de <math><mn>5</mn><mtext>&#160;%</mtext></math> des cas"
     ],
-    "comment": "L'intervalle [p - 1/√n ; p + 1/√n] contient la fréquence observée dans au moins 95 % des échantillons."
+    "comment": "L'intervalle <math><mrow><mo>[</mo><mi>p</mi><mo>-</mo><mfrac><mn>1</mn><msqrt><mi>n</mi></msqrt></mfrac><mo>;</mo><mi>p</mi><mo>+</mo><mfrac><mn>1</mn><msqrt><mi>n</mi></msqrt></mfrac><mo>]</mo></mrow></math> contient la fréquence observée dans au moins <math><mn>95</mn><mspace width=\"0.2em\"/><mo>%</mo></math> des échantillons."
   },
   {
     "id": "maths-2de-echantillonnage-0010",
@@ -107,7 +107,7 @@
       "Par <math><mn>8</mn></math>",
       "Par <math><mn>16</mn></math>"
     ],
-    "comment": "Comme √(4n) = 2√n, quadrupler la taille de l'échantillon divise l'erreur par 2."
+    "comment": "Comme <math><msqrt><mrow><mn>4</mn><mi>n</mi></mrow></msqrt><mo>=</mo><mn>2</mn><msqrt><mi>n</mi></msqrt></msqrt></math>, quadrupler la taille de l'échantillon divise l'erreur par <math><mn>2</mn></math>."
   },
   {
     "id": "maths-2de-echantillonnage-0011",
@@ -118,7 +118,7 @@
       "`random() == 0.35`",
       "`random() < 0.65`"
     ],
-    "comment": "La longueur de l'intervalle [0 ; 0,35[ vaut 0,35."
+    "comment": "La longueur de l'intervalle <math><mrow><mo>[</mo><mn>0</mn><mo>;</mo><mn>0,35</mn><mo>[</mo></mrow></math> vaut <math><mn>0,35</mn></math>."
   },
   {
     "id": "maths-2de-echantillonnage-0012",
@@ -129,7 +129,7 @@
       "Un échantillon de <math><mn>6</mn></math> lancers d'une pièce équilibrée",
       "Une probabilité comprise entre <math><mn>0,1</mn></math> et <math><mn>0,6</mn></math>"
     ],
-    "comment": "randint(a, b) tire un entier au hasard entre a et b inclus avec équiprobabilité."
+    "comment": "<math><mi>randint</mi><mo>(</mo><mi>a</mi><mo>,</mo><mi>b</mi><mo>)</mo></math> tire un entier au hasard entre <math><mi>a</mi></math> et <math><mi>b</mi></math> inclus avec équiprobabilité."
   },
   {
     "id": "maths-2de-echantillonnage-0013",
@@ -140,7 +140,7 @@
       "Oui, car un dé équilibré doit donner au maximum deux fois le <math><mn>6</mn></math>",
       "Non, car la loi des grands nombres s'applique dès <math><mn>10</mn></math> lancers"
     ],
-    "comment": "Sur n = 10 essais, 1/√10 ≈ 0,32 : l'écart |0,4 - 0,167| ≈ 0,233 reste dans la zone de fluctuation normale."
+    "comment": "Sur <math><mi>n</mi><mo>=</mo><mn>10</mn></math> essais, <math><mfrac><mn>1</mn><msqrt><mn>10</mn></msqrt></mfrac><mo>≈</mo><mn>0,32</mn></math> : l'écart <math><mrow><mo>|</mo><mn>0,4</mn><mo>-</mo><mn>0,167</mn><mo>|</mo></mrow><mo>≈</mo><mn>0,233</mn></math> reste dans la zone de fluctuation normale."
   },
   {
     "id": "maths-2de-echantillonnage-0014",
@@ -151,7 +151,7 @@
       "<math><mfenced open=\"[\" close=\"]\"><mn>0,45</mn><mn>0,55</mn></mfenced></math>",
       "<math><mfenced open=\"[\" close=\"]\"><mn>0,3</mn><mn>0,7</mn></mfenced></math>"
     ],
-    "comment": "Avec p = 0,5 et 1/√100 = 0,1, l'intervalle est [0,5 - 0,1 ; 0,5 + 0,1] = [0,4 ; 0,6]."
+    "comment": "Avec <math><mi>p</mi><mo>=</mo><mn>0,5</mn></math> et <math><mfrac><mn>1</mn><msqrt><mn>100</mn></msqrt></mfrac><mo>=</mo><mn>0,1</mn></math>, l'intervalle est <math><mrow><mo>[</mo><mn>0,5</mn><mo>-</mo><mn>0,1</mn><mo>;</mo><mn>0,5</mn><mo>+</mo><mn>0,1</mn><mo>]</mo></mrow><mo>=</mo><mrow><mo>[</mo><mn>0,4</mn><mo>;</mo><mn>0,6</mn><mo>]</mo></mrow></math>."
   },
   {
     "id": "maths-2de-echantillonnage-0015",
@@ -162,7 +162,7 @@
       "<math><mn>0,001</mn></math>",
       "<math><mn>0,08</mn></math>"
     ],
-    "comment": "√10 000 = 100, donc 1/√n = 0,01 ; l'écart de 0,08 est très supérieur à 0,01, la pièce est donc truquée."
+    "comment": "<math><msqrt><mrow><mn>10</mn><mspace width=\"0.25em\"/><mn>000</mn></mrow></msqrt><mo>=</mo><mn>100</mn></math>, donc <math><mfrac><mn>1</mn><msqrt><mi>n</mi></msqrt></mfrac><mo>=</mo><mn>0,01</mn></math> ; l'écart de <math><mn>0,08</mn></math> est très supérieur à <math><mn>0,01</mn></math>, la pièce est donc truquée."
   },
   {
     "id": "maths-2de-echantillonnage-0016",
@@ -173,7 +173,7 @@
       "Le nombre de succès dans l'échantillon est supérieur à la probabilité théorique",
       "La taille de l'échantillon est suffisante pour appliquer la loi des grands nombres"
     ],
-    "comment": "En Python, `n**0.5` calcule la racine carrée de n et `abs()` la valeur absolue."
+    "comment": "En Python, <code>n**0.5</code> calcule la racine carrée de <math><mi>n</mi></math> et <code>abs()</code> la valeur absolue."
   },
   {
     "id": "maths-2de-echantillonnage-0017",
@@ -184,7 +184,7 @@
       "Oui, d'après la loi des grands nombres",
       "Non, car la probabilité d'obtenir un nombre pair est <math><mfrac><mn>1</mn><mn>3</mn></mfrac></math>"
     ],
-    "comment": "La loi des grands nombres garantit que f est proche de 0,5, pas exactement égale à 0,5."
+    "comment": "La loi des grands nombres garantit que <math><mi>f</mi></math> est proche de <math><mn>0,5</mn></math>, pas exactement égale à <math><mn>0,5</mn></math>."
   },
   {
     "id": "maths-2de-echantillonnage-0018",
@@ -195,7 +195,7 @@
       "Environ <math><mn>0,32</mn></math>",
       "Environ <math><mn>0,002</mn></math>"
     ],
-    "comment": "√900 = 30, donc 1/√n = 1/30 ≈ 0,033 ; la largeur totale vaut 2/30 ≈ 0,067."
+    "comment": "<math><msqrt><mn>900</mn></msqrt><mo>=</mo><mn>30</mn></math>, donc <math><mfrac><mn>1</mn><msqrt><mi>n</mi></msqrt></mfrac><mo>=</mo><mfrac><mn>1</mn><mn>30</mn></mfrac><mo>≈</mo><mn>0,033</mn></math> ; la largeur totale vaut <math><mfrac><mn>2</mn><mn>30</mn></mfrac><mo>≈</mo><mn>0,067</mn></math>."
   },
   {
     "id": "maths-2de-echantillonnage-0019",
@@ -217,7 +217,7 @@
       "La probabilité théorique <math><mi>p</mi></math> de l'expérience",
       "Le nombre d'échantillons pour lesquels la fréquence dépasse <math><mi>p</mi></math>"
     ],
-    "comment": "Diviser le compteur de succès par le nombre total d'essais n donne la fréquence observée."
+    "comment": "Diviser le compteur de succès par le nombre total d'essais <math><mi>n</mi></math> donne la fréquence observée."
   },
   {
     "id": "maths-2de-echantillonnage-0021",
@@ -228,7 +228,7 @@
       "<math><mn>98,2</mn><mtext>&#160;%</mtext></math>",
       "<math><mn>92,8</mn><mtext>&#160;%</mtext></math>"
     ],
-    "comment": "482 / 500 = 964 / 1 000 = 96,4 %, ce qui est bien supérieur à 95 %."
+    "comment": "<math><mfrac><mn>482</mn><mn>500</mn></mfrac><mo>=</mo><mfrac><mn>964</mn><mrow><mn>1</mn><mspace width=\"0.25em\"/><mn>000</mn></mrow></mfrac><mo>=</mo><mn>96,4</mn><mspace width=\"0.2em\"/><mo>%</mo></math>, ce qui est bien supérieur à <math><mn>95</mn><mspace width=\"0.2em\"/><mo>%</mo></math>."
   },
   {
     "id": "maths-2de-echantillonnage-0022",
@@ -239,7 +239,7 @@
       "Proche de <math><mn>1</mn></math>",
       "Proche de la probabilité <math><mi>p</mi></math>"
     ],
-    "comment": "Lorsque n augmente, √n augmente, donc son inverse 1/√n diminue."
+    "comment": "Lorsque <math><mi>n</mi></math> augmente, <math><msqrt><mi>n</mi></msqrt></math> augmente, donc son inverse <math><mfrac><mn>1</mn><msqrt><mi>n</mi></msqrt></mfrac></math> diminue."
   },
   {
     "id": "maths-2de-echantillonnage-0023",
@@ -250,7 +250,7 @@
       "Oui, la marge d'erreur est proportionnelle au nombre d'habitants du pays",
       "Non, un échantillon de <math><mn>10</mn></math> personnes suffit quelle que soit la population"
     ],
-    "comment": "La marge 1/√n ne dépend que de la taille n de l'échantillon."
+    "comment": "La marge <math><mfrac><mn>1</mn><msqrt><mi>n</mi></msqrt></mfrac></math> ne dépend que de la taille <math><mi>n</mi></math> de l'échantillon."
   },
   {
     "id": "maths-2de-echantillonnage-0024",
@@ -261,7 +261,7 @@
       "<math><mn>0,025</mn></math>",
       "<math><mn>0,05</mn></math>"
     ],
-    "comment": "25 / 625 = 1 / 25 = 0,04 (soit 4 %)."
+    "comment": "<math><mfrac><mn>25</mn><mn>625</mn></mfrac><mo>=</mo><mfrac><mn>1</mn><mn>25</mn></mfrac><mo>=</mo><mn>0,04</mn></math> (soit <math><mn>4</mn><mspace width=\"0.2em\"/><mo>%</mo></math>)."
   },
   {
     "id": "maths-2de-echantillonnage-0025",
@@ -270,6 +270,6 @@
     "wrong": [
       "Vrai"
     ],
-    "comment": "f = 0,72 est une fréquence observée soumise aux fluctuations d'échantillonnage, pas la probabilité théorique exacte."
+    "comment": "<math><mi>f</mi><mo>=</mo><mn>0,72</mn></math> est une fréquence observée soumise aux fluctuations d'échantillonnage, pas la probabilité théorique exacte."
   }
 ]

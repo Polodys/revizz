@@ -8,7 +8,7 @@
       "<math><mn>480</mn></math> élèves",
       "<math><mn>343</mn></math> élèves"
     ],
-    "comment": "On calcule 1 200 × 0,35 = 420."
+    "comment": "On calcule <math><mn>1&#x202F;200</mn><mo>&#x00D7;</mo><mn>0,35</mn><mo>=</mo><mn>420</mn></math>."
   },
   {
     "id": "maths-2de-info-0002",
@@ -19,7 +19,7 @@
       "<math><mn>25</mn><mtext>&#160;%</mtext></math>",
       "<math><mn>45</mn><mtext>&#160;%</mtext></math>"
     ],
-    "comment": "Le rapport effectif partiel sur effectif total vaut 34 / 85 = 0,4."
+    "comment": "Le rapport effectif partiel sur effectif total vaut <math><mfrac><mn>34</mn><mn>85</mn></mfrac><mo>=</mo><mn>0,4</mn></math>."
   },
   {
     "id": "maths-2de-info-0003",
@@ -30,7 +30,7 @@
       "<math><mn>135</mn></math> adhérents",
       "<math><mn>90</mn></math> adhérents"
     ],
-    "comment": "On divise l'effectif par la proportion : 18 / 0,15 = 120."
+    "comment": "On divise l'effectif par la proportion : <math><mfrac><mn>18</mn><mn>0,15</mn></mfrac><mo>=</mo><mn>120</mn></math>."
   },
   {
     "id": "maths-2de-info-0004",
@@ -41,7 +41,7 @@
       "<math><mn>35</mn><mtext>&#160;%</mtext></math>",
       "<math><mn>42,5</mn><mtext>&#160;%</mtext></math>"
     ],
-    "comment": "On multiplie les proportions : 0,60 × 0,25 = 0,15."
+    "comment": "On multiplie les proportions : <math><mn>0,60</mn><mo>&#x00D7;</mo><mn>0,25</mn><mo>=</mo><mn>0,15</mn></math>."
   },
   {
     "id": "maths-2de-info-0005",
@@ -52,7 +52,7 @@
       "<math><mn>80</mn><mtext>&#160;g</mtext></math>",
       "<math><mn>28</mn><mtext>&#160;g</mtext></math>"
     ],
-    "comment": "La part de cacao d'Équateur est 0,70 × 0,40 = 28 %, soit 56 g."
+    "comment": "La part de cacao d'Équateur est <math><mn>0,70</mn><mo>&#x00D7;</mo><mn>0,40</mn><mo>=</mo><mn>28</mn><mo>%</mo></math>, soit <math><mn>56</mn><mtext>&#x2009;g</mtext></math>."
   },
   {
     "id": "maths-2de-info-0006",
@@ -61,7 +61,7 @@
     "wrong": [
       "Faux"
     ],
-    "comment": "0,45 × 0,20 = 0,09, soit exactement 9 % de la population totale."
+    "comment": "<math><mn>0,45</mn><mo>&#x00D7;</mo><mn>0,20</mn><mo>=</mo><mn>0,09</mn></math>, soit exactement <math><mn>9</mn><mo>%</mo></math> de la population totale."
   },
   {
     "id": "maths-2de-info-0007",
@@ -72,7 +72,7 @@
       "<math><mn>1,024</mn></math>",
       "<math><mn>2,4</mn></math>"
     ],
-    "comment": "Une augmentation de t % correspond à multiplier par 1 + t/100."
+    "comment": "Une augmentation de <math><mi>t</mi><mo>%</mo></math> correspond à multiplier par <math><mn>1</mn><mo>+</mo><mfrac><mi>t</mi><mn>100</mn></mfrac></math>."
   },
   {
     "id": "maths-2de-info-0008",
@@ -83,7 +83,7 @@
       "<math><mn>1,18</mn></math>",
       "<math><mn>-0,18</mn></math>"
     ],
-    "comment": "Une diminution de t % correspond à multiplier par 1 - t/100."
+    "comment": "Une diminution de <math><mi>t</mi><mo>%</mo></math> correspond à multiplier par <math><mn>1</mn><mo>-</mo><mfrac><mi>t</mi><mn>100</mn></mfrac></math>."
   },
   {
     "id": "maths-2de-info-0009",
@@ -94,7 +94,7 @@
       "<math><mn>0,965</mn></math>",
       "<math><mn>4,5</mn></math>"
     ],
-    "comment": "3,5 % = 0,035, donc le coefficient vaut 1 + 0,035 = 1,035."
+    "comment": "<math><mn>3,5</mn><mo>%</mo><mo>=</mo><mn>0,035</mn></math>, donc le coefficient vaut <math><mn>1</mn><mo>+</mo><mn>0,035</mn><mo>=</mo><mn>1,035</mn></math>."
   },
   {
     "id": "maths-2de-info-0010",
@@ -105,7 +105,7 @@
       "<math><mn>0,968</mn></math>",
       "<math><mn>1,042</mn></math>"
     ],
-    "comment": "On soustrait 0,042 à 1 : 1 - 0,042 = 0,958."
+    "comment": "On soustrait <math><mn>0,042</mn></math> à <math><mn>1</mn></math> : <math><mn>1</mn><mo>-</mo><mn>0,042</mn><mo>=</mo><mn>0,958</mn></math>."
   },
   {
     "id": "maths-2de-info-0011",
@@ -116,7 +116,7 @@
       "<math><mn>15,1</mn></math>",
       "<math><mn>0,5</mn></math>"
     ],
-    "comment": "150 % = 1,5, donc 1 + 1,5 = 2,5."
+    "comment": "<math><mn>150</mn><mo>%</mo><mo>=</mo><mn>1,5</mn></math>, donc <math><mn>1</mn><mo>+</mo><mn>1,5</mn><mo>=</mo><mn>2,5</mn></math>."
   },
   {
     "id": "maths-2de-info-0012",
@@ -127,7 +127,7 @@
       "<math><mo>+</mo><mn>1,08</mn><mtext>&#160;%</mtext></math>",
       "<math><mo>+</mo><mn>0,8</mn><mtext>&#160;%</mtext></math>"
     ],
-    "comment": "1,08 - 1 = +0,08, ce qui correspond à +8 %."
+    "comment": "<math><mn>1,08</mn><mo>-</mo><mn>1</mn><mo>=</mo><mo>+</mo><mn>0,08</mn></math>, ce qui correspond à <math><mo>+</mo><mn>8</mn><mo>%</mo></math>."
   },
   {
     "id": "maths-2de-info-0013",
@@ -138,7 +138,7 @@
       "<math><mo>+</mo><mn>65</mn><mtext>&#160;%</mtext></math>",
       "<math><mo>-</mo><mn>3,5</mn><mtext>&#160;%</mtext></math>"
     ],
-    "comment": "0,65 - 1 = -0,35, soit une baisse de 35 %."
+    "comment": "<math><mn>0,65</mn><mo>-</mo><mn>1</mn><mo>=</mo><mo>-</mo><mn>0,35</mn></math>, soit une baisse de <math><mn>35</mn><mo>%</mo></math>."
   },
   {
     "id": "maths-2de-info-0014",
@@ -149,7 +149,7 @@
       "<math><mn>30</mn><mtext>&#160;%</mtext></math>",
       "<math><mn>2</mn><mtext>&#160;%</mtext></math>"
     ],
-    "comment": "3 - 1 = 2, soit une augmentation de 200 %."
+    "comment": "<math><mn>3</mn><mo>-</mo><mn>1</mn><mo>=</mo><mn>2</mn></math>, soit une augmentation de <math><mn>200</mn><mo>%</mo></math>."
   },
   {
     "id": "maths-2de-info-0015",
@@ -160,7 +160,7 @@
       "<math><mn>88</mn><mtext>&#160;€</mtext></math>",
       "<math><mn>68</mn><mtext>&#160;€</mtext></math>"
     ],
-    "comment": "80 × 1,15 = 92 €."
+    "comment": "<math><mn>80</mn><mo>&#x00D7;</mo><mn>1,15</mn><mo>=</mo><mn>92</mn><mtext>&#x2009;€</mtext></math>."
   },
   {
     "id": "maths-2de-info-0016",
@@ -171,7 +171,7 @@
       "<math><mn>135</mn><mtext>&#160;€</mtext></math>",
       "<math><mn>325</mn><mtext>&#160;€</mtext></math>"
     ],
-    "comment": "450 × 0,70 = 315 €."
+    "comment": "<math><mn>450</mn><mo>&#x00D7;</mo><mn>0,70</mn><mo>=</mo><mn>315</mn><mtext>&#x2009;€</mtext></math>."
   },
   {
     "id": "maths-2de-info-0017",
@@ -182,7 +182,7 @@
       "<math><mn>116</mn><mtext>&#160;€</mtext></math>",
       "<math><mn>124</mn><mtext>&#160;€</mtext></math>"
     ],
-    "comment": "On divise le prix final par le coefficient multiplicateur : 96 / 0,80 = 120 €."
+    "comment": "On divise le prix final par le coefficient multiplicateur : <math><mfrac><mn>96</mn><mn>0,80</mn></mfrac><mo>=</mo><mn>120</mn><mtext>&#x2009;€</mtext></math>."
   },
   {
     "id": "maths-2de-info-0018",
@@ -193,7 +193,7 @@
       "<math><mn>540</mn><mtext>&#160;€</mtext></math>",
       "<math><mn>505</mn><mtext>&#160;€</mtext></math>"
     ],
-    "comment": "550 / 1,10 = 500 €."
+    "comment": "<math><mfrac><mn>550</mn><mn>1,10</mn></mfrac><mo>=</mo><mn>500</mn><mtext>&#x2009;€</mtext></math>."
   },
   {
     "id": "maths-2de-info-0019",
@@ -204,7 +204,7 @@
       "<math><mo>+</mo><mn>10</mn><mtext>&#160;%</mtext></math>",
       "<math><mo>+</mo><mn>80</mn><mtext>&#160;%</mtext></math>"
     ],
-    "comment": "(50 - 40) / 40 = 10 / 40 = 0,25, soit +25 %."
+    "comment": "<math><mfrac><mrow><mn>50</mn><mo>-</mo><mn>40</mn></mrow><mn>40</mn></mfrac><mo>=</mo><mfrac><mn>10</mn><mn>40</mn></mfrac><mo>=</mo><mn>0,25</mn></math>, soit <math><mo>+</mo><mn>25</mn><mo>%</mo></math>."
   },
   {
     "id": "maths-2de-info-0020",
@@ -215,7 +215,7 @@
       "<math><mo>-</mo><mn>40</mn><mtext>&#160;%</mtext></math>",
       "<math><mo>-</mo><mn>84</mn><mtext>&#160;%</mtext></math>"
     ],
-    "comment": "(2 100 - 2 500) / 2 500 = -400 / 2 500 = -0,16."
+    "comment": "<math><mfrac><mrow><mn>2&#x202F;100</mn><mo>-</mo><mn>2&#x202F;500</mn></mrow><mrow><mn>2&#x202F;500</mn></mrow></mfrac><mo>=</mo><mfrac><mrow><mo>-</mo><mn>400</mn></mrow><mrow><mn>2&#x202F;500</mn></mrow></mfrac><mo>=</mo><mo>-</mo><mn>0,16</mn></math>."
   },
   {
     "id": "maths-2de-info-0021",
@@ -226,7 +226,7 @@
       "<math><mn>30</mn></math>",
       "<math><mn>0,75</mn></math>"
     ],
-    "comment": "La variation absolue est la différence V_arrivée - V_départ = 90 - 120 = -30."
+    "comment": "La variation absolue est la différence <math><msub><mi>V</mi><mtext>arrivée</mtext></msub><mo>-</mo><msub><mi>V</mi><mtext>départ</mtext></msub><mo>=</mo><mn>90</mn><mo>-</mo><mn>120</mn><mo>=</mo><mo>-</mo><mn>30</mn></math>."
   },
   {
     "id": "maths-2de-info-0022",
@@ -237,7 +237,7 @@
       "<math><mo>+</mo><mn>200</mn><mtext>&#160;%</mtext></math>",
       "<math><mo>+</mo><mn>15</mn><mtext>&#160;%</mtext></math>"
     ],
-    "comment": "Le coefficient global vaut 1,20 × 1,10 = 1,32, soit +32 %."
+    "comment": "Le coefficient global vaut <math><mn>1,20</mn><mo>&#x00D7;</mo><mn>1,10</mn><mo>=</mo><mn>1,32</mn></math>, soit <math><mo>+</mo><mn>32</mn><mo>%</mo></math>."
   },
   {
     "id": "maths-2de-info-0023",
@@ -248,7 +248,7 @@
       "<math><mo>-</mo><mn>21</mn><mtext>&#160;%</mtext></math>",
       "<math><mo>-</mo><mn>100</mn><mtext>&#160;%</mtext></math>"
     ],
-    "comment": "0,90 × 0,90 = 0,81, ce qui correspond à 0,81 - 1 = -0,19."
+    "comment": "<math><mn>0,90</mn><mo>&#x00D7;</mo><mn>0,90</mn><mo>=</mo><mn>0,81</mn></math>, ce qui correspond à <math><mn>0,81</mn><mo>-</mo><mn>1</mn><mo>=</mo><mo>-</mo><mn>0,19</mn></math>."
   },
   {
     "id": "maths-2de-info-0024",
@@ -259,7 +259,7 @@
       "<math><mo>-</mo><mn>5</mn><mtext>&#160;%</mtext></math>",
       "<math><mo>-</mo><mn>0,5</mn><mtext>&#160;%</mtext></math>"
     ],
-    "comment": "1,25 × 0,80 = 1, la valeur finale est égale à la valeur de départ."
+    "comment": "<math><mn>1,25</mn><mo>&#x00D7;</mo><mn>0,80</mn><mo>=</mo><mn>1</mn></math>, la valeur finale est égale à la valeur de départ."
   },
   {
     "id": "maths-2de-info-0025",
@@ -270,7 +270,7 @@
       "<math><mo>+</mo><mn>25</mn><mtext>&#160;%</mtext></math>",
       "<math><mo>-</mo><mn>75</mn><mtext>&#160;%</mtext></math>"
     ],
-    "comment": "0,50 × 1,50 = 0,75, soit une baisse globale de 25 %."
+    "comment": "<math><mn>0,50</mn><mo>&#x00D7;</mo><mn>1,50</mn><mo>=</mo><mn>0,75</mn></math>, soit une baisse globale de <math><mn>25</mn><mo>%</mo></math>."
   },
   {
     "id": "maths-2de-info-0026",
@@ -281,7 +281,7 @@
       "<math><mo>-</mo><mn>80</mn><mtext>&#160;%</mtext></math>",
       "<math><mo>-</mo><mn>15</mn><mtext>&#160;%</mtext></math>"
     ],
-    "comment": "Le coefficient réciproque est 1 / 1,25 = 0,80, soit -20 %."
+    "comment": "Le coefficient réciproque est <math><mfrac><mn>1</mn><mn>1,25</mn></mfrac><mo>=</mo><mn>0,80</mn></math>, soit <math><mo>-</mo><mn>20</mn><mo>%</mo></math>."
   },
   {
     "id": "maths-2de-info-0027",
@@ -292,7 +292,7 @@
       "<math><mo>+</mo><mn>200</mn><mtext>&#160;%</mtext></math>",
       "<math><mo>+</mo><mn>25</mn><mtext>&#160;%</mtext></math>"
     ],
-    "comment": "Le coefficient réciproque de 0,50 est 1 / 0,50 = 2, soit +100 %."
+    "comment": "Le coefficient réciproque de <math><mn>0,50</mn></math> est <math><mfrac><mn>1</mn><mn>0,50</mn></mfrac><mo>=</mo><mn>2</mn></math>, soit <math><mo>+</mo><mn>100</mn><mo>%</mo></math>."
   },
   {
     "id": "maths-2de-info-0028",
@@ -303,7 +303,7 @@
       "<math><mo>+</mo><mn>80</mn><mtext>&#160;%</mtext></math>",
       "<math><mo>+</mo><mn>125</mn><mtext>&#160;%</mtext></math>"
     ],
-    "comment": "1 / 0,80 = 1,25, ce qui équivaut à une hausse de 25 %."
+    "comment": "<math><mfrac><mn>1</mn><mn>0,80</mn></mfrac><mo>=</mo><mn>1,25</mn></math>, ce qui équivaut à une hausse de <math><mn>25</mn><mo>%</mo></math>."
   },
   {
     "id": "maths-2de-info-0029",
@@ -314,7 +314,7 @@
       "<math><mo>-</mo><mn>40</mn><mtext>&#160;%</mtext></math>",
       "<math><mo>-</mo><mn>62,5</mn><mtext>&#160;%</mtext></math>"
     ],
-    "comment": "1 / 1,60 = 0,625, et 0,625 - 1 = -0,375."
+    "comment": "<math><mfrac><mn>1</mn><mn>1,60</mn></mfrac><mo>=</mo><mn>0,625</mn></math>, et <math><mn>0,625</mn><mo>-</mo><mn>1</mn><mo>=</mo><mo>-</mo><mn>0,375</mn></math>."
   },
   {
     "id": "maths-2de-info-0030",
@@ -325,7 +325,7 @@
       "<math><mn>80</mn><mtext>&#160;%</mtext></math>",
       "<math><mn>20</mn><mtext>&#160;%</mtext></math>"
     ],
-    "comment": "70 % sont majeurs, donc 0,70 × 0,50 = 0,35 (soit 35 %)."
+    "comment": "<math><mn>70</mn><mo>%</mo></math> sont majeurs, donc <math><mn>0,70</mn><mo>&#x00D7;</mo><mn>0,50</mn><mo>=</mo><mn>0,35</mn></math> (soit <math><mn>35</mn><mo>%</mo></math>)."
   },
   {
     "id": "maths-2de-info-0031",
@@ -334,7 +334,7 @@
     "wrong": [
       "Vrai"
     ],
-    "comment": "1,10 × 0,90 = 0,99 : le prix final a baissé de 1 %."
+    "comment": "<math><mn>1,10</mn><mo>&#x00D7;</mo><mn>0,90</mn><mo>=</mo><mn>0,99</mn></math> : le prix final a baissé de <math><mn>1</mn><mo>%</mo></math>."
   },
   {
     "id": "maths-2de-info-0032",
@@ -345,7 +345,7 @@
       "<math><mo>+</mo><mn>12</mn><mtext>&#160;%</mtext></math>",
       "<math><mo>+</mo><mn>72</mn><mtext>&#160;%</mtext></math>"
     ],
-    "comment": "Le coefficient multiplicateur de chaque hausse vérifie c² = 1,44, donc c = 1,20."
+    "comment": "Le coefficient multiplicateur de chaque hausse vérifie <math><msup><mi>c</mi><mn>2</mn></msup><mo>=</mo><mn>1,44</mn></math>, donc <math><mi>c</mi><mo>=</mo><mn>1,20</mn></math>."
   },
   {
     "id": "maths-2de-info-0033",
@@ -356,7 +356,7 @@
       "<math><mo>+</mo><mn>30</mn><mtext>&#160;%</mtext></math>",
       "<math><mo>+</mo><mn>0,3</mn><mtext>&#160;%</mtext></math>"
     ],
-    "comment": "1 200 / 40 000 = 12 / 400 = 3 / 100 = 3 %."
+    "comment": "<math><mfrac><mrow><mn>1&#x202F;200</mn></mrow><mrow><mn>40&#x202F;000</mn></mrow></mfrac><mo>=</mo><mfrac><mn>12</mn><mn>400</mn></mfrac><mo>=</mo><mfrac><mn>3</mn><mn>100</mn></mfrac><mo>=</mo><mn>3</mn><mo>%</mo></math>."
   },
   {
     "id": "maths-2de-info-0034",
@@ -367,7 +367,7 @@
       "<math><mo>-</mo><mn>30</mn><mtext>&#160;%</mtext></math>",
       "<math><mo>-</mo><mn>80</mn><mtext>&#160;%</mtext></math>"
     ],
-    "comment": "(120 - 150) / 150 = -30 / 150 = -0,20."
+    "comment": "<math><mfrac><mrow><mn>120</mn><mo>-</mo><mn>150</mn></mrow><mn>150</mn></mfrac><mo>=</mo><mfrac><mrow><mo>-</mo><mn>30</mn></mrow><mn>150</mn></mfrac><mo>=</mo><mo>-</mo><mn>0,20</mn></math>."
   },
   {
     "id": "maths-2de-info-0035",
@@ -378,7 +378,7 @@
       "<math><mn>0,5</mn></math>",
       "<math><mn>1,005</mn></math>"
     ],
-    "comment": "1 - 0,5/100 = 1 - 0,005 = 0,995."
+    "comment": "<math><mn>1</mn><mo>-</mo><mfrac><mn>0,5</mn><mn>100</mn></mfrac><mo>=</mo><mn>1</mn><mo>-</mo><mn>0,005</mn><mo>=</mo><mn>0,995</mn></math>."
   },
   {
     "id": "maths-2de-info-0036",
@@ -389,7 +389,7 @@
       "<math><mn>88</mn><mtext>&#160;%</mtext></math>",
       "<math><mn>78</mn><mtext>&#160;%</mtext></math>"
     ],
-    "comment": "215 / 250 = 430 / 500 = 86 / 100."
+    "comment": "<math><mfrac><mn>215</mn><mn>250</mn></mfrac><mo>=</mo><mfrac><mn>430</mn><mn>500</mn></mfrac><mo>=</mo><mfrac><mn>86</mn><mn>100</mn></mfrac></math>."
   },
   {
     "id": "maths-2de-info-0037",
@@ -400,7 +400,7 @@
       "<math><mn>40</mn><mtext>&#160;€</mtext></math>",
       "<math><mn>38,20</mn><mtext>&#160;€</mtext></math>"
     ],
-    "comment": "60 × 0,70 × 0,90 = 60 × 0,63 = 37,80 €."
+    "comment": "<math><mn>60</mn><mo>&#x00D7;</mo><mn>0,70</mn><mo>&#x00D7;</mo><mn>0,90</mn><mo>=</mo><mn>60</mn><mo>&#x00D7;</mo><mn>0,63</mn><mo>=</mo><mn>37,80</mn><mtext>&#x2009;€</mtext></math>."
   },
   {
     "id": "maths-2de-info-0038",
@@ -411,7 +411,7 @@
       "<math><mo>+</mo><mn>20</mn><mtext>&#160;%</mtext></math>",
       "<math><mo>+</mo><mn>9,02</mn><mtext>&#160;%</mtext></math>"
     ],
-    "comment": "1,04 × 1,05 = 1,092, soit +9,2 %."
+    "comment": "<math><mn>1,04</mn><mo>&#x00D7;</mo><mn>1,05</mn><mo>=</mo><mn>1,092</mn></math>, soit <math><mo>+</mo><mn>9,2</mn><mo>%</mo></math>."
   },
   {
     "id": "maths-2de-info-0039",
@@ -422,7 +422,7 @@
       "<math><mo>-</mo><mn>50</mn><mtext>&#160;%</mtext></math>",
       "<math><mo>-</mo><mn>35</mn><mtext>&#160;%</mtext></math>"
     ],
-    "comment": "0,80 × 0,75 = 0,60, ce qui représente une baisse de 40 %."
+    "comment": "<math><mn>0,80</mn><mo>&#x00D7;</mo><mn>0,75</mn><mo>=</mo><mn>0,60</mn></math>, ce qui représente une baisse de <math><mn>40</mn><mo>%</mo></math>."
   },
   {
     "id": "maths-2de-info-0040",
@@ -433,7 +433,7 @@
       "<math><mo>+</mo><mn>4</mn><mtext>&#160;%</mtext></math>",
       "<math><mo>-</mo><mn>60</mn><mtext>&#160;%</mtext></math>"
     ],
-    "comment": "0,04 - 1 = -0,96, soit -96 %."
+    "comment": "<math><mn>0,04</mn><mo>-</mo><mn>1</mn><mo>=</mo><mo>-</mo><mn>0,96</mn></math>, soit <math><mo>-</mo><mn>96</mn><mo>%</mo></math>."
   },
   {
     "id": "maths-2de-info-0041",
@@ -444,7 +444,7 @@
       "Par <math><mn>300</mn></math>",
       "Par <math><mn>3,01</mn></math>"
     ],
-    "comment": "Le coefficient multiplicateur est 1 + 300/100 = 1 + 3 = 4."
+    "comment": "Le coefficient multiplicateur est <math><mn>1</mn><mo>+</mo><mfrac><mn>300</mn><mn>100</mn></mfrac><mo>=</mo><mn>1</mn><mo>+</mo><mn>3</mn><mo>=</mo><mn>4</mn></math>."
   },
   {
     "id": "maths-2de-info-0042",
@@ -455,7 +455,7 @@
       "<math><mn>250</mn><mtext>&#160;€</mtext></math>",
       "<math><mn>160</mn><mtext>&#160;€</mtext></math>"
     ],
-    "comment": "200 × 1,20 = 240 €."
+    "comment": "<math><mn>200</mn><mo>&#x00D7;</mo><mn>1,20</mn><mo>=</mo><mn>240</mn><mtext>&#x2009;€</mtext></math>."
   },
   {
     "id": "maths-2de-info-0043",
@@ -466,7 +466,7 @@
       "<math><mn>340</mn><mtext>&#160;€</mtext></math>",
       "<math><mn>290</mn><mtext>&#160;€</mtext></math>"
     ],
-    "comment": "On divise le prix TTC par 1,20 : 360 / 1,20 = 300 €."
+    "comment": "On divise le prix TTC par <math><mn>1,20</mn></math> : <math><mfrac><mn>360</mn><mn>1,20</mn></mfrac><mo>=</mo><mn>300</mn><mtext>&#x2009;€</mtext></math>."
   },
   {
     "id": "maths-2de-info-0044",
@@ -477,7 +477,7 @@
       "<math><mn>25</mn><mtext>&#160;%</mtext></math>",
       "<math><mn>37,5</mn><mtext>&#160;%</mtext></math>"
     ],
-    "comment": "0,40 × 0,15 = 0,06, soit 6 %."
+    "comment": "<math><mn>0,40</mn><mo>&#x00D7;</mo><mn>0,15</mn><mo>=</mo><mn>0,06</mn></math>, soit <math><mn>6</mn><mo>%</mo></math>."
   },
   {
     "id": "maths-2de-info-0045",
@@ -488,7 +488,7 @@
       "<math><mn>0,3</mn></math>",
       "<math><mn>1,7</mn></math>"
     ],
-    "comment": "1,50 × 0,80 = 1,20."
+    "comment": "<math><mn>1,50</mn><mo>&#x00D7;</mo><mn>0,80</mn><mo>=</mo><mn>1,20</mn></math>."
   },
   {
     "id": "maths-2de-info-0046",
@@ -499,7 +499,7 @@
       "Par <math><mn>3</mn></math>",
       "Par <math><mn>2,5</mn></math>"
     ],
-    "comment": "Une baisse de 75 % revient à multiplier par 0,25 = 1/4 ; l'inverse est 4."
+    "comment": "Une baisse de <math><mn>75</mn><mo>%</mo></math> revient à multiplier par <math><mn>0,25</mn><mo>=</mo><mfrac><mn>1</mn><mn>4</mn></mfrac></math> ; l'inverse est <math><mn>4</mn></math>."
   },
   {
     "id": "maths-2de-info-0047",
@@ -510,7 +510,7 @@
       "<math><mo>-</mo><mn>17,6</mn><mtext>&#160;%</mtext></math>",
       "<math><mo>-</mo><mn>85</mn><mtext>&#160;%</mtext></math>"
     ],
-    "comment": "(68 - 80) / 80 = -12 / 80 = -0,15."
+    "comment": "<math><mfrac><mrow><mn>68</mn><mo>-</mo><mn>80</mn></mrow><mn>80</mn></mfrac><mo>=</mo><mfrac><mrow><mo>-</mo><mn>12</mn></mrow><mn>80</mn></mfrac><mo>=</mo><mo>-</mo><mn>0,15</mn></math>."
   },
   {
     "id": "maths-2de-info-0048",
@@ -521,7 +521,7 @@
       "<math><mo>-</mo><mn>23</mn><mtext>&#160;%</mtext></math>",
       "<math><mo>-</mo><mn>11,1</mn><mtext>&#160;%</mtext></math>"
     ],
-    "comment": "(207 - 230) / 230 = -23 / 230 = -0,10."
+    "comment": "<math><mfrac><mrow><mn>207</mn><mo>-</mo><mn>230</mn></mrow><mn>230</mn></mfrac><mo>=</mo><mfrac><mrow><mo>-</mo><mn>23</mn></mrow><mn>230</mn></mfrac><mo>=</mo><mo>-</mo><mn>0,10</mn></math>."
   },
   {
     "id": "maths-2de-info-0049",
@@ -532,7 +532,7 @@
       "<math><mi>c'</mi><mo>=</mo><mn>1</mn><mo>-</mo><mi>c</mi></math>",
       "<math><mi>c'</mi><mo>=</mo><mn>2</mn><mo>-</mo><mi>c</mi></math>"
     ],
-    "comment": "Pour annuler une multiplication par c, il faut diviser par c, soit multiplier par 1/c."
+    "comment": "Pour annuler une multiplication par <math><mi>c</mi></math>, il faut diviser par <math><mi>c</mi></math>, soit multiplier par <math><mfrac><mn>1</mn><mi>c</mi></mfrac></math>."
   },
   {
     "id": "maths-2de-info-0050",
@@ -543,6 +543,6 @@
       "Oui, car les deux événements sont toujours indépendants",
       "Non, car il faut additionner 52 % et 40 %"
     ],
-    "comment": "La règle p = p1 × p2 s'applique uniquement lorsque le second pourcentage porte sur la sous-population du premier."
+    "comment": "La règle <math><mi>p</mi><mo>=</mo><msub><mi>p</mi><mn>1</mn></msub><mo>&#x00D7;</mo><msub><mi>p</mi><mn>2</mn></msub></math> s'applique uniquement lorsque le second pourcentage porte sur la sous-population du premier."
   }
 ]

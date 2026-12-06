@@ -8,7 +8,7 @@
       "<math><mn>13,5</mn></math>",
       "<math><mn>12,5</mn></math>"
     ],
-    "comment": "(12×2 + 15×3 + 9×1) / (2 + 3 + 1) = 78 / 6 = 13."
+    "comment": "<math><mfrac><mrow><mn>12</mn><mo>×</mo><mn>2</mn><mo>+</mo><mn>15</mn><mo>×</mo><mn>3</mn><mo>+</mo><mn>9</mn><mo>×</mo><mn>1</mn></mrow><mrow><mn>2</mn><mo>+</mo><mn>3</mn><mo>+</mo><mn>1</mn></mrow></mfrac><mo>=</mo><mfrac><mn>78</mn><mn>6</mn></mfrac><mo>=</mo><mn>13</mn></math>."
   },
   {
     "id": "maths-2de-stat-0002",
@@ -19,7 +19,7 @@
       "<math><mn>140</mn></math>",
       "<math><mn>260</mn></math>"
     ],
-    "comment": "Somme = moyenne × effectif total = 14 × 20 = 280."
+    "comment": "Somme <math><mo>=</mo></math> moyenne <math><mo>×</mo></math> effectif total <math><mo>=</mo><mn>14</mn><mo>×</mo><mn>20</mn><mo>=</mo><mn>280</mn></math>."
   },
   {
     "id": "maths-2de-stat-0003",
@@ -30,7 +30,7 @@
       "<math><mn>13</mn></math>",
       "<math><mn>11,5</mn></math>"
     ],
-    "comment": "(10×15 + 15×10) / (10 + 15) = 300 / 25 = 12."
+    "comment": "<math><mfrac><mrow><mn>10</mn><mo>×</mo><mn>15</mn><mo>+</mo><mn>15</mn><mo>×</mo><mn>10</mn></mrow><mrow><mn>10</mn><mo>+</mo><mn>15</mn></mrow></mfrac><mo>=</mo><mfrac><mn>300</mn><mn>25</mn></mfrac><mo>=</mo><mn>12</mn></math>."
   },
   {
     "id": "maths-2de-stat-0004",
@@ -41,7 +41,7 @@
       "<math><mn>17,25</mn></math>",
       "<math><mn>12,25</mn></math>"
     ],
-    "comment": "Par linéarité de la moyenne, ajouter b à toutes les valeurs ajoute b à la moyenne."
+    "comment": "Par linéarité de la moyenne, ajouter <math><mi>b</mi></math> à toutes les valeurs ajoute <math><mi>b</mi></math> à la moyenne."
   },
   {
     "id": "maths-2de-stat-0005",
@@ -52,7 +52,7 @@
       "<math><mn>2&#160;050</mn><mtext>&#160;€</mtext></math>",
       "<math><mn>2&#160;200</mn><mtext>&#160;€</mtext></math>"
     ],
-    "comment": "Multiplier toutes les valeurs par 1,05 multiplie la moyenne par 1,05."
+    "comment": "Multiplier toutes les valeurs par <math><mn>1,05</mn></math> multiplie la moyenne par <math><mn>1,05</mn></math>."
   },
   {
     "id": "maths-2de-stat-0006",
@@ -63,7 +63,7 @@
       "<math><mn>18</mn></math>",
       "<math><mn>6</mn></math>"
     ],
-    "comment": "Par linéarité : 3 × 10 - 4 = 26."
+    "comment": "Par linéarité : <math><mn>3</mn><mo>×</mo><mn>10</mn><mo>-</mo><mn>4</mn><mo>=</mo><mn>26</mn></math>."
   },
   {
     "id": "maths-2de-stat-0007",
@@ -74,7 +74,7 @@
       "<math><mn>9</mn></math>",
       "<math><mn>13,5</mn></math>"
     ],
-    "comment": "Pour 7 valeurs ordonnées, la médiane est la 4e valeur, soit 12."
+    "comment": "Pour <math><mn>7</mn></math> valeurs ordonnées, la médiane est la <math><mn>4</mn><mtext>e</mtext></math> valeur, soit <math><mn>12</mn></math>."
   },
   {
     "id": "maths-2de-stat-0008",
@@ -85,7 +85,7 @@
       "<math><mn>10</mn></math>",
       "<math><mn>9,8</mn></math>"
     ],
-    "comment": "Pour 6 valeurs ordonnées, on fait la demi-somme des 3e et 4e valeurs : (8 + 10) / 2 = 9."
+    "comment": "Pour <math><mn>6</mn></math> valeurs ordonnées, on fait la demi-somme des <math><mn>3</mn><mtext>e</mtext></math> et <math><mn>4</mn><mtext>e</mtext></math> valeurs : <math><mfrac><mrow><mn>8</mn><mo>+</mo><mn>10</mn></mrow><mn>2</mn></mfrac><mo>=</mo><mn>9</mn></math>."
   },
   {
     "id": "maths-2de-stat-0009",
@@ -96,7 +96,7 @@
       "La moyenne du quart des plus petites valeurs de la série",
       "La plus grande valeur telle qu'au moins <math><mn>75</mn><mtext>&#160;%</mtext></math> des valeurs lui soient inférieures"
     ],
-    "comment": "Q1 correspond au rang immédiatement supérieur ou égal à N / 4."
+    "comment": "<math><msub><mi>Q</mi><mn>1</mn></msub></math> correspond au rang immédiatement supérieur ou égal à <math><mfrac><mi>N</mi><mn>4</mn></mfrac></math>."
   },
   {
     "id": "maths-2de-stat-0010",
@@ -107,7 +107,7 @@
       "La <math><mn>8</mn><mtext>e</mtext></math> valeur",
       "La moyenne des <math><mn>24</mn><mtext>e</mtext></math> et <math><mn>25</mn><mtext>e</mtext></math> valeurs"
     ],
-    "comment": "32 × 3 / 4 = 24, qui est un entier : Q3 est donc la 24e valeur."
+    "comment": "<math><mn>32</mn><mo>×</mo><mfrac><mn>3</mn><mn>4</mn></mfrac><mo>=</mo><mn>24</mn></math>, qui est un entier : <math><msub><mi>Q</mi><mn>3</mn></msub></math> est donc la <math><mn>24</mn><mtext>e</mtext></math> valeur."
   },
   {
     "id": "maths-2de-stat-0011",
@@ -118,7 +118,7 @@
       "La moyenne des <math><mn>4</mn><mtext>e</mtext></math> et <math><mn>5</mn><mtext>e</mtext></math> valeurs",
       "La <math><mn>6</mn><mtext>e</mtext></math> valeur"
     ],
-    "comment": "18 / 4 = 4,5 : on prend l'entier immédiatement supérieur, soit le rang 5."
+    "comment": "<math><mfrac><mn>18</mn><mn>4</mn></mfrac><mo>=</mo><mn>4,5</mn></math> : on prend l'entier immédiatement supérieur, soit le rang <math><mn>5</mn></math>."
   },
   {
     "id": "maths-2de-stat-0012",
@@ -129,7 +129,7 @@
       "<math><mn>4</mn></math>",
       "<math><mn>23</mn></math>"
     ],
-    "comment": "L'écart interquartile vaut Q3 - Q1 = 15 - 8 = 7."
+    "comment": "L'écart interquartile vaut <math><msub><mi>Q</mi><mn>3</mn></msub><mo>-</mo><msub><mi>Q</mi><mn>1</mn></msub><mo>=</mo><mn>15</mn><mo>-</mo><mn>8</mn><mo>=</mo><mn>7</mn></math>."
   },
   {
     "id": "maths-2de-stat-0013",
@@ -140,7 +140,7 @@
       "Exactement <math><mn>25</mn><mtext>&#160;%</mtext></math>",
       "Au moins <math><mn>95</mn><mtext>&#160;%</mtext></math>"
     ],
-    "comment": "Entre 25 % et 75 % de l'effectif cumulé se trouvent au moins 50 % des données."
+    "comment": "Entre <math><mn>25</mn><mo>%</mo></math> et <math><mn>75</mn><mo>%</mo></math> de l'effectif cumulé se trouvent au moins <math><mn>50</mn><mo>%</mo></math> des données."
   },
   {
     "id": "maths-2de-stat-0014",
@@ -215,7 +215,7 @@
       "Il est multiplié par <math><mn>9</mn></math>",
       "Il augmente de <math><mn>3</mn></math>"
     ],
-    "comment": "Les écarts à la moyenne sont tous multipliés par 3, donc l'écart type est multiplié par 3."
+    "comment": "Les écarts à la moyenne sont tous multipliés par <math><mn>3</mn></math>, donc l'écart type est multiplié par <math><mn>3</mn></math>."
   },
   {
     "id": "maths-2de-stat-0021",
@@ -226,7 +226,7 @@
       "<math><mn>14</mn></math>",
       "<math><mn>31</mn></math>"
     ],
-    "comment": "Étendue = valeur maximale - valeur minimale = 23 - 8 = 15."
+    "comment": "Étendue <math><mo>=</mo></math> valeur maximale <math><mo>-</mo></math> valeur minimale <math><mo>=</mo><mn>23</mn><mo>-</mo><mn>8</mn><mo>=</mo><mn>15</mn></math>."
   },
   {
     "id": "maths-2de-stat-0022",
@@ -259,7 +259,7 @@
       "<math><mfenced open=\"[\" close=\"]\"><mn>48</mn><mn>52</mn></mfenced></math>",
       "<math><mfenced open=\"[\" close=\"]\"><mn>34</mn><mn>66</mn></mfenced></math>"
     ],
-    "comment": "50 - 2×4 = 42 et 50 + 2×4 = 58."
+    "comment": "<math><mn>50</mn><mo>-</mo><mn>2</mn><mo>×</mo><mn>4</mn><mo>=</mo><mn>42</mn></math> et <math><mn>50</mn><mo>+</mo><mn>2</mn><mo>×</mo><mn>4</mn><mo>=</mo><mn>58</mn></math>."
   },
   {
     "id": "maths-2de-stat-0025",
@@ -270,7 +270,7 @@
       "Environ <math><mn>68</mn><mtext>&#160;%</mtext></math>",
       "Toujours <math><mn>100</mn><mtext>&#160;%</mtext></math>"
     ],
-    "comment": "L'intervalle [m - 2s ; m + 2s] regroupe la grande majorité des observations (souvent autour de 95 %)."
+    "comment": "L'intervalle <math><mo>[</mo><mi>m</mi><mo>-</mo><mn>2</mn><mi>s</mi><mo>;</mo><mi>m</mi><mo>+</mo><mn>2</mn><mi>s</mi><mo>]</mo></math> regroupe la grande majorité des observations (souvent autour de <math><mn>95</mn><mo>%</mo></math>)."
   },
   {
     "id": "maths-2de-stat-0026",
@@ -281,7 +281,7 @@
       "L'étendue des valeurs de la liste `L`",
       "La fréquence de la valeur maximale de `L`"
     ],
-    "comment": "sum(L) calcule la somme des éléments et len(L) leur effectif total."
+    "comment": "<math><mi>sum</mi><mo>(</mo><mi>L</mi><mo>)</mo></math> calcule la somme des éléments et <math><mi>len</mi><mo>(</mo><mi>L</mi><mo>)</mo></math> leur effectif total."
   },
   {
     "id": "maths-2de-stat-0027",
@@ -303,7 +303,7 @@
       "<math><mn>6</mn></math>",
       "<math><mn>1,5</mn></math>"
     ],
-    "comment": "La variance est le carré de l'écart type : V = s² = 3² = 9."
+    "comment": "La variance est le carré de l'écart type : <math><mi>V</mi><mo>=</mo><msup><mi>s</mi><mn>2</mn></msup><mo>=</mo><msup><mn>3</mn><mn>2</mn></msup><mo>=</mo><mn>9</mn></math>."
   },
   {
     "id": "maths-2de-stat-0029",
@@ -314,7 +314,7 @@
       "<math><mn>8</mn></math>",
       "<math><mn>32</mn></math>"
     ],
-    "comment": "L'écart type est la racine carrée de la variance : s = √16 = 4."
+    "comment": "L'écart type est la racine carrée de la variance : <math><mi>s</mi><mo>=</mo><msqrt><mn>16</mn></msqrt><mo>=</mo><mn>4</mn></math>."
   },
   {
     "id": "maths-2de-stat-0030",
@@ -325,7 +325,7 @@
       "<math><mn>8</mn></math>",
       "<math><mn>1</mn></math>"
     ],
-    "comment": "La moyenne est 8 ; les écarts à 8 sont -2 et +2, donc s = √(((6-8)² + (10-8)²)/2) = √4 = 2."
+    "comment": "La moyenne est <math><mn>8</mn></math> ; les écarts à <math><mn>8</mn></math> sont <math><mo>-</mo><mn>2</mn></math> et <math><mo>+</mo><mn>2</mn></math>, donc <math><mi>s</mi><mo>=</mo><msqrt><mfrac><mrow><msup><mrow><mo>(</mo><mn>6</mn><mo>-</mo><mn>8</mn><mo>)</mo></mrow><mn>2</mn></msup><mo>+</mo><msup><mrow><mo>(</mo><mn>10</mn><mo>-</mo><mn>8</mn><mo>)</mo></mrow><mn>2</mn></msup></mrow><mn>2</mn></mfrac></msqrt><mo>=</mo><msqrt><mn>4</mn></msqrt><mo>=</mo><mn>2</mn></math>."
   },
   {
     "id": "maths-2de-stat-0031",
@@ -336,7 +336,7 @@
       "La moyenne de la série",
       "<math><mn>0,5</mn></math> (ou <math><mn>50</mn><mtext>&#160;%</mtext></math>)"
     ],
-    "comment": "Chaque fréquence vaut n_i / N, et la somme des n_i vaut N, donc N / N = 1."
+    "comment": "Chaque fréquence vaut <math><mfrac><msub><mi>n</mi><mi>i</mi></msub><mi>N</mi></mfrac></math>, et la somme des <math><msub><mi>n</mi><mi>i</mi></msub></math> vaut <math><mi>N</mi></math>, donc <math><mfrac><mi>N</mi><mi>N</mi></mfrac><mo>=</mo><mn>1</mn></math>."
   },
   {
     "id": "maths-2de-stat-0032",
@@ -358,7 +358,7 @@
       "<math><mn>10</mn></math> valeurs",
       "<math><mn>35</mn></math> valeurs"
     ],
-    "comment": "Au moins 75 % des 40 valeurs sont inférieures ou égales à Q3, soit 40 × 0,75 = 30."
+    "comment": "Au moins <math><mn>75</mn><mo>%</mo></math> des <math><mn>40</mn></math> valeurs sont inférieures ou égales à <math><msub><mi>Q</mi><mn>3</mn></msub></math>, soit <math><mn>40</mn><mo>×</mo><mn>0,75</mn><mo>=</mo><mn>30</mn></math>."
   },
   {
     "id": "maths-2de-stat-0034",
@@ -369,7 +369,7 @@
       "Elle devient égale à la moyenne",
       "Elle diminue d'un rang"
     ],
-    "comment": "La 8e valeur ordonnée ne change pas si seule la 15e valeur augmente."
+    "comment": "La <math><mn>8</mn><mtext>e</mtext></math> valeur ordonnée ne change pas si seule la <math><mn>15</mn><mtext>e</mtext></math> valeur augmente."
   },
   {
     "id": "maths-2de-stat-0035",
@@ -380,7 +380,7 @@
       "<math><mn>1,3</mn></math>",
       "<math><mn>0,9</mn></math>"
     ],
-    "comment": "0 × 0,2 + 1 × 0,5 + 2 × 0,3 = 0 + 0,5 + 0,6 = 1,1."
+    "comment": "<math><mn>0</mn><mo>×</mo><mn>0,2</mn><mo>+</mo><mn>1</mn><mo>×</mo><mn>0,5</mn><mo>+</mo><mn>2</mn><mo>×</mo><mn>0,3</mn><mo>=</mo><mn>0</mn><mo>+</mo><mn>0,5</mn><mo>+</mo><mn>0,6</mn><mo>=</mo><mn>1,1</mn></math>."
   },
   {
     "id": "maths-2de-stat-0036",
@@ -411,7 +411,7 @@
       "<math><mn>0,06</mn></math> (soit <math><mn>6</mn><mtext>&#160;%</mtext></math>)",
       "<math><mn>0,88</mn></math> (soit <math><mn>88</mn><mtext>&#160;%</mtext></math>)"
     ],
-    "comment": "Ici m - 2s = 10 et m + 2s = 20 ; la proportion observée est donc 94 / 100 = 0,94."
+    "comment": "Ici <math><mi>m</mi><mo>-</mo><mn>2</mn><mi>s</mi><mo>=</mo><mn>10</mn></math> et <math><mi>m</mi><mo>+</mo><mn>2</mn><mi>s</mi><mo>=</mo><mn>20</mn></math> ; la proportion observée est donc <math><mfrac><mn>94</mn><mn>100</mn></mfrac><mo>=</mo><mn>0,94</mn></math>."
   },
   {
     "id": "maths-2de-stat-0039",
@@ -422,7 +422,7 @@
       "L'effectif des valeurs situées à l'extérieur de l'intervalle interquartile",
       "La moyenne des écarts absolus à la médiane"
     ],
-    "comment": "|x - m| ≤ 2s équivaut exactement à m - 2s ≤ x ≤ m + 2s."
+    "comment": "<math><mrow><mo>|</mo><mi>x</mi><mo>-</mo><mi>m</mi><mo>|</mo></mrow><mo>≤</mo><mn>2</mn><mi>s</mi></math> équivaut exactement à <math><mi>m</mi><mo>-</mo><mn>2</mn><mi>s</mi><mo>≤</mo><mi>x</mi><mo>≤</mo><mi>m</mi><mo>+</mo><mn>2</mn><mi>s</mi></math>."
   },
   {
     "id": "maths-2de-stat-0040",
@@ -433,6 +433,6 @@
       "Toutes les valeurs de la série sont comprises entre <math><mn>4</mn></math> et <math><mn>30</mn></math>",
       "L'écart type est égal à la différence entre <math><mn>30</mn></math> et <math><mn>4</mn></math>"
     ],
-    "comment": "Un faible écart interquartile indique une forte concentration des 50 % centraux malgré une grande étendue."
+    "comment": "Un faible écart interquartile indique une forte concentration des <math><mn>50</mn><mo>%</mo></math> centraux malgré une grande étendue."
   }
 ]
