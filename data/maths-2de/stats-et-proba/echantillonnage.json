@@ -1,7 +1,7 @@
 [
   {
     "id": "maths-2de-echantillonnage-0001",
-    "question": "Qu'appelle-t-on un échantillon de taille <math><mi>n</mi></math> d'une expérience aléatoire ?",
+    "question": "Qu'appelle-t-on un échantillon de taille <math><mi>n</mi></math> d'une expérience aléatoire\u00a0?",
     "right": "La liste des résultats obtenus en répétant <math><mi>n</mi></math> fois l'expérience de manière identique et indépendante",
     "wrong": [
       "L'ensemble de toutes les issues théoriques de l'univers <math><mi>Ω</mi></math>",
@@ -12,7 +12,7 @@
   },
   {
     "id": "maths-2de-echantillonnage-0002",
-    "question": "On lance <math><mn>200</mn></math> fois une pièce de monnaie et on obtient <math><mn>108</mn></math> fois « Pile ». Quelle est la fréquence observée <math><mi>f</mi></math> de « Pile » sur cet échantillon ?",
+    "question": "On lance <math><mn>200</mn></math> fois une pièce de monnaie et on obtient <math><mn>108</mn></math> fois « Pile ». Quelle est la fréquence observée <math><mi>f</mi></math> de « Pile » sur cet échantillon\u00a0?",
     "right": "<math><mn>0,54</mn></math>",
     "wrong": [
       "<math><mn>0,50</mn></math>",
@@ -23,7 +23,7 @@
   },
   {
     "id": "maths-2de-echantillonnage-0003",
-    "question": "Comment appelle-t-on le phénomène par lequel la fréquence observée <math><mi>f</mi></math> varie d'un échantillon à l'autre pour une même expérience aléatoire ?",
+    "question": "Comment appelle-t-on le phénomène par lequel la fréquence observée <math><mi>f</mi></math> varie d'un échantillon à l'autre pour une même expérience aléatoire\u00a0?",
     "right": "La fluctuation d'échantillonnage",
     "wrong": [
       "La loi des grands nombres",
@@ -34,7 +34,7 @@
   },
   {
     "id": "maths-2de-echantillonnage-0004",
-    "question": "Que stipule la version vulgarisée de la loi des grands nombres en classe de seconde ?",
+    "question": "Que stipule la version vulgarisée de la loi des grands nombres en classe de seconde\u00a0?",
     "right": "Lorsque <math><mi>n</mi></math> est grand, sauf exception, la fréquence observée <math><mi>f</mi></math> est proche de la probabilité <math><mi>p</mi></math>",
     "wrong": [
       "Lorsque <math><mi>n</mi></math> est grand, la fréquence observée <math><mi>f</mi></math> devient toujours strictement égale à <math><mi>p</mi></math>",
@@ -45,7 +45,7 @@
   },
   {
     "id": "maths-2de-echantillonnage-0005",
-    "question": "On réalise un sondage sur un échantillon aléatoire de <math><mn>1&#160;000</mn></math> électeurs et <math><mn>430</mn></math> déclarent voter pour le candidat A. Quelle estimation ponctuelle peut-on donner de la proportion <math><mi>p</mi></math> dans la population ?",
+    "question": "On réalise un sondage sur un échantillon aléatoire de <math><mn>1&#160;000</mn></math> électeurs et <math><mn>430</mn></math> déclarent voter pour le candidat A. Quelle estimation ponctuelle peut-on donner de la proportion <math><mi>p</mi></math> dans la population\u00a0?",
     "right": "<math><mn>0,43</mn></math> (soit <math><mn>43</mn><mtext>&#160;%</mtext></math>)",
     "wrong": [
       "<math><mn>0,50</mn></math> (soit <math><mn>50</mn><mtext>&#160;%</mtext></math>)",
@@ -56,7 +56,7 @@
   },
   {
     "id": "maths-2de-echantillonnage-0006",
-    "question": "Pour un échantillon de taille <math><mi>n</mi><mo>=</mo><mn>100</mn></math>, quelle est la valeur de <math><mfrac><mn>1</mn><msqrt><mi>n</mi></msqrt></mfrac></math> ?",
+    "question": "Pour un échantillon de taille <math><mi>n</mi><mo>=</mo><mn>100</mn></math>, quelle est la valeur de <math><mfrac><mn>1</mn><msqrt><mi>n</mi></msqrt></mfrac></math>\u00a0?",
     "right": "<math><mn>0,1</mn></math>",
     "wrong": [
       "<math><mn>0,01</mn></math>",
@@ -67,7 +67,7 @@
   },
   {
     "id": "maths-2de-echantillonnage-0007",
-    "question": "Pour un échantillon de taille <math><mi>n</mi><mo>=</mo><mn>400</mn></math>, quelle est la valeur de <math><mfrac><mn>1</mn><msqrt><mi>n</mi></msqrt></mfrac></math> ?",
+    "question": "Pour un échantillon de taille <math><mi>n</mi><mo>=</mo><mn>400</mn></math>, quelle est la valeur de <math><mfrac><mn>1</mn><msqrt><mi>n</mi></msqrt></mfrac></math>\u00a0?",
     "right": "<math><mn>0,05</mn></math>",
     "wrong": [
       "<math><mn>0,025</mn></math>",
@@ -78,7 +78,7 @@
   },
   {
     "id": "maths-2de-echantillonnage-0008",
-    "question": "Pour un échantillon de taille <math><mi>n</mi><mo>=</mo><mn>2&#160;500</mn></math>, quelle est la valeur de <math><mfrac><mn>1</mn><msqrt><mi>n</mi></msqrt></mfrac></math> ?",
+    "question": "Pour un échantillon de taille <math><mi>n</mi><mo>=</mo><mn>2&#160;500</mn></math>, quelle est la valeur de <math><mfrac><mn>1</mn><msqrt><mi>n</mi></msqrt></mfrac></math>\u00a0?",
     "right": "<math><mn>0,02</mn></math>",
     "wrong": [
       "<math><mn>0,04</mn></math>",
@@ -89,7 +89,7 @@
   },
   {
     "id": "maths-2de-echantillonnage-0009",
-    "question": "On simule un grand nombre <math><mi>N</mi></math> d'échantillons de taille <math><mi>n</mi></math> d'une épreuve de probabilité <math><mi>p</mi></math>. Dans environ quelle proportion des cas l'écart <math><mfenced open=\"|\" close=\"|\"><mrow><mi>f</mi><mo>-</mo><mi>p</mi></mrow></mfenced></math> est-il inférieur ou égal à <math><mfrac><mn>1</mn><msqrt><mi>n</mi></msqrt></mfrac></math> ?",
+    "question": "On simule un grand nombre <math><mi>N</mi></math> d'échantillons de taille <math><mi>n</mi></math> d'une épreuve de probabilité <math><mi>p</mi></math>. Dans environ quelle proportion des cas l'écart <math><mfenced open=\"|\" close=\"|\"><mrow><mi>f</mi><mo>-</mo><mi>p</mi></mrow></mfenced></math> est-il inférieur ou égal à <math><mfrac><mn>1</mn><msqrt><mi>n</mi></msqrt></mfrac></math>\u00a0?",
     "right": "Au moins <math><mn>95</mn><mtext>&#160;%</mtext></math> des cas",
     "wrong": [
       "Environ <math><mn>50</mn><mtext>&#160;%</mtext></math> des cas",
@@ -100,7 +100,7 @@
   },
   {
     "id": "maths-2de-echantillonnage-0010",
-    "question": "Par combien faut-il multiplier la taille <math><mi>n</mi></math> d'un échantillon pour diviser la marge d'incertitude <math><mfrac><mn>1</mn><msqrt><mi>n</mi></msqrt></mfrac></math> par <math><mn>2</mn></math> ?",
+    "question": "Par combien faut-il multiplier la taille <math><mi>n</mi></math> d'un échantillon pour diviser la marge d'incertitude <math><mfrac><mn>1</mn><msqrt><mi>n</mi></msqrt></mfrac></math> par <math><mn>2</mn></math>\u00a0?",
     "right": "Par <math><mn>4</mn></math>",
     "wrong": [
       "Par <math><mn>2</mn></math>",
@@ -111,7 +111,7 @@
   },
   {
     "id": "maths-2de-echantillonnage-0011",
-    "question": "En Python, la fonction `random()` du module `random` renvoie un flottant aléatoire dans <math><mfenced open=\"[\" close=\"[\"><mn>0</mn><mn>1</mn></mfenced></math>. Quelle condition simule un succès de probabilité <math><mi>p</mi><mo>=</mo><mn>0,35</mn></math> ?",
+    "question": "En Python, la fonction `random()` du module `random` renvoie un flottant aléatoire dans <math><mfenced open=\"[\" close=\"[\"><mn>0</mn><mn>1</mn></mfenced></math>. Quelle condition simule un succès de probabilité <math><mi>p</mi><mo>=</mo><mn>0,35</mn></math>\u00a0?",
     "right": "`random() < 0.35`",
     "wrong": [
       "`random() > 0.35`",
@@ -122,7 +122,7 @@
   },
   {
     "id": "maths-2de-echantillonnage-0012",
-    "question": "En Python, que simule l'instruction `randint(1, 6)` du module `random` ?",
+    "question": "En Python, que simule l'instruction `randint(1, 6)` du module `random`\u00a0?",
     "right": "Le lancer d'un dé équilibré à <math><mn>6</mn></math> faces",
     "wrong": [
       "Un nombre aléatoire compris entre <math><mn>1</mn></math> et <math><mn>5</mn></math>",
@@ -133,7 +133,7 @@
   },
   {
     "id": "maths-2de-echantillonnage-0013",
-    "question": "On lance un dé équilibré (<math><mi>p</mi><mo>=</mo><mfrac><mn>1</mn><mn>6</mn></mfrac></math>) <math><mn>10</mn></math> fois de suite et on obtient <math><mn>4</mn></math> fois le <math><mn>6</mn></math> (<math><mi>f</mi><mo>=</mo><mn>0,4</mn></math>). Peut-on en conclure que le dé est truqué ?",
+    "question": "On lance un dé équilibré (<math><mi>p</mi><mo>=</mo><mfrac><mn>1</mn><mn>6</mn></mfrac></math>) <math><mn>10</mn></math> fois de suite et on obtient <math><mn>4</mn></math> fois le <math><mn>6</mn></math> (<math><mi>f</mi><mo>=</mo><mn>0,4</mn></math>). Peut-on en conclure que le dé est truqué\u00a0?",
     "right": "Non, la taille de l'échantillon est trop petite pour écarter une fluctuation",
     "wrong": [
       "Oui, car <math><mn>0,4</mn></math> est plus du double de la probabilité théorique",
@@ -144,7 +144,7 @@
   },
   {
     "id": "maths-2de-echantillonnage-0014",
-    "question": "Une pièce équilibrée (<math><mi>p</mi><mo>=</mo><mn>0,5</mn></math>) est lancée <math><mn>100</mn></math> fois. Quel est l'intervalle <math><mfenced open=\"[\" close=\"]\"><mrow><mi>p</mi><mo>-</mo><mfrac><mn>1</mn><msqrt><mi>n</mi></msqrt></mfrac></mrow><mrow><mi>p</mi><mo>+</mo><mfrac><mn>1</mn><msqrt><mi>n</mi></msqrt></mfrac></mrow></mfenced></math> ?",
+    "question": "Une pièce équilibrée (<math><mi>p</mi><mo>=</mo><mn>0,5</mn></math>) est lancée <math><mn>100</mn></math> fois. Quel est l'intervalle <math><mfenced open=\"[\" close=\"]\"><mrow><mi>p</mi><mo>-</mo><mfrac><mn>1</mn><msqrt><mi>n</mi></msqrt></mfrac></mrow><mrow><mi>p</mi><mo>+</mo><mfrac><mn>1</mn><msqrt><mi>n</mi></msqrt></mfrac></mrow></mfenced></math>\u00a0?",
     "right": "<math><mfenced open=\"[\" close=\"]\"><mn>0,4</mn><mn>0,6</mn></mfenced></math>",
     "wrong": [
       "<math><mfenced open=\"[\" close=\"]\"><mn>0,49</mn><mn>0,51</mn></mfenced></math>",
@@ -155,7 +155,7 @@
   },
   {
     "id": "maths-2de-echantillonnage-0015",
-    "question": "On lance une pièce <math><mn>10&#160;000</mn></math> fois et on obtient <math><mn>5&#160;800</mn></math> fois « Pile » (<math><mi>f</mi><mo>=</mo><mn>0,58</mn></math>). Si la pièce était équilibrée (<math><mi>p</mi><mo>=</mo><mn>0,5</mn></math>), quelle serait la valeur de <math><mfrac><mn>1</mn><msqrt><mi>n</mi></msqrt></mfrac></math> ?",
+    "question": "On lance une pièce <math><mn>10&#160;000</mn></math> fois et on obtient <math><mn>5&#160;800</mn></math> fois « Pile » (<math><mi>f</mi><mo>=</mo><mn>0,58</mn></math>). Si la pièce était équilibrée (<math><mi>p</mi><mo>=</mo><mn>0,5</mn></math>), quelle serait la valeur de <math><mfrac><mn>1</mn><msqrt><mi>n</mi></msqrt></mfrac></math>\u00a0?",
     "right": "<math><mn>0,01</mn></math>",
     "wrong": [
       "<math><mn>0,1</mn></math>",
@@ -177,7 +177,7 @@
   },
   {
     "id": "maths-2de-echantillonnage-0017",
-    "question": "Si l'on effectue <math><mn>1&#160;000</mn></math> lancers d'un dé équilibré à <math><mn>6</mn></math> faces, est-on certain d'obtenir exactement <math><mn>500</mn></math> nombres pairs ?",
+    "question": "Si l'on effectue <math><mn>1&#160;000</mn></math> lancers d'un dé équilibré à <math><mn>6</mn></math> faces, est-on certain d'obtenir exactement <math><mn>500</mn></math> nombres pairs\u00a0?",
     "right": "Non, la fréquence observée fluctue autour de <math><mn>0,5</mn></math>",
     "wrong": [
       "Oui, car <math><mn>1&#160;000</mn></math> est un multiple de <math><mn>2</mn></math>",
@@ -188,7 +188,7 @@
   },
   {
     "id": "maths-2de-echantillonnage-0018",
-    "question": "Un sondage porte sur <math><mn>900</mn></math> personnes et donne une fréquence observée <math><mi>f</mi><mo>=</mo><mn>0,32</mn></math>. Quelle est la largeur totale de l'intervalle d'estimation <math><mfenced open=\"[\" close=\"]\"><mrow><mi>f</mi><mo>-</mo><mfrac><mn>1</mn><msqrt><mi>n</mi></msqrt></mfrac></mrow><mrow><mi>f</mi><mo>+</mo><mfrac><mn>1</mn><msqrt><mi>n</mi></msqrt></mfrac></mrow></mfenced></math> ?",
+    "question": "Un sondage porte sur <math><mn>900</mn></math> personnes et donne une fréquence observée <math><mi>f</mi><mo>=</mo><mn>0,32</mn></math>. Quelle est la largeur totale de l'intervalle d'estimation <math><mfenced open=\"[\" close=\"]\"><mrow><mi>f</mi><mo>-</mo><mfrac><mn>1</mn><msqrt><mi>n</mi></msqrt></mfrac></mrow><mrow><mi>f</mi><mo>+</mo><mfrac><mn>1</mn><msqrt><mi>n</mi></msqrt></mfrac></mrow></mfenced></math>\u00a0?",
     "right": "Environ <math><mn>0,067</mn></math>",
     "wrong": [
       "Environ <math><mn>0,033</mn></math>",
@@ -199,7 +199,7 @@
   },
   {
     "id": "maths-2de-echantillonnage-0019",
-    "question": "À la naissance, la fréquence observée des naissances de garçons sur des millions d'actes d'état civil est proche de <math><mn>0,512</mn></math>. Quelle est la nature de ce nombre <math><mn>0,512</mn></math> ?",
+    "question": "À la naissance, la fréquence observée des naissances de garçons sur des millions d'actes d'état civil est proche de <math><mn>0,512</mn></math>. Quelle est la nature de ce nombre <math><mn>0,512</mn></math>\u00a0?",
     "right": "Une probabilité choisie dans le modèle à partir de fréquences observées",
     "wrong": [
       "Une valeur démontrée théoriquement par symétrie biologique",
@@ -210,7 +210,7 @@
   },
   {
     "id": "maths-2de-echantillonnage-0020",
-    "question": "Une fonction Python `echantillon(n, p)` initialise `succes = 0`, incrémente `succes` de `1` dans une boucle `for i in range(n)` si `random() < p`, et renvoie `succes / n`. Que retourne-t-elle ?",
+    "question": "Une fonction Python `echantillon(n, p)` initialise `succes = 0`, incrémente `succes` de `1` dans une boucle `for i in range(n)` si `random() < p`, et renvoie `succes / n`. Que retourne-t-elle\u00a0?",
     "right": "La fréquence observée de succès sur un échantillon de taille <math><mi>n</mi></math>",
     "wrong": [
       "Le nombre total de succès obtenus après <math><mi>n</mi></math> tentatives",
@@ -221,7 +221,7 @@
   },
   {
     "id": "maths-2de-echantillonnage-0021",
-    "question": "On réalise <math><mn>500</mn></math> simulations d'un échantillon de taille <math><mi>n</mi><mo>=</mo><mn>100</mn></math> pour <math><mi>p</mi><mo>=</mo><mn>0,4</mn></math>. Dans <math><mn>482</mn></math> simulations, <math><mfenced open=\"|\" close=\"|\"><mrow><mi>f</mi><mo>-</mo><mn>0,4</mn></mrow></mfenced><mo>≤</mo><mn>0,1</mn></math>. Quelle est la proportion de ces simulations ?",
+    "question": "On réalise <math><mn>500</mn></math> simulations d'un échantillon de taille <math><mi>n</mi><mo>=</mo><mn>100</mn></math> pour <math><mi>p</mi><mo>=</mo><mn>0,4</mn></math>. Dans <math><mn>482</mn></math> simulations, <math><mfenced open=\"|\" close=\"|\"><mrow><mi>f</mi><mo>-</mo><mn>0,4</mn></mrow></mfenced><mo>≤</mo><mn>0,1</mn></math>. Quelle est la proportion de ces simulations\u00a0?",
     "right": "<math><mn>96,4</mn><mtext>&#160;%</mtext></math>",
     "wrong": [
       "<math><mn>95</mn><mtext>&#160;%</mtext></math>",
@@ -243,7 +243,7 @@
   },
   {
     "id": "maths-2de-echantillonnage-0023",
-    "question": "Pour estimer une proportion inconnue dans une population à l'aide d'un échantillon de taille <math><mi>n</mi></math>, la précision de l'estimation dépend-elle de la taille totale de la population ?",
+    "question": "Pour estimer une proportion inconnue dans une population à l'aide d'un échantillon de taille <math><mi>n</mi></math>, la précision de l'estimation dépend-elle de la taille totale de la population\u00a0?",
     "right": "Non, tant que la population est très grande devant la taille <math><mi>n</mi></math> de l'échantillon",
     "wrong": [
       "Oui, il faut toujours interroger au moins <math><mn>10</mn><mtext>&#160;%</mtext></math> de la population totale",
@@ -254,7 +254,7 @@
   },
   {
     "id": "maths-2de-echantillonnage-0024",
-    "question": "Sur un échantillon de <math><mn>625</mn></math> pièces produites par une machine, <math><mn>25</mn></math> présentent un défaut. Quelle est la fréquence observée de pièces défectueuses ?",
+    "question": "Sur un échantillon de <math><mn>625</mn></math> pièces produites par une machine, <math><mn>25</mn></math> présentent un défaut. Quelle est la fréquence observée de pièces défectueuses\u00a0?",
     "right": "<math><mn>0,04</mn></math>",
     "wrong": [
       "<math><mn>0,25</mn></math>",
@@ -265,7 +265,7 @@
   },
   {
     "id": "maths-2de-echantillonnage-0025",
-    "question": "Si on répète <math><mn>100</mn></math> fois une expérience aléatoire et que l'on obtient une fréquence observée <math><mi>f</mi><mo>=</mo><mn>0,72</mn></math>, la probabilité théorique <math><mi>p</mi></math> vaut obligatoirement <math><mn>0,72</mn></math>. Vrai ou faux ?",
+    "question": "Si on répète <math><mn>100</mn></math> fois une expérience aléatoire et que l'on obtient une fréquence observée <math><mi>f</mi><mo>=</mo><mn>0,72</mn></math>, la probabilité théorique <math><mi>p</mi></math> vaut obligatoirement <math><mn>0,72</mn></math>. Vrai ou faux\u00a0?",
     "right": "Faux",
     "wrong": [
       "Vrai"

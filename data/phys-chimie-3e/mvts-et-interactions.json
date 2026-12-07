@@ -4,7 +4,7 @@
     "question": "Quelle est la formule reliant la vitesse <math><mi>v</mi></math>, la distance <math><mi>d</mi></math> et la durée <math><mi>t</mi></math>\u00a0?",
     "right": "<math><mi>v</mi><mo>=</mo><mfrac><mi>d</mi><mi>t</mi></mfrac></math>",
     "wrong": [
-      "<math><mi>v</mi><mo>=</mo><mi>d</mi><mo>&times;</mo><mi>t</mi></math>",
+      "<math><mi>v</mi><mo>=</mo><mi>d</mi><mo>×</mo><mi>t</mi></math>",
       "<math><mi>v</mi><mo>=</mo><mfrac><mi>t</mi><mi>d</mi></mfrac></math>",
       "<math><mi>v</mi><mo>=</mo><mi>d</mi><mo>+</mo><mi>t</mi></math>"
     ],
@@ -78,7 +78,7 @@
   {
     "id": "phys-chimie-3e-mvts-et-interaction-0007",
     "question": "Quelle relation lie le poids <math><mi>P</mi></math> d'un corps à sa masse <math><mi>m</mi></math>\u00a0?",
-    "right": "<math><mi>P</mi><mo>=</mo><mi>m</mi><mo>&times;</mo><mi>g</mi></math>",
+    "right": "<math><mi>P</mi><mo>=</mo><mi>m</mi><mo>×</mo><mi>g</mi></math>",
     "wrong": [
       "<math><mi>P</mi><mo>=</mo><mfrac><mi>m</mi><mi>g</mi></mfrac></math>",
       "<math><mi>P</mi><mo>=</mo><mfrac><mi>g</mi><mi>m</mi></mfrac></math>",

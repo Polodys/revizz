@@ -94,7 +94,7 @@
     "wrong": [
       "<math><mi>f</mi><mo>=</mo><mi>T</mi></math>",
       "<math><mi>f</mi><mo>=</mo><msup><mi>T</mi><mn>2</mn></msup></math>",
-      "<math><mi>f</mi><mo>=</mo><mn>2</mn><mo>&pi;</mo><mi>T</mi></math>"
+      "<math><mi>f</mi><mo>=</mo><mn>2</mn><mo>π</mo><mi>T</mi></math>"
     ],
     "comment": "La fréquence <math><mi>f</mi></math> (en <math><mi mathvariant=\"normal\">Hz</mi></math>) est l'inverse de la période <math><mi>T</mi></math> (en <math><mi mathvariant=\"normal\">s</mi></math>) : <math><mi>f</mi><mo>=</mo><mfrac><mn>1</mn><mi>T</mi></mfrac></math>."
   },

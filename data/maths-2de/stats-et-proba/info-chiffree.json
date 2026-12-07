@@ -1,18 +1,18 @@
 [
   {
     "id": "maths-2de-info-0001",
-    "question": "Dans un lycée de <math><mn>1&#160;200</mn></math> élèves, <math><mn>35</mn><mtext>&#160;%</mtext></math> sont en classe de seconde. Combien cela représente-t-il d'élèves ?",
+    "question": "Dans un lycée de <math><mn>1&#160;200</mn></math> élèves, <math><mn>35</mn><mtext>&#160;%</mtext></math> sont en classe de seconde. Combien cela représente-t-il d'élèves\u00a0?",
     "right": "<math><mn>420</mn></math> élèves",
     "wrong": [
       "<math><mn>350</mn></math> élèves",
       "<math><mn>480</mn></math> élèves",
       "<math><mn>343</mn></math> élèves"
     ],
-    "comment": "On calcule <math><mn>1&#x202F;200</mn><mo>&#x00D7;</mo><mn>0,35</mn><mo>=</mo><mn>420</mn></math>."
+    "comment": "On calcule <math><mn>1&#x202F;200</mn><mo>×</mo><mn>0,35</mn><mo>=</mo><mn>420</mn></math>."
   },
   {
     "id": "maths-2de-info-0002",
-    "question": "Une entreprise compte <math><mn>85</mn></math> salariés, dont <math><mn>34</mn></math> femmes. Quelle est la proportion de femmes dans cette entreprise ?",
+    "question": "Une entreprise compte <math><mn>85</mn></math> salariés, dont <math><mn>34</mn></math> femmes. Quelle est la proportion de femmes dans cette entreprise\u00a0?",
     "right": "<math><mn>40</mn><mtext>&#160;%</mtext></math>",
     "wrong": [
       "<math><mn>34</mn><mtext>&#160;%</mtext></math>",
@@ -23,7 +23,7 @@
   },
   {
     "id": "maths-2de-info-0003",
-    "question": "Dans un club sportif, <math><mn>18</mn></math> adhérents pratiquent le tennis, ce qui représente <math><mn>15</mn><mtext>&#160;%</mtext></math> des inscrits. Quel est le nombre total d'adhérents du club ?",
+    "question": "Dans un club sportif, <math><mn>18</mn></math> adhérents pratiquent le tennis, ce qui représente <math><mn>15</mn><mtext>&#160;%</mtext></math> des inscrits. Quel est le nombre total d'adhérents du club\u00a0?",
     "right": "<math><mn>120</mn></math> adhérents",
     "wrong": [
       "<math><mn>270</mn></math> adhérents",
@@ -34,38 +34,38 @@
   },
   {
     "id": "maths-2de-info-0004",
-    "question": "Dans une classe, <math><mn>60</mn><mtext>&#160;%</mtext></math> des élèves étudient l'espagnol et, parmi eux, <math><mn>25</mn><mtext>&#160;%</mtext></math> font partie de la section européenne. Quelle est la proportion d'élèves de la classe qui sont en section européenne d'espagnol ?",
+    "question": "Dans une classe, <math><mn>60</mn><mtext>&#160;%</mtext></math> des élèves étudient l'espagnol et, parmi eux, <math><mn>25</mn><mtext>&#160;%</mtext></math> font partie de la section européenne. Quelle est la proportion d'élèves de la classe qui sont en section européenne d'espagnol\u00a0?",
     "right": "<math><mn>15</mn><mtext>&#160;%</mtext></math>",
     "wrong": [
       "<math><mn>85</mn><mtext>&#160;%</mtext></math>",
       "<math><mn>35</mn><mtext>&#160;%</mtext></math>",
       "<math><mn>42,5</mn><mtext>&#160;%</mtext></math>"
     ],
-    "comment": "On multiplie les proportions : <math><mn>0,60</mn><mo>&#x00D7;</mo><mn>0,25</mn><mo>=</mo><mn>0,15</mn></math>."
+    "comment": "On multiplie les proportions : <math><mn>0,60</mn><mo>×</mo><mn>0,25</mn><mo>=</mo><mn>0,15</mn></math>."
   },
   {
     "id": "maths-2de-info-0005",
-    "question": "Sur une tablette de chocolat de <math><mn>200</mn><mtext>&#160;g</mtext></math>, l'étiquette indique <math><mn>70</mn><mtext>&#160;%</mtext></math> de cacao, dont <math><mn>40</mn><mtext>&#160;%</mtext></math> provient d'Équateur. Quelle masse de cacao d'Équateur contient cette tablette ?",
+    "question": "Sur une tablette de chocolat de <math><mn>200</mn><mtext>&#160;g</mtext></math>, l'étiquette indique <math><mn>70</mn><mtext>&#160;%</mtext></math> de cacao, dont <math><mn>40</mn><mtext>&#160;%</mtext></math> provient d'Équateur. Quelle masse de cacao d'Équateur contient cette tablette\u00a0?",
     "right": "<math><mn>56</mn><mtext>&#160;g</mtext></math>",
     "wrong": [
       "<math><mn>140</mn><mtext>&#160;g</mtext></math>",
       "<math><mn>80</mn><mtext>&#160;g</mtext></math>",
       "<math><mn>28</mn><mtext>&#160;g</mtext></math>"
     ],
-    "comment": "La part de cacao d'Équateur est <math><mn>0,70</mn><mo>&#x00D7;</mo><mn>0,40</mn><mo>=</mo><mn>28</mn><mo>%</mo></math>, soit <math><mn>56</mn><mtext>&#x2009;g</mtext></math>."
+    "comment": "La part de cacao d'Équateur est <math><mn>0,70</mn><mo>×</mo><mn>0,40</mn><mo>=</mo><mn>28</mn><mo>%</mo></math>, soit <math><mn>56</mn><mtext>&#x2009;g</mtext></math>."
   },
   {
     "id": "maths-2de-info-0006",
-    "question": "Dans un village, <math><mn>45</mn><mtext>&#160;%</mtext></math> des habitants sont des hommes et <math><mn>20</mn><mtext>&#160;%</mtext></math> des hommes ont plus de <math><mn>65</mn><mtext>&#160;ans</mtext></math>. La proportion d'hommes de plus de <math><mn>65</mn><mtext>&#160;ans</mtext></math> dans le village est de <math><mn>9</mn><mtext>&#160;%</mtext></math>. Vrai ou faux ?",
+    "question": "Dans un village, <math><mn>45</mn><mtext>&#160;%</mtext></math> des habitants sont des hommes et <math><mn>20</mn><mtext>&#160;%</mtext></math> des hommes ont plus de <math><mn>65</mn><mtext>&#160;ans</mtext></math>. La proportion d'hommes de plus de <math><mn>65</mn><mtext>&#160;ans</mtext></math> dans le village est de <math><mn>9</mn><mtext>&#160;%</mtext></math>. Vrai ou faux\u00a0?",
     "right": "Vrai",
     "wrong": [
       "Faux"
     ],
-    "comment": "<math><mn>0,45</mn><mo>&#x00D7;</mo><mn>0,20</mn><mo>=</mo><mn>0,09</mn></math>, soit exactement <math><mn>9</mn><mo>%</mo></math> de la population totale."
+    "comment": "<math><mn>0,45</mn><mo>×</mo><mn>0,20</mn><mo>=</mo><mn>0,09</mn></math>, soit exactement <math><mn>9</mn><mo>%</mo></math> de la population totale."
   },
   {
     "id": "maths-2de-info-0007",
-    "question": "Quel est le coefficient multiplicateur associé à une hausse de <math><mn>24</mn><mtext>&#160;%</mtext></math> ?",
+    "question": "Quel est le coefficient multiplicateur associé à une hausse de <math><mn>24</mn><mtext>&#160;%</mtext></math>\u00a0?",
     "right": "<math><mn>1,24</mn></math>",
     "wrong": [
       "<math><mn>0,24</mn></math>",
@@ -76,7 +76,7 @@
   },
   {
     "id": "maths-2de-info-0008",
-    "question": "Quel est le coefficient multiplicateur associé à une baisse de <math><mn>18</mn><mtext>&#160;%</mtext></math> ?",
+    "question": "Quel est le coefficient multiplicateur associé à une baisse de <math><mn>18</mn><mtext>&#160;%</mtext></math>\u00a0?",
     "right": "<math><mn>0,82</mn></math>",
     "wrong": [
       "<math><mn>0,18</mn></math>",
@@ -87,7 +87,7 @@
   },
   {
     "id": "maths-2de-info-0009",
-    "question": "Quel est le coefficient multiplicateur associé à une hausse de <math><mn>3,5</mn><mtext>&#160;%</mtext></math> ?",
+    "question": "Quel est le coefficient multiplicateur associé à une hausse de <math><mn>3,5</mn><mtext>&#160;%</mtext></math>\u00a0?",
     "right": "<math><mn>1,035</mn></math>",
     "wrong": [
       "<math><mn>1,35</mn></math>",
@@ -98,7 +98,7 @@
   },
   {
     "id": "maths-2de-info-0010",
-    "question": "Quel est le coefficient multiplicateur associé à une baisse de <math><mn>4,2</mn><mtext>&#160;%</mtext></math> ?",
+    "question": "Quel est le coefficient multiplicateur associé à une baisse de <math><mn>4,2</mn><mtext>&#160;%</mtext></math>\u00a0?",
     "right": "<math><mn>0,958</mn></math>",
     "wrong": [
       "<math><mn>0,58</mn></math>",
@@ -109,7 +109,7 @@
   },
   {
     "id": "maths-2de-info-0011",
-    "question": "Quel est le coefficient multiplicateur associé à une hausse de <math><mn>150</mn><mtext>&#160;%</mtext></math> ?",
+    "question": "Quel est le coefficient multiplicateur associé à une hausse de <math><mn>150</mn><mtext>&#160;%</mtext></math>\u00a0?",
     "right": "<math><mn>2,5</mn></math>",
     "wrong": [
       "<math><mn>1,5</mn></math>",
@@ -153,29 +153,29 @@
   },
   {
     "id": "maths-2de-info-0015",
-    "question": "Un article coûte <math><mn>80</mn><mtext>&#160;€</mtext></math>. Son prix augmente de <math><mn>15</mn><mtext>&#160;%</mtext></math>. Quel est son nouveau prix ?",
+    "question": "Un article coûte <math><mn>80</mn><mtext>&#160;€</mtext></math>. Son prix augmente de <math><mn>15</mn><mtext>&#160;%</mtext></math>. Quel est son nouveau prix\u00a0?",
     "right": "<math><mn>92</mn><mtext>&#160;€</mtext></math>",
     "wrong": [
       "<math><mn>95</mn><mtext>&#160;€</mtext></math>",
       "<math><mn>88</mn><mtext>&#160;€</mtext></math>",
       "<math><mn>68</mn><mtext>&#160;€</mtext></math>"
     ],
-    "comment": "<math><mn>80</mn><mo>&#x00D7;</mo><mn>1,15</mn><mo>=</mo><mn>92</mn><mtext>&#x2009;€</mtext></math>."
+    "comment": "<math><mn>80</mn><mo>×</mo><mn>1,15</mn><mo>=</mo><mn>92</mn><mtext>&#x2009;€</mtext></math>."
   },
   {
     "id": "maths-2de-info-0016",
-    "question": "Un vélo coûte <math><mn>450</mn><mtext>&#160;€</mtext></math>. Pendant les soldes, il bénéficie d'une remise de <math><mn>30</mn><mtext>&#160;%</mtext></math>. Quel est son prix soldé ?",
+    "question": "Un vélo coûte <math><mn>450</mn><mtext>&#160;€</mtext></math>. Pendant les soldes, il bénéficie d'une remise de <math><mn>30</mn><mtext>&#160;%</mtext></math>. Quel est son prix soldé\u00a0?",
     "right": "<math><mn>315</mn><mtext>&#160;€</mtext></math>",
     "wrong": [
       "<math><mn>420</mn><mtext>&#160;€</mtext></math>",
       "<math><mn>135</mn><mtext>&#160;€</mtext></math>",
       "<math><mn>325</mn><mtext>&#160;€</mtext></math>"
     ],
-    "comment": "<math><mn>450</mn><mo>&#x00D7;</mo><mn>0,70</mn><mo>=</mo><mn>315</mn><mtext>&#x2009;€</mtext></math>."
+    "comment": "<math><mn>450</mn><mo>×</mo><mn>0,70</mn><mo>=</mo><mn>315</mn><mtext>&#x2009;€</mtext></math>."
   },
   {
     "id": "maths-2de-info-0017",
-    "question": "Après une remise de <math><mn>20</mn><mtext>&#160;%</mtext></math>, un manteau est vendu <math><mn>96</mn><mtext>&#160;€</mtext></math>. Quel était son prix initial avant la remise ?",
+    "question": "Après une remise de <math><mn>20</mn><mtext>&#160;%</mtext></math>, un manteau est vendu <math><mn>96</mn><mtext>&#160;€</mtext></math>. Quel était son prix initial avant la remise\u00a0?",
     "right": "<math><mn>120</mn><mtext>&#160;€</mtext></math>",
     "wrong": [
       "<math><mn>115,20</mn><mtext>&#160;€</mtext></math>",
@@ -186,7 +186,7 @@
   },
   {
     "id": "maths-2de-info-0018",
-    "question": "Après une augmentation de <math><mn>10</mn><mtext>&#160;%</mtext></math>, le loyer d'un studio s'élève à <math><mn>550</mn><mtext>&#160;€</mtext></math>. Quel était le montant du loyer avant l'augmentation ?",
+    "question": "Après une augmentation de <math><mn>10</mn><mtext>&#160;%</mtext></math>, le loyer d'un studio s'élève à <math><mn>550</mn><mtext>&#160;€</mtext></math>. Quel était le montant du loyer avant l'augmentation\u00a0?",
     "right": "<math><mn>500</mn><mtext>&#160;€</mtext></math>",
     "wrong": [
       "<math><mn>495</mn><mtext>&#160;€</mtext></math>",
@@ -197,7 +197,7 @@
   },
   {
     "id": "maths-2de-info-0019",
-    "question": "Le prix d'un abonnement passe de <math><mn>40</mn><mtext>&#160;€</mtext></math> à <math><mn>50</mn><mtext>&#160;€</mtext></math>. Quelle est la variation relative de ce prix ?",
+    "question": "Le prix d'un abonnement passe de <math><mn>40</mn><mtext>&#160;€</mtext></math> à <math><mn>50</mn><mtext>&#160;€</mtext></math>. Quelle est la variation relative de ce prix\u00a0?",
     "right": "<math><mo>+</mo><mn>25</mn><mtext>&#160;%</mtext></math>",
     "wrong": [
       "<math><mo>+</mo><mn>20</mn><mtext>&#160;%</mtext></math>",
@@ -208,7 +208,7 @@
   },
   {
     "id": "maths-2de-info-0020",
-    "question": "Le nombre d'abonnés d'un journal passe de <math><mn>2&#160;500</mn></math> à <math><mn>2&#160;100</mn></math>. Quel est le taux d'évolution de ce nombre d'abonnés ?",
+    "question": "Le nombre d'abonnés d'un journal passe de <math><mn>2&#160;500</mn></math> à <math><mn>2&#160;100</mn></math>. Quel est le taux d'évolution de ce nombre d'abonnés\u00a0?",
     "right": "<math><mo>-</mo><mn>16</mn><mtext>&#160;%</mtext></math>",
     "wrong": [
       "<math><mo>-</mo><mn>19</mn><mtext>&#160;%</mtext></math>",
@@ -219,7 +219,7 @@
   },
   {
     "id": "maths-2de-info-0021",
-    "question": "Une grandeur passe de <math><mn>120</mn></math> à <math><mn>90</mn></math>. Quelle est sa variation absolue ?",
+    "question": "Une grandeur passe de <math><mn>120</mn></math> à <math><mn>90</mn></math>. Quelle est sa variation absolue\u00a0?",
     "right": "<math><mo>-</mo><mn>30</mn></math>",
     "wrong": [
       "<math><mo>-</mo><mn>25</mn><mtext>&#160;%</mtext></math>",
@@ -230,51 +230,51 @@
   },
   {
     "id": "maths-2de-info-0022",
-    "question": "Un prix subit une hausse de <math><mn>20</mn><mtext>&#160;%</mtext></math> suivie d'une seconde hausse de <math><mn>10</mn><mtext>&#160;%</mtext></math>. Quel est le taux d'évolution global ?",
+    "question": "Un prix subit une hausse de <math><mn>20</mn><mtext>&#160;%</mtext></math> suivie d'une seconde hausse de <math><mn>10</mn><mtext>&#160;%</mtext></math>. Quel est le taux d'évolution global\u00a0?",
     "right": "<math><mo>+</mo><mn>32</mn><mtext>&#160;%</mtext></math>",
     "wrong": [
       "<math><mo>+</mo><mn>30</mn><mtext>&#160;%</mtext></math>",
       "<math><mo>+</mo><mn>200</mn><mtext>&#160;%</mtext></math>",
       "<math><mo>+</mo><mn>15</mn><mtext>&#160;%</mtext></math>"
     ],
-    "comment": "Le coefficient global vaut <math><mn>1,20</mn><mo>&#x00D7;</mo><mn>1,10</mn><mo>=</mo><mn>1,32</mn></math>, soit <math><mo>+</mo><mn>32</mn><mo>%</mo></math>."
+    "comment": "Le coefficient global vaut <math><mn>1,20</mn><mo>×</mo><mn>1,10</mn><mo>=</mo><mn>1,32</mn></math>, soit <math><mo>+</mo><mn>32</mn><mo>%</mo></math>."
   },
   {
     "id": "maths-2de-info-0023",
-    "question": "Un article subit deux baisses successives de <math><mn>10</mn><mtext>&#160;%</mtext></math>. Quel est le taux d'évolution global ?",
+    "question": "Un article subit deux baisses successives de <math><mn>10</mn><mtext>&#160;%</mtext></math>. Quel est le taux d'évolution global\u00a0?",
     "right": "<math><mo>-</mo><mn>19</mn><mtext>&#160;%</mtext></math>",
     "wrong": [
       "<math><mo>-</mo><mn>20</mn><mtext>&#160;%</mtext></math>",
       "<math><mo>-</mo><mn>21</mn><mtext>&#160;%</mtext></math>",
       "<math><mo>-</mo><mn>100</mn><mtext>&#160;%</mtext></math>"
     ],
-    "comment": "<math><mn>0,90</mn><mo>&#x00D7;</mo><mn>0,90</mn><mo>=</mo><mn>0,81</mn></math>, ce qui correspond à <math><mn>0,81</mn><mo>-</mo><mn>1</mn><mo>=</mo><mo>-</mo><mn>0,19</mn></math>."
+    "comment": "<math><mn>0,90</mn><mo>×</mo><mn>0,90</mn><mo>=</mo><mn>0,81</mn></math>, ce qui correspond à <math><mn>0,81</mn><mo>-</mo><mn>1</mn><mo>=</mo><mo>-</mo><mn>0,19</mn></math>."
   },
   {
     "id": "maths-2de-info-0024",
-    "question": "Une quantité augmente de <math><mn>25</mn><mtext>&#160;%</mtext></math>, puis diminue de <math><mn>20</mn><mtext>&#160;%</mtext></math>. Quelle est son évolution globale ?",
+    "question": "Une quantité augmente de <math><mn>25</mn><mtext>&#160;%</mtext></math>, puis diminue de <math><mn>20</mn><mtext>&#160;%</mtext></math>. Quelle est son évolution globale\u00a0?",
     "right": "<math><mn>0</mn><mtext>&#160;%</mtext></math> (elle revient à sa valeur initiale)",
     "wrong": [
       "<math><mo>+</mo><mn>5</mn><mtext>&#160;%</mtext></math>",
       "<math><mo>-</mo><mn>5</mn><mtext>&#160;%</mtext></math>",
       "<math><mo>-</mo><mn>0,5</mn><mtext>&#160;%</mtext></math>"
     ],
-    "comment": "<math><mn>1,25</mn><mo>&#x00D7;</mo><mn>0,80</mn><mo>=</mo><mn>1</mn></math>, la valeur finale est égale à la valeur de départ."
+    "comment": "<math><mn>1,25</mn><mo>×</mo><mn>0,80</mn><mo>=</mo><mn>1</mn></math>, la valeur finale est égale à la valeur de départ."
   },
   {
     "id": "maths-2de-info-0025",
-    "question": "Une action perd <math><mn>50</mn><mtext>&#160;%</mtext></math> de sa valeur puis gagne <math><mn>50</mn><mtext>&#160;%</mtext></math>. Quel est le taux d'évolution global ?",
+    "question": "Une action perd <math><mn>50</mn><mtext>&#160;%</mtext></math> de sa valeur puis gagne <math><mn>50</mn><mtext>&#160;%</mtext></math>. Quel est le taux d'évolution global\u00a0?",
     "right": "<math><mo>-</mo><mn>25</mn><mtext>&#160;%</mtext></math>",
     "wrong": [
       "<math><mn>0</mn><mtext>&#160;%</mtext></math>",
       "<math><mo>+</mo><mn>25</mn><mtext>&#160;%</mtext></math>",
       "<math><mo>-</mo><mn>75</mn><mtext>&#160;%</mtext></math>"
     ],
-    "comment": "<math><mn>0,50</mn><mo>&#x00D7;</mo><mn>1,50</mn><mo>=</mo><mn>0,75</mn></math>, soit une baisse globale de <math><mn>25</mn><mo>%</mo></math>."
+    "comment": "<math><mn>0,50</mn><mo>×</mo><mn>1,50</mn><mo>=</mo><mn>0,75</mn></math>, soit une baisse globale de <math><mn>25</mn><mo>%</mo></math>."
   },
   {
     "id": "maths-2de-info-0026",
-    "question": "Après une augmentation de <math><mn>25</mn><mtext>&#160;%</mtext></math>, quel taux d'évolution faut-il appliquer pour revenir au prix initial ?",
+    "question": "Après une augmentation de <math><mn>25</mn><mtext>&#160;%</mtext></math>, quel taux d'évolution faut-il appliquer pour revenir au prix initial\u00a0?",
     "right": "<math><mo>-</mo><mn>20</mn><mtext>&#160;%</mtext></math>",
     "wrong": [
       "<math><mo>-</mo><mn>25</mn><mtext>&#160;%</mtext></math>",
@@ -285,7 +285,7 @@
   },
   {
     "id": "maths-2de-info-0027",
-    "question": "Après une baisse de <math><mn>50</mn><mtext>&#160;%</mtext></math>, quel taux d'évolution faut-il appliquer pour retrouver la valeur de départ ?",
+    "question": "Après une baisse de <math><mn>50</mn><mtext>&#160;%</mtext></math>, quel taux d'évolution faut-il appliquer pour retrouver la valeur de départ\u00a0?",
     "right": "<math><mo>+</mo><mn>100</mn><mtext>&#160;%</mtext></math>",
     "wrong": [
       "<math><mo>+</mo><mn>50</mn><mtext>&#160;%</mtext></math>",
@@ -296,7 +296,7 @@
   },
   {
     "id": "maths-2de-info-0028",
-    "question": "Après une baisse de <math><mn>20</mn><mtext>&#160;%</mtext></math>, quel est le taux d'évolution réciproque ?",
+    "question": "Après une baisse de <math><mn>20</mn><mtext>&#160;%</mtext></math>, quel est le taux d'évolution réciproque\u00a0?",
     "right": "<math><mo>+</mo><mn>25</mn><mtext>&#160;%</mtext></math>",
     "wrong": [
       "<math><mo>+</mo><mn>20</mn><mtext>&#160;%</mtext></math>",
@@ -307,7 +307,7 @@
   },
   {
     "id": "maths-2de-info-0029",
-    "question": "Une quantité augmente de <math><mn>60</mn><mtext>&#160;%</mtext></math>. Quel est le taux d'évolution réciproque exact ?",
+    "question": "Une quantité augmente de <math><mn>60</mn><mtext>&#160;%</mtext></math>. Quel est le taux d'évolution réciproque exact\u00a0?",
     "right": "<math><mo>-</mo><mn>37,5</mn><mtext>&#160;%</mtext></math>",
     "wrong": [
       "<math><mo>-</mo><mn>60</mn><mtext>&#160;%</mtext></math>",
@@ -318,27 +318,27 @@
   },
   {
     "id": "maths-2de-info-0030",
-    "question": "Dans une assemblée, <math><mn>30</mn><mtext>&#160;%</mtext></math> des personnes sont mineures. Parmi les majeurs, <math><mn>50</mn><mtext>&#160;%</mtext></math> sont des femmes. Quelle proportion de l'assemblée représentent les femmes majeures ?",
+    "question": "Dans une assemblée, <math><mn>30</mn><mtext>&#160;%</mtext></math> des personnes sont mineures. Parmi les majeurs, <math><mn>50</mn><mtext>&#160;%</mtext></math> sont des femmes. Quelle proportion de l'assemblée représentent les femmes majeures\u00a0?",
     "right": "<math><mn>35</mn><mtext>&#160;%</mtext></math>",
     "wrong": [
       "<math><mn>15</mn><mtext>&#160;%</mtext></math>",
       "<math><mn>80</mn><mtext>&#160;%</mtext></math>",
       "<math><mn>20</mn><mtext>&#160;%</mtext></math>"
     ],
-    "comment": "<math><mn>70</mn><mo>%</mo></math> sont majeurs, donc <math><mn>0,70</mn><mo>&#x00D7;</mo><mn>0,50</mn><mo>=</mo><mn>0,35</mn></math> (soit <math><mn>35</mn><mo>%</mo></math>)."
+    "comment": "<math><mn>70</mn><mo>%</mo></math> sont majeurs, donc <math><mn>0,70</mn><mo>×</mo><mn>0,50</mn><mo>=</mo><mn>0,35</mn></math> (soit <math><mn>35</mn><mo>%</mo></math>)."
   },
   {
     "id": "maths-2de-info-0031",
-    "question": "Un article augmente de <math><mn>10</mn><mtext>&#160;%</mtext></math>, puis baisse de <math><mn>10</mn><mtext>&#160;%</mtext></math>. Il retrouve son prix de départ. Vrai ou faux ?",
+    "question": "Un article augmente de <math><mn>10</mn><mtext>&#160;%</mtext></math>, puis baisse de <math><mn>10</mn><mtext>&#160;%</mtext></math>. Il retrouve son prix de départ. Vrai ou faux\u00a0?",
     "right": "Faux",
     "wrong": [
       "Vrai"
     ],
-    "comment": "<math><mn>1,10</mn><mo>&#x00D7;</mo><mn>0,90</mn><mo>=</mo><mn>0,99</mn></math> : le prix final a baissé de <math><mn>1</mn><mo>%</mo></math>."
+    "comment": "<math><mn>1,10</mn><mo>×</mo><mn>0,90</mn><mo>=</mo><mn>0,99</mn></math> : le prix final a baissé de <math><mn>1</mn><mo>%</mo></math>."
   },
   {
     "id": "maths-2de-info-0032",
-    "question": "Le prix d'un produit est multiplié par <math><mn>1,44</mn></math> après deux augmentations identiques successives. Quel était le taux de chaque augmentation ?",
+    "question": "Le prix d'un produit est multiplié par <math><mn>1,44</mn></math> après deux augmentations identiques successives. Quel était le taux de chaque augmentation\u00a0?",
     "right": "<math><mo>+</mo><mn>20</mn><mtext>&#160;%</mtext></math>",
     "wrong": [
       "<math><mo>+</mo><mn>22</mn><mtext>&#160;%</mtext></math>",
@@ -349,7 +349,7 @@
   },
   {
     "id": "maths-2de-info-0033",
-    "question": "La population d'une ville passe de <math><mn>40&#160;000</mn></math> à <math><mn>41&#160;200</mn></math> habitants. Quel est le pourcentage d'augmentation ?",
+    "question": "La population d'une ville passe de <math><mn>40&#160;000</mn></math> à <math><mn>41&#160;200</mn></math> habitants. Quel est le pourcentage d'augmentation\u00a0?",
     "right": "<math><mo>+</mo><mn>3</mn><mtext>&#160;%</mtext></math>",
     "wrong": [
       "<math><mo>+</mo><mn>1,2</mn><mtext>&#160;%</mtext></math>",
@@ -360,7 +360,7 @@
   },
   {
     "id": "maths-2de-info-0034",
-    "question": "Une facture passe de <math><mn>150</mn><mtext>&#160;€</mtext></math> à <math><mn>120</mn><mtext>&#160;€</mtext></math>. Quel est le pourcentage de baisse ?",
+    "question": "Une facture passe de <math><mn>150</mn><mtext>&#160;€</mtext></math> à <math><mn>120</mn><mtext>&#160;€</mtext></math>. Quel est le pourcentage de baisse\u00a0?",
     "right": "<math><mo>-</mo><mn>20</mn><mtext>&#160;%</mtext></math>",
     "wrong": [
       "<math><mo>-</mo><mn>25</mn><mtext>&#160;%</mtext></math>",
@@ -371,7 +371,7 @@
   },
   {
     "id": "maths-2de-info-0035",
-    "question": "Quel est le coefficient multiplicateur associé à une diminution de <math><mn>0,5</mn><mtext>&#160;%</mtext></math> ?",
+    "question": "Quel est le coefficient multiplicateur associé à une diminution de <math><mn>0,5</mn><mtext>&#160;%</mtext></math>\u00a0?",
     "right": "<math><mn>0,995</mn></math>",
     "wrong": [
       "<math><mn>0,95</mn></math>",
@@ -382,7 +382,7 @@
   },
   {
     "id": "maths-2de-info-0036",
-    "question": "Sur <math><mn>250</mn></math> candidats à un examen, <math><mn>215</mn></math> sont reçus. Quel est le taux de réussite ?",
+    "question": "Sur <math><mn>250</mn></math> candidats à un examen, <math><mn>215</mn></math> sont reçus. Quel est le taux de réussite\u00a0?",
     "right": "<math><mn>86</mn><mtext>&#160;%</mtext></math>",
     "wrong": [
       "<math><mn>82</mn><mtext>&#160;%</mtext></math>",
@@ -393,40 +393,40 @@
   },
   {
     "id": "maths-2de-info-0037",
-    "question": "Dans un magasin, un article à <math><mn>60</mn><mtext>&#160;€</mtext></math> est soldé à <math><mo>-</mo><mn>30</mn><mtext>&#160;%</mtext></math>, puis bénéficie en caisse d'une remise supplémentaire de <math><mn>10</mn><mtext>&#160;%</mtext></math> sur le prix soldé. Combien paie le client ?",
+    "question": "Dans un magasin, un article à <math><mn>60</mn><mtext>&#160;€</mtext></math> est soldé à <math><mo>-</mo><mn>30</mn><mtext>&#160;%</mtext></math>, puis bénéficie en caisse d'une remise supplémentaire de <math><mn>10</mn><mtext>&#160;%</mtext></math> sur le prix soldé. Combien paie le client\u00a0?",
     "right": "<math><mn>37,80</mn><mtext>&#160;€</mtext></math>",
     "wrong": [
       "<math><mn>36</mn><mtext>&#160;€</mtext></math>",
       "<math><mn>40</mn><mtext>&#160;€</mtext></math>",
       "<math><mn>38,20</mn><mtext>&#160;€</mtext></math>"
     ],
-    "comment": "<math><mn>60</mn><mo>&#x00D7;</mo><mn>0,70</mn><mo>&#x00D7;</mo><mn>0,90</mn><mo>=</mo><mn>60</mn><mo>&#x00D7;</mo><mn>0,63</mn><mo>=</mo><mn>37,80</mn><mtext>&#x2009;€</mtext></math>."
+    "comment": "<math><mn>60</mn><mo>×</mo><mn>0,70</mn><mo>×</mo><mn>0,90</mn><mo>=</mo><mn>60</mn><mo>×</mo><mn>0,63</mn><mo>=</mo><mn>37,80</mn><mtext>&#x2009;€</mtext></math>."
   },
   {
     "id": "maths-2de-info-0038",
-    "question": "Un salaire augmente de <math><mn>4</mn><mtext>&#160;%</mtext></math> la première année et de <math><mn>5</mn><mtext>&#160;%</mtext></math> la deuxième année. Quel est le taux d'évolution global sur ces deux années ?",
+    "question": "Un salaire augmente de <math><mn>4</mn><mtext>&#160;%</mtext></math> la première année et de <math><mn>5</mn><mtext>&#160;%</mtext></math> la deuxième année. Quel est le taux d'évolution global sur ces deux années\u00a0?",
     "right": "<math><mo>+</mo><mn>9,2</mn><mtext>&#160;%</mtext></math>",
     "wrong": [
       "<math><mo>+</mo><mn>9</mn><mtext>&#160;%</mtext></math>",
       "<math><mo>+</mo><mn>20</mn><mtext>&#160;%</mtext></math>",
       "<math><mo>+</mo><mn>9,02</mn><mtext>&#160;%</mtext></math>"
     ],
-    "comment": "<math><mn>1,04</mn><mo>&#x00D7;</mo><mn>1,05</mn><mo>=</mo><mn>1,092</mn></math>, soit <math><mo>+</mo><mn>9,2</mn><mo>%</mo></math>."
+    "comment": "<math><mn>1,04</mn><mo>×</mo><mn>1,05</mn><mo>=</mo><mn>1,092</mn></math>, soit <math><mo>+</mo><mn>9,2</mn><mo>%</mo></math>."
   },
   {
     "id": "maths-2de-info-0039",
-    "question": "Le volume d'un glacier diminue de <math><mn>20</mn><mtext>&#160;%</mtext></math> en dix ans, puis encore de <math><mn>25</mn><mtext>&#160;%</mtext></math> les dix années suivantes. Quel est le taux d'évolution global sur les vingt ans ?",
+    "question": "Le volume d'un glacier diminue de <math><mn>20</mn><mtext>&#160;%</mtext></math> en dix ans, puis encore de <math><mn>25</mn><mtext>&#160;%</mtext></math> les dix années suivantes. Quel est le taux d'évolution global sur les vingt ans\u00a0?",
     "right": "<math><mo>-</mo><mn>40</mn><mtext>&#160;%</mtext></math>",
     "wrong": [
       "<math><mo>-</mo><mn>45</mn><mtext>&#160;%</mtext></math>",
       "<math><mo>-</mo><mn>50</mn><mtext>&#160;%</mtext></math>",
       "<math><mo>-</mo><mn>35</mn><mtext>&#160;%</mtext></math>"
     ],
-    "comment": "<math><mn>0,80</mn><mo>&#x00D7;</mo><mn>0,75</mn><mo>=</mo><mn>0,60</mn></math>, ce qui représente une baisse de <math><mn>40</mn><mo>%</mo></math>."
+    "comment": "<math><mn>0,80</mn><mo>×</mo><mn>0,75</mn><mo>=</mo><mn>0,60</mn></math>, ce qui représente une baisse de <math><mn>40</mn><mo>%</mo></math>."
   },
   {
     "id": "maths-2de-info-0040",
-    "question": "Une grandeur est multipliée par <math><mn>0,04</mn></math>. Quel est le taux d'évolution correspondant ?",
+    "question": "Une grandeur est multipliée par <math><mn>0,04</mn></math>. Quel est le taux d'évolution correspondant\u00a0?",
     "right": "<math><mo>-</mo><mn>96</mn><mtext>&#160;%</mtext></math>",
     "wrong": [
       "<math><mo>-</mo><mn>4</mn><mtext>&#160;%</mtext></math>",
@@ -437,7 +437,7 @@
   },
   {
     "id": "maths-2de-info-0041",
-    "question": "Si une quantité augmente de <math><mn>300</mn><mtext>&#160;%</mtext></math>, par combien est-elle multipliée ?",
+    "question": "Si une quantité augmente de <math><mn>300</mn><mtext>&#160;%</mtext></math>, par combien est-elle multipliée\u00a0?",
     "right": "Par <math><mn>4</mn></math>",
     "wrong": [
       "Par <math><mn>3</mn></math>",
@@ -448,18 +448,18 @@
   },
   {
     "id": "maths-2de-info-0042",
-    "question": "Un prix HT de <math><mn>200</mn><mtext>&#160;€</mtext></math> est soumis à une TVA de <math><mn>20</mn><mtext>&#160;%</mtext></math>. Quel est le prix TTC ?",
+    "question": "Un prix HT de <math><mn>200</mn><mtext>&#160;€</mtext></math> est soumis à une TVA de <math><mn>20</mn><mtext>&#160;%</mtext></math>. Quel est le prix TTC\u00a0?",
     "right": "<math><mn>240</mn><mtext>&#160;€</mtext></math>",
     "wrong": [
       "<math><mn>220</mn><mtext>&#160;€</mtext></math>",
       "<math><mn>250</mn><mtext>&#160;€</mtext></math>",
       "<math><mn>160</mn><mtext>&#160;€</mtext></math>"
     ],
-    "comment": "<math><mn>200</mn><mo>&#x00D7;</mo><mn>1,20</mn><mo>=</mo><mn>240</mn><mtext>&#x2009;€</mtext></math>."
+    "comment": "<math><mn>200</mn><mo>×</mo><mn>1,20</mn><mo>=</mo><mn>240</mn><mtext>&#x2009;€</mtext></math>."
   },
   {
     "id": "maths-2de-info-0043",
-    "question": "Un prix TTC avec une TVA à <math><mn>20</mn><mtext>&#160;%</mtext></math> est de <math><mn>360</mn><mtext>&#160;€</mtext></math>. Quel est le prix HT correspondant ?",
+    "question": "Un prix TTC avec une TVA à <math><mn>20</mn><mtext>&#160;%</mtext></math> est de <math><mn>360</mn><mtext>&#160;€</mtext></math>. Quel est le prix HT correspondant\u00a0?",
     "right": "<math><mn>300</mn><mtext>&#160;€</mtext></math>",
     "wrong": [
       "<math><mn>288</mn><mtext>&#160;€</mtext></math>",
@@ -470,29 +470,29 @@
   },
   {
     "id": "maths-2de-info-0044",
-    "question": "Dans une bibliothèque, <math><mn>40</mn><mtext>&#160;%</mtext></math> des livres sont des romans, et <math><mn>15</mn><mtext>&#160;%</mtext></math> des romans sont des romans policiers. Quelle proportion de l'ensemble des livres représentent les romans policiers ?",
+    "question": "Dans une bibliothèque, <math><mn>40</mn><mtext>&#160;%</mtext></math> des livres sont des romans, et <math><mn>15</mn><mtext>&#160;%</mtext></math> des romans sont des romans policiers. Quelle proportion de l'ensemble des livres représentent les romans policiers\u00a0?",
     "right": "<math><mn>6</mn><mtext>&#160;%</mtext></math>",
     "wrong": [
       "<math><mn>55</mn><mtext>&#160;%</mtext></math>",
       "<math><mn>25</mn><mtext>&#160;%</mtext></math>",
       "<math><mn>37,5</mn><mtext>&#160;%</mtext></math>"
     ],
-    "comment": "<math><mn>0,40</mn><mo>&#x00D7;</mo><mn>0,15</mn><mo>=</mo><mn>0,06</mn></math>, soit <math><mn>6</mn><mo>%</mo></math>."
+    "comment": "<math><mn>0,40</mn><mo>×</mo><mn>0,15</mn><mo>=</mo><mn>0,06</mn></math>, soit <math><mn>6</mn><mo>%</mo></math>."
   },
   {
     "id": "maths-2de-info-0045",
-    "question": "Une grandeur subit une hausse de <math><mn>50</mn><mtext>&#160;%</mtext></math> puis une baisse de <math><mn>20</mn><mtext>&#160;%</mtext></math>. Quel est le coefficient multiplicateur global ?",
+    "question": "Une grandeur subit une hausse de <math><mn>50</mn><mtext>&#160;%</mtext></math> puis une baisse de <math><mn>20</mn><mtext>&#160;%</mtext></math>. Quel est le coefficient multiplicateur global\u00a0?",
     "right": "<math><mn>1,2</mn></math>",
     "wrong": [
       "<math><mn>1,3</mn></math>",
       "<math><mn>0,3</mn></math>",
       "<math><mn>1,7</mn></math>"
     ],
-    "comment": "<math><mn>1,50</mn><mo>&#x00D7;</mo><mn>0,80</mn><mo>=</mo><mn>1,20</mn></math>."
+    "comment": "<math><mn>1,50</mn><mo>×</mo><mn>0,80</mn><mo>=</mo><mn>1,20</mn></math>."
   },
   {
     "id": "maths-2de-info-0046",
-    "question": "Une quantité diminue de <math><mn>75</mn><mtext>&#160;%</mtext></math>. Par combien faut-il la multiplier pour retrouver sa valeur initiale ?",
+    "question": "Une quantité diminue de <math><mn>75</mn><mtext>&#160;%</mtext></math>. Par combien faut-il la multiplier pour retrouver sa valeur initiale\u00a0?",
     "right": "Par <math><mn>4</mn></math>",
     "wrong": [
       "Par <math><mn>1,75</mn></math>",
@@ -503,7 +503,7 @@
   },
   {
     "id": "maths-2de-info-0047",
-    "question": "Le prix d'un billet de train passe de <math><mn>80</mn><mtext>&#160;€</mtext></math> à <math><mn>68</mn><mtext>&#160;€</mtext></math>. Quel est le taux d'évolution ?",
+    "question": "Le prix d'un billet de train passe de <math><mn>80</mn><mtext>&#160;€</mtext></math> à <math><mn>68</mn><mtext>&#160;€</mtext></math>. Quel est le taux d'évolution\u00a0?",
     "right": "<math><mo>-</mo><mn>15</mn><mtext>&#160;%</mtext></math>",
     "wrong": [
       "<math><mo>-</mo><mn>12</mn><mtext>&#160;%</mtext></math>",
@@ -514,7 +514,7 @@
   },
   {
     "id": "maths-2de-info-0048",
-    "question": "En <math><mn>2024</mn></math>, un club comptait <math><mn>200</mn></math> membres. En <math><mn>2025</mn></math>, il en compte <math><mn>230</mn></math>. En <math><mn>2026</mn></math>, il en compte <math><mn>207</mn></math>. Quel est le taux d'évolution entre <math><mn>2025</mn></math> et <math><mn>2026</mn></math> ?",
+    "question": "En <math><mn>2024</mn></math>, un club comptait <math><mn>200</mn></math> membres. En <math><mn>2025</mn></math>, il en compte <math><mn>230</mn></math>. En <math><mn>2026</mn></math>, il en compte <math><mn>207</mn></math>. Quel est le taux d'évolution entre <math><mn>2025</mn></math> et <math><mn>2026</mn></math>\u00a0?",
     "right": "<math><mo>-</mo><mn>10</mn><mtext>&#160;%</mtext></math>",
     "wrong": [
       "<math><mo>+</mo><mn>3,5</mn><mtext>&#160;%</mtext></math>",
@@ -525,7 +525,7 @@
   },
   {
     "id": "maths-2de-info-0049",
-    "question": "Si <math><mi>c</mi></math> est le coefficient multiplicateur d'une évolution, comment obtient-on le coefficient multiplicateur <math><mi>c'</mi></math> de l'évolution réciproque ?",
+    "question": "Si <math><mi>c</mi></math> est le coefficient multiplicateur d'une évolution, comment obtient-on le coefficient multiplicateur <math><mi>c'</mi></math> de l'évolution réciproque\u00a0?",
     "right": "<math><mi>c'</mi><mo>=</mo><mfrac><mn>1</mn><mi>c</mi></mfrac></math>",
     "wrong": [
       "<math><mi>c'</mi><mo>=</mo><mo>-</mo><mi>c</mi></math>",
@@ -536,13 +536,13 @@
   },
   {
     "id": "maths-2de-info-0050",
-    "question": "Dans un lycée, <math><mn>52</mn><mtext>&#160;%</mtext></math> des élèves sont des filles et <math><mn>40</mn><mtext>&#160;%</mtext></math> des élèves sont demi-pensionnaires. Peut-on affirmer que <math><mn>20,8</mn><mtext>&#160;%</mtext></math> des élèves sont des filles demi-pensionnaires ?",
+    "question": "Dans un lycée, <math><mn>52</mn><mtext>&#160;%</mtext></math> des élèves sont des filles et <math><mn>40</mn><mtext>&#160;%</mtext></math> des élèves sont demi-pensionnaires. Peut-on affirmer que <math><mn>20,8</mn><mtext>&#160;%</mtext></math> des élèves sont des filles demi-pensionnaires\u00a0?",
     "right": "Non, car on ignore la proportion de demi-pensionnaires parmi les filles",
     "wrong": [
       "Oui, en multipliant 0,52 par 0,40",
       "Oui, car les deux événements sont toujours indépendants",
       "Non, car il faut additionner 52 % et 40 %"
     ],
-    "comment": "La règle <math><mi>p</mi><mo>=</mo><msub><mi>p</mi><mn>1</mn></msub><mo>&#x00D7;</mo><msub><mi>p</mi><mn>2</mn></msub></math> s'applique uniquement lorsque le second pourcentage porte sur la sous-population du premier."
+    "comment": "La règle <math><mi>p</mi><mo>=</mo><msub><mi>p</mi><mn>1</mn></msub><mo>×</mo><msub><mi>p</mi><mn>2</mn></msub></math> s'applique uniquement lorsque le second pourcentage porte sur la sous-population du premier."
   }
 ]

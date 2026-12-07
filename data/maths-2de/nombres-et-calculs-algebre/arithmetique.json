@@ -2,24 +2,24 @@
   {
     "id": "maths-2nde-arithmetique-0001",
     "question": "Soient <math><mi>a</mi></math> et <math><mi>b</mi></math> deux entiers relatifs. Que signifie que <math><mi>b</mi></math> est un diviseur de <math><mi>a</mi></math>\u00a0?",
-    "right": "Il existe un entier relatif <math><mi>k</mi><mo>&#x2208;</mo><mi>&#x2124;</mi></math> tel que <math><mi>a</mi><mo>=</mo><mi>b</mi><mi>k</mi></math>",
+    "right": "Il existe un entier relatif <math><mi>k</mi><mo>∈</mo><mi>ℤ</mi></math> tel que <math><mi>a</mi><mo>=</mo><mi>b</mi><mi>k</mi></math>",
     "wrong": [
-      "Il existe un entier relatif <math><mi>k</mi><mo>&#x2208;</mo><mi>&#x2124;</mi></math> tel que <math><mi>b</mi><mo>=</mo><mi>a</mi><mi>k</mi></math>",
-      "Il existe un nombre réel <math><mi>k</mi><mo>&#x2208;</mo><mi>&#x211D;</mi></math> tel que <math><mi>a</mi><mo>=</mo><mi>b</mi><mi>k</mi></math>",
+      "Il existe un entier relatif <math><mi>k</mi><mo>∈</mo><mi>ℤ</mi></math> tel que <math><mi>b</mi><mo>=</mo><mi>a</mi><mi>k</mi></math>",
+      "Il existe un nombre réel <math><mi>k</mi><mo>∈</mo><mi>ℝ</mi></math> tel que <math><mi>a</mi><mo>=</mo><mi>b</mi><mi>k</mi></math>",
       "Le quotient <math><mfrac><mi>b</mi><mi>a</mi></mfrac></math> est un nombre décimal"
     ],
-    "comment": "Dire que <math><mi>b</mi></math> divise <math><mi>a</mi></math> signifie que <math><mi>a</mi></math> est un multiple entier de <math><mi>b</mi></math> : <math><mi>a</mi><mo>=</mo><mi>b</mi><mi>k</mi></math> avec <math><mi>k</mi><mo>&#x2208;</mo><mi>&#x2124;</mi></math>."
+    "comment": "Dire que <math><mi>b</mi></math> divise <math><mi>a</mi></math> signifie que <math><mi>a</mi></math> est un multiple entier de <math><mi>b</mi></math> : <math><mi>a</mi><mo>=</mo><mi>b</mi><mi>k</mi></math> avec <math><mi>k</mi><mo>∈</mo><mi>ℤ</mi></math>."
   },
   {
     "id": "maths-2nde-arithmetique-0002",
-    "question": "Quelle affirmation est vraie concernant le nombre <math><mn>0</mn></math> et la divisibilité dans <math><mi>&#x2124;</mi></math>\u00a0?",
+    "question": "Quelle affirmation est vraie concernant le nombre <math><mn>0</mn></math> et la divisibilité dans <math><mi>ℤ</mi></math>\u00a0?",
     "right": "<math><mn>0</mn></math> est un multiple de tout entier relatif, mais ne divise aucun entier",
     "wrong": [
       "<math><mn>0</mn></math> divise tous les entiers relatifs",
-      "<math><mn>0</mn></math> n'a aucun diviseur dans <math><mi>&#x2124;</mi></math>",
+      "<math><mn>0</mn></math> n'a aucun diviseur dans <math><mi>ℤ</mi></math>",
       "<math><mn>0</mn></math> divise uniquement <math><mn>0</mn></math>"
     ],
-    "comment": "On a <math><mn>0</mn><mo>=</mo><mi>b</mi><mo>&#x00D7;</mo><mn>0</mn></math> pour tout <math><mi>b</mi></math>, donc <math><mn>0</mn></math> est multiple de tous les entiers ; en revanche, on ne peut jamais diviser par <math><mn>0</mn></math>."
+    "comment": "On a <math><mn>0</mn><mo>=</mo><mi>b</mi><mo>×</mo><mn>0</mn></math> pour tout <math><mi>b</mi></math>, donc <math><mn>0</mn></math> est multiple de tous les entiers ; en revanche, on ne peut jamais diviser par <math><mn>0</mn></math>."
   },
   {
     "id": "maths-2nde-arithmetique-0003",
@@ -30,18 +30,18 @@
       "<math><mn>2</mn></math>",
       "Aucun entier ne divise tous les autres"
     ],
-    "comment": "Pour tout entier <math><mi>a</mi></math>, on peut écrire <math><mi>a</mi><mo>=</mo><mn>1</mn><mo>&#x00D7;</mo><mi>a</mi></math> : <math><mn>1</mn></math> est donc un diviseur universel."
+    "comment": "Pour tout entier <math><mi>a</mi></math>, on peut écrire <math><mi>a</mi><mo>=</mo><mn>1</mn><mo>×</mo><mi>a</mi></math> : <math><mn>1</mn></math> est donc un diviseur universel."
   },
   {
     "id": "maths-2nde-arithmetique-0004",
     "question": "Si un entier <math><mi>d</mi></math> divise deux entiers <math><mi>a</mi></math> et <math><mi>b</mi></math>, quelle affirmation est toujours vraie\u00a0?",
     "right": "<math><mi>d</mi></math> divise <math><mi>a</mi><mo>+</mo><mi>b</mi></math> et <math><mi>a</mi><mo>-</mo><mi>b</mi></math>",
     "wrong": [
-      "<math><mi>d</mi></math> divise uniquement <math><mi>a</mi><mo>&#x00D7;</mo><mi>b</mi></math>, pas <math><mi>a</mi><mo>+</mo><mi>b</mi></math>",
+      "<math><mi>d</mi></math> divise uniquement <math><mi>a</mi><mo>×</mo><mi>b</mi></math>, pas <math><mi>a</mi><mo>+</mo><mi>b</mi></math>",
       "<math><mi>a</mi><mo>+</mo><mi>b</mi></math> divise <math><mi>d</mi></math>",
       "<math><mi>d</mi></math> divise <math><mfrac><mi>a</mi><mi>b</mi></mfrac></math>"
     ],
-    "comment": "Si <math><mi>a</mi><mo>=</mo><mi>d</mi><mi>k</mi></math> et <math><mi>b</mi><mo>=</mo><mi>d</mi><msup><mi>k</mi><mo>'</mo></msup></math>, alors <math><mi>a</mi><mo>&#x00B1;</mo><mi>b</mi><mo>=</mo><mi>d</mi><mo>(</mo><mi>k</mi><mo>&#x00B1;</mo><msup><mi>k</mi><mo>'</mo></msup><mo>)</mo></math>, qui est encore un multiple de <math><mi>d</mi></math>."
+    "comment": "Si <math><mi>a</mi><mo>=</mo><mi>d</mi><mi>k</mi></math> et <math><mi>b</mi><mo>=</mo><mi>d</mi><msup><mi>k</mi><mo>'</mo></msup></math>, alors <math><mi>a</mi><mo>±</mo><mi>b</mi><mo>=</mo><mi>d</mi><mo>(</mo><mi>k</mi><mo>±</mo><msup><mi>k</mi><mo>'</mo></msup><mo>)</mo></math>, qui est encore un multiple de <math><mi>d</mi></math>."
   },
   {
     "id": "maths-2nde-arithmetique-0005",
@@ -52,7 +52,7 @@
       "<math><mn>2</mn><mo>;</mo><mn>3</mn><mo>;</mo><mn>4</mn><mo>;</mo><mn>6</mn><mo>;</mo><mn>9</mn><mo>;</mo><mn>12</mn><mo>;</mo><mn>18</mn></math>",
       "<math><mn>1</mn><mo>;</mo><mn>2</mn><mo>;</mo><mn>3</mn><mo>;</mo><mn>6</mn><mo>;</mo><mn>9</mn><mo>;</mo><mn>12</mn><mo>;</mo><mn>18</mn><mo>;</mo><mn>36</mn></math>"
     ],
-    "comment": "On regroupe les paires de produit égal à <math><mn>36</mn></math> : <math><mn>1</mn><mo>&#x00D7;</mo><mn>36</mn></math>, <math><mn>2</mn><mo>&#x00D7;</mo><mn>18</mn></math>, <math><mn>3</mn><mo>&#x00D7;</mo><mn>12</mn></math>, <math><mn>4</mn><mo>&#x00D7;</mo><mn>9</mn></math> et <math><mn>6</mn><mo>&#x00D7;</mo><mn>6</mn></math>."
+    "comment": "On regroupe les paires de produit égal à <math><mn>36</mn></math> : <math><mn>1</mn><mo>×</mo><mn>36</mn></math>, <math><mn>2</mn><mo>×</mo><mn>18</mn></math>, <math><mn>3</mn><mo>×</mo><mn>12</mn></math>, <math><mn>4</mn><mo>×</mo><mn>9</mn></math> et <math><mn>6</mn><mo>×</mo><mn>6</mn></math>."
   },
   {
     "id": "maths-2nde-arithmetique-0006",
@@ -123,11 +123,11 @@
   {
     "id": "maths-2nde-arithmetique-0012",
     "question": "Dans la division euclidienne d'un entier naturel <math><mi>a</mi></math> par un entier naturel non nul <math><mi>b</mi></math>, quelle relation lie le dividende <math><mi>a</mi></math>, le diviseur <math><mi>b</mi></math>, le quotient <math><mi>q</mi></math> et le reste <math><mi>r</mi></math>\u00a0?",
-    "right": "<math><mi>a</mi><mo>=</mo><mi>b</mi><mi>q</mi><mo>+</mo><mi>r</mi></math> avec <math><mn>0</mn><mo>&#x2264;</mo><mi>r</mi><mo>&lt;</mo><mi>b</mi></math>",
+    "right": "<math><mi>a</mi><mo>=</mo><mi>b</mi><mi>q</mi><mo>+</mo><mi>r</mi></math> avec <math><mn>0</mn><mo>≤</mo><mi>r</mi><mo>&lt;</mo><mi>b</mi></math>",
     "wrong": [
-      "<math><mi>a</mi><mo>=</mo><mi>b</mi><mi>q</mi><mo>+</mo><mi>r</mi></math> avec <math><mn>0</mn><mo>&lt;</mo><mi>r</mi><mo>&#x2264;</mo><mi>b</mi></math>",
-      "<math><mi>b</mi><mo>=</mo><mi>a</mi><mi>q</mi><mo>+</mo><mi>r</mi></math> avec <math><mn>0</mn><mo>&#x2264;</mo><mi>r</mi><mo>&lt;</mo><mi>a</mi></math>",
-      "<math><mi>a</mi><mo>=</mo><mi>b</mi><mi>q</mi><mo>+</mo><mi>r</mi></math> avec <math><mn>0</mn><mo>&#x2264;</mo><mi>r</mi><mo>&lt;</mo><mi>q</mi></math>"
+      "<math><mi>a</mi><mo>=</mo><mi>b</mi><mi>q</mi><mo>+</mo><mi>r</mi></math> avec <math><mn>0</mn><mo>&lt;</mo><mi>r</mi><mo>≤</mo><mi>b</mi></math>",
+      "<math><mi>b</mi><mo>=</mo><mi>a</mi><mi>q</mi><mo>+</mo><mi>r</mi></math> avec <math><mn>0</mn><mo>≤</mo><mi>r</mi><mo>&lt;</mo><mi>a</mi></math>",
+      "<math><mi>a</mi><mo>=</mo><mi>b</mi><mi>q</mi><mo>+</mo><mi>r</mi></math> avec <math><mn>0</mn><mo>≤</mo><mi>r</mi><mo>&lt;</mo><mi>q</mi></math>"
     ],
     "comment": "Dans une division euclidienne, le reste <math><mi>r</mi></math> est un entier positif ou nul strictement inférieur au diviseur <math><mi>b</mi></math>."
   },
@@ -140,11 +140,11 @@
       "<math><mi>q</mi><mo>=</mo><mn>13</mn></math> et <math><mi>r</mi><mo>=</mo><mn>11</mn></math>",
       "<math><mi>q</mi><mo>=</mo><mn>14</mn></math> et <math><mi>r</mi><mo>=</mo><mo>-</mo><mn>11</mn></math>"
     ],
-    "comment": "On a <math><mn>157</mn><mo>=</mo><mn>12</mn><mo>&#x00D7;</mo><mn>13</mn><mo>+</mo><mn>1</mn></math> avec <math><mn>0</mn><mo>&#x2264;</mo><mn>1</mn><mo>&lt;</mo><mn>12</mn></math>."
+    "comment": "On a <math><mn>157</mn><mo>=</mo><mn>12</mn><mo>×</mo><mn>13</mn><mo>+</mo><mn>1</mn></math> avec <math><mn>0</mn><mo>≤</mo><mn>1</mn><mo>&lt;</mo><mn>12</mn></math>."
   },
   {
     "id": "maths-2nde-arithmetique-0014",
-    "question": "On écrit l'égalité <math><mn>95</mn><mo>=</mo><mn>8</mn><mo>&#x00D7;</mo><mn>11</mn><mo>+</mo><mn>7</mn></math>. De quelle division euclidienne s'agit-il\u00a0?",
+    "question": "On écrit l'égalité <math><mn>95</mn><mo>=</mo><mn>8</mn><mo>×</mo><mn>11</mn><mo>+</mo><mn>7</mn></math>. De quelle division euclidienne s'agit-il\u00a0?",
     "right": "Uniquement celle de <math><mn>95</mn></math> par <math><mn>8</mn></math> (car <math><mn>7</mn><mo>&lt;</mo><mn>8</mn></math>)",
     "wrong": [
       "Uniquement celle de <math><mn>95</mn></math> par <math><mn>11</mn></math>",
@@ -156,13 +156,13 @@
   {
     "id": "maths-2nde-arithmetique-0015",
     "question": "Quelle égalité traduit la division euclidienne de <math><mn>230</mn></math> par <math><mn>17</mn></math>\u00a0?",
-    "right": "<math><mn>230</mn><mo>=</mo><mn>17</mn><mo>&#x00D7;</mo><mn>13</mn><mo>+</mo><mn>9</mn></math>",
+    "right": "<math><mn>230</mn><mo>=</mo><mn>17</mn><mo>×</mo><mn>13</mn><mo>+</mo><mn>9</mn></math>",
     "wrong": [
-      "<math><mn>230</mn><mo>=</mo><mn>17</mn><mo>&#x00D7;</mo><mn>12</mn><mo>+</mo><mn>26</mn></math>",
-      "<math><mn>230</mn><mo>=</mo><mn>17</mn><mo>&#x00D7;</mo><mn>14</mn><mo>-</mo><mn>8</mn></math>",
-      "<math><mn>230</mn><mo>=</mo><mn>17</mn><mo>&#x00D7;</mo><mn>13</mn><mo>+</mo><mn>19</mn></math>"
+      "<math><mn>230</mn><mo>=</mo><mn>17</mn><mo>×</mo><mn>12</mn><mo>+</mo><mn>26</mn></math>",
+      "<math><mn>230</mn><mo>=</mo><mn>17</mn><mo>×</mo><mn>14</mn><mo>-</mo><mn>8</mn></math>",
+      "<math><mn>230</mn><mo>=</mo><mn>17</mn><mo>×</mo><mn>13</mn><mo>+</mo><mn>19</mn></math>"
     ],
-    "comment": "Comme <math><mn>17</mn><mo>&#x00D7;</mo><mn>13</mn><mo>=</mo><mn>221</mn></math>, il reste <math><mn>230</mn><mo>-</mo><mn>221</mn><mo>=</mo><mn>9</mn></math>, qui vérifie bien <math><mn>0</mn><mo>&#x2264;</mo><mn>9</mn><mo>&lt;</mo><mn>17</mn></math>."
+    "comment": "Comme <math><mn>17</mn><mo>×</mo><mn>13</mn><mo>=</mo><mn>221</mn></math>, il reste <math><mn>230</mn><mo>-</mo><mn>221</mn><mo>=</mo><mn>9</mn></math>, qui vérifie bien <math><mn>0</mn><mo>≤</mo><mn>9</mn><mo>&lt;</mo><mn>17</mn></math>."
   },
   {
     "id": "maths-2nde-arithmetique-0016",
@@ -189,24 +189,24 @@
   {
     "id": "maths-2nde-arithmetique-0018",
     "question": "Quelle est l'écriture générale d'un nombre entier pair\u00a0?",
-    "right": "<math><mn>2</mn><mi>k</mi></math> avec <math><mi>k</mi><mo>&#x2208;</mo><mi>&#x2124;</mi></math>",
+    "right": "<math><mn>2</mn><mi>k</mi></math> avec <math><mi>k</mi><mo>∈</mo><mi>ℤ</mi></math>",
     "wrong": [
-      "<math><mn>2</mn><mi>k</mi><mo>+</mo><mn>1</mn></math> avec <math><mi>k</mi><mo>&#x2208;</mo><mi>&#x2124;</mi></math>",
-      "<math><mi>k</mi><mo>+</mo><mn>2</mn></math> avec <math><mi>k</mi><mo>&#x2208;</mo><mi>&#x2124;</mi></math>",
-      "<math><msup><mi>k</mi><mn>2</mn></msup></math> avec <math><mi>k</mi><mo>&#x2208;</mo><mi>&#x2124;</mi></math>"
+      "<math><mn>2</mn><mi>k</mi><mo>+</mo><mn>1</mn></math> avec <math><mi>k</mi><mo>∈</mo><mi>ℤ</mi></math>",
+      "<math><mi>k</mi><mo>+</mo><mn>2</mn></math> avec <math><mi>k</mi><mo>∈</mo><mi>ℤ</mi></math>",
+      "<math><msup><mi>k</mi><mn>2</mn></msup></math> avec <math><mi>k</mi><mo>∈</mo><mi>ℤ</mi></math>"
     ],
-    "comment": "Un entier pair est un multiple de <math><mn>2</mn></math>, donc il s'écrit <math><mn>2</mn><mi>k</mi></math> avec <math><mi>k</mi><mo>&#x2208;</mo><mi>&#x2124;</mi></math>."
+    "comment": "Un entier pair est un multiple de <math><mn>2</mn></math>, donc il s'écrit <math><mn>2</mn><mi>k</mi></math> avec <math><mi>k</mi><mo>∈</mo><mi>ℤ</mi></math>."
   },
   {
     "id": "maths-2nde-arithmetique-0019",
     "question": "Quelle est l'écriture générale d'un nombre entier impair\u00a0?",
-    "right": "<math><mn>2</mn><mi>k</mi><mo>+</mo><mn>1</mn></math> avec <math><mi>k</mi><mo>&#x2208;</mo><mi>&#x2124;</mi></math>",
+    "right": "<math><mn>2</mn><mi>k</mi><mo>+</mo><mn>1</mn></math> avec <math><mi>k</mi><mo>∈</mo><mi>ℤ</mi></math>",
     "wrong": [
-      "<math><mn>2</mn><mi>k</mi></math> avec <math><mi>k</mi><mo>&#x2208;</mo><mi>&#x2124;</mi></math>",
-      "<math><mn>3</mn><mi>k</mi></math> avec <math><mi>k</mi><mo>&#x2208;</mo><mi>&#x2124;</mi></math>",
-      "<math><mi>k</mi><mo>+</mo><mn>1</mn></math> avec <math><mi>k</mi><mo>&#x2208;</mo><mi>&#x2124;</mi></math>"
+      "<math><mn>2</mn><mi>k</mi></math> avec <math><mi>k</mi><mo>∈</mo><mi>ℤ</mi></math>",
+      "<math><mn>3</mn><mi>k</mi></math> avec <math><mi>k</mi><mo>∈</mo><mi>ℤ</mi></math>",
+      "<math><mi>k</mi><mo>+</mo><mn>1</mn></math> avec <math><mi>k</mi><mo>∈</mo><mi>ℤ</mi></math>"
     ],
-    "comment": "Un entier impair vaut <math><mn>1</mn></math> de plus qu'un entier pair : <math><mn>2</mn><mi>k</mi><mo>+</mo><mn>1</mn></math> avec <math><mi>k</mi><mo>&#x2208;</mo><mi>&#x2124;</mi></math>."
+    "comment": "Un entier impair vaut <math><mn>1</mn></math> de plus qu'un entier pair : <math><mn>2</mn><mi>k</mi><mo>+</mo><mn>1</mn></math> avec <math><mi>k</mi><mo>∈</mo><mi>ℤ</mi></math>."
   },
   {
     "id": "maths-2nde-arithmetique-0020",
@@ -294,7 +294,7 @@
       "<math><mn>57</mn></math>",
       "<math><mn>91</mn></math>"
     ],
-    "comment": "<math><mn>51</mn><mo>=</mo><mn>3</mn><mo>&#x00D7;</mo><mn>17</mn></math>, <math><mn>57</mn><mo>=</mo><mn>3</mn><mo>&#x00D7;</mo><mn>19</mn></math> et <math><mn>91</mn><mo>=</mo><mn>7</mn><mo>&#x00D7;</mo><mn>13</mn></math> ; seul <math><mn>47</mn></math> n'a aucun diviseur autre que <math><mn>1</mn></math> et <math><mn>47</mn></math>."
+    "comment": "<math><mn>51</mn><mo>=</mo><mn>3</mn><mo>×</mo><mn>17</mn></math>, <math><mn>57</mn><mo>=</mo><mn>3</mn><mo>×</mo><mn>19</mn></math> et <math><mn>91</mn><mo>=</mo><mn>7</mn><mo>×</mo><mn>13</mn></math> ; seul <math><mn>47</mn></math> n'a aucun diviseur autre que <math><mn>1</mn></math> et <math><mn>47</mn></math>."
   },
   {
     "id": "maths-2nde-arithmetique-0028",
@@ -305,18 +305,18 @@
       "<math><mn>89</mn></math>",
       "<math><mn>97</mn></math>"
     ],
-    "comment": "La somme des chiffres de <math><mn>87</mn></math> vaut <math><mn>8</mn><mo>+</mo><mn>7</mn><mo>=</mo><mn>15</mn></math>, multiple de <math><mn>3</mn></math> : <math><mn>87</mn><mo>=</mo><mn>3</mn><mo>&#x00D7;</mo><mn>29</mn></math>."
+    "comment": "La somme des chiffres de <math><mn>87</mn></math> vaut <math><mn>8</mn><mo>+</mo><mn>7</mn><mo>=</mo><mn>15</mn></math>, multiple de <math><mn>3</mn></math> : <math><mn>87</mn><mo>=</mo><mn>3</mn><mo>×</mo><mn>29</mn></math>."
   },
   {
     "id": "maths-2nde-arithmetique-0029",
-    "question": "Pour vérifier qu'un entier <math><mi>n</mi><mo>&#x2265;</mo><mn>2</mn></math> est premier, jusqu'à quelle limite suffit-il de tester sa divisibilité par les nombres premiers\u00a0?",
+    "question": "Pour vérifier qu'un entier <math><mi>n</mi><mo>≥</mo><mn>2</mn></math> est premier, jusqu'à quelle limite suffit-il de tester sa divisibilité par les nombres premiers\u00a0?",
     "right": "Jusqu'à <math><msqrt><mi>n</mi></msqrt></math>",
     "wrong": [
       "Jusqu'à <math><mfrac><mi>n</mi><mn>2</mn></mfrac></math>",
       "Jusqu'à <math><mi>n</mi><mo>-</mo><mn>1</mn></math>",
       "Jusqu'à <math><mn>11</mn></math> quel que soit <math><mi>n</mi></math>"
     ],
-    "comment": "Si <math><mi>n</mi><mo>=</mo><mi>u</mi><mi>v</mi></math> avec <math><mi>u</mi><mo>&gt;</mo><msqrt><mi>n</mi></msqrt></math> et <math><mi>v</mi><mo>&gt;</mo><msqrt><mi>n</mi></msqrt></math>, alors <math><mi>u</mi><mi>v</mi><mo>&gt;</mo><mi>n</mi></math> : un facteur premier éventuel est donc toujours <math><mo>&#x2264;</mo><msqrt><mi>n</mi></msqrt></math>."
+    "comment": "Si <math><mi>n</mi><mo>=</mo><mi>u</mi><mi>v</mi></math> avec <math><mi>u</mi><mo>&gt;</mo><msqrt><mi>n</mi></msqrt></math> et <math><mi>v</mi><mo>&gt;</mo><msqrt><mi>n</mi></msqrt></math>, alors <math><mi>u</mi><mi>v</mi><mo>&gt;</mo><mi>n</mi></math> : un facteur premier éventuel est donc toujours <math><mo>≤</mo><msqrt><mi>n</mi></msqrt></math>."
   },
   {
     "id": "maths-2nde-arithmetique-0030",
@@ -327,7 +327,7 @@
       "<math><mn>7</mn></math>",
       "<math><mn>65</mn></math>"
     ],
-    "comment": "Comme <math><msup><mn>11</mn><mn>2</mn></msup><mo>=</mo><mn>121</mn><mo>&#x2264;</mo><mn>131</mn></math> et <math><msup><mn>13</mn><mn>2</mn></msup><mo>=</mo><mn>169</mn><mo>&gt;</mo><mn>131</mn></math>, on s'arrête à <math><mn>11</mn></math>."
+    "comment": "Comme <math><msup><mn>11</mn><mn>2</mn></msup><mo>=</mo><mn>121</mn><mo>≤</mo><mn>131</mn></math> et <math><msup><mn>13</mn><mn>2</mn></msup><mo>=</mo><mn>169</mn><mo>&gt;</mo><mn>131</mn></math>, on s'arrête à <math><mn>11</mn></math>."
   },
   {
     "id": "maths-2nde-arithmetique-0031",
@@ -343,46 +343,46 @@
   {
     "id": "maths-2nde-arithmetique-0032",
     "question": "Quelle est la décomposition en produit de facteurs premiers de <math><mn>60</mn></math>\u00a0?",
-    "right": "<math><msup><mn>2</mn><mn>2</mn></msup><mo>&#x00D7;</mo><mn>3</mn><mo>&#x00D7;</mo><mn>5</mn></math>",
+    "right": "<math><msup><mn>2</mn><mn>2</mn></msup><mo>×</mo><mn>3</mn><mo>×</mo><mn>5</mn></math>",
     "wrong": [
-      "<math><mn>4</mn><mo>&#x00D7;</mo><mn>3</mn><mo>&#x00D7;</mo><mn>5</mn></math>",
-      "<math><mn>2</mn><mo>&#x00D7;</mo><mn>3</mn><mo>&#x00D7;</mo><mn>10</mn></math>",
-      "<math><msup><mn>2</mn><mn>3</mn></msup><mo>&#x00D7;</mo><mn>3</mn><mo>&#x00D7;</mo><mn>5</mn></math>"
+      "<math><mn>4</mn><mo>×</mo><mn>3</mn><mo>×</mo><mn>5</mn></math>",
+      "<math><mn>2</mn><mo>×</mo><mn>3</mn><mo>×</mo><mn>10</mn></math>",
+      "<math><msup><mn>2</mn><mn>3</mn></msup><mo>×</mo><mn>3</mn><mo>×</mo><mn>5</mn></math>"
     ],
-    "comment": "<math><mn>60</mn><mo>=</mo><mn>4</mn><mo>&#x00D7;</mo><mn>15</mn><mo>=</mo><msup><mn>2</mn><mn>2</mn></msup><mo>&#x00D7;</mo><mn>3</mn><mo>&#x00D7;</mo><mn>5</mn></math>, où <math><mn>2</mn></math>, <math><mn>3</mn></math> et <math><mn>5</mn></math> sont premiers."
+    "comment": "<math><mn>60</mn><mo>=</mo><mn>4</mn><mo>×</mo><mn>15</mn><mo>=</mo><msup><mn>2</mn><mn>2</mn></msup><mo>×</mo><mn>3</mn><mo>×</mo><mn>5</mn></math>, où <math><mn>2</mn></math>, <math><mn>3</mn></math> et <math><mn>5</mn></math> sont premiers."
   },
   {
     "id": "maths-2nde-arithmetique-0033",
     "question": "Quelle est la décomposition en produit de facteurs premiers de <math><mn>180</mn></math>\u00a0?",
-    "right": "<math><msup><mn>2</mn><mn>2</mn></msup><mo>&#x00D7;</mo><msup><mn>3</mn><mn>2</mn></msup><mo>&#x00D7;</mo><mn>5</mn></math>",
+    "right": "<math><msup><mn>2</mn><mn>2</mn></msup><mo>×</mo><msup><mn>3</mn><mn>2</mn></msup><mo>×</mo><mn>5</mn></math>",
     "wrong": [
-      "<math><mn>2</mn><mo>&#x00D7;</mo><msup><mn>3</mn><mn>2</mn></msup><mo>&#x00D7;</mo><mn>10</mn></math>",
-      "<math><msup><mn>2</mn><mn>3</mn></msup><mo>&#x00D7;</mo><mn>3</mn><mo>&#x00D7;</mo><mn>5</mn></math>",
-      "<math><msup><mn>2</mn><mn>2</mn></msup><mo>&#x00D7;</mo><mn>9</mn><mo>&#x00D7;</mo><mn>5</mn></math>"
+      "<math><mn>2</mn><mo>×</mo><msup><mn>3</mn><mn>2</mn></msup><mo>×</mo><mn>10</mn></math>",
+      "<math><msup><mn>2</mn><mn>3</mn></msup><mo>×</mo><mn>3</mn><mo>×</mo><mn>5</mn></math>",
+      "<math><msup><mn>2</mn><mn>2</mn></msup><mo>×</mo><mn>9</mn><mo>×</mo><mn>5</mn></math>"
     ],
-    "comment": "<math><mn>180</mn><mo>=</mo><mn>18</mn><mo>&#x00D7;</mo><mn>10</mn><mo>=</mo><mo>(</mo><mn>2</mn><mo>&#x00D7;</mo><msup><mn>3</mn><mn>2</mn></msup><mo>)</mo><mo>&#x00D7;</mo><mo>(</mo><mn>2</mn><mo>&#x00D7;</mo><mn>5</mn><mo>)</mo><mo>=</mo><msup><mn>2</mn><mn>2</mn></msup><mo>&#x00D7;</mo><msup><mn>3</mn><mn>2</mn></msup><mo>&#x00D7;</mo><mn>5</mn></math>."
+    "comment": "<math><mn>180</mn><mo>=</mo><mn>18</mn><mo>×</mo><mn>10</mn><mo>=</mo><mo>(</mo><mn>2</mn><mo>×</mo><msup><mn>3</mn><mn>2</mn></msup><mo>)</mo><mo>×</mo><mo>(</mo><mn>2</mn><mo>×</mo><mn>5</mn><mo>)</mo><mo>=</mo><msup><mn>2</mn><mn>2</mn></msup><mo>×</mo><msup><mn>3</mn><mn>2</mn></msup><mo>×</mo><mn>5</mn></math>."
   },
   {
     "id": "maths-2nde-arithmetique-0034",
     "question": "Quelle est la décomposition en produit de facteurs premiers de <math><mn>504</mn></math>\u00a0?",
-    "right": "<math><msup><mn>2</mn><mn>3</mn></msup><mo>&#x00D7;</mo><msup><mn>3</mn><mn>2</mn></msup><mo>&#x00D7;</mo><mn>7</mn></math>",
+    "right": "<math><msup><mn>2</mn><mn>3</mn></msup><mo>×</mo><msup><mn>3</mn><mn>2</mn></msup><mo>×</mo><mn>7</mn></math>",
     "wrong": [
-      "<math><msup><mn>2</mn><mn>2</mn></msup><mo>&#x00D7;</mo><msup><mn>3</mn><mn>3</mn></msup><mo>&#x00D7;</mo><mn>7</mn></math>",
-      "<math><mn>8</mn><mo>&#x00D7;</mo><mn>9</mn><mo>&#x00D7;</mo><mn>7</mn></math>",
-      "<math><msup><mn>2</mn><mn>3</mn></msup><mo>&#x00D7;</mo><mn>3</mn><mo>&#x00D7;</mo><mn>21</mn></math>"
+      "<math><msup><mn>2</mn><mn>2</mn></msup><mo>×</mo><msup><mn>3</mn><mn>3</mn></msup><mo>×</mo><mn>7</mn></math>",
+      "<math><mn>8</mn><mo>×</mo><mn>9</mn><mo>×</mo><mn>7</mn></math>",
+      "<math><msup><mn>2</mn><mn>3</mn></msup><mo>×</mo><mn>3</mn><mo>×</mo><mn>21</mn></math>"
     ],
-    "comment": "<math><mn>504</mn><mo>=</mo><mn>8</mn><mo>&#x00D7;</mo><mn>63</mn><mo>=</mo><msup><mn>2</mn><mn>3</mn></msup><mo>&#x00D7;</mo><msup><mn>3</mn><mn>2</mn></msup><mo>&#x00D7;</mo><mn>7</mn></math>."
+    "comment": "<math><mn>504</mn><mo>=</mo><mn>8</mn><mo>×</mo><mn>63</mn><mo>=</mo><msup><mn>2</mn><mn>3</mn></msup><mo>×</mo><msup><mn>3</mn><mn>2</mn></msup><mo>×</mo><mn>7</mn></math>."
   },
   {
     "id": "maths-2nde-arithmetique-0035",
-    "question": "À partir de la décomposition <math><mi>n</mi><mo>=</mo><msup><mn>2</mn><mn>3</mn></msup><mo>&#x00D7;</mo><msup><mn>5</mn><mn>2</mn></msup></math>, combien de diviseurs positifs possède l'entier <math><mi>n</mi></math>\u00a0?",
+    "question": "À partir de la décomposition <math><mi>n</mi><mo>=</mo><msup><mn>2</mn><mn>3</mn></msup><mo>×</mo><msup><mn>5</mn><mn>2</mn></msup></math>, combien de diviseurs positifs possède l'entier <math><mi>n</mi></math>\u00a0?",
     "right": "<math><mn>12</mn></math>",
     "wrong": [
       "<math><mn>6</mn></math>",
       "<math><mn>5</mn></math>",
       "<math><mn>10</mn></math>"
     ],
-    "comment": "L'exposant <math><mn>3</mn></math> offre <math><mn>3</mn><mo>+</mo><mn>1</mn><mo>=</mo><mn>4</mn></math> choix et l'exposant <math><mn>2</mn></math> offre <math><mn>2</mn><mo>+</mo><mn>1</mn><mo>=</mo><mn>3</mn></math> choix : <math><mn>4</mn><mo>&#x00D7;</mo><mn>3</mn><mo>=</mo><mn>12</mn></math> diviseurs."
+    "comment": "L'exposant <math><mn>3</mn></math> offre <math><mn>3</mn><mo>+</mo><mn>1</mn><mo>=</mo><mn>4</mn></math> choix et l'exposant <math><mn>2</mn></math> offre <math><mn>2</mn><mo>+</mo><mn>1</mn><mo>=</mo><mn>3</mn></math> choix : <math><mn>4</mn><mo>×</mo><mn>3</mn><mo>=</mo><mn>12</mn></math> diviseurs."
   },
   {
     "id": "maths-2nde-arithmetique-0036",
@@ -393,18 +393,18 @@
       "<math><mfrac><mn>14</mn><mn>21</mn></mfrac></math>",
       "<math><mfrac><mn>3</mn><mn>4</mn></mfrac></math>"
     ],
-    "comment": "On simplifie par <math><mn>42</mn></math> : <math><mn>84</mn><mo>=</mo><mn>42</mn><mo>&#x00D7;</mo><mn>2</mn></math> et <math><mn>126</mn><mo>=</mo><mn>42</mn><mo>&#x00D7;</mo><mn>3</mn></math>, d'où <math><mfrac><mn>2</mn><mn>3</mn></mfrac></math>."
+    "comment": "On simplifie par <math><mn>42</mn></math> : <math><mn>84</mn><mo>=</mo><mn>42</mn><mo>×</mo><mn>2</mn></math> et <math><mn>126</mn><mo>=</mo><mn>42</mn><mo>×</mo><mn>3</mn></math>, d'où <math><mfrac><mn>2</mn><mn>3</mn></mfrac></math>."
   },
   {
     "id": "maths-2nde-arithmetique-0037",
-    "question": "Quelle est la forme irréductible de la fraction <math><mfrac><mrow><msup><mn>2</mn><mn>4</mn></msup><mo>&#x00D7;</mo><msup><mn>3</mn><mn>2</mn></msup><mo>&#x00D7;</mo><mn>5</mn></mrow><mrow><msup><mn>2</mn><mn>2</mn></msup><mo>&#x00D7;</mo><msup><mn>3</mn><mn>3</mn></msup><mo>&#x00D7;</mo><mn>7</mn></mrow></mfrac></math>\u00a0?",
+    "question": "Quelle est la forme irréductible de la fraction <math><mfrac><mrow><msup><mn>2</mn><mn>4</mn></msup><mo>×</mo><msup><mn>3</mn><mn>2</mn></msup><mo>×</mo><mn>5</mn></mrow><mrow><msup><mn>2</mn><mn>2</mn></msup><mo>×</mo><msup><mn>3</mn><mn>3</mn></msup><mo>×</mo><mn>7</mn></mrow></mfrac></math>\u00a0?",
     "right": "<math><mfrac><mn>20</mn><mn>21</mn></mfrac></math>",
     "wrong": [
       "<math><mfrac><mn>4</mn><mn>21</mn></mfrac></math>",
       "<math><mfrac><mn>10</mn><mn>21</mn></mfrac></math>",
       "<math><mfrac><mn>20</mn><mn>7</mn></mfrac></math>"
     ],
-    "comment": "En simplifiant par <math><msup><mn>2</mn><mn>2</mn></msup><mo>&#x00D7;</mo><msup><mn>3</mn><mn>2</mn></msup></math>, il reste <math><mfrac><mrow><msup><mn>2</mn><mn>2</mn></msup><mo>&#x00D7;</mo><mn>5</mn></mrow><mrow><mn>3</mn><mo>&#x00D7;</mo><mn>7</mn></mrow></mfrac><mo>=</mo><mfrac><mn>20</mn><mn>21</mn></mfrac></math>."
+    "comment": "En simplifiant par <math><msup><mn>2</mn><mn>2</mn></msup><mo>×</mo><msup><mn>3</mn><mn>2</mn></msup></math>, il reste <math><mfrac><mrow><msup><mn>2</mn><mn>2</mn></msup><mo>×</mo><mn>5</mn></mrow><mrow><mn>3</mn><mo>×</mo><mn>7</mn></mrow></mfrac><mo>=</mo><mfrac><mn>20</mn><mn>21</mn></mfrac></math>."
   },
   {
     "id": "maths-2nde-arithmetique-0038",
@@ -415,16 +415,16 @@
       "<math><mn>144</mn></math>",
       "<math><mn>8</mn></math>"
     ],
-    "comment": "<math><mn>48</mn><mo>=</mo><msup><mn>2</mn><mn>4</mn></msup><mo>&#x00D7;</mo><mn>3</mn></math> et <math><mn>72</mn><mo>=</mo><msup><mn>2</mn><mn>3</mn></msup><mo>&#x00D7;</mo><msup><mn>3</mn><mn>2</mn></msup></math> : le <math><mtext>PGCD</mtext></math> est <math><msup><mn>2</mn><mn>3</mn></msup><mo>&#x00D7;</mo><mn>3</mn><mo>=</mo><mn>24</mn></math>."
+    "comment": "<math><mn>48</mn><mo>=</mo><msup><mn>2</mn><mn>4</mn></msup><mo>×</mo><mn>3</mn></math> et <math><mn>72</mn><mo>=</mo><msup><mn>2</mn><mn>3</mn></msup><mo>×</mo><msup><mn>3</mn><mn>2</mn></msup></math> : le <math><mtext>PGCD</mtext></math> est <math><msup><mn>2</mn><mn>3</mn></msup><mo>×</mo><mn>3</mn><mo>=</mo><mn>24</mn></math>."
   },
   {
     "id": "maths-2nde-arithmetique-0039",
-    "question": "Quel est le <math><mtext>PGCD</mtext></math> de <math><mi>a</mi><mo>=</mo><msup><mn>2</mn><mn>3</mn></msup><mo>&#x00D7;</mo><msup><mn>3</mn><mn>2</mn></msup><mo>&#x00D7;</mo><mn>5</mn></math> et <math><mi>b</mi><mo>=</mo><msup><mn>2</mn><mn>2</mn></msup><mo>&#x00D7;</mo><msup><mn>3</mn><mn>4</mn></msup><mo>&#x00D7;</mo><mn>7</mn></math>\u00a0?",
-    "right": "<math><msup><mn>2</mn><mn>2</mn></msup><mo>&#x00D7;</mo><msup><mn>3</mn><mn>2</mn></msup></math>",
+    "question": "Quel est le <math><mtext>PGCD</mtext></math> de <math><mi>a</mi><mo>=</mo><msup><mn>2</mn><mn>3</mn></msup><mo>×</mo><msup><mn>3</mn><mn>2</mn></msup><mo>×</mo><mn>5</mn></math> et <math><mi>b</mi><mo>=</mo><msup><mn>2</mn><mn>2</mn></msup><mo>×</mo><msup><mn>3</mn><mn>4</mn></msup><mo>×</mo><mn>7</mn></math>\u00a0?",
+    "right": "<math><msup><mn>2</mn><mn>2</mn></msup><mo>×</mo><msup><mn>3</mn><mn>2</mn></msup></math>",
     "wrong": [
-      "<math><msup><mn>2</mn><mn>3</mn></msup><mo>&#x00D7;</mo><msup><mn>3</mn><mn>4</mn></msup><mo>&#x00D7;</mo><mn>5</mn><mo>&#x00D7;</mo><mn>7</mn></math>",
-      "<math><mn>2</mn><mo>&#x00D7;</mo><mn>3</mn></math>",
-      "<math><msup><mn>2</mn><mn>2</mn></msup><mo>&#x00D7;</mo><msup><mn>3</mn><mn>2</mn></msup><mo>&#x00D7;</mo><mn>5</mn><mo>&#x00D7;</mo><mn>7</mn></math>"
+      "<math><msup><mn>2</mn><mn>3</mn></msup><mo>×</mo><msup><mn>3</mn><mn>4</mn></msup><mo>×</mo><mn>5</mn><mo>×</mo><mn>7</mn></math>",
+      "<math><mn>2</mn><mo>×</mo><mn>3</mn></math>",
+      "<math><msup><mn>2</mn><mn>2</mn></msup><mo>×</mo><msup><mn>3</mn><mn>2</mn></msup><mo>×</mo><mn>5</mn><mo>×</mo><mn>7</mn></math>"
     ],
     "comment": "On garde uniquement les facteurs premiers communs affectés du plus petit exposant : <math><msup><mn>2</mn><mn>2</mn></msup></math> et <math><msup><mn>3</mn><mn>2</mn></msup></math>."
   },
@@ -437,7 +437,7 @@
       "<math><mn>216</mn></math>",
       "<math><mn>72</mn></math>"
     ],
-    "comment": "<math><mn>12</mn><mo>=</mo><msup><mn>2</mn><mn>2</mn></msup><mo>&#x00D7;</mo><mn>3</mn></math> et <math><mn>18</mn><mo>=</mo><mn>2</mn><mo>&#x00D7;</mo><msup><mn>3</mn><mn>2</mn></msup></math> : le <math><mtext>PPCM</mtext></math> prend les plus grands exposants, soit <math><msup><mn>2</mn><mn>2</mn></msup><mo>&#x00D7;</mo><msup><mn>3</mn><mn>2</mn></msup><mo>=</mo><mn>36</mn></math>."
+    "comment": "<math><mn>12</mn><mo>=</mo><msup><mn>2</mn><mn>2</mn></msup><mo>×</mo><mn>3</mn></math> et <math><mn>18</mn><mo>=</mo><mn>2</mn><mo>×</mo><msup><mn>3</mn><mn>2</mn></msup></math> : le <math><mtext>PPCM</mtext></math> prend les plus grands exposants, soit <math><msup><mn>2</mn><mn>2</mn></msup><mo>×</mo><msup><mn>3</mn><mn>2</mn></msup><mo>=</mo><mn>36</mn></math>."
   },
   {
     "id": "maths-2nde-arithmetique-0041",
@@ -459,11 +459,11 @@
       "<math><mn>14</mn></math> et <math><mn>35</mn></math>",
       "<math><mn>27</mn></math> et <math><mn>51</mn></math>"
     ],
-    "comment": "<math><mn>15</mn><mo>=</mo><mn>3</mn><mo>&#x00D7;</mo><mn>5</mn></math> et <math><mn>28</mn><mo>=</mo><msup><mn>2</mn><mn>2</mn></msup><mo>&#x00D7;</mo><mn>7</mn></math> n'ont aucun facteur premier commun, donc <math><mtext>PGCD</mtext><mo>(</mo><mn>15</mn><mo>;</mo><mn>28</mn><mo>)</mo><mo>=</mo><mn>1</mn></math>."
+    "comment": "<math><mn>15</mn><mo>=</mo><mn>3</mn><mo>×</mo><mn>5</mn></math> et <math><mn>28</mn><mo>=</mo><msup><mn>2</mn><mn>2</mn></msup><mo>×</mo><mn>7</mn></math> n'ont aucun facteur premier commun, donc <math><mtext>PGCD</mtext><mo>(</mo><mn>15</mn><mo>;</mo><mn>28</mn><mo>)</mo><mo>=</mo><mn>1</mn></math>."
   },
   {
     "id": "maths-2nde-arithmetique-0043",
-    "question": "Une fraction <math><mfrac><mi>a</mi><mi>b</mi></mfrac></math> (avec <math><mi>a</mi><mo>&#x2208;</mo><mi>&#x2124;</mi></math> et <math><mi>b</mi><mo>&#x2208;</mo><msup><mi>&#x2115;</mi><mo>*</mo></msup></math>) est irréductible si et seulement si\u00a0:",
+    "question": "Une fraction <math><mfrac><mi>a</mi><mi>b</mi></mfrac></math> (avec <math><mi>a</mi><mo>∈</mo><mi>ℤ</mi></math> et <math><mi>b</mi><mo>∈</mo><msup><mi>&#x2115;</mi><mo>*</mo></msup></math>) est irréductible si et seulement si\u00a0:",
     "right": "<math><mtext>PGCD</mtext><mo>(</mo><mo>|</mo><mi>a</mi><mo>|</mo><mo>;</mo><mi>b</mi><mo>)</mo><mo>=</mo><mn>1</mn></math>",
     "wrong": [
       "<math><mi>a</mi></math> et <math><mi>b</mi></math> sont deux nombres premiers",
@@ -481,7 +481,7 @@
       "<math><mn>36</mn><msqrt><mn>2</mn></msqrt></math>",
       "<math><mn>3</mn><msqrt><mn>8</mn></msqrt></math>"
     ],
-    "comment": "<math><msqrt><mn>72</mn></msqrt><mo>=</mo><msqrt><mn>36</mn><mo>&#x00D7;</mo><mn>2</mn></msqrt><mo>=</mo><mn>6</mn><msqrt><mn>2</mn></msqrt></math>."
+    "comment": "<math><msqrt><mn>72</mn></msqrt><mo>=</mo><msqrt><mn>36</mn><mo>×</mo><mn>2</mn></msqrt><mo>=</mo><mn>6</mn><msqrt><mn>2</mn></msqrt></math>."
   },
   {
     "id": "maths-2nde-arithmetique-0045",
@@ -492,7 +492,7 @@
       "<math><mn>9</mn></math>",
       "<math><mn>45</mn></math>"
     ],
-    "comment": "<math><mn>45</mn><mo>=</mo><msup><mn>3</mn><mn>2</mn></msup><mo>&#x00D7;</mo><mn>5</mn></math> : il suffit de multiplier par <math><mn>5</mn></math> pour obtenir <math><msup><mn>3</mn><mn>2</mn></msup><mo>&#x00D7;</mo><msup><mn>5</mn><mn>2</mn></msup><mo>=</mo><msup><mn>15</mn><mn>2</mn></msup></math>, tous les exposants devenant pairs."
+    "comment": "<math><mn>45</mn><mo>=</mo><msup><mn>3</mn><mn>2</mn></msup><mo>×</mo><mn>5</mn></math> : il suffit de multiplier par <math><mn>5</mn></math> pour obtenir <math><msup><mn>3</mn><mn>2</mn></msup><mo>×</mo><msup><mn>5</mn><mn>2</mn></msup><mo>=</mo><msup><mn>15</mn><mn>2</mn></msup></math>, tous les exposants devenant pairs."
   },
   {
     "id": "maths-2nde-arithmetique-0046",

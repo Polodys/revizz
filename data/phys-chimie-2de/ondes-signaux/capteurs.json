@@ -367,7 +367,7 @@
   },
   {
     "id": "pc-2de-capteurs-0035",
-    "question": "Dans un circuit électrique, quelle loi permet de relier les intensités des courants qui arrivent à un nœud et de ceux qui en repartent ?",
+    "question": "Dans un circuit électrique, quelle loi permet de relier les intensités des courants qui arrivent à un nœud et de ceux qui en repartent\u00a0?",
     "right": "La loi des nœuds",
     "wrong": [
       "La loi des mailles",

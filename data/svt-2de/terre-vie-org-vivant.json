@@ -361,55 +361,55 @@
   {
     "id": "svt-2de-terre-vie-org-vivant-0038",
     "question": "Quel est l'ordre de grandeur de la taille d'une feuille d'Élodée\u00a0?",
-    "right": "1,5 cm (<math><mo>&approx;</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>2</mn></mrow></msup><mtext> m</mtext></math>)",
+    "right": "1,5 cm (<math><mo>≈</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>2</mn></mrow></msup><mtext> m</mtext></math>)",
     "wrong": [
-      "1,5 mm (<math><mo>&approx;</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>3</mn></mrow></msup><mtext> m</mtext></math>)",
-      "20 µm (<math><mo>&approx;</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>6</mn></mrow></msup><mtext> m</mtext></math>)",
-      "8 nm (<math><mo>&approx;</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>9</mn></mrow></msup><mtext> m</mtext></math>)"
+      "1,5 mm (<math><mo>≈</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>3</mn></mrow></msup><mtext> m</mtext></math>)",
+      "20 µm (<math><mo>≈</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>6</mn></mrow></msup><mtext> m</mtext></math>)",
+      "8 nm (<math><mo>≈</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>9</mn></mrow></msup><mtext> m</mtext></math>)"
     ],
     "comment": "<math><mn>1,5</mn><mspace width=\"0.2em\"/><mi mathvariant=\"normal\">cm</mi></math> vaut <math><mn>0,015</mn><mspace width=\"0.2em\"/><mi mathvariant=\"normal\">m</mi></math>, soit un ordre de grandeur d'environ <math><msup><mn>10</mn><mrow><mo>-</mo><mn>2</mn></mrow></msup><mspace width=\"0.2em\"/><mi mathvariant=\"normal\">m</mi></math> (visible à l'œil nu)."
   },
   {
     "id": "svt-2de-terre-vie-org-vivant-0039",
     "question": "Quelle est la taille approximative d'une cellule végétale\u00a0?",
-    "right": "50 µm (<math><mo>&approx;</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>5</mn></mrow></msup><mtext> m</mtext></math>)",
+    "right": "50 µm (<math><mo>≈</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>5</mn></mrow></msup><mtext> m</mtext></math>)",
     "wrong": [
-      "1 µm (<math><mo>&approx;</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>6</mn></mrow></msup><mtext> m</mtext></math>)",
-      "1,5 mm (<math><mo>&approx;</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>3</mn></mrow></msup><mtext> m</mtext></math>)",
-      "8 nm (<math><mo>&approx;</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>9</mn></mrow></msup><mtext> m</mtext></math>)"
+      "1 µm (<math><mo>≈</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>6</mn></mrow></msup><mtext> m</mtext></math>)",
+      "1,5 mm (<math><mo>≈</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>3</mn></mrow></msup><mtext> m</mtext></math>)",
+      "8 nm (<math><mo>≈</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>9</mn></mrow></msup><mtext> m</mtext></math>)"
     ],
-    "comment": "Une cellule végétale mesure en moyenne autour de <math><mn>50</mn><mspace width=\"0.2em\" /><mtext>µm</mtext></math> (<math><mn>5</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>5</mn></mrow></msup><mspace width=\"0.2em\" /><mtext>m</mtext></math>), soit 50 fois plus grande qu'une bactérie (1 µm), et est bien visible au microscope optique."
+    "comment": "Une cellule végétale mesure en moyenne autour de <math><mn>50</mn><mspace width=\"0.2em\"/><mtext>µm</mtext></math> (<math><mn>5</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>5</mn></mrow></msup><mspace width=\"0.2em\"/><mtext>m</mtext></math>), soit 50 fois plus grande qu'une bactérie (1 µm), et est bien visible au microscope optique."
   },
   {
     "id": "svt-2de-terre-vie-org-vivant-0040",
     "question": "Quelle est la taille approximative de la molécule de chlorophylle\u00a0?",
-    "right": "8 nm (<math><mo>&approx;</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>9</mn></mrow></msup><mtext> m</mtext></math>)",
+    "right": "8 nm (<math><mo>≈</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>9</mn></mrow></msup><mtext> m</mtext></math>)",
     "wrong": [
       "< 1 nm",
-      "5 µm (<math><mo>&approx;</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>6</mn></mrow></msup><mtext> m</mtext></math>)",
-      "20 µm (<math><mo>&approx;</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>6</mn></mrow></msup><mtext> m</mtext></math>)"
+      "5 µm (<math><mo>≈</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>6</mn></mrow></msup><mtext> m</mtext></math>)",
+      "20 µm (<math><mo>≈</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>6</mn></mrow></msup><mtext> m</mtext></math>)"
     ],
     "comment": "La molécule de chlorophylle se situe à l'échelle nanométrique (environ <math><mn>8</mn><mspace width=\"0.2em\"/><mi mathvariant=\"normal\">nm</mi></math>, soit quelques <math><msup><mn>10</mn><mrow><mo>-</mo><mn>9</mn></mrow></msup><mspace width=\"0.2em\"/><mi mathvariant=\"normal\">m</mi></math>)."
   },
   {
     "id": "svt-2de-terre-vie-org-vivant-0041",
     "question": "Quelle est la taille approximative d'un neurone\u00a0?",
-    "right": "20 µm (<math><mo>&approx;</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>6</mn></mrow></msup><mtext> m</mtext></math>)",
+    "right": "20 µm (<math><mo>≈</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>6</mn></mrow></msup><mtext> m</mtext></math>)",
     "wrong": [
-      "500 µm (<math><mo>&approx;</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>6</mn></mrow></msup><mtext> m</mtext></math>)",
-      "1,5 mm (<math><mo>&approx;</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>3</mn></mrow></msup><mtext> m</mtext></math>)",
-      "8 nm (<math><mo>&approx;</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>9</mn></mrow></msup><mtext> m</mtext></math>)"
+      "500 µm (<math><mo>≈</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>6</mn></mrow></msup><mtext> m</mtext></math>)",
+      "1,5 mm (<math><mo>≈</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>3</mn></mrow></msup><mtext> m</mtext></math>)",
+      "8 nm (<math><mo>≈</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>9</mn></mrow></msup><mtext> m</mtext></math>)"
     ],
     "comment": "Le corps cellulaire d'un neurone est de l'ordre de quelques dizaines de micromètres (ici <math><mo>≈</mo><mn>20</mn><mspace width=\"0.2em\"/><mi mathvariant=\"normal\">µm</mi></math>, soit <math><mo>≈</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>6</mn></mrow></msup><mspace width=\"0.2em\"/><mi mathvariant=\"normal\">m</mi></math>)."
   },
   {
     "id": "svt-2de-terre-vie-org-vivant-0042",
     "question": "Quelle est la taille approximative de la mitochondrie\u00a0?",
-    "right": "5 µm (<math><mo>&approx;</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>6</mn></mrow></msup><mtext> m</mtext></math>)",
+    "right": "5 µm (<math><mo>≈</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>6</mn></mrow></msup><mtext> m</mtext></math>)",
     "wrong": [
-      "20 µm (<math><mo>&approx;</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>6</mn></mrow></msup><mtext> m</mtext></math>)",
-      "8 nm (<math><mo>&approx;</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>9</mn></mrow></msup><mtext> m</mtext></math>)",
-      "1,5 mm (<math><mo>&approx;</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>3</mn></mrow></msup><mtext> m</mtext></math>)"
+      "20 µm (<math><mo>≈</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>6</mn></mrow></msup><mtext> m</mtext></math>)",
+      "8 nm (<math><mo>≈</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>9</mn></mrow></msup><mtext> m</mtext></math>)",
+      "1,5 mm (<math><mo>≈</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>3</mn></mrow></msup><mtext> m</mtext></math>)"
     ],
     "comment": "Plus petite que la cellule qui l'abrite, la mitochondrie mesure ici environ <math><mn>5</mn><mspace width=\"0.2em\"/><mi mathvariant=\"normal\">µm</mi></math> (ordre de <math><msup><mn>10</mn><mrow><mo>-</mo><mn>6</mn></mrow></msup><mspace width=\"0.2em\"/><mi mathvariant=\"normal\">m</mi></math>)."
   },

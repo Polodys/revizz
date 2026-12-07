@@ -1,7 +1,7 @@
 [
   {
     "id": "maths-2de-proba-0001",
-    "question": "Comment appelle-t-on l'ensemble de toutes les issues possibles d'une expérience aléatoire ?",
+    "question": "Comment appelle-t-on l'ensemble de toutes les issues possibles d'une expérience aléatoire\u00a0?",
     "right": "L'univers, noté <math><mi>Ω</mi></math>",
     "wrong": [
       "L'événement élémentaire, noté <math><mi>A</mi></math>",
@@ -12,7 +12,7 @@
   },
   {
     "id": "maths-2de-proba-0002",
-    "question": "Quelle est la somme des probabilités de toutes les issues d'un univers fini ?",
+    "question": "Quelle est la somme des probabilités de toutes les issues d'un univers fini\u00a0?",
     "right": "<math><mn>1</mn></math>",
     "wrong": [
       "<math><mn>0</mn></math>",
@@ -23,7 +23,7 @@
   },
   {
     "id": "maths-2de-proba-0003",
-    "question": "Si <math><mi>P</mi><mfenced><mi>A</mi></mfenced><mo>=</mo><mn>0,35</mn></math>, quelle est la probabilité de l'événement contraire <math><mover><mi>A</mi><mo>¯</mo></mover></math> ?",
+    "question": "Si <math><mi>P</mi><mfenced><mi>A</mi></mfenced><mo>=</mo><mn>0,35</mn></math>, quelle est la probabilité de l'événement contraire <math><mover><mi>A</mi><mo>¯</mo></mover></math>\u00a0?",
     "right": "<math><mn>0,65</mn></math>",
     "wrong": [
       "<math><mo>-</mo><mn>0,35</mn></math>",
@@ -34,7 +34,7 @@
   },
   {
     "id": "maths-2de-proba-0004",
-    "question": "Quelle relation relie toujours les probabilités de deux événements <math><mi>A</mi></math> et <math><mi>B</mi></math> ?",
+    "question": "Quelle relation relie toujours les probabilités de deux événements <math><mi>A</mi></math> et <math><mi>B</mi></math>\u00a0?",
     "right": "<math><mi>P</mi><mfenced><mrow><mi>A</mi><mo>∪</mo><mi>B</mi></mrow></mfenced><mo>=</mo><mi>P</mi><mfenced><mi>A</mi></mfenced><mo>+</mo><mi>P</mi><mfenced><mi>B</mi></mfenced><mo>-</mo><mi>P</mi><mfenced><mrow><mi>A</mi><mo>∩</mo><mi>B</mi></mrow></mfenced></math>",
     "wrong": [
       "<math><mi>P</mi><mfenced><mrow><mi>A</mi><mo>∪</mo><mi>B</mi></mrow></mfenced><mo>=</mo><mi>P</mi><mfenced><mi>A</mi></mfenced><mo>+</mo><mi>P</mi><mfenced><mi>B</mi></mfenced><mo>+</mo><mi>P</mi><mfenced><mrow><mi>A</mi><mo>∩</mo><mi>B</mi></mrow></mfenced></math>",
@@ -45,7 +45,7 @@
   },
   {
     "id": "maths-2de-proba-0005",
-    "question": "On donne <math><mi>P</mi><mfenced><mi>A</mi></mfenced><mo>=</mo><mn>0,6</mn></math>, <math><mi>P</mi><mfenced><mi>B</mi></mfenced><mo>=</mo><mn>0,5</mn></math> et <math><mi>P</mi><mfenced><mrow><mi>A</mi><mo>∩</mo><mi>B</mi></mrow></mfenced><mo>=</mo><mn>0,2</mn></math>. Combien vaut <math><mi>P</mi><mfenced><mrow><mi>A</mi><mo>∪</mo><mi>B</mi></mrow></mfenced></math> ?",
+    "question": "On donne <math><mi>P</mi><mfenced><mi>A</mi></mfenced><mo>=</mo><mn>0,6</mn></math>, <math><mi>P</mi><mfenced><mi>B</mi></mfenced><mo>=</mo><mn>0,5</mn></math> et <math><mi>P</mi><mfenced><mrow><mi>A</mi><mo>∩</mo><mi>B</mi></mrow></mfenced><mo>=</mo><mn>0,2</mn></math>. Combien vaut <math><mi>P</mi><mfenced><mrow><mi>A</mi><mo>∪</mo><mi>B</mi></mrow></mfenced></math>\u00a0?",
     "right": "<math><mn>0,9</mn></math>",
     "wrong": [
       "<math><mn>1,1</mn></math>",
@@ -56,7 +56,7 @@
   },
   {
     "id": "maths-2de-proba-0006",
-    "question": "On donne <math><mi>P</mi><mfenced><mi>A</mi></mfenced><mo>=</mo><mn>0,4</mn></math>, <math><mi>P</mi><mfenced><mi>B</mi></mfenced><mo>=</mo><mn>0,35</mn></math> et <math><mi>P</mi><mfenced><mrow><mi>A</mi><mo>∪</mo><mi>B</mi></mrow></mfenced><mo>=</mo><mn>0,6</mn></math>. Combien vaut <math><mi>P</mi><mfenced><mrow><mi>A</mi><mo>∩</mo><mi>B</mi></mrow></mfenced></math> ?",
+    "question": "On donne <math><mi>P</mi><mfenced><mi>A</mi></mfenced><mo>=</mo><mn>0,4</mn></math>, <math><mi>P</mi><mfenced><mi>B</mi></mfenced><mo>=</mo><mn>0,35</mn></math> et <math><mi>P</mi><mfenced><mrow><mi>A</mi><mo>∪</mo><mi>B</mi></mrow></mfenced><mo>=</mo><mn>0,6</mn></math>. Combien vaut <math><mi>P</mi><mfenced><mrow><mi>A</mi><mo>∩</mo><mi>B</mi></mrow></mfenced></math>\u00a0?",
     "right": "<math><mn>0,15</mn></math>",
     "wrong": [
       "<math><mn>0,75</mn></math>",
@@ -67,7 +67,7 @@
   },
   {
     "id": "maths-2de-proba-0007",
-    "question": "Deux événements <math><mi>A</mi></math> et <math><mi>B</mi></math> sont incompatibles (disjoints). Que vaut <math><mi>P</mi><mfenced><mrow><mi>A</mi><mo>∩</mo><mi>B</mi></mrow></mfenced></math> ?",
+    "question": "Deux événements <math><mi>A</mi></math> et <math><mi>B</mi></math> sont incompatibles (disjoints). Que vaut <math><mi>P</mi><mfenced><mrow><mi>A</mi><mo>∩</mo><mi>B</mi></mrow></mfenced></math>\u00a0?",
     "right": "<math><mn>0</mn></math>",
     "wrong": [
       "<math><mn>1</mn></math>",
@@ -78,7 +78,7 @@
   },
   {
     "id": "maths-2de-proba-0008",
-    "question": "Si <math><mi>A</mi></math> et <math><mi>B</mi></math> sont incompatibles avec <math><mi>P</mi><mfenced><mi>A</mi></mfenced><mo>=</mo><mn>0,25</mn></math> et <math><mi>P</mi><mfenced><mi>B</mi></mfenced><mo>=</mo><mn>0,4</mn></math>, combien vaut <math><mi>P</mi><mfenced><mrow><mi>A</mi><mo>∪</mo><mi>B</mi></mrow></mfenced></math> ?",
+    "question": "Si <math><mi>A</mi></math> et <math><mi>B</mi></math> sont incompatibles avec <math><mi>P</mi><mfenced><mi>A</mi></mfenced><mo>=</mo><mn>0,25</mn></math> et <math><mi>P</mi><mfenced><mi>B</mi></mfenced><mo>=</mo><mn>0,4</mn></math>, combien vaut <math><mi>P</mi><mfenced><mrow><mi>A</mi><mo>∪</mo><mi>B</mi></mrow></mfenced></math>\u00a0?",
     "right": "<math><mn>0,65</mn></math>",
     "wrong": [
       "<math><mn>0,10</mn></math>",
@@ -89,7 +89,7 @@
   },
   {
     "id": "maths-2de-proba-0009",
-    "question": "On lance un dé équilibré à <math><mn>6</mn></math> faces. Quelle est la probabilité d'obtenir un multiple de <math><mn>3</mn></math> ?",
+    "question": "On lance un dé équilibré à <math><mn>6</mn></math> faces. Quelle est la probabilité d'obtenir un multiple de <math><mn>3</mn></math>\u00a0?",
     "right": "<math><mfrac><mn>1</mn><mn>3</mn></mfrac></math>",
     "wrong": [
       "<math><mfrac><mn>1</mn><mn>6</mn></mfrac></math>",
@@ -100,7 +100,7 @@
   },
   {
     "id": "maths-2de-proba-0010",
-    "question": "Une urne contient <math><mn>5</mn></math> boules rouges, <math><mn>3</mn></math> boules vertes et <math><mn>2</mn></math> boules bleues indiscernables au toucher. On tire une boule au hasard. Quelle est la probabilité qu'elle ne soit pas rouge ?",
+    "question": "Une urne contient <math><mn>5</mn></math> boules rouges, <math><mn>3</mn></math> boules vertes et <math><mn>2</mn></math> boules bleues indiscernables au toucher. On tire une boule au hasard. Quelle est la probabilité qu'elle ne soit pas rouge\u00a0?",
     "right": "<math><mn>0,5</mn></math>",
     "wrong": [
       "<math><mn>0,3</mn></math>",
@@ -111,7 +111,7 @@
   },
   {
     "id": "maths-2de-proba-0011",
-    "question": "On lance une pièce de monnaie équilibrée deux fois de suite. Combien d'issues comporte l'univers ?",
+    "question": "On lance une pièce de monnaie équilibrée deux fois de suite. Combien d'issues comporte l'univers\u00a0?",
     "right": "<math><mn>4</mn></math>",
     "wrong": [
       "<math><mn>2</mn></math>",
@@ -122,7 +122,7 @@
   },
   {
     "id": "maths-2de-proba-0012",
-    "question": "On lance une pièce équilibrée deux fois de suite. Quelle est la probabilité d'obtenir exactement une fois « Pile » ?",
+    "question": "On lance une pièce équilibrée deux fois de suite. Quelle est la probabilité d'obtenir exactement une fois « Pile »\u00a0?",
     "right": "<math><mn>0,5</mn></math>",
     "wrong": [
       "<math><mn>0,25</mn></math>",
@@ -133,7 +133,7 @@
   },
   {
     "id": "maths-2de-proba-0013",
-    "question": "On lance une pièce équilibrée trois fois de suite. Quelle est la probabilité d'obtenir trois fois « Face » ?",
+    "question": "On lance une pièce équilibrée trois fois de suite. Quelle est la probabilité d'obtenir trois fois « Face »\u00a0?",
     "right": "<math><mfrac><mn>1</mn><mn>8</mn></mfrac></math>",
     "wrong": [
       "<math><mfrac><mn>1</mn><mn>6</mn></mfrac></math>",
@@ -144,7 +144,7 @@
   },
   {
     "id": "maths-2de-proba-0014",
-    "question": "On lance une pièce équilibrée trois fois de suite. Quelle est la probabilité d'obtenir au moins une fois « Pile » ?",
+    "question": "On lance une pièce équilibrée trois fois de suite. Quelle est la probabilité d'obtenir au moins une fois « Pile »\u00a0?",
     "right": "<math><mfrac><mn>7</mn><mn>8</mn></mfrac></math>",
     "wrong": [
       "<math><mfrac><mn>3</mn><mn>8</mn></mfrac></math>",
@@ -155,7 +155,7 @@
   },
   {
     "id": "maths-2de-proba-0015",
-    "question": "On lance deux dés équilibrés à <math><mn>6</mn></math> faces et on fait la somme des points obtenus. Combien de couples de résultats forment l'univers ?",
+    "question": "On lance deux dés équilibrés à <math><mn>6</mn></math> faces et on fait la somme des points obtenus. Combien de couples de résultats forment l'univers\u00a0?",
     "right": "<math><mn>36</mn></math>",
     "wrong": [
       "<math><mn>12</mn></math>",
@@ -166,7 +166,7 @@
   },
   {
     "id": "maths-2de-proba-0016",
-    "question": "On lance deux dés équilibrés à <math><mn>6</mn></math> faces. Quelle est la probabilité d'obtenir une somme égale à <math><mn>7</mn></math> ?",
+    "question": "On lance deux dés équilibrés à <math><mn>6</mn></math> faces. Quelle est la probabilité d'obtenir une somme égale à <math><mn>7</mn></math>\u00a0?",
     "right": "<math><mfrac><mn>1</mn><mn>6</mn></mfrac></math>",
     "wrong": [
       "<math><mfrac><mn>1</mn><mn>11</mn></mfrac></math>",
@@ -177,7 +177,7 @@
   },
   {
     "id": "maths-2de-proba-0017",
-    "question": "Lorsqu'on lance deux dés équilibrés à <math><mn>6</mn></math> faces, est-il plus probable d'obtenir une somme égale à <math><mn>9</mn></math> ou une somme égale à <math><mn>10</mn></math> ? (Problème du duc de Toscane)",
+    "question": "Lorsqu'on lance deux dés équilibrés à <math><mn>6</mn></math> faces, est-il plus probable d'obtenir une somme égale à <math><mn>9</mn></math> ou une somme égale à <math><mn>10</mn></math>\u00a0? (Problème du duc de Toscane)",
     "right": "Une somme égale à <math><mn>9</mn></math>",
     "wrong": [
       "Une somme égale à <math><mn>10</mn></math>",
@@ -188,7 +188,7 @@
   },
   {
     "id": "maths-2de-proba-0018",
-    "question": "Peut-on démontrer mathématiquement qu'un dé physique réel est parfaitement équilibré ?",
+    "question": "Peut-on démontrer mathématiquement qu'un dé physique réel est parfaitement équilibré\u00a0?",
     "right": "Non, l'équiprobabilité est une hypothèse du modèle théorique choisi",
     "wrong": [
       "Oui, en calculant la moyenne théorique des six faces du dé",
@@ -199,7 +199,7 @@
   },
   {
     "id": "maths-2de-proba-0019",
-    "question": "On lance une punaise <math><mn>1&#160;000</mn></math> fois et elle retombe <math><mn>620</mn></math> fois sur la pointe. Quelle probabilité attribue-t-on à l'issue « pointe » dans le modèle issu de cette expérience ?",
+    "question": "On lance une punaise <math><mn>1&#160;000</mn></math> fois et elle retombe <math><mn>620</mn></math> fois sur la pointe. Quelle probabilité attribue-t-on à l'issue « pointe » dans le modèle issu de cette expérience\u00a0?",
     "right": "<math><mn>0,62</mn></math>",
     "wrong": [
       "<math><mn>0,50</mn></math>",
@@ -210,7 +210,7 @@
   },
   {
     "id": "maths-2de-proba-0020",
-    "question": "Une loi de probabilité sur l'univers <math><mfenced open=\"{\" close=\"}\"><mi>a</mi><mi>b</mi><mi>c</mi></mfenced></math> vérifie <math><mi>P</mi><mfenced><mi>a</mi></mfenced><mo>=</mo><mn>0,2</mn></math> et <math><mi>P</mi><mfenced><mi>b</mi></mfenced><mo>=</mo><mn>0,45</mn></math>. Combien vaut <math><mi>P</mi><mfenced><mi>c</mi></mfenced></math> ?",
+    "question": "Une loi de probabilité sur l'univers <math><mfenced open=\"{\" close=\"}\"><mi>a</mi><mi>b</mi><mi>c</mi></mfenced></math> vérifie <math><mi>P</mi><mfenced><mi>a</mi></mfenced><mo>=</mo><mn>0,2</mn></math> et <math><mi>P</mi><mfenced><mi>b</mi></mfenced><mo>=</mo><mn>0,45</mn></math>. Combien vaut <math><mi>P</mi><mfenced><mi>c</mi></mfenced></math>\u00a0?",
     "right": "<math><mn>0,35</mn></math>",
     "wrong": [
       "<math><mn>0,65</mn></math>",
@@ -221,7 +221,7 @@
   },
   {
     "id": "maths-2de-proba-0021",
-    "question": "Dans un jeu de <math><mn>32</mn></math> cartes, on tire une carte au hasard. Soit <math><mi>A</mi></math> : « tirer un roi » et <math><mi>B</mi></math> : « tirer un cœur ». Quelle est la probabilité de <math><mi>A</mi><mo>∪</mo><mi>B</mi></math> ?",
+    "question": "Dans un jeu de <math><mn>32</mn></math> cartes, on tire une carte au hasard. Soit <math><mi>A</mi></math> : « tirer un roi » et <math><mi>B</mi></math> : « tirer un cœur ». Quelle est la probabilité de <math><mi>A</mi><mo>∪</mo><mi>B</mi></math>\u00a0?",
     "right": "<math><mfrac><mn>11</mn><mn>32</mn></mfrac></math>",
     "wrong": [
       "<math><mfrac><mn>12</mn><mn>32</mn></mfrac></math>",
@@ -232,7 +232,7 @@
   },
   {
     "id": "maths-2de-proba-0022",
-    "question": "Dans un lycée de <math><mn>500</mn></math> élèves, <math><mn>300</mn></math> étudient l'anglais, <math><mn>200</mn></math> étudient l'allemand et <math><mn>50</mn></math> étudient les deux langues. On choisit un élève au hasard. Quelle est la probabilité qu'il n'étudie aucune de ces deux langues ?",
+    "question": "Dans un lycée de <math><mn>500</mn></math> élèves, <math><mn>300</mn></math> étudient l'anglais, <math><mn>200</mn></math> étudient l'allemand et <math><mn>50</mn></math> étudient les deux langues. On choisit un élève au hasard. Quelle est la probabilité qu'il n'étudie aucune de ces deux langues\u00a0?",
     "right": "<math><mn>0,1</mn></math>",
     "wrong": [
       "<math><mn>0</mn></math>",
@@ -243,7 +243,7 @@
   },
   {
     "id": "maths-2de-proba-0023",
-    "question": "La probabilité d'un événement peut-elle être égale à <math><mn>1,05</mn></math> ?",
+    "question": "La probabilité d'un événement peut-elle être égale à <math><mn>1,05</mn></math>\u00a0?",
     "right": "Non, une probabilité est toujours comprise entre <math><mn>0</mn></math> et <math><mn>1</mn></math>",
     "wrong": [
       "Oui, lorsque l'événement est quasi certain",
@@ -254,7 +254,7 @@
   },
   {
     "id": "maths-2de-proba-0024",
-    "question": "Dans un arbre pondéré, quelle est la somme des probabilités inscrites sur les branches issues d'un même nœud ?",
+    "question": "Dans un arbre pondéré, quelle est la somme des probabilités inscrites sur les branches issues d'un même nœud\u00a0?",
     "right": "<math><mn>1</mn></math>",
     "wrong": [
       "<math><mn>0</mn></math>",
@@ -265,7 +265,7 @@
   },
   {
     "id": "maths-2de-proba-0025",
-    "question": "Dans un arbre pondéré, comment calcule-t-on la probabilité d'un chemin complet allant de la racine à une extrémité ?",
+    "question": "Dans un arbre pondéré, comment calcule-t-on la probabilité d'un chemin complet allant de la racine à une extrémité\u00a0?",
     "right": "En multipliant les probabilités rencontrées le long des branches du chemin",
     "wrong": [
       "En additionnant les probabilités rencontrées le long des branches du chemin",
@@ -276,7 +276,7 @@
   },
   {
     "id": "maths-2de-proba-0026",
-    "question": "Un tireur à l'arc atteint sa cible avec une probabilité de <math><mn>0,8</mn></math> à chaque flèche, de manière indépendante. Quelle est la probabilité qu'il atteigne la cible deux fois de suite ?",
+    "question": "Un tireur à l'arc atteint sa cible avec une probabilité de <math><mn>0,8</mn></math> à chaque flèche, de manière indépendante. Quelle est la probabilité qu'il atteigne la cible deux fois de suite\u00a0?",
     "right": "<math><mn>0,64</mn></math>",
     "wrong": [
       "<math><mn>1,6</mn></math>",
@@ -287,7 +287,7 @@
   },
   {
     "id": "maths-2de-proba-0027",
-    "question": "Un tireur atteint sa cible avec une probabilité de <math><mn>0,8</mn></math> à chaque tir. Quelle est la probabilité qu'il rate ses deux premiers tirs ?",
+    "question": "Un tireur atteint sa cible avec une probabilité de <math><mn>0,8</mn></math> à chaque tir. Quelle est la probabilité qu'il rate ses deux premiers tirs\u00a0?",
     "right": "<math><mn>0,04</mn></math>",
     "wrong": [
       "<math><mn>0,36</mn></math>",
@@ -298,7 +298,7 @@
   },
   {
     "id": "maths-2de-proba-0028",
-    "question": "Que signifie la notation <math><mi>A</mi><mo>∩</mo><mi>B</mi></math> en langage des événements ?",
+    "question": "Que signifie la notation <math><mi>A</mi><mo>∩</mo><mi>B</mi></math> en langage des événements\u00a0?",
     "right": "L'événement « <math><mi>A</mi></math> et <math><mi>B</mi></math> » (les deux sont réalisés simultanément)",
     "wrong": [
       "L'événement « <math><mi>A</mi></math> ou <math><mi>B</mi></math> » (au moins l'un des deux est réalisé)",
@@ -309,7 +309,7 @@
   },
   {
     "id": "maths-2de-proba-0029",
-    "question": "Que signifie la notation <math><mi>A</mi><mo>∪</mo><mi>B</mi></math> en langage des événements ?",
+    "question": "Que signifie la notation <math><mi>A</mi><mo>∪</mo><mi>B</mi></math> en langage des événements\u00a0?",
     "right": "L'événement « <math><mi>A</mi></math> ou <math><mi>B</mi></math> » (au moins l'un des deux est réalisé)",
     "wrong": [
       "L'événement « <math><mi>A</mi></math> et <math><mi>B</mi></math> » (les deux sont réalisés en même temps)",
@@ -320,7 +320,7 @@
   },
   {
     "id": "maths-2de-proba-0030",
-    "question": "Si <math><mi>P</mi><mfenced><mi>A</mi></mfenced><mo>+</mo><mi>P</mi><mfenced><mi>B</mi></mfenced><mo>=</mo><mn>1,2</mn></math>, les événements <math><mi>A</mi></math> et <math><mi>B</mi></math> peuvent-ils être incompatibles ?",
+    "question": "Si <math><mi>P</mi><mfenced><mi>A</mi></mfenced><mo>+</mo><mi>P</mi><mfenced><mi>B</mi></mfenced><mo>=</mo><mn>1,2</mn></math>, les événements <math><mi>A</mi></math> et <math><mi>B</mi></math> peuvent-ils être incompatibles\u00a0?",
     "right": "Non, car <math><mi>P</mi><mfenced><mrow><mi>A</mi><mo>∪</mo><mi>B</mi></mrow></mfenced></math> dépasserait <math><mn>1</mn></math>",
     "wrong": [
       "Oui, si <math><mi>A</mi></math> et <math><mi>B</mi></math> sont des événements contraires",
@@ -331,7 +331,7 @@
   },
   {
     "id": "maths-2de-proba-0031",
-    "question": "On tire successivement et avec remise deux boules d'une urne contenant <math><mn>3</mn></math> boules blanches et <math><mn>7</mn></math> boules noires. Quelle est la probabilité de tirer deux boules blanches ?",
+    "question": "On tire successivement et avec remise deux boules d'une urne contenant <math><mn>3</mn></math> boules blanches et <math><mn>7</mn></math> boules noires. Quelle est la probabilité de tirer deux boules blanches\u00a0?",
     "right": "<math><mn>0,09</mn></math>",
     "wrong": [
       "<math><mn>0,60</mn></math>",
@@ -342,7 +342,7 @@
   },
   {
     "id": "maths-2de-proba-0032",
-    "question": "Une urne contient <math><mn>3</mn></math> boules blanches et <math><mn>7</mn></math> boules noires. On tire deux boules successivement sans remise. Quelle est la probabilité que la deuxième soit blanche sachant que la première était blanche ?",
+    "question": "Une urne contient <math><mn>3</mn></math> boules blanches et <math><mn>7</mn></math> boules noires. On tire deux boules successivement sans remise. Quelle est la probabilité que la deuxième soit blanche sachant que la première était blanche\u00a0?",
     "right": "<math><mfrac><mn>2</mn><mn>9</mn></mfrac></math>",
     "wrong": [
       "<math><mfrac><mn>3</mn><mn>10</mn></mfrac></math>",
@@ -353,7 +353,7 @@
   },
   {
     "id": "maths-2de-proba-0033",
-    "question": "Quel mathématicien français a correspondu avec Pierre de Fermat en <math><mn>1654</mn></math> pour résoudre le problème des partis posé par le chevalier de Méré ?",
+    "question": "Quel mathématicien français a correspondu avec Pierre de Fermat en <math><mn>1654</mn></math> pour résoudre le problème des partis posé par le chevalier de Méré\u00a0?",
     "right": "Blaise Pascal",
     "wrong": [
       "René Descartes",
@@ -364,7 +364,7 @@
   },
   {
     "id": "maths-2de-proba-0034",
-    "question": "Dans un tableau croisé d'effectifs de <math><mn>200</mn></math> personnes, <math><mn>40</mn></math> personnes appartiennent simultanément aux catégories <math><mi>F</mi></math> et <math><mi>S</mi></math>. Quelle est la probabilité de <math><mi>F</mi><mo>∩</mo><mi>S</mi></math> ?",
+    "question": "Dans un tableau croisé d'effectifs de <math><mn>200</mn></math> personnes, <math><mn>40</mn></math> personnes appartiennent simultanément aux catégories <math><mi>F</mi></math> et <math><mi>S</mi></math>. Quelle est la probabilité de <math><mi>F</mi><mo>∩</mo><mi>S</mi></math>\u00a0?",
     "right": "<math><mn>0,2</mn></math>",
     "wrong": [
       "<math><mn>0,4</mn></math>",
@@ -375,7 +375,7 @@
   },
   {
     "id": "maths-2de-proba-0035",
-    "question": "Un événement impossible a pour probabilité <math><mn>0</mn></math>, et un événement certain a pour probabilité <math><mn>1</mn></math>. Vrai ou faux ?",
+    "question": "Un événement impossible a pour probabilité <math><mn>0</mn></math>, et un événement certain a pour probabilité <math><mn>1</mn></math>. Vrai ou faux\u00a0?",
     "right": "Vrai",
     "wrong": [
       "Faux"
@@ -384,7 +384,7 @@
   },
   {
     "id": "maths-2de-proba-0036",
-    "question": "On choisit un nombre entier au hasard entre <math><mn>1</mn></math> et <math><mn>20</mn></math> inclus. Quelle est la probabilité qu'il soit pair ou multiple de <math><mn>5</mn></math> ?",
+    "question": "On choisit un nombre entier au hasard entre <math><mn>1</mn></math> et <math><mn>20</mn></math> inclus. Quelle est la probabilité qu'il soit pair ou multiple de <math><mn>5</mn></math>\u00a0?",
     "right": "<math><mn>0,6</mn></math>",
     "wrong": [
       "<math><mn>0,7</mn></math>",
@@ -395,7 +395,7 @@
   },
   {
     "id": "maths-2de-proba-0037",
-    "question": "Si <math><mi>P</mi><mfenced><mover><mi>A</mi><mo>¯</mo></mover></mfenced><mo>=</mo><mfrac><mn>3</mn><mn>7</mn></mfrac></math>, combien vaut <math><mi>P</mi><mfenced><mi>A</mi></mfenced></math> ?",
+    "question": "Si <math><mi>P</mi><mfenced><mover><mi>A</mi><mo>¯</mo></mover></mfenced><mo>=</mo><mfrac><mn>3</mn><mn>7</mn></mfrac></math>, combien vaut <math><mi>P</mi><mfenced><mi>A</mi></mfenced></math>\u00a0?",
     "right": "<math><mfrac><mn>4</mn><mn>7</mn></mfrac></math>",
     "wrong": [
       "<math><mfrac><mn>3</mn><mn>7</mn></mfrac></math>",
@@ -406,7 +406,7 @@
   },
   {
     "id": "maths-2de-proba-0038",
-    "question": "Un dé pipé à <math><mn>4</mn></math> faces a pour loi de probabilité : <math><mi>P</mi><mfenced><mn>1</mn></mfenced><mo>=</mo><mn>0,1</mn></math>, <math><mi>P</mi><mfenced><mn>2</mn></mfenced><mo>=</mo><mn>0,2</mn></math>, <math><mi>P</mi><mfenced><mn>3</mn></mfenced><mo>=</mo><mn>0,3</mn></math> et <math><mi>P</mi><mfenced><mn>4</mn></mfenced><mo>=</mo><mn>0,4</mn></math>. Quelle est la probabilité d'obtenir un nombre impair ?",
+    "question": "Un dé pipé à <math><mn>4</mn></math> faces a pour loi de probabilité : <math><mi>P</mi><mfenced><mn>1</mn></mfenced><mo>=</mo><mn>0,1</mn></math>, <math><mi>P</mi><mfenced><mn>2</mn></mfenced><mo>=</mo><mn>0,2</mn></math>, <math><mi>P</mi><mfenced><mn>3</mn></mfenced><mo>=</mo><mn>0,3</mn></math> et <math><mi>P</mi><mfenced><mn>4</mn></mfenced><mo>=</mo><mn>0,4</mn></math>. Quelle est la probabilité d'obtenir un nombre impair\u00a0?",
     "right": "<math><mn>0,4</mn></math>",
     "wrong": [
       "<math><mn>0,5</mn></math>",
@@ -417,7 +417,7 @@
   },
   {
     "id": "maths-2de-proba-0039",
-    "question": "Dans un code à <math><mn>2</mn></math> chiffres choisis au hasard entre <math><mn>0</mn></math> et <math><mn>9</mn></math> (répétition autorisée), quelle est la probabilité de composer le code <math><mn>42</mn></math> ?",
+    "question": "Dans un code à <math><mn>2</mn></math> chiffres choisis au hasard entre <math><mn>0</mn></math> et <math><mn>9</mn></math> (répétition autorisée), quelle est la probabilité de composer le code <math><mn>42</mn></math>\u00a0?",
     "right": "<math><mn>0,01</mn></math>",
     "wrong": [
       "<math><mn>0,02</mn></math>",
@@ -428,7 +428,7 @@
   },
   {
     "id": "maths-2de-proba-0040",
-    "question": "Que vaut toujours la probabilité de la réunion d'un événement <math><mi>A</mi></math> et de son contraire <math><mover><mi>A</mi><mo>¯</mo></mover></math> ?",
+    "question": "Que vaut toujours la probabilité de la réunion d'un événement <math><mi>A</mi></math> et de son contraire <math><mover><mi>A</mi><mo>¯</mo></mover></math>\u00a0?",
     "right": "<math><mn>1</mn></math>",
     "wrong": [
       "<math><mn>0</mn></math>",

@@ -314,7 +314,7 @@
   },
   {
     "id": "pc-2de-vision-0030",
-    "question": "Dans un problème de réfraction, un rayon lumineux passe de l'air (n₁ = 1,00) dans un milieu d'indice n₂ = 1,50. Si sin(i₂) = 0,40, que vaut sin(i₁) ?",
+    "question": "Dans un problème de réfraction, un rayon lumineux passe de l'air (n₁ = 1,00) dans un milieu d'indice n₂ = 1,50. Si sin(i₂) = 0,40, que vaut sin(i₁)\u00a0?",
     "right": "<math><mn>0,60</mn></math>",
     "wrong": [
       "<math><mn>0,27</mn></math>",
@@ -325,7 +325,7 @@
   },
   {
     "id": "pc-2de-vision-0031",
-    "question": "Quel dispositif optique, en plus du prisme, permet de décomposer une lumière polychromatique en ses différentes radiations ?",
+    "question": "Quel dispositif optique, en plus du prisme, permet de décomposer une lumière polychromatique en ses différentes radiations\u00a0?",
     "right": "Un réseau",
     "wrong": [
       "Une lentille convergente",

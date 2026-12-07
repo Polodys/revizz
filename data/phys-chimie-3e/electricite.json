@@ -2,18 +2,18 @@
   {
     "id": "phys-chimie-3e-electricite-0001",
     "question": "Quelle est la relation de la loi d'Ohm pour un conducteur ohmique\u00a0?",
-    "right": "<math><mi>U</mi><mo>=</mo><mi>R</mi><mo>&times;</mo><mi>I</mi></math>",
+    "right": "<math><mi>U</mi><mo>=</mo><mi>R</mi><mo>×</mo><mi>I</mi></math>",
     "wrong": [
       "<math><mi>U</mi><mo>=</mo><mfrac><mi>R</mi><mi>I</mi></mfrac></math>",
-      "<math><mi>I</mi><mo>=</mo><mi>R</mi><mo>&times;</mo><mi>U</mi></math>",
-      "<math><mi>R</mi><mo>=</mo><mi>U</mi><mo>&times;</mo><mi>I</mi></math>"
+      "<math><mi>I</mi><mo>=</mo><mi>R</mi><mo>×</mo><mi>U</mi></math>",
+      "<math><mi>R</mi><mo>=</mo><mi>U</mi><mo>×</mo><mi>I</mi></math>"
     ],
     "comment": "La tension <math><mi>U</mi></math> (en <math><mi mathvariant=\"normal\">V</mi></math>) est égale au produit de la résistance <math><mi>R</mi></math> (en <math><mi mathvariant=\"normal\">Ω</mi></math>) par l'intensité <math><mi>I</mi></math> (en <math><mi mathvariant=\"normal\">A</mi></math>)."
   },
   {
     "id": "phys-chimie-3e-electricite-0002",
     "question": "Quelle est l'unité de la résistance électrique\u00a0?",
-    "right": "L'Ohm (<math><mo>&Omega;</mo></math>)",
+    "right": "L'Ohm (<math><mo>Ω</mo></math>)",
     "wrong": [
       "Le Volt (V)",
       "L'Ampère (A)",
@@ -68,10 +68,10 @@
   {
     "id": "phys-chimie-3e-electricite-0007",
     "question": "Quelle formule donne la puissance électrique <math><mi>P</mi></math> reçue par un appareil en courant continu\u00a0?",
-    "right": "<math><mi>P</mi><mo>=</mo><mi>U</mi><mo>&times;</mo><mi>I</mi></math>",
+    "right": "<math><mi>P</mi><mo>=</mo><mi>U</mi><mo>×</mo><mi>I</mi></math>",
     "wrong": [
       "<math><mi>P</mi><mo>=</mo><mfrac><mi>U</mi><mi>I</mi></mfrac></math>",
-      "<math><mi>P</mi><mo>=</mo><mi>R</mi><mo>&times;</mo><msup><mi>I</mi><mn>2</mn></msup></math>",
+      "<math><mi>P</mi><mo>=</mo><mi>R</mi><mo>×</mo><msup><mi>I</mi><mn>2</mn></msup></math>",
       "<math><mi>P</mi><mo>=</mo><mi>U</mi><mo>+</mo><mi>I</mi></math>"
     ],
     "comment": "La puissance électrique <math><mi>P</mi></math> (en <math><mi mathvariant=\"normal\">W</mi></math>) vaut tension <math><mi>U</mi></math> (en <math><mi mathvariant=\"normal\">V</mi></math>) multipliée par intensité <math><mi>I</mi></math> (en <math><mi mathvariant=\"normal\">A</mi></math>)."
@@ -90,7 +90,7 @@
   {
     "id": "phys-chimie-3e-electricite-0009",
     "question": "Quelle formule lie l'énergie électrique <math><mi>E</mi></math>, la puissance <math><mi>P</mi></math> et la durée d'utilisation <math><mi>t</mi></math>\u00a0?",
-    "right": "<math><mi>E</mi><mo>=</mo><mi>P</mi><mo>&times;</mo><mi>t</mi></math>",
+    "right": "<math><mi>E</mi><mo>=</mo><mi>P</mi><mo>×</mo><mi>t</mi></math>",
     "wrong": [
       "<math><mi>E</mi><mo>=</mo><mfrac><mi>P</mi><mi>t</mi></mfrac></math>",
       "<math><mi>E</mi><mo>=</mo><mfrac><mi>t</mi><mi>P</mi></mfrac></math>",

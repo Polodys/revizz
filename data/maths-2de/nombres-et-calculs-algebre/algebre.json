@@ -41,7 +41,7 @@
       "<math><mn>9</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>4</mn></math>",
       "<math><mn>9</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>6</mn><mi>x</mi><mo>+</mo><mn>4</mn></math>"
     ],
-    "comment": "Avec <math><mi>a</mi><mo>=</mo><mn>3</mn><mi>x</mi></math> et <math><mi>b</mi><mo>=</mo><mn>2</mn></math> : <math><msup><mrow><mo>(</mo><mn>3</mn><mi>x</mi><mo>)</mo></mrow><mn>2</mn></msup><mo>+</mo><mn>2</mn><mo>&#x00D7;</mo><mn>3</mn><mi>x</mi><mo>&#x00D7;</mo><mn>2</mn><mo>+</mo><msup><mn>2</mn><mn>2</mn></msup><mo>=</mo><mn>9</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>12</mn><mi>x</mi><mo>+</mo><mn>4</mn></math>."
+    "comment": "Avec <math><mi>a</mi><mo>=</mo><mn>3</mn><mi>x</mi></math> et <math><mi>b</mi><mo>=</mo><mn>2</mn></math> : <math><msup><mrow><mo>(</mo><mn>3</mn><mi>x</mi><mo>)</mo></mrow><mn>2</mn></msup><mo>+</mo><mn>2</mn><mo>×</mo><mn>3</mn><mi>x</mi><mo>×</mo><mn>2</mn><mo>+</mo><msup><mn>2</mn><mn>2</mn></msup><mo>=</mo><mn>9</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>12</mn><mi>x</mi><mo>+</mo><mn>4</mn></math>."
   },
   {
     "id": "maths-2de-algebre-0005",
@@ -52,7 +52,7 @@
       "<math><mn>4</mn><msup><mi>x</mi><mn>2</mn></msup><mo>-</mo><mn>10</mn><mi>x</mi><mo>+</mo><mn>25</mn></math>",
       "<math><mn>4</mn><msup><mi>x</mi><mn>2</mn></msup><mo>-</mo><mn>20</mn><mi>x</mi><mo>-</mo><mn>25</mn></math>"
     ],
-    "comment": "Avec <math><mi>a</mi><mo>=</mo><mn>2</mn><mi>x</mi></math> et <math><mi>b</mi><mo>=</mo><mn>5</mn></math> : <math><msup><mrow><mo>(</mo><mn>2</mn><mi>x</mi><mo>)</mo></mrow><mn>2</mn></msup><mo>-</mo><mn>2</mn><mo>&#x00D7;</mo><mn>2</mn><mi>x</mi><mo>&#x00D7;</mo><mn>5</mn><mo>+</mo><msup><mn>5</mn><mn>2</mn></msup><mo>=</mo><mn>4</mn><msup><mi>x</mi><mn>2</mn></msup><mo>-</mo><mn>20</mn><mi>x</mi><mo>+</mo><mn>25</mn></math>."
+    "comment": "Avec <math><mi>a</mi><mo>=</mo><mn>2</mn><mi>x</mi></math> et <math><mi>b</mi><mo>=</mo><mn>5</mn></math> : <math><msup><mrow><mo>(</mo><mn>2</mn><mi>x</mi><mo>)</mo></mrow><mn>2</mn></msup><mo>-</mo><mn>2</mn><mo>×</mo><mn>2</mn><mi>x</mi><mo>×</mo><mn>5</mn><mo>+</mo><msup><mn>5</mn><mn>2</mn></msup><mo>=</mo><mn>4</mn><msup><mi>x</mi><mn>2</mn></msup><mo>-</mo><mn>20</mn><mi>x</mi><mo>+</mo><mn>25</mn></math>."
   },
   {
     "id": "maths-2de-algebre-0006",
@@ -140,7 +140,7 @@
       "<math><mrow><mo>(</mo><mn>3</mn><mi>x</mi><mo>-</mo><mn>4</mn><mo>)</mo></mrow><mrow><mo>(</mo><mn>3</mn><mi>x</mi><mo>+</mo><mn>4</mn><mo>)</mo></mrow></math>",
       "<math><msup><mrow><mo>(</mo><mn>3</mn><mi>x</mi><mo>+</mo><mn>8</mn><mo>)</mo></mrow><mn>2</mn></msup></math>"
     ],
-    "comment": "Forme <math><msup><mi>a</mi><mn>2</mn></msup><mo>+</mo><mn>2</mn><mi>a</mi><mi>b</mi><mo>+</mo><msup><mi>b</mi><mn>2</mn></msup></math> avec <math><mi>a</mi><mo>=</mo><mn>3</mn><mi>x</mi></math> et <math><mi>b</mi><mo>=</mo><mn>4</mn></math> (on vérifie <math><mn>2</mn><mo>&#x00D7;</mo><mn>3</mn><mi>x</mi><mo>&#x00D7;</mo><mn>4</mn><mo>=</mo><mn>24</mn><mi>x</mi></math>)."
+    "comment": "Forme <math><msup><mi>a</mi><mn>2</mn></msup><mo>+</mo><mn>2</mn><mi>a</mi><mi>b</mi><mo>+</mo><msup><mi>b</mi><mn>2</mn></msup></math> avec <math><mi>a</mi><mo>=</mo><mn>3</mn><mi>x</mi></math> et <math><mi>b</mi><mo>=</mo><mn>4</mn></math> (on vérifie <math><mn>2</mn><mo>×</mo><mn>3</mn><mi>x</mi><mo>×</mo><mn>4</mn><mo>=</mo><mn>24</mn><mi>x</mi></math>)."
   },
   {
     "id": "maths-2de-algebre-0014",
@@ -184,22 +184,22 @@
       "<math><mrow><mo>(</mo><mi>x</mi><mo>-</mo><mn>4</mn><mo>)</mo></mrow><mrow><mo>(</mo><mn>2</mn><mi>x</mi><mo>-</mo><mn>1</mn><mo>)</mo></mrow></math>",
       "<math><mn>2</mn><mrow><mo>(</mo><mi>x</mi><mo>-</mo><mn>4</mn><mo>)</mo></mrow><mrow><mo>(</mo><mi>x</mi><mo>+</mo><mn>1</mn><mo>)</mo></mrow></math>"
     ],
-    "comment": "On écrit <math><mi>x</mi><mo>-</mo><mn>4</mn><mo>=</mo><mrow><mo>(</mo><mi>x</mi><mo>-</mo><mn>4</mn><mo>)</mo></mrow><mo>&#x00D7;</mo><mn>1</mn></math> : <math><mrow><mo>(</mo><mi>x</mi><mo>-</mo><mn>4</mn><mo>)</mo></mrow><mrow><mo>(</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>4</mn><mo>)</mo></mrow><mo>=</mo><mn>2</mn><mrow><mo>(</mo><mi>x</mi><mo>-</mo><mn>4</mn><mo>)</mo></mrow><mrow><mo>(</mo><mi>x</mi><mo>+</mo><mn>2</mn><mo>)</mo></mrow></math>."
+    "comment": "On écrit <math><mi>x</mi><mo>-</mo><mn>4</mn><mo>=</mo><mrow><mo>(</mo><mi>x</mi><mo>-</mo><mn>4</mn><mo>)</mo></mrow><mo>×</mo><mn>1</mn></math> : <math><mrow><mo>(</mo><mi>x</mi><mo>-</mo><mn>4</mn><mo>)</mo></mrow><mrow><mo>(</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>4</mn><mo>)</mo></mrow><mo>=</mo><mn>2</mn><mrow><mo>(</mo><mi>x</mi><mo>-</mo><mn>4</mn><mo>)</mo></mrow><mrow><mo>(</mo><mi>x</mi><mo>+</mo><mn>2</mn><mo>)</mo></mrow></math>."
   },
   {
     "id": "maths-2de-algebre-0018",
-    "question": "Quelle est la simplification de <math><msup><mi>a</mi><mn>5</mn></msup><mo>&#x00D7;</mo><msup><mi>a</mi><mrow><mo>-</mo><mn>2</mn></mrow></msup></math> (avec <math><mi>a</mi><mo>&#x2260;</mo><mn>0</mn></math>)\u00a0?",
+    "question": "Quelle est la simplification de <math><msup><mi>a</mi><mn>5</mn></msup><mo>×</mo><msup><mi>a</mi><mrow><mo>-</mo><mn>2</mn></mrow></msup></math> (avec <math><mi>a</mi><mo>≠</mo><mn>0</mn></math>)\u00a0?",
     "right": "<math><msup><mi>a</mi><mn>3</mn></msup></math>",
     "wrong": [
       "<math><msup><mi>a</mi><mrow><mo>-</mo><mn>10</mn></mrow></msup></math>",
       "<math><msup><mi>a</mi><mn>7</mn></msup></math>",
       "<math><msup><mi>a</mi><mrow><mo>-</mo><mn>3</mn></mrow></msup></math>"
     ],
-    "comment": "On additionne les exposants : <math><msup><mi>a</mi><mi>m</mi></msup><mo>&#x00D7;</mo><msup><mi>a</mi><mi>n</mi></msup><mo>=</mo><msup><mi>a</mi><mrow><mi>m</mi><mo>+</mo><mi>n</mi></mrow></msup></math>, ici <math><mn>5</mn><mo>+</mo><mrow><mo>(</mo><mo>-</mo><mn>2</mn><mo>)</mo></mrow><mo>=</mo><mn>3</mn></math>."
+    "comment": "On additionne les exposants : <math><msup><mi>a</mi><mi>m</mi></msup><mo>×</mo><msup><mi>a</mi><mi>n</mi></msup><mo>=</mo><msup><mi>a</mi><mrow><mi>m</mi><mo>+</mo><mi>n</mi></mrow></msup></math>, ici <math><mn>5</mn><mo>+</mo><mrow><mo>(</mo><mo>-</mo><mn>2</mn><mo>)</mo></mrow><mo>=</mo><mn>3</mn></math>."
   },
   {
     "id": "maths-2de-algebre-0019",
-    "question": "Quelle est la simplification de <math><mfrac><msup><mi>a</mi><mn>4</mn></msup><msup><mi>a</mi><mrow><mo>-</mo><mn>3</mn></mrow></msup></mfrac></math> (avec <math><mi>a</mi><mo>&#x2260;</mo><mn>0</mn></math>)\u00a0?",
+    "question": "Quelle est la simplification de <math><mfrac><msup><mi>a</mi><mn>4</mn></msup><msup><mi>a</mi><mrow><mo>-</mo><mn>3</mn></mrow></msup></mfrac></math> (avec <math><mi>a</mi><mo>≠</mo><mn>0</mn></math>)\u00a0?",
     "right": "<math><msup><mi>a</mi><mn>7</mn></msup></math>",
     "wrong": [
       "<math><msup><mi>a</mi><mn>1</mn></msup></math>",
@@ -217,18 +217,18 @@
       "<math><mn>2</mn><msup><mi>x</mi><mn>12</mn></msup></math>",
       "<math><mn>16</mn><msup><mi>x</mi><mn>7</mn></msup></math>"
     ],
-    "comment": "On élève chaque facteur à la puissance <math><mn>4</mn></math> : <math><msup><mn>2</mn><mn>4</mn></msup><mo>=</mo><mn>16</mn></math> et <math><msup><mrow><mo>(</mo><msup><mi>x</mi><mn>3</mn></msup><mo>)</mo></mrow><mn>4</mn></msup><mo>=</mo><msup><mi>x</mi><mrow><mn>3</mn><mo>&#x00D7;</mo><mn>4</mn></mrow></msup><mo>=</mo><msup><mi>x</mi><mn>12</mn></msup></math>."
+    "comment": "On élève chaque facteur à la puissance <math><mn>4</mn></math> : <math><msup><mn>2</mn><mn>4</mn></msup><mo>=</mo><mn>16</mn></math> et <math><msup><mrow><mo>(</mo><msup><mi>x</mi><mn>3</mn></msup><mo>)</mo></mrow><mn>4</mn></msup><mo>=</mo><msup><mi>x</mi><mrow><mn>3</mn><mo>×</mo><mn>4</mn></mrow></msup><mo>=</mo><msup><mi>x</mi><mn>12</mn></msup></math>."
   },
   {
     "id": "maths-2de-algebre-0021",
     "question": "Pour tous réels positifs <math><mi>a</mi></math> et <math><mi>b</mi></math>, quelle égalité est toujours vraie\u00a0?",
-    "right": "<math><msqrt><mi>a</mi><mi>b</mi></msqrt><mo>=</mo><msqrt><mi>a</mi></msqrt><mo>&#x00D7;</mo><msqrt><mi>b</mi></msqrt></math>",
+    "right": "<math><msqrt><mi>a</mi><mi>b</mi></msqrt><mo>=</mo><msqrt><mi>a</mi></msqrt><mo>×</mo><msqrt><mi>b</mi></msqrt></math>",
     "wrong": [
       "<math><msqrt><mi>a</mi><mo>+</mo><mi>b</mi></msqrt><mo>=</mo><msqrt><mi>a</mi></msqrt><mo>+</mo><msqrt><mi>b</mi></msqrt></math>",
       "<math><msqrt><msup><mi>a</mi><mn>2</mn></msup><mo>+</mo><msup><mi>b</mi><mn>2</mn></msup></msqrt><mo>=</mo><mi>a</mi><mo>+</mo><mi>b</mi></math>",
       "<math><msqrt><mi>a</mi><mo>-</mo><mi>b</mi></msqrt><mo>=</mo><msqrt><mi>a</mi></msqrt><mo>-</mo><msqrt><mi>b</mi></msqrt></math>"
     ],
-    "comment": "La racine carrée est compatible avec le produit (pour <math><mi>a</mi><mo>&#x2265;</mo><mn>0</mn></math> et <math><mi>b</mi><mo>&#x2265;</mo><mn>0</mn></math>), mais pas avec l'addition ou la soustraction."
+    "comment": "La racine carrée est compatible avec le produit (pour <math><mi>a</mi><mo>≥</mo><mn>0</mn></math> et <math><mi>b</mi><mo>≥</mo><mn>0</mn></math>), mais pas avec l'addition ou la soustraction."
   },
   {
     "id": "maths-2de-algebre-0022",
@@ -250,7 +250,7 @@
       "<math><mn>34</mn><msqrt><mn>2</mn></msqrt></math>",
       "<math><mn>15</mn><msqrt><mn>2</mn></msqrt></math>"
     ],
-    "comment": "<math><msqrt><mn>50</mn></msqrt><mo>=</mo><msqrt><mn>25</mn><mo>&#x00D7;</mo><mn>2</mn></msqrt><mo>=</mo><mn>5</mn><msqrt><mn>2</mn></msqrt></math> et <math><msqrt><mn>18</mn></msqrt><mo>=</mo><msqrt><mn>9</mn><mo>&#x00D7;</mo><mn>2</mn></msqrt><mo>=</mo><mn>3</mn><msqrt><mn>2</mn></msqrt></math>, soit <math><mn>8</mn><msqrt><mn>2</mn></msqrt></math>."
+    "comment": "<math><msqrt><mn>50</mn></msqrt><mo>=</mo><msqrt><mn>25</mn><mo>×</mo><mn>2</mn></msqrt><mo>=</mo><mn>5</mn><msqrt><mn>2</mn></msqrt></math> et <math><msqrt><mn>18</mn></msqrt><mo>=</mo><msqrt><mn>9</mn><mo>×</mo><mn>2</mn></msqrt><mo>=</mo><mn>3</mn><msqrt><mn>2</mn></msqrt></math>, soit <math><mn>8</mn><msqrt><mn>2</mn></msqrt></math>."
   },
   {
     "id": "maths-2de-algebre-0024",
@@ -261,11 +261,11 @@
       "<math><mn>9</mn><mo>-</mo><mn>2</mn><msqrt><mn>5</mn></msqrt></math>",
       "<math><mn>3</mn></math>"
     ],
-    "comment": "<math><msup><mrow><mo>(</mo><msqrt><mn>5</mn></msqrt><mo>)</mo></mrow><mn>2</mn></msup><mo>-</mo><mn>2</mn><mo>&#x00D7;</mo><msqrt><mn>5</mn></msqrt><mo>&#x00D7;</mo><mn>2</mn><mo>+</mo><msup><mn>2</mn><mn>2</mn></msup><mo>=</mo><mn>5</mn><mo>-</mo><mn>4</mn><msqrt><mn>5</mn></msqrt><mo>+</mo><mn>4</mn><mo>=</mo><mn>9</mn><mo>-</mo><mn>4</mn><msqrt><mn>5</mn></msqrt></math>."
+    "comment": "<math><msup><mrow><mo>(</mo><msqrt><mn>5</mn></msqrt><mo>)</mo></mrow><mn>2</mn></msup><mo>-</mo><mn>2</mn><mo>×</mo><msqrt><mn>5</mn></msqrt><mo>×</mo><mn>2</mn><mo>+</mo><msup><mn>2</mn><mn>2</mn></msup><mo>=</mo><mn>5</mn><mo>-</mo><mn>4</mn><msqrt><mn>5</mn></msqrt><mo>+</mo><mn>4</mn><mo>=</mo><mn>9</mn><mo>-</mo><mn>4</mn><msqrt><mn>5</mn></msqrt></math>."
   },
   {
     "id": "maths-2de-algebre-0025",
-    "question": "Quelle est la somme sous forme d'un seul quotient de <math><mfrac><mn>2</mn><mi>x</mi></mfrac><mo>+</mo><mfrac><mn>3</mn><mrow><mi>x</mi><mo>+</mo><mn>1</mn></mrow></mfrac></math> (pour <math><mi>x</mi><mo>&#x2260;</mo><mn>0</mn></math> et <math><mi>x</mi><mo>&#x2260;</mo><mo>-</mo><mn>1</mn></math>)\u00a0?",
+    "question": "Quelle est la somme sous forme d'un seul quotient de <math><mfrac><mn>2</mn><mi>x</mi></mfrac><mo>+</mo><mfrac><mn>3</mn><mrow><mi>x</mi><mo>+</mo><mn>1</mn></mrow></mfrac></math> (pour <math><mi>x</mi><mo>≠</mo><mn>0</mn></math> et <math><mi>x</mi><mo>≠</mo><mo>-</mo><mn>1</mn></math>)\u00a0?",
     "right": "<math><mfrac><mrow><mn>5</mn><mi>x</mi><mo>+</mo><mn>2</mn></mrow><mrow><mi>x</mi><mrow><mo>(</mo><mi>x</mi><mo>+</mo><mn>1</mn><mo>)</mo></mrow></mrow></mfrac></math>",
     "wrong": [
       "<math><mfrac><mn>5</mn><mrow><mn>2</mn><mi>x</mi><mo>+</mo><mn>1</mn></mrow></mfrac></math>",
@@ -276,7 +276,7 @@
   },
   {
     "id": "maths-2de-algebre-0026",
-    "question": "Quelle est la différence sous forme d'un seul quotient de <math><mn>3</mn><mo>-</mo><mfrac><mn>4</mn><mrow><mi>x</mi><mo>-</mo><mn>2</mn></mrow></mfrac></math> (pour <math><mi>x</mi><mo>&#x2260;</mo><mn>2</mn></math>)\u00a0?",
+    "question": "Quelle est la différence sous forme d'un seul quotient de <math><mn>3</mn><mo>-</mo><mfrac><mn>4</mn><mrow><mi>x</mi><mo>-</mo><mn>2</mn></mrow></mfrac></math> (pour <math><mi>x</mi><mo>≠</mo><mn>2</mn></math>)\u00a0?",
     "right": "<math><mfrac><mrow><mn>3</mn><mi>x</mi><mo>-</mo><mn>10</mn></mrow><mrow><mi>x</mi><mo>-</mo><mn>2</mn></mrow></mfrac></math>",
     "wrong": [
       "<math><mfrac><mrow><mn>3</mn><mi>x</mi><mo>-</mo><mn>6</mn></mrow><mrow><mi>x</mi><mo>-</mo><mn>2</mn></mrow></mfrac></math>",
@@ -294,7 +294,7 @@
       "<math><mi>S</mi><mo>=</mo><mo>{</mo><mn>2</mn><mo>}</mo></math>",
       "<math><mi>S</mi><mo>=</mo><mo>{</mo><mo>-</mo><mn>6</mn><mo>}</mo></math>"
     ],
-    "comment": "<math><mn>4</mn><mi>x</mi><mo>-</mo><mn>2</mn><mi>x</mi><mo>=</mo><mn>5</mn><mo>+</mo><mn>7</mn><mo>&#x21D2;</mo><mn>2</mn><mi>x</mi><mo>=</mo><mn>12</mn><mo>&#x21D2;</mo><mi>x</mi><mo>=</mo><mn>6</mn></math>."
+    "comment": "<math><mn>4</mn><mi>x</mi><mo>-</mo><mn>2</mn><mi>x</mi><mo>=</mo><mn>5</mn><mo>+</mo><mn>7</mn><mo>⇒</mo><mn>2</mn><mi>x</mi><mo>=</mo><mn>12</mn><mo>⇒</mo><mi>x</mi><mo>=</mo><mn>6</mn></math>."
   },
   {
     "id": "maths-2de-algebre-0028",
@@ -305,11 +305,11 @@
       "<math><mi>S</mi><mo>=</mo><mo>{</mo><mn>5</mn><mo>}</mo></math>",
       "<math><mi>S</mi><mo>=</mo><mo>{</mo><mo>-</mo><mn>14</mn><mo>}</mo></math>"
     ],
-    "comment": "Produit en croix : <math><mn>2</mn><mrow><mo>(</mo><mn>2</mn><mi>x</mi><mo>-</mo><mn>1</mn><mo>)</mo></mrow><mo>=</mo><mn>3</mn><mrow><mo>(</mo><mi>x</mi><mo>+</mo><mn>4</mn><mo>)</mo></mrow><mo>&#x21D2;</mo><mn>4</mn><mi>x</mi><mo>-</mo><mn>2</mn><mo>=</mo><mn>3</mn><mi>x</mi><mo>+</mo><mn>12</mn><mo>&#x21D2;</mo><mi>x</mi><mo>=</mo><mn>14</mn></math>."
+    "comment": "Produit en croix : <math><mn>2</mn><mrow><mo>(</mo><mn>2</mn><mi>x</mi><mo>-</mo><mn>1</mn><mo>)</mo></mrow><mo>=</mo><mn>3</mn><mrow><mo>(</mo><mi>x</mi><mo>+</mo><mn>4</mn><mo>)</mo></mrow><mo>⇒</mo><mn>4</mn><mi>x</mi><mo>-</mo><mn>2</mn><mo>=</mo><mn>3</mn><mi>x</mi><mo>+</mo><mn>12</mn><mo>⇒</mo><mi>x</mi><mo>=</mo><mn>14</mn></math>."
   },
   {
     "id": "maths-2de-algebre-0029",
-    "question": "D'après la règle du produit nul, l'équation <math><mi>A</mi><mo>&#x00D7;</mo><mi>B</mi><mo>=</mo><mn>0</mn></math> équivaut à\u00a0:",
+    "question": "D'après la règle du produit nul, l'équation <math><mi>A</mi><mo>×</mo><mi>B</mi><mo>=</mo><mn>0</mn></math> équivaut à\u00a0:",
     "right": "<math><mi>A</mi><mo>=</mo><mn>0</mn></math> ou <math><mi>B</mi><mo>=</mo><mn>0</mn></math>",
     "wrong": [
       "<math><mi>A</mi><mo>=</mo><mn>0</mn></math> et <math><mi>B</mi><mo>=</mo><mn>0</mn></math>",
@@ -331,29 +331,29 @@
   },
   {
     "id": "maths-2de-algebre-0031",
-    "question": "Quelles sont les solutions dans <math><mi>&#x211D;</mi></math> de l'équation <math><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>49</mn></math>\u00a0?",
+    "question": "Quelles sont les solutions dans <math><mi>ℝ</mi></math> de l'équation <math><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>49</mn></math>\u00a0?",
     "right": "<math><mi>S</mi><mo>=</mo><mo>{</mo><mo>-</mo><mn>7</mn><mo>;</mo><mn>7</mn><mo>}</mo></math>",
     "wrong": [
       "<math><mi>S</mi><mo>=</mo><mo>{</mo><mn>7</mn><mo>}</mo></math>",
       "<math><mi>S</mi><mo>=</mo><mo>{</mo><mo>-</mo><mn>49</mn><mo>;</mo><mn>49</mn><mo>}</mo></math>",
-      "<math><mi>S</mi><mo>=</mo><mo>&#x2205;</mo></math>"
+      "<math><mi>S</mi><mo>=</mo><mo>∅</mo></math>"
     ],
     "comment": "L'équation <math><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mi>k</mi></math> (avec <math><mi>k</mi><mo>&gt;</mo><mn>0</mn></math>) a deux solutions opposées : <math><mo>-</mo><msqrt><mn>49</mn></msqrt><mo>=</mo><mo>-</mo><mn>7</mn></math> et <math><msqrt><mn>49</mn></msqrt><mo>=</mo><mn>7</mn></math>."
   },
   {
     "id": "maths-2de-algebre-0032",
-    "question": "Quelles sont les solutions dans <math><mi>&#x211D;</mi></math> de l'équation <math><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>16</mn><mo>=</mo><mn>0</mn></math>\u00a0?",
-    "right": "<math><mi>S</mi><mo>=</mo><mo>&#x2205;</mo></math>",
+    "question": "Quelles sont les solutions dans <math><mi>ℝ</mi></math> de l'équation <math><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>16</mn><mo>=</mo><mn>0</mn></math>\u00a0?",
+    "right": "<math><mi>S</mi><mo>=</mo><mo>∅</mo></math>",
     "wrong": [
       "<math><mi>S</mi><mo>=</mo><mo>{</mo><mo>-</mo><mn>4</mn><mo>;</mo><mn>4</mn><mo>}</mo></math>",
       "<math><mi>S</mi><mo>=</mo><mo>{</mo><mo>-</mo><mn>4</mn><mo>}</mo></math>",
       "<math><mi>S</mi><mo>=</mo><mo>{</mo><mo>-</mo><mn>16</mn><mo>;</mo><mn>16</mn><mo>}</mo></math>"
     ],
-    "comment": "Cela équivaut à <math><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mo>-</mo><mn>16</mn></math>, impossible dans <math><mi>&#x211D;</mi></math> car un carré est toujours positif ou nul."
+    "comment": "Cela équivaut à <math><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mo>-</mo><mn>16</mn></math>, impossible dans <math><mi>ℝ</mi></math> car un carré est toujours positif ou nul."
   },
   {
     "id": "maths-2de-algebre-0033",
-    "question": "Quelles sont les solutions dans <math><mi>&#x211D;</mi></math> de l'équation <math><mn>3</mn><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>12</mn><mi>x</mi></math>\u00a0?",
+    "question": "Quelles sont les solutions dans <math><mi>ℝ</mi></math> de l'équation <math><mn>3</mn><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>12</mn><mi>x</mi></math>\u00a0?",
     "right": "<math><mi>S</mi><mo>=</mo><mo>{</mo><mn>0</mn><mo>;</mo><mn>4</mn><mo>}</mo></math>",
     "wrong": [
       "<math><mi>S</mi><mo>=</mo><mo>{</mo><mn>4</mn><mo>}</mo></math>",
@@ -364,7 +364,7 @@
   },
   {
     "id": "maths-2de-algebre-0034",
-    "question": "Quelles sont les solutions dans <math><mi>&#x211D;</mi></math> de l'équation <math><msup><mrow><mo>(</mo><mi>x</mi><mo>-</mo><mn>2</mn><mo>)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>9</mn></math>\u00a0?",
+    "question": "Quelles sont les solutions dans <math><mi>ℝ</mi></math> de l'équation <math><msup><mrow><mo>(</mo><mi>x</mi><mo>-</mo><mn>2</mn><mo>)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>9</mn></math>\u00a0?",
     "right": "<math><mi>S</mi><mo>=</mo><mo>{</mo><mo>-</mo><mn>1</mn><mo>;</mo><mn>5</mn><mo>}</mo></math>",
     "wrong": [
       "<math><mi>S</mi><mo>=</mo><mo>{</mo><mn>5</mn><mo>}</mo></math>",
@@ -376,10 +376,10 @@
   {
     "id": "maths-2de-algebre-0035",
     "question": "Pour résoudre une équation quotient <math><mfrac><mrow><mi>A</mi><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mrow><mi>B</mi><mo>(</mo><mi>x</mi><mo>)</mo></mrow></mfrac><mo>=</mo><mn>0</mn></math>, quelles conditions doivent être vérifiées\u00a0?",
-    "right": "<math><mi>A</mi><mo>(</mo><mi>x</mi><mo>)</mo><mo>=</mo><mn>0</mn></math> et <math><mi>B</mi><mo>(</mo><mi>x</mi><mo>)</mo><mo>&#x2260;</mo><mn>0</mn></math>",
+    "right": "<math><mi>A</mi><mo>(</mo><mi>x</mi><mo>)</mo><mo>=</mo><mn>0</mn></math> et <math><mi>B</mi><mo>(</mo><mi>x</mi><mo>)</mo><mo>≠</mo><mn>0</mn></math>",
     "wrong": [
       "<math><mi>A</mi><mo>(</mo><mi>x</mi><mo>)</mo><mo>=</mo><mn>0</mn></math> ou <math><mi>B</mi><mo>(</mo><mi>x</mi><mo>)</mo><mo>=</mo><mn>0</mn></math>",
-      "<math><mi>B</mi><mo>(</mo><mi>x</mi><mo>)</mo><mo>=</mo><mn>0</mn></math> et <math><mi>A</mi><mo>(</mo><mi>x</mi><mo>)</mo><mo>&#x2260;</mo><mn>0</mn></math>",
+      "<math><mi>B</mi><mo>(</mo><mi>x</mi><mo>)</mo><mo>=</mo><mn>0</mn></math> et <math><mi>A</mi><mo>(</mo><mi>x</mi><mo>)</mo><mo>≠</mo><mn>0</mn></math>",
       "<math><mi>A</mi><mo>(</mo><mi>x</mi><mo>)</mo><mo>=</mo><mi>B</mi><mo>(</mo><mi>x</mi><mo>)</mo></math>"
     ],
     "comment": "Un quotient est nul quand son numérateur est nul, à condition que le dénominateur ne s'annule pas (valeur interdite)."
@@ -402,9 +402,9 @@
     "wrong": [
       "<math><mi>S</mi><mo>=</mo><mo>{</mo><mo>-</mo><mn>3</mn><mo>;</mo><mn>3</mn><mo>}</mo></math>",
       "<math><mi>S</mi><mo>=</mo><mo>{</mo><mn>3</mn><mo>}</mo></math>",
-      "<math><mi>S</mi><mo>=</mo><mo>&#x2205;</mo></math>"
+      "<math><mi>S</mi><mo>=</mo><mo>∅</mo></math>"
     ],
-    "comment": "<math><msup><mi>x</mi><mn>2</mn></msup><mo>-</mo><mn>9</mn><mo>=</mo><mn>0</mn></math> donne <math><mo>-</mo><mn>3</mn></math> et <math><mn>3</mn></math>, mais <math><mn>3</mn></math> est interdite car <math><mi>x</mi><mo>-</mo><mn>3</mn><mo>&#x2260;</mo><mn>0</mn></math>."
+    "comment": "<math><msup><mi>x</mi><mn>2</mn></msup><mo>-</mo><mn>9</mn><mo>=</mo><mn>0</mn></math> donne <math><mo>-</mo><mn>3</mn></math> et <math><mn>3</mn></math>, mais <math><mn>3</mn></math> est interdite car <math><mi>x</mi><mo>-</mo><mn>3</mn><mo>≠</mo><mn>0</mn></math>."
   },
   {
     "id": "maths-2de-algebre-0038",
@@ -415,29 +415,29 @@
       "<math><mi>S</mi><mo>=</mo><mo>{</mo><mn>1</mn><mo>}</mo></math>",
       "<math><mi>S</mi><mo>=</mo><mo>{</mo><mfrac><mn>7</mn><mn>2</mn></mfrac><mo>}</mo></math>"
     ],
-    "comment": "Pour <math><mi>x</mi><mo>&#x2260;</mo><mn>1</mn></math> : <math><mn>3</mn><mo>=</mo><mn>2</mn><mrow><mo>(</mo><mi>x</mi><mo>-</mo><mn>1</mn><mo>)</mo></mrow><mo>&#x21D2;</mo><mn>3</mn><mo>=</mo><mn>2</mn><mi>x</mi><mo>-</mo><mn>2</mn><mo>&#x21D2;</mo><mn>2</mn><mi>x</mi><mo>=</mo><mn>5</mn><mo>&#x21D2;</mo><mi>x</mi><mo>=</mo><mfrac><mn>5</mn><mn>2</mn></mfrac></math>."
+    "comment": "Pour <math><mi>x</mi><mo>≠</mo><mn>1</mn></math> : <math><mn>3</mn><mo>=</mo><mn>2</mn><mrow><mo>(</mo><mi>x</mi><mo>-</mo><mn>1</mn><mo>)</mo></mrow><mo>⇒</mo><mn>3</mn><mo>=</mo><mn>2</mn><mi>x</mi><mo>-</mo><mn>2</mn><mo>⇒</mo><mn>2</mn><mi>x</mi><mo>=</mo><mn>5</mn><mo>⇒</mo><mi>x</mi><mo>=</mo><mfrac><mn>5</mn><mn>2</mn></mfrac></math>."
   },
   {
     "id": "maths-2de-algebre-0039",
-    "question": "Quel est l'ensemble des solutions de l'inéquation <math><mo>-</mo><mn>3</mn><mi>x</mi><mo>+</mo><mn>6</mn><mo>&#x2265;</mo><mn>0</mn></math>\u00a0?",
-    "right": "<math><mi>S</mi><mo>=</mo><mo>]</mo><mo>-</mo><mi>&#x221E;</mi><mo>;</mo><mn>2</mn><mo>]</mo></math>",
+    "question": "Quel est l'ensemble des solutions de l'inéquation <math><mo>-</mo><mn>3</mn><mi>x</mi><mo>+</mo><mn>6</mn><mo>≥</mo><mn>0</mn></math>\u00a0?",
+    "right": "<math><mi>S</mi><mo>=</mo><mo>]</mo><mo>-</mo><mi>∞</mi><mo>;</mo><mn>2</mn><mo>]</mo></math>",
     "wrong": [
-      "<math><mi>S</mi><mo>=</mo><mo>[</mo><mn>2</mn><mo>;</mo><mo>+</mo><mi>&#x221E;</mi><mo>[</mo></math>",
-      "<math><mi>S</mi><mo>=</mo><mo>]</mo><mo>-</mo><mi>&#x221E;</mi><mo>;</mo><mo>-</mo><mn>2</mn><mo>]</mo></math>",
-      "<math><mi>S</mi><mo>=</mo><mo>]</mo><mo>-</mo><mi>&#x221E;</mi><mo>;</mo><mn>2</mn><mo>[</mo></math>"
+      "<math><mi>S</mi><mo>=</mo><mo>[</mo><mn>2</mn><mo>;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></math>",
+      "<math><mi>S</mi><mo>=</mo><mo>]</mo><mo>-</mo><mi>∞</mi><mo>;</mo><mo>-</mo><mn>2</mn><mo>]</mo></math>",
+      "<math><mi>S</mi><mo>=</mo><mo>]</mo><mo>-</mo><mi>∞</mi><mo>;</mo><mn>2</mn><mo>[</mo></math>"
     ],
-    "comment": "<math><mo>-</mo><mn>3</mn><mi>x</mi><mo>&#x2265;</mo><mo>-</mo><mn>6</mn><mo>&#x21D2;</mo><mi>x</mi><mo>&#x2264;</mo><mn>2</mn></math> (on inverse le sens de l'inégalité en divisant par <math><mo>-</mo><mn>3</mn><mo>&lt;</mo><mn>0</mn></math>)."
+    "comment": "<math><mo>-</mo><mn>3</mn><mi>x</mi><mo>≥</mo><mo>-</mo><mn>6</mn><mo>⇒</mo><mi>x</mi><mo>≤</mo><mn>2</mn></math> (on inverse le sens de l'inégalité en divisant par <math><mo>-</mo><mn>3</mn><mo>&lt;</mo><mn>0</mn></math>)."
   },
   {
     "id": "maths-2de-algebre-0040",
     "question": "Quel est l'ensemble des solutions de l'inéquation <math><mn>5</mn><mi>x</mi><mo>-</mo><mn>4</mn><mo>&gt;</mo><mn>7</mn><mi>x</mi><mo>+</mo><mn>2</mn></math>\u00a0?",
-    "right": "<math><mi>S</mi><mo>=</mo><mo>]</mo><mo>-</mo><mi>&#x221E;</mi><mo>;</mo><mo>-</mo><mn>3</mn><mo>[</mo></math>",
+    "right": "<math><mi>S</mi><mo>=</mo><mo>]</mo><mo>-</mo><mi>∞</mi><mo>;</mo><mo>-</mo><mn>3</mn><mo>[</mo></math>",
     "wrong": [
-      "<math><mi>S</mi><mo>=</mo><mo>]</mo><mo>-</mo><mn>3</mn><mo>;</mo><mo>+</mo><mi>&#x221E;</mi><mo>[</mo></math>",
-      "<math><mi>S</mi><mo>=</mo><mo>]</mo><mo>-</mo><mi>&#x221E;</mi><mo>;</mo><mn>3</mn><mo>[</mo></math>",
-      "<math><mi>S</mi><mo>=</mo><mo>]</mo><mo>-</mo><mi>&#x221E;</mi><mo>;</mo><mo>-</mo><mn>3</mn><mo>]</mo></math>"
+      "<math><mi>S</mi><mo>=</mo><mo>]</mo><mo>-</mo><mn>3</mn><mo>;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></math>",
+      "<math><mi>S</mi><mo>=</mo><mo>]</mo><mo>-</mo><mi>∞</mi><mo>;</mo><mn>3</mn><mo>[</mo></math>",
+      "<math><mi>S</mi><mo>=</mo><mo>]</mo><mo>-</mo><mi>∞</mi><mo>;</mo><mo>-</mo><mn>3</mn><mo>]</mo></math>"
     ],
-    "comment": "<math><mo>-</mo><mn>2</mn><mi>x</mi><mo>&gt;</mo><mn>6</mn><mo>&#x21D2;</mo><mi>x</mi><mo>&lt;</mo><mo>-</mo><mn>3</mn></math> (inégalité stricte, donc crochet ouvert en <math><mo>-</mo><mn>3</mn></math>)."
+    "comment": "<math><mo>-</mo><mn>2</mn><mi>x</mi><mo>&gt;</mo><mn>6</mn><mo>⇒</mo><mi>x</mi><mo>&lt;</mo><mo>-</mo><mn>3</mn></math> (inégalité stricte, donc crochet ouvert en <math><mo>-</mo><mn>3</mn></math>)."
   },
   {
     "id": "maths-2de-algebre-0041",
@@ -452,10 +452,10 @@
   },
   {
     "id": "maths-2de-algebre-0042",
-    "question": "Quel est l'ensemble des solutions de l'inéquation produit <math><mrow><mo>(</mo><mi>x</mi><mo>-</mo><mn>1</mn><mo>)</mo></mrow><mrow><mo>(</mo><mi>x</mi><mo>+</mo><mn>4</mn><mo>)</mo></mrow><mo>&#x2264;</mo><mn>0</mn></math>\u00a0?",
+    "question": "Quel est l'ensemble des solutions de l'inéquation produit <math><mrow><mo>(</mo><mi>x</mi><mo>-</mo><mn>1</mn><mo>)</mo></mrow><mrow><mo>(</mo><mi>x</mi><mo>+</mo><mn>4</mn><mo>)</mo></mrow><mo>≤</mo><mn>0</mn></math>\u00a0?",
     "right": "<math><mi>S</mi><mo>=</mo><mo>[</mo><mo>-</mo><mn>4</mn><mo>;</mo><mn>1</mn><mo>]</mo></math>",
     "wrong": [
-      "<math><mi>S</mi><mo>=</mo><mo>]</mo><mo>-</mo><mi>&#x221E;</mi><mo>;</mo><mo>-</mo><mn>4</mn><mo>]</mo><mo>&#x222A;</mo><mo>[</mo><mn>1</mn><mo>;</mo><mo>+</mo><mi>&#x221E;</mi><mo>[</mo></math>",
+      "<math><mi>S</mi><mo>=</mo><mo>]</mo><mo>-</mo><mi>∞</mi><mo>;</mo><mo>-</mo><mn>4</mn><mo>]</mo><mo>∪</mo><mo>[</mo><mn>1</mn><mo>;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></math>",
       "<math><mi>S</mi><mo>=</mo><mo>[</mo><mo>-</mo><mn>1</mn><mo>;</mo><mn>4</mn><mo>]</mo></math>",
       "<math><mi>S</mi><mo>=</mo><mo>]</mo><mo>-</mo><mn>4</mn><mo>;</mo><mn>1</mn><mo>[</mo></math>"
     ],
@@ -466,7 +466,7 @@
     "question": "Quel est l'ensemble des solutions de l'inéquation <math><mrow><mo>(</mo><mn>2</mn><mi>x</mi><mo>-</mo><mn>6</mn><mo>)</mo></mrow><mrow><mo>(</mo><mo>-</mo><mi>x</mi><mo>+</mo><mn>1</mn><mo>)</mo></mrow><mo>&gt;</mo><mn>0</mn></math>\u00a0?",
     "right": "<math><mi>S</mi><mo>=</mo><mo>]</mo><mn>1</mn><mo>;</mo><mn>3</mn><mo>[</mo></math>",
     "wrong": [
-      "<math><mi>S</mi><mo>=</mo><mo>]</mo><mo>-</mo><mi>&#x221E;</mi><mo>;</mo><mn>1</mn><mo>[</mo><mo>&#x222A;</mo><mo>]</mo><mn>3</mn><mo>;</mo><mo>+</mo><mi>&#x221E;</mi><mo>[</mo></math>",
+      "<math><mi>S</mi><mo>=</mo><mo>]</mo><mo>-</mo><mi>∞</mi><mo>;</mo><mn>1</mn><mo>[</mo><mo>∪</mo><mo>]</mo><mn>3</mn><mo>;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></math>",
       "<math><mi>S</mi><mo>=</mo><mo>[</mo><mn>1</mn><mo>;</mo><mn>3</mn><mo>]</mo></math>",
       "<math><mi>S</mi><mo>=</mo><mo>]</mo><mo>-</mo><mn>3</mn><mo>;</mo><mo>-</mo><mn>1</mn><mo>[</mo></math>"
     ],
@@ -477,22 +477,22 @@
     "question": "Quel est l'ensemble des solutions de l'inéquation <math><msup><mi>x</mi><mn>2</mn></msup><mo>&lt;</mo><mn>25</mn></math>\u00a0?",
     "right": "<math><mi>S</mi><mo>=</mo><mo>]</mo><mo>-</mo><mn>5</mn><mo>;</mo><mn>5</mn><mo>[</mo></math>",
     "wrong": [
-      "<math><mi>S</mi><mo>=</mo><mo>]</mo><mo>-</mo><mi>&#x221E;</mi><mo>;</mo><mn>5</mn><mo>[</mo></math>",
-      "<math><mi>S</mi><mo>=</mo><mo>]</mo><mo>-</mo><mi>&#x221E;</mi><mo>;</mo><mo>-</mo><mn>5</mn><mo>[</mo><mo>&#x222A;</mo><mo>]</mo><mn>5</mn><mo>;</mo><mo>+</mo><mi>&#x221E;</mi><mo>[</mo></math>",
+      "<math><mi>S</mi><mo>=</mo><mo>]</mo><mo>-</mo><mi>∞</mi><mo>;</mo><mn>5</mn><mo>[</mo></math>",
+      "<math><mi>S</mi><mo>=</mo><mo>]</mo><mo>-</mo><mi>∞</mi><mo>;</mo><mo>-</mo><mn>5</mn><mo>[</mo><mo>∪</mo><mo>]</mo><mn>5</mn><mo>;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></math>",
       "<math><mi>S</mi><mo>=</mo><mo>[</mo><mo>-</mo><mn>5</mn><mo>;</mo><mn>5</mn><mo>]</mo></math>"
     ],
     "comment": "<math><msup><mi>x</mi><mn>2</mn></msup><mo>&lt;</mo><mn>25</mn></math> équivaut à <math><mo>-</mo><mn>5</mn><mo>&lt;</mo><mi>x</mi><mo>&lt;</mo><mn>5</mn></math> (inégalité stricte, donc crochets ouverts)."
   },
   {
     "id": "maths-2de-algebre-0045",
-    "question": "Quel est l'ensemble des solutions de l'inéquation <math><msup><mi>x</mi><mn>2</mn></msup><mo>&#x2265;</mo><mn>9</mn></math>\u00a0?",
-    "right": "<math><mi>S</mi><mo>=</mo><mo>]</mo><mo>-</mo><mi>&#x221E;</mi><mo>;</mo><mo>-</mo><mn>3</mn><mo>]</mo><mo>&#x222A;</mo><mo>[</mo><mn>3</mn><mo>;</mo><mo>+</mo><mi>&#x221E;</mi><mo>[</mo></math>",
+    "question": "Quel est l'ensemble des solutions de l'inéquation <math><msup><mi>x</mi><mn>2</mn></msup><mo>≥</mo><mn>9</mn></math>\u00a0?",
+    "right": "<math><mi>S</mi><mo>=</mo><mo>]</mo><mo>-</mo><mi>∞</mi><mo>;</mo><mo>-</mo><mn>3</mn><mo>]</mo><mo>∪</mo><mo>[</mo><mn>3</mn><mo>;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></math>",
     "wrong": [
       "<math><mi>S</mi><mo>=</mo><mo>[</mo><mo>-</mo><mn>3</mn><mo>;</mo><mn>3</mn><mo>]</mo></math>",
-      "<math><mi>S</mi><mo>=</mo><mo>[</mo><mn>3</mn><mo>;</mo><mo>+</mo><mi>&#x221E;</mi><mo>[</mo></math>",
-      "<math><mi>S</mi><mo>=</mo><mo>]</mo><mo>-</mo><mi>&#x221E;</mi><mo>;</mo><mo>-</mo><mn>3</mn><mo>[</mo><mo>&#x222A;</mo><mo>]</mo><mn>3</mn><mo>;</mo><mo>+</mo><mi>&#x221E;</mi><mo>[</mo></math>"
+      "<math><mi>S</mi><mo>=</mo><mo>[</mo><mn>3</mn><mo>;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></math>",
+      "<math><mi>S</mi><mo>=</mo><mo>]</mo><mo>-</mo><mi>∞</mi><mo>;</mo><mo>-</mo><mn>3</mn><mo>[</mo><mo>∪</mo><mo>]</mo><mn>3</mn><mo>;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></math>"
     ],
-    "comment": "La fonction carré est supérieure ou égale à <math><mn>9</mn></math> à l'extérieur des racines <math><mo>-</mo><mn>3</mn></math> et <math><mn>3</mn></math>. L'inégalité étant large (<math><mo>&#x2265;</mo></math>), les crochets sont fermés."
+    "comment": "La fonction carré est supérieure ou égale à <math><mn>9</mn></math> à l'extérieur des racines <math><mo>-</mo><mn>3</mn></math> et <math><mn>3</mn></math>. L'inégalité étant large (<math><mo>≥</mo></math>), les crochets sont fermés."
   },
   {
     "id": "maths-2de-algebre-0046",
@@ -500,51 +500,51 @@
     "right": "Par une double barre verticale",
     "wrong": [
       "Par un zéro sur la ligne du quotient",
-      "Par le symbole <math><mo>&#x2205;</mo></math>",
+      "Par le symbole <math><mo>∅</mo></math>",
       "Par un signe <math><mo>+</mo></math> entre parenthèses"
     ],
     "comment": "On ne peut jamais diviser par zéro : la double barre rappelle que la valeur est exclue de l'ensemble des solutions (crochet toujours ouvert)."
   },
   {
     "id": "maths-2de-algebre-0047",
-    "question": "Quel est l'ensemble des solutions de l'inéquation quotient <math><mfrac><mrow><mi>x</mi><mo>-</mo><mn>2</mn></mrow><mrow><mi>x</mi><mo>+</mo><mn>3</mn></mrow></mfrac><mo>&#x2264;</mo><mn>0</mn></math>\u00a0?",
+    "question": "Quel est l'ensemble des solutions de l'inéquation quotient <math><mfrac><mrow><mi>x</mi><mo>-</mo><mn>2</mn></mrow><mrow><mi>x</mi><mo>+</mo><mn>3</mn></mrow></mfrac><mo>≤</mo><mn>0</mn></math>\u00a0?",
     "right": "<math><mi>S</mi><mo>=</mo><mo>]</mo><mo>-</mo><mn>3</mn><mo>;</mo><mn>2</mn><mo>]</mo></math>",
     "wrong": [
       "<math><mi>S</mi><mo>=</mo><mo>[</mo><mo>-</mo><mn>3</mn><mo>;</mo><mn>2</mn><mo>]</mo></math>",
-      "<math><mi>S</mi><mo>=</mo><mo>]</mo><mo>-</mo><mi>&#x221E;</mi><mo>;</mo><mo>-</mo><mn>3</mn><mo>[</mo><mo>&#x222A;</mo><mo>[</mo><mn>2</mn><mo>;</mo><mo>+</mo><mi>&#x221E;</mi><mo>[</mo></math>",
+      "<math><mi>S</mi><mo>=</mo><mo>]</mo><mo>-</mo><mi>∞</mi><mo>;</mo><mo>-</mo><mn>3</mn><mo>[</mo><mo>∪</mo><mo>[</mo><mn>2</mn><mo>;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></math>",
       "<math><mi>S</mi><mo>=</mo><mo>[</mo><mo>-</mo><mn>3</mn><mo>;</mo><mn>2</mn><mo>[</mo></math>"
     ],
-    "comment": "D'après le tableau de signes, le quotient est négatif entre <math><mo>-</mo><mn>3</mn></math> et <math><mn>2</mn></math>. On exclut <math><mo>-</mo><mn>3</mn></math> (valeur interdite) et on inclut <math><mn>2</mn></math> (car <math><mo>&#x2264;</mo><mn>0</mn></math>)."
+    "comment": "D'après le tableau de signes, le quotient est négatif entre <math><mo>-</mo><mn>3</mn></math> et <math><mn>2</mn></math>. On exclut <math><mo>-</mo><mn>3</mn></math> (valeur interdite) et on inclut <math><mn>2</mn></math> (car <math><mo>≤</mo><mn>0</mn></math>)."
   },
   {
     "id": "maths-2de-algebre-0048",
     "question": "Quel est l'ensemble des solutions de l'inéquation <math><mfrac><mn>1</mn><mi>x</mi></mfrac><mo>&gt;</mo><mn>2</mn></math>\u00a0?",
     "right": "<math><mi>S</mi><mo>=</mo><mo>]</mo><mn>0</mn><mo>;</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mo>[</mo></math>",
     "wrong": [
-      "<math><mi>S</mi><mo>=</mo><mo>]</mo><mo>-</mo><mi>&#x221E;</mi><mo>;</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mo>[</mo></math>",
-      "<math><mi>S</mi><mo>=</mo><mo>]</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mo>;</mo><mo>+</mo><mi>&#x221E;</mi><mo>[</mo></math>",
+      "<math><mi>S</mi><mo>=</mo><mo>]</mo><mo>-</mo><mi>∞</mi><mo>;</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mo>[</mo></math>",
+      "<math><mi>S</mi><mo>=</mo><mo>]</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mo>;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></math>",
       "<math><mi>S</mi><mo>=</mo><mo>[</mo><mn>0</mn><mo>;</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mo>]</mo></math>"
     ],
-    "comment": "Pour que l'inverse soit strictement positif, <math><mi>x</mi></math> doit être strictement positif (<math><mi>x</mi><mo>&gt;</mo><mn>0</mn></math>). Comme la fonction inverse est décroissante sur <math><mo>]</mo><mn>0</mn><mo>;</mo><mo>+</mo><mi>&#x221E;</mi><mo>[</mo></math>, on obtient <math><mn>0</mn><mo>&lt;</mo><mi>x</mi><mo>&lt;</mo><mfrac><mn>1</mn><mn>2</mn></mfrac></math>."
+    "comment": "Pour que l'inverse soit strictement positif, <math><mi>x</mi></math> doit être strictement positif (<math><mi>x</mi><mo>&gt;</mo><mn>0</mn></math>). Comme la fonction inverse est décroissante sur <math><mo>]</mo><mn>0</mn><mo>;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></math>, on obtient <math><mn>0</mn><mo>&lt;</mo><mi>x</mi><mo>&lt;</mo><mfrac><mn>1</mn><mn>2</mn></mfrac></math>."
   },
   {
     "id": "maths-2de-algebre-0049",
-    "question": "Quelle expression littérale permet d'isoler <math><mi>h</mi></math> dans la formule du volume d'un cylindre <math><mi>V</mi><mo>=</mo><mi>&#x03C0;</mi><msup><mi>r</mi><mn>2</mn></msup><mi>h</mi></math>\u00a0?",
-    "right": "<math><mi>h</mi><mo>=</mo><mfrac><mi>V</mi><mrow><mi>&#x03C0;</mi><msup><mi>r</mi><mn>2</mn></msup></mrow></mfrac></math>",
+    "question": "Quelle expression littérale permet d'isoler <math><mi>h</mi></math> dans la formule du volume d'un cylindre <math><mi>V</mi><mo>=</mo><mi>π</mi><msup><mi>r</mi><mn>2</mn></msup><mi>h</mi></math>\u00a0?",
+    "right": "<math><mi>h</mi><mo>=</mo><mfrac><mi>V</mi><mrow><mi>π</mi><msup><mi>r</mi><mn>2</mn></msup></mrow></mfrac></math>",
     "wrong": [
-      "<math><mi>h</mi><mo>=</mo><mi>V</mi><mo>-</mo><mi>&#x03C0;</mi><msup><mi>r</mi><mn>2</mn></msup></math>",
-      "<math><mi>h</mi><mo>=</mo><mfrac><mrow><mi>&#x03C0;</mi><msup><mi>r</mi><mn>2</mn></msup></mrow><mi>V</mi></mfrac></math>",
-      "<math><mi>h</mi><mo>=</mo><msqrt><mfrac><mi>V</mi><mrow><mi>&#x03C0;</mi><mi>r</mi></mrow></mfrac></msqrt></math>"
+      "<math><mi>h</mi><mo>=</mo><mi>V</mi><mo>-</mo><mi>π</mi><msup><mi>r</mi><mn>2</mn></msup></math>",
+      "<math><mi>h</mi><mo>=</mo><mfrac><mrow><mi>π</mi><msup><mi>r</mi><mn>2</mn></msup></mrow><mi>V</mi></mfrac></math>",
+      "<math><mi>h</mi><mo>=</mo><msqrt><mfrac><mi>V</mi><mrow><mi>π</mi><mi>r</mi></mrow></mfrac></msqrt></math>"
     ],
-    "comment": "Comme <math><mi>h</mi></math> est multiplié par <math><mi>&#x03C0;</mi><msup><mi>r</mi><mn>2</mn></msup></math>, on divise les deux membres de l'égalité par <math><mi>&#x03C0;</mi><msup><mi>r</mi><mn>2</mn></msup></math> (non nul) pour l'isoler."
+    "comment": "Comme <math><mi>h</mi></math> est multiplié par <math><mi>π</mi><msup><mi>r</mi><mn>2</mn></msup></math>, on divise les deux membres de l'égalité par <math><mi>π</mi><msup><mi>r</mi><mn>2</mn></msup></math> (non nul) pour l'isoler."
   },
   {
     "id": "maths-2de-algebre-0050",
-    "question": "Pour résoudre l'inéquation <math><mfrac><mrow><mn>2</mn><mi>x</mi><mo>+</mo><mn>1</mn></mrow><mrow><mi>x</mi><mo>-</mo><mn>3</mn></mrow></mfrac><mo>&#x2265;</mo><mn>1</mn></math>, quelle première étape est rigoureuse\u00a0?",
-    "right": "Se ramener à <math><mfrac><mrow><mn>2</mn><mi>x</mi><mo>+</mo><mn>1</mn></mrow><mrow><mi>x</mi><mo>-</mo><mn>3</mn></mrow></mfrac><mo>-</mo><mn>1</mn><mo>&#x2265;</mo><mn>0</mn></math> puis réduire au même dénominateur",
+    "question": "Pour résoudre l'inéquation <math><mfrac><mrow><mn>2</mn><mi>x</mi><mo>+</mo><mn>1</mn></mrow><mrow><mi>x</mi><mo>-</mo><mn>3</mn></mrow></mfrac><mo>≥</mo><mn>1</mn></math>, quelle première étape est rigoureuse\u00a0?",
+    "right": "Se ramener à <math><mfrac><mrow><mn>2</mn><mi>x</mi><mo>+</mo><mn>1</mn></mrow><mrow><mi>x</mi><mo>-</mo><mn>3</mn></mrow></mfrac><mo>-</mo><mn>1</mn><mo>≥</mo><mn>0</mn></math> puis réduire au même dénominateur",
     "wrong": [
-      "Multiplier les deux membres par <math><mi>x</mi><mo>-</mo><mn>3</mn></math> pour obtenir <math><mn>2</mn><mi>x</mi><mo>+</mo><mn>1</mn><mo>&#x2265;</mo><mi>x</mi><mo>-</mo><mn>3</mn></math>",
-      "Résoudre séparément <math><mn>2</mn><mi>x</mi><mo>+</mo><mn>1</mn><mo>&#x2265;</mo><mn>1</mn></math> et <math><mi>x</mi><mo>-</mo><mn>3</mn><mo>&#x2265;</mo><mn>1</mn></math>",
+      "Multiplier les deux membres par <math><mi>x</mi><mo>-</mo><mn>3</mn></math> pour obtenir <math><mn>2</mn><mi>x</mi><mo>+</mo><mn>1</mn><mo>≥</mo><mi>x</mi><mo>-</mo><mn>3</mn></math>",
+      "Résoudre séparément <math><mn>2</mn><mi>x</mi><mo>+</mo><mn>1</mn><mo>≥</mo><mn>1</mn></math> et <math><mi>x</mi><mo>-</mo><mn>3</mn><mo>≥</mo><mn>1</mn></math>",
       "Élever les deux membres au carré pour supprimer le quotient"
     ],
     "comment": "On ne connaît pas le signe de <math><mi>x</mi><mo>-</mo><mn>3</mn></math>, donc on ne peut pas multiplier par <math><mi>x</mi><mo>-</mo><mn>3</mn></math> sans risquer de changer le sens de l'inégalité. Il faut se ramener à zéro."
