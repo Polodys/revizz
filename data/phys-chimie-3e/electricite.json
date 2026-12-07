@@ -8,27 +8,39 @@
       "<math><mi>I</mi><mo>=</mo><mi>R</mi><mo>&times;</mo><mi>U</mi></math>",
       "<math><mi>R</mi><mo>=</mo><mi>U</mi><mo>&times;</mo><mi>I</mi></math>"
     ],
-    "comment": "La tension U (en V) est égale au produit de la résistance R (en Ω) par l'intensité I (en A)."
+    "comment": "La tension <math><mi>U</mi></math> (en <math><mi mathvariant=\"normal\">V</mi></math>) est égale au produit de la résistance <math><mi>R</mi></math> (en <math><mi mathvariant=\"normal\">Ω</mi></math>) par l'intensité <math><mi>I</mi></math> (en <math><mi mathvariant=\"normal\">A</mi></math>)."
   },
   {
     "id": "phys-chimie-3e-electricite-0002",
     "question": "Quelle est l'unité de la résistance électrique\u00a0?",
     "right": "L'Ohm (<math><mo>&Omega;</mo></math>)",
-    "wrong": ["Le Volt (V)", "L'Ampère (A)", "Le Watt (W)"],
-    "comment": "La résistance électrique se mesure en ohms, notés Ω (oméga)."
+    "wrong": [
+      "Le Volt (V)",
+      "L'Ampère (A)",
+      "Le Watt (W)"
+    ],
+    "comment": "La résistance électrique se mesure en ohms, notés <math><mi mathvariant=\"normal\">Ω</mi></math> (oméga)."
   },
   {
     "id": "phys-chimie-3e-electricite-0003",
     "question": "Avec quel appareil branché en série mesure-t-on l'intensité d'un courant électrique\u00a0?",
     "right": "Un ampèremètre",
-    "wrong": ["Un voltmètre", "Un ohmmètre", "Un wattmètre"],
-    "comment": "L'ampèremètre mesure l'intensité (en A) et se branche toujours en série dans la boucle."
+    "wrong": [
+      "Un voltmètre",
+      "Un ohmmètre",
+      "Un wattmètre"
+    ],
+    "comment": "L'ampèremètre mesure l'intensité (en <math><mi mathvariant=\"normal\">A</mi></math>) et se branche toujours en série dans la boucle."
   },
   {
     "id": "phys-chimie-3e-electricite-0004",
     "question": "Comment se branche un voltmètre dans un circuit électrique\u00a0?",
     "right": "En dérivation (en parallèle)",
-    "wrong": ["En série", "En boucle simple", "Indifféremment"],
+    "wrong": [
+      "En série",
+      "En boucle simple",
+      "Indifféremment"
+    ],
     "comment": "Le voltmètre se branche en dérivation aux bornes du dipôle dont on mesure la tension."
   },
   {
@@ -46,7 +58,11 @@
     "id": "phys-chimie-3e-electricite-0006",
     "question": "Dans un circuit en dérivation, la tension aux bornes des différentes branches en parallèle est...\u00a0?",
     "right": "Identique",
-    "wrong": ["Egale à zéro", "Partagée équitablement", "Additionnée"],
+    "wrong": [
+      "Egale à zéro",
+      "Partagée équitablement",
+      "Additionnée"
+    ],
     "comment": "Les dipôles branchés en dérivation partagent les mêmes bornes : la tension est la même."
   },
   {
@@ -58,14 +74,18 @@
       "<math><mi>P</mi><mo>=</mo><mi>R</mi><mo>&times;</mo><msup><mi>I</mi><mn>2</mn></msup></math>",
       "<math><mi>P</mi><mo>=</mo><mi>U</mi><mo>+</mo><mi>I</mi></math>"
     ],
-    "comment": "La puissance électrique P (en W) vaut tension U (en V) multipliée par intensité I (en A)."
+    "comment": "La puissance électrique <math><mi>P</mi></math> (en <math><mi mathvariant=\"normal\">W</mi></math>) vaut tension <math><mi>U</mi></math> (en <math><mi mathvariant=\"normal\">V</mi></math>) multipliée par intensité <math><mi>I</mi></math> (en <math><mi mathvariant=\"normal\">A</mi></math>)."
   },
   {
     "id": "phys-chimie-3e-electricite-0008",
     "question": "Quelle est l'unité de mesure de la puissance électrique\u00a0?",
     "right": "Le Watt (W)",
-    "wrong": ["Le Joule (J)", "L'Ampère (A)", "Le Volt (V)"],
-    "comment": "La puissance électrique s'exprime en watts (symbole W)."
+    "wrong": [
+      "Le Joule (J)",
+      "L'Ampère (A)",
+      "Le Volt (V)"
+    ],
+    "comment": "La puissance électrique s'exprime en watts (symbole <math><mi mathvariant=\"normal\">W</mi></math>)."
   },
   {
     "id": "phys-chimie-3e-electricite-0009",
@@ -76,27 +96,39 @@
       "<math><mi>E</mi><mo>=</mo><mfrac><mi>t</mi><mi>P</mi></mfrac></math>",
       "<math><mi>E</mi><mo>=</mo><mi>P</mi><mo>+</mo><mi>t</mi></math>"
     ],
-    "comment": "Plus un appareil est puissant ou utilisé longtemps, plus l'énergie consommée E = P × t est grande."
+    "comment": "Plus un appareil est puissant ou utilisé longtemps, plus l'énergie consommée <math><mi>E</mi><mo>=</mo><mi>P</mi><mo>×</mo><mi>t</mi></math> est grande."
   },
   {
     "id": "phys-chimie-3e-electricite-0010",
     "question": "Quelle est l'unité habituellement utilisée par le fournisseur d'électricité sur les factures d'énergie\u00a0?",
     "right": "Le Kilowatt-heure (kWh)",
-    "wrong": ["Le Watt par heure (W/h)", "Le Joule (J)", "Le Volt (V)"],
-    "comment": "Le kWh est une unité d'énergie pratique pour la maison (1 kWh = 1 000 W pendant 1 h)."
+    "wrong": [
+      "Le Watt par heure (W/h)",
+      "Le Joule (J)",
+      "Le Volt (V)"
+    ],
+    "comment": "Le <math><mi mathvariant=\"normal\">kWh</mi></math> est une unité d'énergie pratique pour la maison (<math><mn>1</mn><mspace width=\"0.2em\"/><mi mathvariant=\"normal\">kWh</mi><mo>=</mo><mn>1</mn><mspace width=\"0.2em\"/><mn>000</mn><mspace width=\"0.2em\"/><mi mathvariant=\"normal\">W</mi></math> pendant <math><mn>1</mn><mspace width=\"0.2em\"/><mi mathvariant=\"normal\">h</mi></math>)."
   },
   {
     "id": "phys-chimie-3e-electricite-0011",
     "question": "Quel dispositif de protection ouvre le circuit en cas de surintensité ou de court-circuit domestique\u00a0?",
     "right": "Un disjoncteur (ou fusible)",
-    "wrong": ["Un transformateur", "Un alternateur", "Un condensateur"],
+    "wrong": [
+      "Un transformateur",
+      "Un alternateur",
+      "Un condensateur"
+    ],
     "comment": "Il coupe le courant trop élevé pour éviter l'échauffement des fils et les risques d'incendie."
   },
   {
     "id": "phys-chimie-3e-electricite-0012",
     "question": "Quel composant transforme l'énergie mécanique en énergie électrique dans une centrale électrique\u00a0?",
     "right": "Un alternateur",
-    "wrong": ["Un moteur", "Un transformateur", "Une pile"],
+    "wrong": [
+      "Un moteur",
+      "Un transformateur",
+      "Une pile"
+    ],
     "comment": "L'alternateur produit du courant grâce à la rotation d'une bobine près d'un aimant."
   }
 ]
