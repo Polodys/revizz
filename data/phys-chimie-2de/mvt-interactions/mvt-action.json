@@ -1,495 +1,495 @@
 [
   {
     "id": "pc-2de-mvt-action-0001",
-    "question": "Comment modélise-t-on en physique l'action mécanique exercée par un système extérieur (acteur) sur le système étudié (receveur) ?",
+    "question": "Comment modélise-t-on en physique l'action mécanique exercée par un système extérieur (acteur) sur le système étudié (receveur)\u00a0?",
     "right": "Par une force, représentée par un vecteur <math><mover><mi>F</mi><mo>→</mo></mover></math>",
     "wrong": [
       "Par une grandeur scalaire qui indique uniquement l'intensité de l'action, sans direction ni sens",
       "Par le vecteur vitesse du système receveur (qui décrit son mouvement, et non l'action exercée)",
       "Par une énergie transférée au système receveur (exprimée en joules)"
     ],
-    "comment": "Un ion se forme par gain ou perte d'électrons ; dans un composé ionique, les charges positives et négatives doivent se compenser."
+    "comment": "Une action mécanique se modélise par une force, notée vectoriellement <math><mover><mi>F</mi><mo>→</mo></mover></math>."
   },
   {
     "id": "pc-2de-mvt-action-0002",
-    "question": "Quelles sont les quatre caractéristiques permettant de définir complètement une force ?",
+    "question": "Quelles sont les quatre caractéristiques permettant de définir complètement une force\u00a0?",
     "right": "Son point d'application, sa direction, son sens et sa valeur.",
     "wrong": [
       "Son point d'application, sa direction, sa valeur et la masse du système",
       "Sa direction, son sens, sa durée d'action et la vitesse du système",
       "Son point d'application, sa valeur, sa masse et son volume"
     ],
-    "comment": "Une force se définit par quatre caractéristiques : point d'application, direction, sens et valeur (exprimée en newtons)."
+    "comment": "Un vecteur force <math><mover><mi>F</mi><mo>→</mo></mover></math> est entièrement défini par son point d'application, sa direction, son sens et sa valeur."
   },
   {
     "id": "pc-2de-mvt-action-0003",
-    "question": "Quelle est l'unité légale (SI) de la valeur (intensité / norme) d'une force ?",
+    "question": "Quelle est l'unité légale (SI) de la valeur (intensité / norme) d'une force\u00a0?",
     "right": "Le newton (<math><mtext>N</mtext></math>)",
     "wrong": [
       "Le kilogramme (<math><mtext>kg</mtext></math>)",
       "Le joule (<math><mtext>J</mtext></math>)",
       "Le watt (<math><mtext>W</mtext></math>)"
     ],
-    "comment": "Le bilan mécanique porte sur les actions exercées par les objets extérieurs sur le système étudié."
+    "comment": "La valeur <math><mi>F</mi></math> d'une force s'exprime en newtons (symbole <math><mtext>N</mtext></math>) dans le Système international."
   },
   {
     "id": "pc-2de-mvt-action-0004",
-    "question": "Quel appareil permet de mesurer directement la valeur d'une force au laboratoire ?",
+    "question": "Quel appareil permet de mesurer directement la valeur d'une force au laboratoire\u00a0?",
     "right": "Un dynamomètre",
     "wrong": [
       "Une balance électronique (qui mesure la masse)",
       "Un accéléromètre (qui mesure une accélération)",
       "Un capteur de pression (qui mesure une pression)"
     ],
-    "comment": "Le bilan mécanique porte sur les actions exercées par les objets extérieurs sur le système étudié."
+    "comment": "Le dynamomètre utilise l'allongement d'un ressort pour mesurer directement la valeur d'une force en newtons (<math><mtext>N</mtext></math>)."
   },
   {
     "id": "pc-2de-mvt-action-0005",
-    "question": "Quelle distinction fait-on entre une action de contact et une action à distance ?",
+    "question": "Quelle distinction fait-on entre une action de contact et une action à distance\u00a0?",
     "right": "Une action de contact nécessite un contact physique entre l'acteur et le receveur, tandis qu'une action à distance s'exerce même sans contact matériel",
     "wrong": [
       "Une action de contact peut s'exercer sans contact matériel si les objets se rapprochent",
       "Une action à distance nécessite un support matériel reliant les deux systèmes",
       "Une action de contact disparaît dès que les objets sont immobiles l'un par rapport à l'autre"
     ],
-    "comment": "Un ion se forme par gain ou perte d'électrons ; dans un composé ionique, les charges positives et négatives doivent se compenser."
+    "comment": "Contrairement à une action de contact, une action à distance (gravitationnelle, magnétique ou électrique) agit même à travers le vide."
   },
   {
     "id": "pc-2de-mvt-action-0006",
-    "question": "Parmi les actions suivantes, laquelle est une action à distance ?",
+    "question": "Parmi les actions suivantes, laquelle est une action à distance\u00a0?",
     "right": "L'attraction gravitationnelle exercée par la Terre sur un satellite",
     "wrong": [
       "La poussée d'une main sur une porte",
       "La tension d'un fil tirant un chariot",
       "L'action d'une table sur un livre posé dessus"
     ],
-    "comment": "Un ion se forme par gain ou perte d'électrons ; dans un composé ionique, les charges positives et négatives doivent se compenser."
+    "comment": "La Terre attire le satellite sans aucun contact matériel avec lui : c'est une interaction à distance."
   },
   {
     "id": "pc-2de-mvt-action-0007",
-    "question": "Parmi les actions suivantes, laquelle est une action de contact ?",
+    "question": "Parmi les actions suivantes, laquelle est une action de contact\u00a0?",
     "right": "L'action exercée par le sol sur les semelles d'un piéton immobile",
     "wrong": [
-      "L'attraction d'un aimant sur un trombone à <math><mn>5</mn><mtext> cm</mtext></math>",
+      "L'attraction d'un aimant sur un trombone à <math><mn>5</mn><mtext> cm</mtext></math>",
       "L'attraction gravitationnelle du Soleil sur la Terre",
       "Le poids d'une pomme en chute libre"
     ],
-    "comment": "Un ion se forme par gain ou perte d'électrons ; dans un composé ionique, les charges positives et négatives doivent se compenser."
+    "comment": "Les semelles touchent directement le sol ; les trois autres propositions sont des actions à distance (magnétique ou gravitationnelle)."
   },
   {
     "id": "pc-2de-mvt-action-0008",
-    "question": "Quel est l'énoncé du principe des actions réciproques (troisième loi de Newton) ?",
+    "question": "Quel est l'énoncé du principe des actions réciproques (troisième loi de Newton)\u00a0?",
     "right": "Si A exerce une force sur B, B exerce simultanément sur A une force opposée et de même valeur.",
     "wrong": [
       "<math><msub><mover><mi>F</mi><mo>→</mo></mover><mrow><mi>B</mi><mo>/</mo><mi>A</mi></mrow></msub><mo>=</mo><msub><mover><mi>F</mi><mo>→</mo></mover><mrow><mi>A</mi><mo>/</mo><mi>B</mi></mrow></msub></math> (même sens)",
       "Le corps le plus lourd exerce toujours une force plus grande que le corps le plus léger",
       "Les deux forces s'exercent sur le même système"
     ],
-    "comment": "Les deux forces ont la même droite d'action et la même norme, mais des sens opposés et des points d'application sur deux objets différents."
+    "comment": "D'après le principe des actions réciproques, <math><msub><mover><mi>F</mi><mo>→</mo></mover><mrow><mi>B</mi><mo>/</mo><mi>A</mi></mrow></msub><mo>=</mo><mo>-</mo><msub><mover><mi>F</mi><mo>→</mo></mover><mrow><mi>A</mi><mo>/</mo><mi>B</mi></mrow></msub></math>."
   },
   {
     "id": "pc-2de-mvt-action-0009",
-    "question": "Selon le principe des actions réciproques, deux forces <math><msub><mover><mi>F</mi><mo>→</mo></mover><mrow><mi>A</mi><mo>/</mo><mi>B</mi></mrow></msub></math> et <math><msub><mover><mi>F</mi><mo>→</mo></mover><mrow><mi>B</mi><mo>/</mo><mi>A</mi></mrow></msub></math> ont :",
+    "question": "Selon le principe des actions réciproques, deux forces <math><msub><mover><mi>F</mi><mo>→</mo></mover><mrow><mi>A</mi><mo>/</mo><mi>B</mi></mrow></msub></math> et <math><msub><mover><mi>F</mi><mo>→</mo></mover><mrow><mi>B</mi><mo>/</mo><mi>A</mi></mrow></msub></math> ont :",
     "right": "Même direction et même norme, sens opposés, sur deux systèmes différents.",
     "wrong": [
       "Le même sens et des normes différentes",
       "Des directions perpendiculaires",
       "Le même point d'application sur le même objet"
     ],
-    "comment": "Les forces réciproques sont colinéaires, de même valeur et de sens opposés ; elles ne s'exercent pas sur le même système."
+    "comment": "Comme <math><msub><mover><mi>F</mi><mo>→</mo></mover><mrow><mi>B</mi><mo>/</mo><mi>A</mi></mrow></msub><mo>=</mo><mo>-</mo><msub><mover><mi>F</mi><mo>→</mo></mover><mrow><mi>A</mi><mo>/</mo><mi>B</mi></mrow></msub></math>, elles ont même droite d'action, même valeur (<math><msub><mi>F</mi><mrow><mi>B</mi><mo>/</mo><mi>A</mi></mrow></msub><mo>=</mo><msub><mi>F</mi><mrow><mi>A</mi><mo>/</mo><mi>B</mi></mrow></msub></math>), des sens opposés et s'appliquent sur deux corps distincts."
   },
   {
     "id": "pc-2de-mvt-action-0010",
-    "question": "La Terre attire la Lune avec une force de valeur environ <math><mn>2,0</mn><mo>×</mo><msup><mn>10</mn><mn>20</mn></msup><mtext> N</mtext></math>. Quelle est la valeur de la force gravitationnelle exercée par la Lune sur la Terre ?",
-    "right": "Environ <math><mn>2,0</mn><mo>×</mo><msup><mn>10</mn><mn>20</mn></msup><mtext> N</mtext></math>.",
+    "question": "La Terre attire la Lune avec une force de valeur environ <math><mn>2,0</mn><mo>×</mo><msup><mn>10</mn><mn>20</mn></msup><mtext> N</mtext></math>. Quelle est la valeur de la force gravitationnelle exercée par la Lune sur la Terre\u00a0?",
+    "right": "Environ <math><mn>2,0</mn><mo>×</mo><msup><mn>10</mn><mn>20</mn></msup><mtext> N</mtext></math>.",
     "wrong": [
       "Environ <math><mn>80</mn></math> fois plus faible car la Lune est moins massive",
-      "Nulle (<math><mn>0</mn><mtext> N</mtext></math>)",
+      "Nulle (<math><mn>0</mn><mtext> N</mtext></math>)",
       "Environ <math><mn>80</mn></math> fois plus grande"
     ],
-    "comment": "Les forces d'interaction réciproque ont la même valeur, quel que soit le rapport des masses des deux astres."
+    "comment": "D'après le principe des actions réciproques, <math><msub><mi>F</mi><mrow><mtext>Lune</mtext><mo>/</mo><mtext>Terre</mtext></mrow></msub><mo>=</mo><msub><mi>F</mi><mrow><mtext>Terre</mtext><mo>/</mo><mtext>Lune</mtext></mrow></msub><mo>≈</mo><mn>2,0</mn><mo>×</mo><msup><mn>10</mn><mn>20</mn></msup><mtext> N</mtext></math>, quelle que soit la différence de masse."
   },
   {
     "id": "pc-2de-mvt-action-0011",
-    "question": "Quelle est l'expression vectorielle de la force d'interaction gravitationnelle <math><msub><mover><mi>F</mi><mo>→</mo></mover><mrow><mi>A</mi><mo>/</mo><mi>B</mi></mrow></msub></math> exercée par un corps ponctuel <math><mi>A</mi></math> (de masse <math><msub><mi>m</mi><mi>A</mi></msub></math>) sur un corps ponctuel <math><mi>B</mi></math> (de masse <math><msub><mi>m</mi><mi>B</mi></msub></math>) séparés d'une distance <math><mi>d</mi></math>, avec <math><msub><mover><mi>u</mi><mo>→</mo></mover><mrow><mi>A</mi><mi>B</mi></mrow></msub></math> le vecteur unitaire dirigé de <math><mi>A</mi></math> vers <math><mi>B</mi></math> ?",
+    "question": "Quelle est l'expression vectorielle de la force d'interaction gravitationnelle <math><msub><mover><mi>F</mi><mo>→</mo></mover><mrow><mi>A</mi><mo>/</mo><mi>B</mi></mrow></msub></math> exercée par un corps ponctuel <math><mi>A</mi></math> (de masse <math><msub><mi>m</mi><mi>A</mi></msub></math>) sur un corps ponctuel <math><mi>B</mi></math> (de masse <math><msub><mi>m</mi><mi>B</mi></msub></math>) séparés d'une distance <math><mi>d</mi></math>, avec <math><msub><mover><mi>u</mi><mo>→</mo></mover><mrow><mi>A</mi><mi>B</mi></mrow></msub></math> le vecteur unitaire dirigé de <math><mi>A</mi></math> vers <math><mi>B</mi></math>\u00a0?",
     "right": "<math><msub><mover><mi>F</mi><mo>→</mo></mover><mrow><mi>A</mi><mo>/</mo><mi>B</mi></mrow></msub><mo>=</mo><mo>-</mo><mi>G</mi><mfrac><mrow><msub><mi>m</mi><mi>A</mi></msub><mo>·</mo><msub><mi>m</mi><mi>B</mi></msub></mrow><msup><mi>d</mi><mn>2</mn></msup></mfrac><msub><mover><mi>u</mi><mo>→</mo></mover><mrow><mi>A</mi><mi>B</mi></mrow></msub></math>",
     "wrong": [
       "<math><msub><mover><mi>F</mi><mo>→</mo></mover><mrow><mi>A</mi><mo>/</mo><mi>B</mi></mrow></msub><mo>=</mo><mo>+</mo><mi>G</mi><mfrac><mrow><msub><mi>m</mi><mi>A</mi></msub><mo>·</mo><msub><mi>m</mi><mi>B</mi></msub></mrow><msup><mi>d</mi><mn>2</mn></msup></mfrac><msub><mover><mi>u</mi><mo>→</mo></mover><mrow><mi>A</mi><mi>B</mi></mrow></msub></math>",
       "<math><msub><mover><mi>F</mi><mo>→</mo></mover><mrow><mi>A</mi><mo>/</mo><mi>B</mi></mrow></msub><mo>=</mo><mo>-</mo><mi>G</mi><mfrac><mrow><msub><mi>m</mi><mi>A</mi></msub><mo>+</mo><msub><mi>m</mi><mi>B</mi></msub></mrow><mi>d</mi></mfrac><msub><mover><mi>u</mi><mo>→</mo></mover><mrow><mi>A</mi><mi>B</mi></mrow></msub></math>",
       "<math><msub><mover><mi>F</mi><mo>→</mo></mover><mrow><mi>A</mi><mo>/</mo><mi>B</mi></mrow></msub><mo>=</mo><mo>-</mo><mi>G</mi><mo>·</mo><msub><mi>m</mi><mi>A</mi></msub><mo>·</mo><msub><mi>m</mi><mi>B</mi></msub><mo>·</mo><msup><mi>d</mi><mn>2</mn></msup><msub><mover><mi>u</mi><mo>→</mo></mover><mrow><mi>A</mi><mi>B</mi></mrow></msub></math>"
     ],
-    "comment": "La gravitation est attractive et sa valeur est proportionnelle au produit des masses, inversement proportionnelle au carré de leur distance."
+    "comment": "La force gravitationnelle est attractive (signe <math><mo>-</mo></math> devant <math><msub><mover><mi>u</mi><mo>→</mo></mover><mrow><mi>A</mi><mi>B</mi></mrow></msub></math>), proportionnelle à <math><msub><mi>m</mi><mi>A</mi></msub><mo>·</mo><msub><mi>m</mi><mi>B</mi></msub></math> et inversement proportionnelle à <math><msup><mi>d</mi><mn>2</mn></msup></math>."
   },
   {
     "id": "pc-2de-mvt-action-0012",
-    "question": "Pourquoi y a-t-il un signe moins devant <math><msub><mover><mi>u</mi><mo>→</mo></mover><mrow><mi>A</mi><mi>B</mi></mrow></msub></math> (orienté de <math><mi>A</mi></math> vers <math><mi>B</mi></math>) dans l'expression <math><msub><mover><mi>F</mi><mo>→</mo></mover><mrow><mi>A</mi><mo>/</mo><mi>B</mi></mrow></msub><mo>=</mo><mo>-</mo><mi>G</mi><mfrac><mrow><msub><mi>m</mi><mi>A</mi></msub><mo>·</mo><msub><mi>m</mi><mi>B</mi></msub></mrow><msup><mi>d</mi><mn>2</mn></msup></mfrac><msub><mover><mi>u</mi><mo>→</mo></mover><mrow><mi>A</mi><mi>B</mi></mrow></msub></math> ?",
+    "question": "Pourquoi y a-t-il un signe moins devant <math><msub><mover><mi>u</mi><mo>→</mo></mover><mrow><mi>A</mi><mi>B</mi></mrow></msub></math> (orienté de <math><mi>A</mi></math> vers <math><mi>B</mi></math>) dans l'expression <math><msub><mover><mi>F</mi><mo>→</mo></mover><mrow><mi>A</mi><mo>/</mo><mi>B</mi></mrow></msub><mo>=</mo><mo>-</mo><mi>G</mi><mfrac><mrow><msub><mi>m</mi><mi>A</mi></msub><mo>·</mo><msub><mi>m</mi><mi>B</mi></msub></mrow><msup><mi>d</mi><mn>2</mn></msup></mfrac><msub><mover><mi>u</mi><mo>→</mo></mover><mrow><mi>A</mi><mi>B</mi></mrow></msub></math>\u00a0?",
     "right": "Parce que la gravitation est attractive : la force exercée sur B est dirigée de B vers A.",
     "wrong": [
       "Parce que la masse est négative",
       "Parce que la gravitation est répulsive",
       "Parce que la constante <math><mi>G</mi></math> est négative"
     ],
-    "comment": "Le vecteur unitaire est orienté de A vers B, alors que la force attractive exercée sur B pointe vers A."
+    "comment": "Le vecteur <math><msub><mover><mi>u</mi><mo>→</mo></mover><mrow><mi>A</mi><mi>B</mi></mrow></msub></math> pointe de <math><mi>A</mi></math> vers <math><mi>B</mi></math>, alors que la force attractive <math><msub><mover><mi>F</mi><mo>→</mo></mover><mrow><mi>A</mi><mo>/</mo><mi>B</mi></mrow></msub></math> attire <math><mi>B</mi></math> vers <math><mi>A</mi></math> (sens opposé)."
   },
   {
     "id": "pc-2de-mvt-action-0013",
-    "question": "Quelle est la valeur approchée de la constante universelle de gravitation <math><mi>G</mi></math> ?",
-    "right": "<math><mi>G</mi><mo>≈</mo><mn>6,67</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>11</mn></mrow></msup><mtext> N</mtext><mo>·</mo><msup><mtext>m</mtext><mn>2</mn></msup><mo>·</mo><msup><mtext>kg</mtext><mrow><mo>-</mo><mn>2</mn></mrow></msup></math>",
+    "question": "Quelle est la valeur approchée de la constante universelle de gravitation <math><mi>G</mi></math>\u00a0?",
+    "right": "<math><mi>G</mi><mo>≈</mo><mn>6,67</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>11</mn></mrow></msup><mtext> N</mtext><mo>·</mo><msup><mtext>m</mtext><mn>2</mn></msup><mo>·</mo><msup><mtext>kg</mtext><mrow><mo>-</mo><mn>2</mn></mrow></msup></math>",
     "wrong": [
-      "<math><mi>G</mi><mo>≈</mo><mn>9,81</mn><mtext> N</mtext><mo>·</mo><msup><mtext>kg</mtext><mrow><mo>-</mo><mn>1</mn></mrow></msup></math>",
-      "<math><mi>G</mi><mo>≈</mo><mn>6,02</mn><mo>×</mo><msup><mn>10</mn><mn>23</mn></msup><mtext> SI</mtext></math>",
-      "<math><mi>G</mi><mo>≈</mo><mn>3,00</mn><mo>×</mo><msup><mn>10</mn><mn>8</mn></msup><mtext> SI</mtext></math>"
+      "<math><mi>G</mi><mo>≈</mo><mn>9,81</mn><mtext> N</mtext><mo>·</mo><msup><mtext>kg</mtext><mrow><mo>-</mo><mn>1</mn></mrow></msup></math>",
+      "<math><mi>G</mi><mo>≈</mo><mn>6,02</mn><mo>×</mo><msup><mn>10</mn><mn>23</mn></msup><mtext> SI</mtext></math>",
+      "<math><mi>G</mi><mo>≈</mo><mn>3,00</mn><mo>×</mo><msup><mn>10</mn><mn>8</mn></msup><mtext> SI</mtext></math>"
     ],
-    "comment": "Une force est une grandeur vectorielle ; il faut distinguer son point d'application, sa direction, son sens et sa valeur. Pour le poids, P=m×g."
+    "comment": "La constante universelle de gravitation vaut <math><mi>G</mi><mo>≈</mo><mn>6,67</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>11</mn></mrow></msup><mtext> N</mtext><mo>·</mo><msup><mtext>m</mtext><mn>2</mn></msup><mo>·</mo><msup><mtext>kg</mtext><mrow><mo>-</mo><mn>2</mn></mrow></msup></math> (à ne pas confondre avec <math><mi>g</mi></math>)."
   },
   {
     "id": "pc-2de-mvt-action-0014",
-    "question": "Comment évolue la valeur de la force d'interaction gravitationnelle entre deux corps si l'on double la distance <math><mi>d</mi></math> qui les sépare (sans changer leurs masses) ?",
+    "question": "Comment évolue la valeur de la force d'interaction gravitationnelle entre deux corps si l'on double la distance <math><mi>d</mi></math> qui les sépare (sans changer leurs masses)\u00a0?",
     "right": "Elle est divisée par <math><mn>4</mn></math>",
     "wrong": [
       "Elle est divisée par <math><mn>2</mn></math>",
       "Elle est multipliée par <math><mn>2</mn></math>",
       "Elle reste inchangée"
     ],
-    "comment": "La loi de gravitation contient d² au dénominateur : doubler la distance divise donc la force par quatre."
+    "comment": "La force est inversement proportionnelle à <math><msup><mi>d</mi><mn>2</mn></msup></math> : si <math><mi>d</mi></math> est multipliée par <math><mn>2</mn></math>, <math><msup><mi>d</mi><mn>2</mn></msup></math> est multiplié par <math><msup><mn>2</mn><mn>2</mn></msup><mo>=</mo><mn>4</mn></math> et <math><mi>F</mi></math> est divisée par <math><mn>4</mn></math>."
   },
   {
     "id": "pc-2de-mvt-action-0015",
-    "question": "Comment évolue la valeur de la force d'interaction gravitationnelle entre deux corps si l'on double la masse <math><msub><mi>m</mi><mi>A</mi></msub></math> de l'un d'eux (à distance constante) ?",
+    "question": "Comment évolue la valeur de la force d'interaction gravitationnelle entre deux corps si l'on double la masse <math><msub><mi>m</mi><mi>A</mi></msub></math> de l'un d'eux (à distance constante)\u00a0?",
     "right": "Elle est multipliée par <math><mn>2</mn></math>",
     "wrong": [
       "Elle est multipliée par <math><mn>4</mn></math>",
       "Elle est divisée par <math><mn>2</mn></math>",
       "Elle reste constante"
     ],
-    "comment": "La force gravitationnelle est proportionnelle à chacune des deux masses : doubler l'une d'elles double la force."
+    "comment": "Comme <math><mi>F</mi><mo>=</mo><mi>G</mi><mfrac><mrow><msub><mi>m</mi><mi>A</mi></msub><mo>·</mo><msub><mi>m</mi><mi>B</mi></msub></mrow><msup><mi>d</mi><mn>2</mn></msup></mfrac></math>, <math><mi>F</mi></math> est proportionnelle à <math><msub><mi>m</mi><mi>A</mi></msub></math> : doubler <math><msub><mi>m</mi><mi>A</mi></msub></math> double la force."
   },
   {
     "id": "pc-2de-mvt-action-0016",
-    "question": "Dans la formule de la force gravitationnelle exercée par la Terre (de masse <math><msub><mi>M</mi><mi>T</mi></msub></math> et de rayon <math><msub><mi>R</mi><mi>T</mi></msub></math>) sur un objet situé à sa surface, quelle distance <math><mi>d</mi></math> doit-on utiliser ?",
+    "question": "Dans la formule de la force gravitationnelle exercée par la Terre (de masse <math><msub><mi>M</mi><mi>T</mi></msub></math> et de rayon <math><msub><mi>R</mi><mi>T</mi></msub></math>) sur un objet situé à sa surface, quelle distance <math><mi>d</mi></math> doit-on utiliser\u00a0?",
     "right": "Le rayon terrestre : <math><mi>d</mi><mo>=</mo><msub><mi>R</mi><mi>T</mi></msub></math>.",
     "wrong": [
       "La distance entre la surface terrestre et l'objet (nulle si l'objet est posé au sol)",
       "La distance mesurée depuis la surface terrestre, sans tenir compte du rayon de la planète",
       "La distance entre le centre de la Terre et le centre du Soleil"
     ],
-    "comment": "La distance d se mesure entre les centres des deux corps ; pour un objet à la surface, elle vaut le rayon terrestre."
+    "comment": "La distance <math><mi>d</mi></math> se mesure entre les centres des deux corps ; au sol, elle est égale au rayon terrestre <math><msub><mi>R</mi><mi>T</mi></msub></math>."
   },
   {
     "id": "pc-2de-mvt-action-0017",
-    "question": "Si un satellite se trouve à une altitude <math><mi>h</mi></math> au-dessus de la surface d'une planète de rayon <math><mi>R</mi></math>, quelle distance <math><mi>d</mi></math> intervient dans l'expression de la force gravitationnelle ?",
+    "question": "Si un satellite se trouve à une altitude <math><mi>h</mi></math> au-dessus de la surface d'une planète de rayon <math><mi>R</mi></math>, quelle distance <math><mi>d</mi></math> intervient dans l'expression de la force gravitationnelle\u00a0?",
     "right": "<math><mi>d</mi><mo>=</mo><mi>R</mi><mo>+</mo><mi>h</mi></math>",
     "wrong": [
       "<math><mi>d</mi><mo>=</mo><mi>h</mi></math>",
       "<math><mi>d</mi><mo>=</mo><mi>R</mi><mo>-</mo><mi>h</mi></math>",
       "<math><mi>d</mi><mo>=</mo><mi>R</mi><mo>×</mo><mi>h</mi></math>"
     ],
-    "comment": "Une force est une grandeur vectorielle ; il faut distinguer son point d'application, sa direction, son sens et sa valeur. Pour le poids, P=m×g."
+    "comment": "La distance <math><mi>d</mi></math> sépare le centre de la planète du satellite, soit la somme du rayon et de l'altitude : <math><mi>d</mi><mo>=</mo><mi>R</mi><mo>+</mo><mi>h</mi></math>."
   },
   {
     "id": "pc-2de-mvt-action-0018",
-    "question": "Quelle est l'expression vectorielle du poids <math><mover><mi>P</mi><mo>→</mo></mover></math> d'un objet de masse <math><mi>m</mi></math> dans un champ de pesanteur <math><mover><mi>g</mi><mo>→</mo></mover></math> ?",
+    "question": "Quelle est l'expression vectorielle du poids <math><mover><mi>P</mi><mo>→</mo></mover></math> d'un objet de masse <math><mi>m</mi></math> dans un champ de pesanteur <math><mover><mi>g</mi><mo>→</mo></mover></math>\u00a0?",
     "right": "<math><mover><mi>P</mi><mo>→</mo></mover><mo>=</mo><mi>m</mi><mo>·</mo><mover><mi>g</mi><mo>→</mo></mover></math>",
     "wrong": [
       "<math><mover><mi>P</mi><mo>→</mo></mover><mo>=</mo><mfrac><mi>m</mi><mover><mi>g</mi><mo>→</mo></mover></mfrac></math>",
       "<math><mover><mi>P</mi><mo>→</mo></mover><mo>=</mo><mi>m</mi><mo>+</mo><mover><mi>g</mi><mo>→</mo></mover></math>",
       "<math><mover><mi>P</mi><mo>→</mo></mover><mo>=</mo><mo>-</mo><mi>m</mi><mo>·</mo><mover><mi>g</mi><mo>→</mo></mover></math>"
     ],
-    "comment": "Le poids est une force vectorielle : sa direction et son sens sont ceux du champ de pesanteur, et sa valeur vaut m×g."
+    "comment": "Le vecteur poids est colinéaire et de même sens que <math><mover><mi>g</mi><mo>→</mo></mover></math> (avec <math><mi>m</mi><mo>&gt;</mo><mn>0</mn></math>) : <math><mover><mi>P</mi><mo>→</mo></mover><mo>=</mo><mi>m</mi><mo>·</mo><mover><mi>g</mi><mo>→</mo></mover></math>."
   },
   {
     "id": "pc-2de-mvt-action-0019",
-    "question": "Quelles sont les caractéristiques du vecteur poids <math><mover><mi>P</mi><mo>→</mo></mover></math> d'un objet à la surface de la Terre ?",
+    "question": "Quelles sont les caractéristiques du vecteur poids <math><mover><mi>P</mi><mo>→</mo></mover></math> d'un objet à la surface de la Terre\u00a0?",
     "right": "Verticale vers le bas ; valeur : <math><mi>P</mi><mo>=</mo><mi>m</mi><mo>·</mo><mi>g</mi></math>.",
     "wrong": [
       "Direction : horizontale ; sens : vers l'est ; valeur : <math><mi>P</mi><mo>=</mo><mfrac><mi>m</mi><mi>g</mi></mfrac></math>",
       "Direction : verticale ; sens : vers le haut",
       "Valeur exprimée en kilogrammes"
     ],
-    "comment": "Le poids est vertical, orienté vers le centre de la Terre, et sa valeur est le produit de la masse par g."
+    "comment": "Le poids s'applique au centre de gravité, est vertical vers le bas et a pour valeur <math><mi>P</mi><mo>=</mo><mi>m</mi><mo>·</mo><mi>g</mi></math> (en <math><mtext>N</mtext></math>)."
   },
   {
     "id": "pc-2de-mvt-action-0020",
-    "question": "Quelle est la valeur approchée de l'intensité de la pesanteur <math><mi>g</mi></math> à la surface de la Terre ?",
-    "right": "<math><mi>g</mi><mo>≈</mo><mn>9,8</mn><mtext> N/kg</mtext></math>.",
+    "question": "Quelle est la valeur approchée de l'intensité de la pesanteur <math><mi>g</mi></math> à la surface de la Terre\u00a0?",
+    "right": "<math><mi>g</mi><mo>≈</mo><mn>9,8</mn><mtext> N/kg</mtext></math>.",
     "wrong": [
-      "<math><mi>g</mi><mo>≈</mo><mn>1,6</mn><mtext> N/kg</mtext></math>",
-      "<math><mi>g</mi><mo>≈</mo><mn>98</mn><mtext> N/kg</mtext></math>",
-      "<math><mi>g</mi><mo>≈</mo><mn>6,67</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>11</mn></mrow></msup><mtext> N/kg</mtext></math>"
+      "<math><mi>g</mi><mo>≈</mo><mn>1,6</mn><mtext> N/kg</mtext></math>",
+      "<math><mi>g</mi><mo>≈</mo><mn>98</mn><mtext> N/kg</mtext></math>",
+      "<math><mi>g</mi><mo>≈</mo><mn>6,67</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>11</mn></mrow></msup><mtext> N/kg</mtext></math>"
     ],
-    "comment": "À la surface de la Terre, le poids d'une masse de 1 kg vaut environ 9,8 N."
+    "comment": "Sur Terre, <math><mi>g</mi><mo>≈</mo><mn>9,8</mn><mtext> N/kg</mtext></math> (contre environ <math><mn>1,6</mn><mtext> N/kg</mtext></math> sur la Lune)."
   },
   {
     "id": "pc-2de-mvt-action-0021",
-    "question": "À la surface d'une planète de masse <math><mi>M</mi></math> et de rayon <math><mi>R</mi></math>, comment exprime-t-on l'intensité de la pesanteur <math><mi>g</mi></math> en identifiant le poids à la force d'interaction gravitationnelle ?",
+    "question": "À la surface d'une planète de masse <math><mi>M</mi></math> et de rayon <math><mi>R</mi></math>, comment exprime-t-on l'intensité de la pesanteur <math><mi>g</mi></math> en identifiant le poids à la force d'interaction gravitationnelle\u00a0?",
     "right": "<math><mi>g</mi><mo>=</mo><mfrac><mrow><mi>G</mi><mo>·</mo><mi>M</mi></mrow><msup><mi>R</mi><mn>2</mn></msup></mfrac></math>",
     "wrong": [
       "<math><mi>g</mi><mo>=</mo><mfrac><mrow><mi>G</mi><mo>·</mo><mi>M</mi><mo>·</mo><mi>m</mi></mrow><msup><mi>R</mi><mn>2</mn></msup></mfrac></math>",
       "<math><mi>g</mi><mo>=</mo><mfrac><mrow><mi>G</mi><mo>·</mo><mi>R</mi></mrow><msup><mi>M</mi><mn>2</mn></msup></mfrac></math>",
       "<math><mi>g</mi><mo>=</mo><mi>G</mi><mo>·</mo><mi>M</mi><mo>·</mo><msup><mi>R</mi><mn>2</mn></msup></math>"
     ],
-    "comment": "En identifiant mg à GMm/R², la masse de l'objet s'élimine ; il reste g=GM/R²."
+    "comment": "En écrivant <math><mi>m</mi><mo>·</mo><mi>g</mi><mo>=</mo><mi>G</mi><mfrac><mrow><mi>M</mi><mo>·</mo><mi>m</mi></mrow><msup><mi>R</mi><mn>2</mn></msup></mfrac></math> et en simplifiant par <math><mi>m</mi></math>, on obtient <math><mi>g</mi><mo>=</mo><mfrac><mrow><mi>G</mi><mo>·</mo><mi>M</mi></mrow><msup><mi>R</mi><mn>2</mn></msup></mfrac></math>."
   },
   {
     "id": "pc-2de-mvt-action-0022",
-    "question": "Quelle est la valeur du poids d'un sac de masse <math><mi>m</mi><mo>=</mo><mn>5,0</mn><mtext> kg</mtext></math> sur Terre (<math><mi>g</mi><mo>=</mo><mn>9,8</mn><mtext> N/kg</mtext></math>) ?",
-    "right": "<math><mn>49</mn><mtext> N</mtext></math>",
+    "question": "Quelle est la valeur du poids d'un sac de masse <math><mi>m</mi><mo>=</mo><mn>5,0</mn><mtext> kg</mtext></math> sur Terre (<math><mi>g</mi><mo>=</mo><mn>9,8</mn><mtext> N/kg</mtext></math>)\u00a0?",
+    "right": "<math><mn>49</mn><mtext> N</mtext></math>",
     "wrong": [
-      "<math><mn>5,0</mn><mtext> N</mtext></math>",
-      "<math><mn>0,51</mn><mtext> N</mtext></math>",
-      "<math><mn>14,8</mn><mtext> N</mtext></math>"
+      "<math><mn>5,0</mn><mtext> N</mtext></math>",
+      "<math><mn>0,51</mn><mtext> N</mtext></math>",
+      "<math><mn>14,8</mn><mtext> N</mtext></math>"
     ],
-    "comment": "Le poids se calcule par P=m×g : 5,0×9,8=49 N."
+    "comment": "On applique <math><mi>P</mi><mo>=</mo><mi>m</mi><mo>·</mo><mi>g</mi><mo>=</mo><mn>5,0</mn><mo>×</mo><mn>9,8</mn><mo>=</mo><mn>49</mn><mtext> N</mtext></math>."
   },
   {
     "id": "pc-2de-mvt-action-0023",
-    "question": "Un astronaute équipé a une masse de <math><mn>120</mn><mtext> kg</mtext></math> sur Terre. Quelle est sa masse sur la Lune où <math><msub><mi>g</mi><mtext>Lune</mtext></msub><mo>≈</mo><mn>1,6</mn><mtext> N/kg</mtext></math> ?",
-    "right": "<math><mn>120</mn><mtext> kg</mtext></math>.",
+    "question": "Un astronaute équipé a une masse de <math><mn>120</mn><mtext> kg</mtext></math> sur Terre. Quelle est sa masse sur la Lune où <math><msub><mi>g</mi><mtext>Lune</mtext></msub><mo>≈</mo><mn>1,6</mn><mtext> N/kg</mtext></math>\u00a0?",
+    "right": "<math><mn>120</mn><mtext> kg</mtext></math>.",
     "wrong": [
-      "<math><mn>192</mn><mtext> kg</mtext></math>",
-      "<math><mn>20</mn><mtext> kg</mtext></math>",
-      "<math><mn>75</mn><mtext> kg</mtext></math>"
+      "<math><mn>192</mn><mtext> kg</mtext></math>",
+      "<math><mn>20</mn><mtext> kg</mtext></math>",
+      "<math><mn>75</mn><mtext> kg</mtext></math>"
     ],
-    "comment": "La masse est une propriété de l'objet et ne dépend pas du lieu ; c'est le poids qui varie avec g."
+    "comment": "La masse <math><mi>m</mi></math> est invariante quel que soit l'astre : seul le poids <math><mi>P</mi><mo>=</mo><mi>m</mi><mo>·</mo><mi>g</mi></math> change."
   },
   {
     "id": "pc-2de-mvt-action-0024",
-    "question": "Quel est le poids de ce même astronaute (<math><mi>m</mi><mo>=</mo><mn>120</mn><mtext> kg</mtext></math>) sur la Lune (<math><msub><mi>g</mi><mtext>Lune</mtext></msub><mo>=</mo><mn>1,6</mn><mtext> N/kg</mtext></math>) ?",
-    "right": "<math><mn>192</mn><mtext> N</mtext></math>.",
+    "question": "Quel est le poids de ce même astronaute (<math><mi>m</mi><mo>=</mo><mn>120</mn><mtext> kg</mtext></math>) sur la Lune (<math><msub><mi>g</mi><mtext>Lune</mtext></msub><mo>=</mo><mn>1,6</mn><mtext> N/kg</mtext></math>)\u00a0?",
+    "right": "<math><mn>192</mn><mtext> N</mtext></math>.",
     "wrong": [
-      "<math><mn>1 176</mn><mtext> N</mtext></math>",
-      "<math><mn>75</mn><mtext> N</mtext></math>",
-      "<math><mn>120</mn><mtext> N</mtext></math>"
+      "<math><mn>1 176</mn><mtext> N</mtext></math>",
+      "<math><mn>75</mn><mtext> N</mtext></math>",
+      "<math><mn>120</mn><mtext> N</mtext></math>"
     ],
-    "comment": "Sur la Lune, P=m×g=120×1,6=192 N."
+    "comment": "Sur la Lune, <math><mi>P</mi><mo>=</mo><mi>m</mi><mo>·</mo><msub><mi>g</mi><mtext>Lune</mtext></msub><mo>=</mo><mn>120</mn><mo>×</mo><mn>1,6</mn><mo>=</mo><mn>192</mn><mtext> N</mtext></math>."
   },
   {
     "id": "pc-2de-mvt-action-0025",
-    "question": "Un livre de masse <math><mi>m</mi></math> est posé immobile sur une table horizontale. Quelles sont les caractéristiques de la force <math><mover><mi>R</mi><mo>→</mo></mover></math> exercée par la table sur le livre (réaction du support) ?",
+    "question": "Un livre de masse <math><mi>m</mi></math> est posé immobile sur une table horizontale. Quelles sont les caractéristiques de la force <math><mover><mi>R</mi><mo>→</mo></mover></math> exercée par la table sur le livre (réaction du support)\u00a0?",
     "right": "Direction : verticale (perpendiculaire à la table) ; sens : vers le haut ; valeur : <math><mi>R</mi><mo>=</mo><mi>P</mi><mo>=</mo><mi>m</mi><mo>·</mo><mi>g</mi></math>",
     "wrong": [
       "Direction : horizontale ; sens : vers la droite",
       "Direction : verticale ; sens : vers le bas",
-      "Valeur nulle (<math><mi>R</mi><mo>=</mo><mn>0</mn><mtext> N</mtext></math>)"
+      "Valeur nulle (<math><mi>R</mi><mo>=</mo><mn>0</mn><mtext> N</mtext></math>)"
     ],
-    "comment": "Une force est une grandeur vectorielle ; il faut distinguer son point d'application, sa direction, son sens et sa valeur. Pour le poids, P=m×g."
+    "comment": "À l'équilibre sur un support horizontal, la réaction <math><mover><mi>R</mi><mo>→</mo></mover></math> compense le poids <math><mover><mi>P</mi><mo>→</mo></mover></math> : <math><mover><mi>R</mi><mo>→</mo></mover><mo>=</mo><mo>-</mo><mover><mi>P</mi><mo>→</mo></mover></math>, donc <math><mi>R</mi><mo>=</mo><mi>m</mi><mo>·</mo><mi>g</mi></math>."
   },
   {
     "id": "pc-2de-mvt-action-0026",
-    "question": "Dans le cas d'un livre immobile posé sur une table horizontale, le poids <math><mover><mi>P</mi><mo>→</mo></mover></math> et la réaction de la table <math><mover><mi>R</mi><mo>→</mo></mover></math> constituent-ils un couple d'actions réciproques au sens de la 3e loi de Newton ?",
+    "question": "Dans le cas d'un livre immobile posé sur une table horizontale, le poids <math><mover><mi>P</mi><mo>→</mo></mover></math> et la réaction de la table <math><mover><mi>R</mi><mo>→</mo></mover></math> constituent-ils un couple d'actions réciproques au sens de la 3e loi de Newton\u00a0?",
     "right": "Non : elles agissent toutes deux sur le livre ; leurs forces réciproques agissent sur d'autres systèmes.",
     "wrong": [
       "Oui, car elles ont la même valeur et des sens opposés",
       "Oui, car la table est plus lourde que le livre",
       "Non, car elles ont le même sens"
     ],
-    "comment": "La troisième loi relie la réaction de la table sur le livre à l'action du livre sur la table, et non au poids du livre."
+    "comment": "Deux forces réciproques s'exercent sur deux corps différents ; ici <math><mover><mi>P</mi><mo>→</mo></mover></math> et <math><mover><mi>R</mi><mo>→</mo></mover></math> s'appliquent toutes deux au livre."
   },
   {
     "id": "pc-2de-mvt-action-0027",
-    "question": "Une boule est suspendue immobile au bout d'un fil vertical tendu. Quelles sont les caractéristiques de la force <math><mover><mi>T</mi><mo>→</mo></mover></math> (tension du fil) exercée par le fil sur la boule ?",
+    "question": "Une boule est suspendue immobile au bout d'un fil vertical tendu. Quelles sont les caractéristiques de la force <math><mover><mi>T</mi><mo>→</mo></mover></math> (tension du fil) exercée par le fil sur la boule\u00a0?",
     "right": "Point d'application : attache du fil ; direction : verticale ; sens : vers le haut ; valeur : T=P.",
     "wrong": [
-      "Sens : vers le bas ; valeur : <math><mi>T</mi><mo>=</mo><mn>0</mn><mtext> N</mtext></math>",
+      "Sens : vers le bas ; valeur : <math><mi>T</mi><mo>=</mo><mn>0</mn><mtext> N</mtext></math>",
       "Direction : horizontale ; sens : vers la gauche",
       "Point d'application : au plafond"
     ],
-    "comment": "Un fil tendu tire l'objet dans la direction du fil ; ici, le fil vertical tire la boule vers le haut."
+    "comment": "La boule étant immobile, la tension <math><mover><mi>T</mi><mo>→</mo></mover></math> compense le poids <math><mover><mi>P</mi><mo>→</mo></mover></math> : <math><mover><mi>T</mi><mo>→</mo></mover><mo>=</mo><mo>-</mo><mover><mi>P</mi><mo>→</mo></mover></math> (verticale vers le haut et <math><mi>T</mi><mo>=</mo><mi>P</mi></math>)."
   },
   {
     "id": "pc-2de-mvt-action-0028",
-    "question": "De manière générale, quelle est toujours la direction de la force de tension <math><mover><mi>T</mi><mo>→</mo></mover></math> exercée par un fil tendu sur un objet auquel il est attaché ?",
+    "question": "De manière générale, quelle est toujours la direction de la force de tension <math><mover><mi>T</mi><mo>→</mo></mover></math> exercée par un fil tendu sur un objet auquel il est attaché\u00a0?",
     "right": "La direction du fil lui-même, orientée de l'objet vers le fil",
     "wrong": [
       "Toujours verticale vers le bas",
       "Toujours perpendiculaire au fil",
       "Toujours horizontale"
     ],
-    "comment": "Une force est une grandeur vectorielle ; il faut distinguer son point d'application, sa direction, son sens et sa valeur. Pour le poids, P=m×g."
+    "comment": "Un fil ne peut que tirer : la tension <math><mover><mi>T</mi><mo>→</mo></mover></math> a donc toujours la direction du fil, orientée de l'objet vers le fil."
   },
   {
     "id": "pc-2de-mvt-action-0029",
-    "question": "Une caisse est posée immobile sur un plan incliné (avec frottements). Quelle est la direction de la force globale <math><mover><mi>R</mi><mo>→</mo></mover></math> exercée par le plan incliné sur la caisse ?",
+    "question": "Une caisse est posée immobile sur un plan incliné (avec frottements). Quelle est la direction de la force globale <math><mover><mi>R</mi><mo>→</mo></mover></math> exercée par le plan incliné sur la caisse\u00a0?",
     "right": "Verticale vers le haut.",
     "wrong": [
       "Perpendiculaire au plan incliné",
       "Parallèle au plan incliné vers le bas",
       "Horizontale"
     ],
-    "comment": "La caisse est immobile : la force résultante est nulle et la force du plan compense le poids."
+    "comment": "La caisse est immobile sous les seules actions de <math><mover><mi>P</mi><mo>→</mo></mover></math> et <math><mover><mi>R</mi><mo>→</mo></mover></math> : elles se compensent (<math><mover><mi>R</mi><mo>→</mo></mover><mo>=</mo><mo>-</mo><mover><mi>P</mi><mo>→</mo></mover></math>), donc <math><mover><mi>R</mi><mo>→</mo></mover></math> est verticale vers le haut."
   },
   {
     "id": "pc-2de-mvt-action-0030",
-    "question": "Lorsqu'un support horizontal ou incliné exerce une action sans frottement sur un solide, quelle est la direction de la réaction du support <math><mover><mi>R</mi><mo>→</mo></mover></math> ?",
+    "question": "Lorsqu'un support horizontal ou incliné exerce une action sans frottement sur un solide, quelle est la direction de la réaction du support <math><mover><mi>R</mi><mo>→</mo></mover></math>\u00a0?",
     "right": "Perpendiculaire (normale) à la surface de contact et dirigée du support vers le solide",
     "wrong": [
       "Parallèle à la surface de contact",
       "Toujours verticale même si le plan est incliné",
       "Dirigée du solide vers l'intérieur du support"
     ],
-    "comment": "Une force est une grandeur vectorielle ; il faut distinguer son point d'application, sa direction, son sens et sa valeur. Pour le poids, P=m×g."
+    "comment": "En l'absence de frottement, la réaction <math><mover><mi>R</mi><mo>→</mo></mover></math> n'a pas de composante tangentielle : elle est perpendiculaire à la surface de contact."
   },
   {
     "id": "pc-2de-mvt-action-0031",
-    "question": "Qu'est-ce qu'un diagramme objets-interactions (DOI) ?",
+    "question": "Qu'est-ce qu'un diagramme objets-interactions (DOI)\u00a0?",
     "right": "Un schéma représentant le système étudié et les objets extérieurs en interaction avec lui (interactions de contact ou à distance) afin de dresser le bilan des forces",
     "wrong": [
       "Un graphique représentant la vitesse du système en fonction du temps",
       "Un schéma qui représente uniquement les interactions entre les objets intérieurs au système étudié",
       "Un tableau qui récapitule les masses et les vitesses des objets de l'expérience"
     ],
-    "comment": "Le bilan mécanique porte sur les actions exercées par les objets extérieurs sur le système étudié."
+    "comment": "Le DOI recense tous les objets en interaction (de contact ou à distance) avec le système étudié pour n'oublier aucune force."
   },
   {
     "id": "pc-2de-mvt-action-0032",
-    "question": "Dans un bilan des forces s'exerçant sur un système étudié, quelles forces doit-on recenser ?",
+    "question": "Dans un bilan des forces s'exerçant sur un système étudié, quelles forces doit-on recenser\u00a0?",
     "right": "Les forces exercées par le milieu extérieur sur le système étudié.",
     "wrong": [
       "Les forces exercées par le système étudié sur les autres objets",
       "Uniquement le poids, même s'il y a d'autres interactions",
       "Les forces exercées entre deux objets extérieurs au système"
     ],
-    "comment": "Le bilan des forces porte sur les actions extérieures exercées sur le système, pas sur celles qu'il exerce lui-même."
+    "comment": "On ne recense que les forces extérieures subies par le système (de la forme <math><msub><mover><mi>F</mi><mo>→</mo></mover><mrow><mtext>extérieur</mtext><mo>/</mo><mtext>système</mtext></mrow></msub></math>), jamais celles qu'il exerce."
   },
   {
     "id": "pc-2de-mvt-action-0033",
-    "question": "Un objet de masse <math><mi>m</mi><mo>=</mo><mn>250</mn><mtext> g</mtext></math> est suspendu à un dynamomètre à la surface de la Terre (<math><mi>g</mi><mo>=</mo><mn>9,8</mn><mtext> N/kg</mtext></math>). Quelle valeur indique le dynamomètre à l'équilibre ?",
-    "right": "<math><mn>2,45</mn><mtext> N</mtext></math>.",
+    "question": "Un objet de masse <math><mi>m</mi><mo>=</mo><mn>250</mn><mtext> g</mtext></math> est suspendu à un dynamomètre à la surface de la Terre (<math><mi>g</mi><mo>=</mo><mn>9,8</mn><mtext> N/kg</mtext></math>). Quelle valeur indique le dynamomètre à l'équilibre\u00a0?",
+    "right": "<math><mn>2,45</mn><mtext> N</mtext></math>.",
     "wrong": [
-      "<math><mn>2 450</mn><mtext> N</mtext></math>",
-      "<math><mn>25,5</mn><mtext> N</mtext></math>",
-      "<math><mn>0,25</mn><mtext> N</mtext></math>"
+      "<math><mn>2 450</mn><mtext> N</mtext></math>",
+      "<math><mn>25,5</mn><mtext> N</mtext></math>",
+      "<math><mn>0,25</mn><mtext> N</mtext></math>"
     ],
-    "comment": "Convertir d'abord 250 g en 0,250 kg, puis utiliser P=m×g."
+    "comment": "À l'équilibre, <math><mi>T</mi><mo>=</mo><mi>P</mi><mo>=</mo><mi>m</mi><mo>·</mo><mi>g</mi></math> avec <math><mi>m</mi><mo>=</mo><mn>0,250</mn><mtext> kg</mtext></math>, soit <math><mn>0,250</mn><mo>×</mo><mn>9,8</mn><mo>=</mo><mn>2,45</mn><mtext> N</mtext></math>."
   },
   {
     "id": "pc-2de-mvt-action-0034",
-    "question": "Calculer l'ordre de grandeur de la force gravitationnelle s'exerçant entre deux personnes de <math><mn>70</mn><mtext> kg</mtext></math> situées à <math><mn>1,0</mn><mtext> m</mtext></math> l'une de l'autre (<math><mi>G</mi><mo>≈</mo><mn>6,67</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>11</mn></mrow></msup><mtext> SI</mtext></math>).",
-    "right": "Environ <math><mn>3,3</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>7</mn></mrow></msup><mtext> N</mtext></math>.",
+    "question": "Calculer l'ordre de grandeur de la force gravitationnelle s'exerçant entre deux personnes de <math><mn>70</mn><mtext> kg</mtext></math> situées à <math><mn>1,0</mn><mtext> m</mtext></math> l'une de l'autre (<math><mi>G</mi><mo>≈</mo><mn>6,67</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>11</mn></mrow></msup><mtext> SI</mtext></math>).",
+    "right": "Environ <math><mn>3,3</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>7</mn></mrow></msup><mtext> N</mtext></math>.",
     "wrong": [
-      "Environ <math><mn>3,3</mn><mo>×</mo><msup><mn>10</mn><mn>2</mn></msup><mtext> N</mtext></math>",
-      "Environ <math><mn>6,7</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>11</mn></mrow></msup><mtext> N</mtext></math>",
-      "Environ <math><mn>4,9</mn><mo>×</mo><msup><mn>10</mn><mn>3</mn></msup><mtext> N</mtext></math>"
+      "Environ <math><mn>3,3</mn><mo>×</mo><msup><mn>10</mn><mn>2</mn></msup><mtext> N</mtext></math>",
+      "Environ <math><mn>6,7</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>11</mn></mrow></msup><mtext> N</mtext></math>",
+      "Environ <math><mn>4,9</mn><mo>×</mo><msup><mn>10</mn><mn>3</mn></msup><mtext> N</mtext></math>"
     ],
-    "comment": "La très faible valeur vient de la petite constante G et des masses modestes à l'échelle astronomique."
+    "comment": "On calcule <math><mi>F</mi><mo>=</mo><mn>6,67</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>11</mn></mrow></msup><mo>×</mo><mfrac><mrow><mn>70</mn><mo>×</mo><mn>70</mn></mrow><msup><mn>1,0</mn><mn>2</mn></msup></mfrac><mo>≈</mo><mn>3,3</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>7</mn></mrow></msup><mtext> N</mtext></math>."
   },
   {
     "id": "pc-2de-mvt-action-0035",
-    "question": "Pourquoi ne ressent-on pas au quotidien l'attraction gravitationnelle exercée par les objets qui nous entourent alors que l'on ressent fortement celle de la Terre ?",
-    "right": "Parce que la masse de la Terre (<math><mo>∼</mo><mn>6</mn><mo>×</mo><msup><mn>10</mn><mn>24</mn></msup><mtext> kg</mtext></math>) est immensément plus grande que celle des objets courants",
+    "question": "Pourquoi ne ressent-on pas au quotidien l'attraction gravitationnelle exercée par les objets qui nous entourent alors que l'on ressent fortement celle de la Terre\u00a0?",
+    "right": "Parce que la masse de la Terre (<math><mo>∼</mo><mn>6</mn><mo>×</mo><msup><mn>10</mn><mn>24</mn></msup><mtext> kg</mtext></math>) est immensément plus grande que celle des objets courants",
     "wrong": [
       "Parce que seules les masses astronomiques exercent une attraction gravitationnelle mesurable",
       "Parce que les attractions entre objets courants se compensent toujours exactement",
       "Parce que le poids est la seule manifestation possible de l'interaction gravitationnelle"
     ],
-    "comment": "Une force est une grandeur vectorielle ; il faut distinguer son point d'application, sa direction, son sens et sa valeur. Pour le poids, P=m×g."
+    "comment": "La constante <math><mi>G</mi></math> étant très petite (<math><mo>∼</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>11</mn></mrow></msup><mtext> SI</mtext></math>), il faut une masse énorme comme celle de la Terre (<math><mo>∼</mo><msup><mn>10</mn><mn>24</mn></msup><mtext> kg</mtext></math>) pour produire une force perceptible."
   },
   {
     "id": "pc-2de-mvt-action-0036",
-    "question": "Pour représenter un vecteur force de valeur <math><mi>F</mi><mo>=</mo><mn>45</mn><mtext> N</mtext></math> avec l'échelle <math><mn>1,0</mn><mtext> cm</mtext></math> pour <math><mn>15</mn><mtext> N</mtext></math>, quelle longueur doit avoir la flèche ?",
-    "right": "<math><mn>3,0</mn><mtext> cm</mtext></math>",
+    "question": "Pour représenter un vecteur force de valeur <math><mi>F</mi><mo>=</mo><mn>45</mn><mtext> N</mtext></math> avec l'échelle <math><mn>1,0</mn><mtext> cm</mtext></math> pour <math><mn>15</mn><mtext> N</mtext></math>, quelle longueur doit avoir la flèche\u00a0?",
+    "right": "<math><mn>3,0</mn><mtext> cm</mtext></math>",
     "wrong": [
-      "<math><mn>4,5</mn><mtext> cm</mtext></math>",
-      "<math><mn>0,33</mn><mtext> cm</mtext></math>",
-      "<math><mn>15</mn><mtext> cm</mtext></math>"
+      "<math><mn>4,5</mn><mtext> cm</mtext></math>",
+      "<math><mn>0,33</mn><mtext> cm</mtext></math>",
+      "<math><mn>15</mn><mtext> cm</mtext></math>"
     ],
-    "comment": "La longueur de la flèche est proportionnelle à la valeur de la force : 45/15=3,0 cm."
+    "comment": "Par proportionnalité, la longueur du segment fléché vaut <math><mfrac><mn>45</mn><mn>15</mn></mfrac><mo>=</mo><mn>3,0</mn><mtext> cm</mtext></math>."
   },
   {
     "id": "pc-2de-mvt-action-0037",
-    "question": "Un nageur pousse avec ses pieds sur le mur du bassin vers l'arrière pour prendre son départ. Quelle force le propulse vers l'avant ?",
+    "question": "Un nageur pousse avec ses pieds sur le mur du bassin vers l'arrière pour prendre son départ. Quelle force le propulse vers l'avant\u00a0?",
     "right": "La force exercée par le mur sur les pieds du nageur, dirigée vers l'avant.",
     "wrong": [
       "La force exercée par le nageur sur le mur",
       "Uniquement son poids",
       "La force gravitationnelle de la Lune"
     ],
-    "comment": "Le mur exerce sur le nageur une force opposée à celle que le nageur exerce sur le mur."
+    "comment": "D'après le principe des actions réciproques, <math><msub><mover><mi>F</mi><mo>→</mo></mover><mrow><mtext>mur</mtext><mo>/</mo><mtext>nageur</mtext></mrow></msub><mo>=</mo><mo>-</mo><msub><mover><mi>F</mi><mo>→</mo></mover><mrow><mtext>nageur</mtext><mo>/</mo><mtext>mur</mtext></mrow></msub></math> : c'est cette réaction du mur qui propulse le nageur."
   },
   {
     "id": "pc-2de-mvt-action-0038",
-    "question": "Vrai ou faux ? La masse d'un objet se mesure avec un dynamomètre et s'exprime en newtons.",
+    "question": "Vrai ou faux\u00a0? La masse d'un objet se mesure avec un dynamomètre et s'exprime en newtons.",
     "right": "Faux.",
     "wrong": [
       "Vrai"
     ],
-    "comment": "La masse s'exprime en kilogrammes et se mesure avec une balance ; le dynamomètre mesure le poids en newtons."
+    "comment": "La masse (en <math><mtext>kg</mtext></math>) se mesure avec une balance, tandis que le dynamomètre mesure une force, comme le poids (en <math><mtext>N</mtext></math>)."
   },
   {
     "id": "pc-2de-mvt-action-0039",
-    "question": "Quelles sont les unités dans le Système international (SI) des grandeurs intervenant dans la formule <math><mi>F</mi><mo>=</mo><mi>G</mi><mfrac><mrow><msub><mi>m</mi><mi>A</mi></msub><mo>·</mo><msub><mi>m</mi><mi>B</mi></msub></mrow><msup><mi>d</mi><mn>2</mn></msup></mfrac></math> ?",
+    "question": "Quelles sont les unités dans le Système international (SI) des grandeurs intervenant dans la formule <math><mi>F</mi><mo>=</mo><mi>G</mi><mfrac><mrow><msub><mi>m</mi><mi>A</mi></msub><mo>·</mo><msub><mi>m</mi><mi>B</mi></msub></mrow><msup><mi>d</mi><mn>2</mn></msup></mfrac></math>\u00a0?",
     "right": "<math><mi>F</mi></math> en newtons, les masses en kilogrammes et <math><mi>d</mi></math> en mètres.",
     "wrong": [
       "<math><mi>m</mi></math> en grammes et <math><mi>d</mi></math> en kilomètres",
       "<math><mi>F</mi></math> en kilogrammes et <math><mi>d</mi></math> en centimètres",
       "<math><mi>F</mi></math> en joules et <math><mi>d</mi></math> en mètres"
     ],
-    "comment": "Dans la formule de gravitation, les masses sont en kg, la distance en m et la force en N."
+    "comment": "Dans le Système international, <math><mi>F</mi></math> s'exprime en <math><mtext>N</mtext></math>, <math><msub><mi>m</mi><mi>A</mi></msub></math> et <math><msub><mi>m</mi><mi>B</mi></msub></math> en <math><mtext>kg</mtext></math> et <math><mi>d</mi></math> en <math><mtext>m</mtext></math>."
   },
   {
     "id": "pc-2de-mvt-action-0040",
-    "question": "Lorsque l'on s'éloigne en altitude de la surface de la Terre, comment évolue l'intensité de la pesanteur <math><mi>g</mi></math> ?",
+    "question": "Lorsque l'on s'éloigne en altitude de la surface de la Terre, comment évolue l'intensité de la pesanteur <math><mi>g</mi></math>\u00a0?",
     "right": "Elle diminue légèrement",
     "wrong": [
       "Elle augmente légèrement (l'objet est plus éloigné du centre de la Terre)",
       "Elle reste rigoureusement constante quelle que soit l'altitude",
       "Elle devient presque nulle dès que l'on s'élève de quelques centaines de mètres"
     ],
-    "comment": "Car la distance au centre de la Terre RT+h augmente."
+    "comment": "À l'altitude <math><mi>h</mi></math>, <math><mi>g</mi><mo>=</mo><mfrac><mrow><mi>G</mi><mo>·</mo><msub><mi>M</mi><mi>T</mi></msub></mrow><msup><mrow><mo>(</mo><msub><mi>R</mi><mi>T</mi></msub><mo>+</mo><mi>h</mi><mo>)</mo></mrow><mn>2</mn></msup></mfrac></math> : comme <math><msub><mi>R</mi><mi>T</mi></msub><mo>+</mo><mi>h</mi></math> augmente, <math><mi>g</mi></math> diminue."
   },
   {
     "id": "pc-2de-mvt-action-0041",
-    "question": "Un ressort est accroché verticalement à une potence et un cylindre est suspendu à son extrémité inférieure. Si l'on étudie le système {cylindre}, quelles sont les deux forces extérieures principales qui s'exercent sur lui à l'équilibre ?",
+    "question": "Un ressort est accroché verticalement à une potence et un cylindre est suspendu à son extrémité inférieure. Si l'on étudie le système {cylindre}, quelles sont les deux forces extérieures principales qui s'exercent sur lui à l'équilibre\u00a0?",
     "right": "Le poids et la force de rappel exercée par le ressort.",
     "wrong": [
       "La force exercée par le cylindre sur le ressort et la réaction de la potence sur le cylindre",
       "Son poids et la force exercée directement par la potence sur le cylindre",
       "Le poids de la potence et la force exercée par le ressort sur la potence"
     ],
-    "comment": "Le système étudié est le cylindre : seules les forces exercées sur lui sont à retenir."
+    "comment": "La potence ne touche pas le cylindre : seules la Terre (à distance, poids <math><mover><mi>P</mi><mo>→</mo></mover></math>) et le ressort (au contact, force <math><mover><mi>T</mi><mo>→</mo></mover></math>) agissent sur lui."
   },
   {
     "id": "pc-2de-mvt-action-0042",
-    "question": "Si deux forces <math><msub><mover><mi>F</mi><mo>→</mo></mover><mn>1</mn></msub></math> et <math><msub><mover><mi>F</mi><mo>→</mo></mover><mn>2</mn></msub></math> ont la même direction, des sens opposés et la même norme (<math><msub><mi>F</mi><mn>1</mn></msub><mo>=</mo><msub><mi>F</mi><mn>2</mn></msub></math>), que vaut leur somme vectorielle <math><msub><mover><mi>F</mi><mo>→</mo></mover><mn>1</mn></msub><mo>+</mo><msub><mover><mi>F</mi><mo>→</mo></mover><mn>2</mn></msub></math> ?",
+    "question": "Si deux forces <math><msub><mover><mi>F</mi><mo>→</mo></mover><mn>1</mn></msub></math> et <math><msub><mover><mi>F</mi><mo>→</mo></mover><mn>2</mn></msub></math> ont la même direction, des sens opposés et la même norme (<math><msub><mi>F</mi><mn>1</mn></msub><mo>=</mo><msub><mi>F</mi><mn>2</mn></msub></math>), que vaut leur somme vectorielle <math><msub><mover><mi>F</mi><mo>→</mo></mover><mn>1</mn></msub><mo>+</mo><msub><mover><mi>F</mi><mo>→</mo></mover><mn>2</mn></msub></math>\u00a0?",
     "right": "Le vecteur nul <math><mover><mn>0</mn><mo>→</mo></mover></math>",
     "wrong": [
       "Un vecteur de norme <math><mn>2</mn><msub><mi>F</mi><mn>1</mn></msub></math>",
       "Le nombre <math><mn>1</mn></math>",
       "Un vecteur perpendiculaire aux deux forces"
     ],
-    "comment": "Le bilan mécanique porte sur les actions exercées par les objets extérieurs sur le système étudié."
+    "comment": "Deux vecteurs opposés (<math><msub><mover><mi>F</mi><mo>→</mo></mover><mn>2</mn></msub><mo>=</mo><mo>-</mo><msub><mover><mi>F</mi><mo>→</mo></mover><mn>1</mn></msub></math>) se compensent : leur somme vaut le vecteur nul <math><mover><mn>0</mn><mo>→</mo></mover></math>."
   },
   {
     "id": "pc-2de-mvt-action-0043",
-    "question": "Sur Mars (<math><msub><mi>g</mi><mtext>Mars</mtext></msub><mo>≈</mo><mn>3,7</mn><mtext> N/kg</mtext></math>), un robot d'exploration a un poids de <math><mn>740</mn><mtext> N</mtext></math>. Quelle est sa masse <math><mi>m</mi></math> ?",
-    "right": "<math><mn>200</mn><mtext> kg</mtext></math>",
+    "question": "Sur Mars (<math><msub><mi>g</mi><mtext>Mars</mtext></msub><mo>≈</mo><mn>3,7</mn><mtext> N/kg</mtext></math>), un robot d'exploration a un poids de <math><mn>740</mn><mtext> N</mtext></math>. Quelle est sa masse <math><mi>m</mi></math>\u00a0?",
+    "right": "<math><mn>200</mn><mtext> kg</mtext></math>",
     "wrong": [
-      "<math><mn>2 738</mn><mtext> kg</mtext></math>",
-      "<math><mn>74</mn><mtext> kg</mtext></math>",
-      "<math><mn>0,005</mn><mtext> kg</mtext></math>"
+      "<math><mn>2 738</mn><mtext> kg</mtext></math>",
+      "<math><mn>74</mn><mtext> kg</mtext></math>",
+      "<math><mn>0,005</mn><mtext> kg</mtext></math>"
     ],
-    "comment": "La masse se déduit de P=m×g : m=740/3,7=200 kg."
+    "comment": "On isole la masse dans <math><mi>P</mi><mo>=</mo><mi>m</mi><mo>·</mo><msub><mi>g</mi><mtext>Mars</mtext></msub></math>, d'où <math><mi>m</mi><mo>=</mo><mfrac><mi>P</mi><msub><mi>g</mi><mtext>Mars</mtext></msub></mfrac><mo>=</mo><mfrac><mn>740</mn><mn>3,7</mn></mfrac><mo>=</mo><mn>200</mn><mtext> kg</mtext></math>."
   },
   {
     "id": "pc-2de-mvt-action-0044",
-    "question": "Lorsqu'un ballon est posé sur le sol, où situe-t-on généralement le point d'application du vecteur poids <math><mover><mi>P</mi><mo>→</mo></mover></math> du ballon ?",
+    "question": "Lorsqu'un ballon est posé sur le sol, où situe-t-on généralement le point d'application du vecteur poids <math><mover><mi>P</mi><mo>→</mo></mover></math> du ballon\u00a0?",
     "right": "Au centre de gravité <math><mi>G</mi></math>.",
     "wrong": [
       "Au point de contact entre le ballon et le sol",
       "Au sommet le plus haut du ballon",
       "À l'extérieur du ballon"
     ],
-    "comment": "Le poids est modélisé comme appliqué au centre de gravité ; la réaction du sol agit au contact."
+    "comment": "Le poids <math><mover><mi>P</mi><mo>→</mo></mover></math> est une action répartie dans tout le volume : on la modélise au centre de gravité <math><mi>G</mi></math>."
   },
   {
     "id": "pc-2de-mvt-action-0045",
-    "question": "Lorsqu'un ballon est posé sur le sol, où situe-t-on le point d'application de la force <math><mover><mi>R</mi><mo>→</mo></mover></math> exercée par le sol sur le ballon (si on ne réduit pas le système à un point) ?",
+    "question": "Lorsqu'un ballon est posé sur le sol, où situe-t-on le point d'application de la force <math><mover><mi>R</mi><mo>→</mo></mover></math> exercée par le sol sur le ballon (si on ne réduit pas le système à un point)\u00a0?",
     "right": "Sur la surface de contact entre le ballon et le sol.",
     "wrong": [
       "Au sommet supérieur du ballon, à l'opposé du point de contact avec le sol",
       "Au centre de gravité du ballon, comme pour la force de pesanteur",
       "À 1 m au-dessus du ballon, sur la verticale passant par son centre"
     ],
-    "comment": "La réaction du support est une action de contact : son point d'application se situe sur la zone de contact."
+    "comment": "La réaction <math><mover><mi>R</mi><mo>→</mo></mover></math> étant une action de contact, son point d'application se situe au centre de la surface de contact entre le sol et le ballon."
   }
 ]

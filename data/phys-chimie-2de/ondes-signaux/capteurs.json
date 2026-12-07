@@ -19,7 +19,7 @@
       "Un dipôle qui produit du courant continu sans source d'énergie",
       "Un appareil qui mesure uniquement la masse"
     ],
-    "comment": "Sa résistance R change selon la grandeur étudiée : mesurer R (ou une tension associée) permet donc d'accéder à cette grandeur."
+    "comment": "Sa résistance <math><mi>R</mi></math> change selon la grandeur étudiée : mesurer <math><mi>R</mi></math> (ou une tension associée) permet donc d'accéder à cette grandeur."
   },
   {
     "id": "pc-2de-capteurs-0003",
@@ -41,14 +41,16 @@
       "La caractéristique intensité-tension d'un conducteur ohmique",
       "La courbe d'évolution de la température d'un circuit au cours du temps"
     ],
-    "comment": "Étalonner consiste à relever la résistance pour des valeurs connues de la grandeur (ex. : R en fonction de la température T)."
+    "comment": "Étalonner consiste à relever la résistance pour des valeurs connues de la grandeur (ex. : <math><mi>R</mi></math> en fonction de la température <math><mi>T</mi></math>)."
   },
   {
     "id": "pc-2de-capteurs-0005",
     "question": "Vrai ou faux\u00a0? La courbe d'étalonnage d'un capteur résistif est nécessairement une droite passant par l'origine.",
     "right": "Faux",
-    "wrong": ["Vrai"],
-    "comment": "Elle est souvent non linéaire (courbe) et n'a aucune raison de passer par l'origine (par exemple, une résistance non nulle à 0 °C)."
+    "wrong": [
+      "Vrai"
+    ],
+    "comment": "Elle est souvent non linéaire (courbe) et n'a aucune raison de passer par l'origine (par exemple, une résistance non nulle à <math><mn>0</mn><mspace width=\"0.2em\"/><mo>°</mo><mi>C</mi></math>)."
   },
   {
     "id": "pc-2de-capteurs-0006",
@@ -59,7 +61,7 @@
       "L'ampère, noté <math><mtext>A</mtext></math>",
       "Le watt, noté <math><mtext>W</mtext></math>"
     ],
-    "comment": "Le volt (V) mesure la tension, l'ampère (A) l'intensité, le watt (W) la puissance et l'ohm (Ω) la résistance."
+    "comment": "Le volt (<math><mi>V</mi></math>) mesure la tension, l'ampère (<math><mi>A</mi></math>) l'intensité, le watt (<math><mi>W</mi></math>) la puissance et l'ohm (<math><mi>Ω</mi></math>) la résistance."
   },
   {
     "id": "pc-2de-capteurs-0007",
@@ -70,7 +72,7 @@
       "<math><mi>U</mi><mo>=</mo><mi>R</mi><mo>+</mo><mi>I</mi></math>",
       "<math><mi>P</mi><mo>=</mo><mi>U</mi><mo>×</mo><mi>I</mi></math>"
     ],
-    "comment": "La loi d'Ohm s'écrit U = R × I avec U en V, R en Ω et I en A."
+    "comment": "La loi d'Ohm s'écrit <math><mi>U</mi><mo>=</mo><mi>R</mi><mo>×</mo><mi>I</mi></math> avec <math><mi>U</mi></math> en <math><mi>V</mi></math>, <math><mi>R</mi></math> en <math><mi>Ω</mi></math> et <math><mi>I</mi></math> en <math><mi>A</mi></math>."
   },
   {
     "id": "pc-2de-capteurs-0008",
@@ -81,40 +83,40 @@
       "Un cercle",
       "Une courbe décroissante ne passant jamais par zéro"
     ],
-    "comment": "Comme U = R × I avec R constant, U est proportionnelle à I : la courbe est une droite passant par l'origine, de pente R."
+    "comment": "Comme <math><mi>U</mi><mo>=</mo><mi>R</mi><mo>×</mo><mi>I</mi></math> avec <math><mi>R</mi></math> constant, <math><mi>U</mi></math> est proportionnelle à <math><mi>I</mi></math> : la courbe est une droite passant par l'origine, de pente <math><mi>R</mi></math>."
   },
   {
     "id": "pc-2de-capteurs-0009",
-    "question": "Un conducteur ohmique de résistance <math><mi>R</mi><mo>=</mo><mn>220</mn><mtext>\u00a0Ω</mtext></math> est traversé par un courant d'intensité <math><mi>I</mi><mo>=</mo><mn>50</mn><mtext>\u00a0mA</mtext></math>. Quelle est la tension <math><mi>U</mi></math> à ses bornes\u00a0?",
-    "right": "<math><mn>11</mn><mtext>\u00a0V</mtext></math>",
+    "question": "Un conducteur ohmique de résistance <math><mi>R</mi><mo>=</mo><mn>220</mn><mtext> Ω</mtext></math> est traversé par un courant d'intensité <math><mi>I</mi><mo>=</mo><mn>50</mn><mtext> mA</mtext></math>. Quelle est la tension <math><mi>U</mi></math> à ses bornes\u00a0?",
+    "right": "<math><mn>11</mn><mtext> V</mtext></math>",
     "wrong": [
-      "<math><mn>11\u00a0000</mn><mtext>\u00a0V</mtext></math>",
-      "<math><mn>4,4</mn><mtext>\u00a0V</mtext></math>",
-      "<math><mn>270</mn><mtext>\u00a0V</mtext></math>"
+      "<math><mn>11 000</mn><mtext> V</mtext></math>",
+      "<math><mn>4,4</mn><mtext> V</mtext></math>",
+      "<math><mn>270</mn><mtext> V</mtext></math>"
     ],
-    "comment": "On convertit d'abord I en ampères : 50 mA = 0,050 A. Puis U = R × I = 220 × 0,050 = 11 V."
+    "comment": "On convertit d'abord <math><mi>I</mi></math> en ampères : <math><mn>50</mn><mspace width=\"0.2em\"/><mi>mA</mi><mo>=</mo><mn>0,050</mn><mspace width=\"0.2em\"/><mi>A</mi></math>. Puis <math><mi>U</mi><mo>=</mo><mi>R</mi><mo>×</mo><mi>I</mi><mo>=</mo><mn>220</mn><mo>×</mo><mn>0,050</mn><mo>=</mo><mn>11</mn><mspace width=\"0.2em\"/><mi>V</mi></math>."
   },
   {
     "id": "pc-2de-capteurs-0010",
-    "question": "Quelle est la tension <math><mi>U</mi></math> aux bornes d'une résistance de <math><mn>1\u00a0000</mn><mtext>\u00a0Ω</mtext></math> parcourue par un courant de <math><mn>0,012</mn><mtext>\u00a0A</mtext></math>\u00a0?",
-    "right": "<math><mn>12</mn><mtext>\u00a0V</mtext></math>",
+    "question": "Quelle est la tension <math><mi>U</mi></math> aux bornes d'une résistance de <math><mn>1 000</mn><mtext> Ω</mtext></math> parcourue par un courant de <math><mn>0,012</mn><mtext> A</mtext></math>\u00a0?",
+    "right": "<math><mn>12</mn><mtext> V</mtext></math>",
     "wrong": [
-      "<math><mn>1\u00a0012</mn><mtext>\u00a0V</mtext></math>",
-      "<math><mn>120</mn><mtext>\u00a0V</mtext></math>",
-      "<math><mn>0,012</mn><mtext>\u00a0V</mtext></math>"
+      "<math><mn>1 012</mn><mtext> V</mtext></math>",
+      "<math><mn>120</mn><mtext> V</mtext></math>",
+      "<math><mn>0,012</mn><mtext> V</mtext></math>"
     ],
-    "comment": "Les unités sont déjà dans le système international : U = R × I = 1 000 × 0,012 = 12 V."
+    "comment": "Les unités sont déjà dans le système international : <math><mi>U</mi><mo>=</mo><mi>R</mi><mo>×</mo><mi>I</mi><mo>=</mo><mn>1&#x202F;000</mn><mo>×</mo><mn>0,012</mn><mo>=</mo><mn>12</mn><mspace width=\"0.2em\"/><mi>V</mi></math>."
   },
   {
     "id": "pc-2de-capteurs-0011",
     "question": "Qu'appelle-t-on le point de fonctionnement d'un circuit associant un générateur et un dipôle récepteur\u00a0?",
-    "right": "Le couple <math><mrow><mo>(</mo><mi>I</mi><mo>\u00a0;</mo><mi>U</mi><mo>)</mo></mrow></math> commun aux deux dipôles (intersection de leurs caractéristiques)",
+    "right": "Le couple <math><mrow><mo>(</mo><mi>I</mi><mo> ;</mo><mi>U</mi><mo>)</mo></mrow></math> commun aux deux dipôles (intersection de leurs caractéristiques)",
     "wrong": [
       "La résistance maximale du générateur",
       "La valeur de la tension à vide uniquement",
       "La longueur des fils de connexion"
     ],
-    "comment": "Les deux dipôles partagent la même intensité I et la même tension U : le point de fonctionnement est donc à l'intersection de leurs courbes."
+    "comment": "Les deux dipôles partagent la même intensité <math><mi>I</mi></math> et la même tension <math><mi>U</mi></math> : le point de fonctionnement est donc à l'intersection de leurs courbes."
   },
   {
     "id": "pc-2de-capteurs-0012",
@@ -145,20 +147,20 @@
     "wrong": [
       "La somme des tensions le long d'une branche est toujours nulle",
       "L'intensité est toujours identique dans toutes les branches d'un circuit en dérivation",
-      "La tension aux bornes d'un nœud vaut toujours <math><mn>0</mn><mtext>\u00a0V</mtext></math>"
+      "La tension aux bornes d'un nœud vaut toujours <math><mn>0</mn><mtext> V</mtext></math>"
     ],
     "comment": "Les charges électriques ne s'accumulent pas en un nœud : ce qui entre est égal à ce qui sort."
   },
   {
     "id": "pc-2de-capteurs-0015",
-    "question": "À un nœud, trois courants convergent : <math><msub><mi>I</mi><mn>1</mn></msub><mo>=</mo><mn>0,45</mn><mtext>\u00a0A</mtext></math> entre, <math><msub><mi>I</mi><mn>2</mn></msub><mo>=</mo><mn>0,20</mn><mtext>\u00a0A</mtext></math> sort et <math><msub><mi>I</mi><mn>3</mn></msub></math> sort. Quelle est l'intensité <math><msub><mi>I</mi><mn>3</mn></msub></math>\u00a0?",
-    "right": "<math><mn>0,25</mn><mtext>\u00a0A</mtext></math>",
+    "question": "À un nœud, trois courants convergent : <math><msub><mi>I</mi><mn>1</mn></msub><mo>=</mo><mn>0,45</mn><mtext> A</mtext></math> entre, <math><msub><mi>I</mi><mn>2</mn></msub><mo>=</mo><mn>0,20</mn><mtext> A</mtext></math> sort et <math><msub><mi>I</mi><mn>3</mn></msub></math> sort. Quelle est l'intensité <math><msub><mi>I</mi><mn>3</mn></msub></math>\u00a0?",
+    "right": "<math><mn>0,25</mn><mtext> A</mtext></math>",
     "wrong": [
-      "<math><mn>0,65</mn><mtext>\u00a0A</mtext></math>",
-      "<math><mn>0,45</mn><mtext>\u00a0A</mtext></math>",
-      "<math><mn>2,25</mn><mtext>\u00a0A</mtext></math>"
+      "<math><mn>0,65</mn><mtext> A</mtext></math>",
+      "<math><mn>0,45</mn><mtext> A</mtext></math>",
+      "<math><mn>2,25</mn><mtext> A</mtext></math>"
     ],
-    "comment": "D'après la loi des nœuds : I₁ = I₂ + I₃, soit 0,45 = 0,20 + I₃, donc I₃ = 0,25 A."
+    "comment": "D'après la loi des nœuds : <math><msub><mi>I</mi><mn>1</mn></msub><mo>=</mo><msub><mi>I</mi><mn>2</mn></msub><mo>+</mo><msub><mi>I</mi><mn>3</mn></msub></math>, soit <math><mn>0,45</mn><mo>=</mo><mn>0,20</mn><mo>+</mo><msub><mi>I</mi><mn>3</mn></msub></math>, donc <math><msub><mi>I</mi><mn>3</mn></msub><mo>=</mo><mn>0,25</mn><mspace width=\"0.2em\"/><mi>A</mi></math>."
   },
   {
     "id": "pc-2de-capteurs-0016",
@@ -167,26 +169,28 @@
     "wrong": [
       "La somme des intensités dans une maille est toujours nulle",
       "Toutes les tensions d'une maille sont égales entre elles",
-      "La tension d'un générateur est toujours supérieure à <math><mn>12</mn><mtext>\u00a0V</mtext></math>"
+      "La tension d'un générateur est toujours supérieure à <math><mn>12</mn><mtext> V</mtext></math>"
     ],
-    "comment": "En faisant le tour complet d'une maille, on revient au même potentiel électrique : la somme algébrique des tensions vaut 0."
+    "comment": "En faisant le tour complet d'une maille, on revient au même potentiel électrique : la somme algébrique des tensions vaut <math><mn>0</mn></math>."
   },
   {
     "id": "pc-2de-capteurs-0017",
-    "question": "Dans un circuit comportant un générateur de tension <math><msub><mi>U</mi><mi>G</mi></msub><mo>=</mo><mn>9,0</mn><mtext>\u00a0V</mtext></math> en série avec deux dipôles de tensions respectives <math><msub><mi>U</mi><mn>1</mn></msub><mo>=</mo><mn>3,5</mn><mtext>\u00a0V</mtext></math> et <math><msub><mi>U</mi><mn>2</mn></msub></math>, que vaut <math><msub><mi>U</mi><mn>2</mn></msub></math>\u00a0?",
-    "right": "<math><mn>5,5</mn><mtext>\u00a0V</mtext></math>",
+    "question": "Dans un circuit comportant un générateur de tension <math><msub><mi>U</mi><mi>G</mi></msub><mo>=</mo><mn>9,0</mn><mtext> V</mtext></math> en série avec deux dipôles de tensions respectives <math><msub><mi>U</mi><mn>1</mn></msub><mo>=</mo><mn>3,5</mn><mtext> V</mtext></math> et <math><msub><mi>U</mi><mn>2</mn></msub></math>, que vaut <math><msub><mi>U</mi><mn>2</mn></msub></math>\u00a0?",
+    "right": "<math><mn>5,5</mn><mtext> V</mtext></math>",
     "wrong": [
-      "<math><mn>12,5</mn><mtext>\u00a0V</mtext></math>",
-      "<math><mn>3,5</mn><mtext>\u00a0V</mtext></math>",
-      "<math><mn>9,0</mn><mtext>\u00a0V</mtext></math>"
+      "<math><mn>12,5</mn><mtext> V</mtext></math>",
+      "<math><mn>3,5</mn><mtext> V</mtext></math>",
+      "<math><mn>9,0</mn><mtext> V</mtext></math>"
     ],
-    "comment": "Par additivité des tensions en série (loi des mailles) : U_G = U₁ + U₂, donc U₂ = 9,0 − 3,5 = 5,5 V."
+    "comment": "Par additivité des tensions en série (loi des mailles) : <math><msub><mi>U</mi><mi>G</mi></msub><mo>=</mo><msub><mi>U</mi><mn>1</mn></msub><mo>+</mo><msub><mi>U</mi><mn>2</mn></msub></math>, donc <math><msub><mi>U</mi><mn>2</mn></msub><mo>=</mo><mn>9,0</mn><mo>−</mo><mn>3,5</mn><mo>=</mo><mn>5,5</mn><mspace width=\"0.2em\"/><mi>V</mi></math>."
   },
   {
     "id": "pc-2de-capteurs-0018",
     "question": "Vrai ou faux\u00a0? Deux dipôles branchés en dérivation aux bornes d'un même générateur idéal de tension ont la même tension à leurs bornes.",
     "right": "Vrai",
-    "wrong": ["Faux"],
+    "wrong": [
+      "Faux"
+    ],
     "comment": "En dérivation, les dipôles partagent les mêmes points de connexion : leurs tensions sont égales (égales à celle du générateur idéal)."
   },
   {
@@ -213,25 +217,25 @@
   },
   {
     "id": "pc-2de-capteurs-0021",
-    "question": "Comment convertit-on <math><mn>150</mn><mtext>\u00a0mA</mtext></math> en ampères (<math><mtext>A</mtext></math>)\u00a0?",
-    "right": "<math><mn>0,150</mn><mtext>\u00a0A</mtext></math>",
+    "question": "Comment convertit-on <math><mn>150</mn><mtext> mA</mtext></math> en ampères (<math><mtext>A</mtext></math>)\u00a0?",
+    "right": "<math><mn>0,150</mn><mtext> A</mtext></math>",
     "wrong": [
-      "<math><mn>150\u00a0000</mn><mtext>\u00a0A</mtext></math>",
-      "<math><mn>1,50</mn><mtext>\u00a0A</mtext></math>",
-      "<math><mn>0,015</mn><mtext>\u00a0A</mtext></math>"
+      "<math><mn>150 000</mn><mtext> A</mtext></math>",
+      "<math><mn>1,50</mn><mtext> A</mtext></math>",
+      "<math><mn>0,015</mn><mtext> A</mtext></math>"
     ],
-    "comment": "Le préfixe « milli » (m) vaut 10⁻³ : on divise donc par 1 000 (150 / 1 000 = 0,150 A)."
+    "comment": "Le préfixe « milli » (<math><mi>m</mi></math>) vaut <math><msup><mn>10</mn><mrow><mo>−</mo><mn>3</mn></mrow></msup></math> : on divise donc par <math><mn>1&#x202F;000</mn></math> (<math><mfrac><mn>150</mn><mrow><mn>1&#x202F;000</mn></mrow></mfrac><mo>=</mo><mn>0,150</mn><mspace width=\"0.2em\"/><mi>A</mi></math>)."
   },
   {
     "id": "pc-2de-capteurs-0022",
-    "question": "Comment convertit-on <math><mn>2,5</mn><mtext>\u00a0kΩ</mtext></math> en ohms (<math><mtext>Ω</mtext></math>)\u00a0?",
-    "right": "<math><mn>2\u00a0500</mn><mtext>\u00a0Ω</mtext></math>",
+    "question": "Comment convertit-on <math><mn>2,5</mn><mtext> kΩ</mtext></math> en ohms (<math><mtext>Ω</mtext></math>)\u00a0?",
+    "right": "<math><mn>2 500</mn><mtext> Ω</mtext></math>",
     "wrong": [
-      "<math><mn>250</mn><mtext>\u00a0Ω</mtext></math>",
-      "<math><mn>0,0025</mn><mtext>\u00a0Ω</mtext></math>",
-      "<math><mn>25\u00a0000</mn><mtext>\u00a0Ω</mtext></math>"
+      "<math><mn>250</mn><mtext> Ω</mtext></math>",
+      "<math><mn>0,0025</mn><mtext> Ω</mtext></math>",
+      "<math><mn>25 000</mn><mtext> Ω</mtext></math>"
     ],
-    "comment": "Le préfixe « kilo » (k) vaut 10³ : on multiplie par 1 000 (2,5 × 1 000 = 2 500 Ω)."
+    "comment": "Le préfixe « kilo » (<math><mi>k</mi></math>) vaut <math><msup><mn>10</mn><mn>3</mn></msup></math> : on multiplie par <math><mn>1&#x202F;000</mn></math> (<math><mn>2,5</mn><mo>×</mo><mn>1&#x202F;000</mn><mo>=</mo><mn>2&#x202F;500</mn><mspace width=\"0.2em\"/><mi>Ω</mi></math>)."
   },
   {
     "id": "pc-2de-capteurs-0023",
@@ -248,14 +252,22 @@
     "id": "pc-2de-capteurs-0024",
     "question": "Quel capteur permet de mesurer une température dans un système électronique\u00a0?",
     "right": "Une thermistance",
-    "wrong": ["Une photorésistance", "Un microphone", "Un voltmètre"],
-    "comment": "Une thermistance est un capteur résistif sensible à la température (CTN si R diminue quand T augmente, CTP si R augmente)."
+    "wrong": [
+      "Une photorésistance",
+      "Un microphone",
+      "Un voltmètre"
+    ],
+    "comment": "Une thermistance est un capteur résistif sensible à la température (CTN si <math><mi>R</mi></math> diminue quand <math><mi>T</mi></math> augmente, CTP si <math><mi>R</mi></math> augmente)."
   },
   {
     "id": "pc-2de-capteurs-0025",
     "question": "Quel capteur trouve-t-on couramment dans un smartphone ou une station météo pour mesurer l'éclairement lumineux\u00a0?",
     "right": "Une photorésistance (ou photodiode)",
-    "wrong": ["Un capteur de pression", "Un microphone", "Une thermistance"],
+    "wrong": [
+      "Un capteur de pression",
+      "Un microphone",
+      "Une thermistance"
+    ],
     "comment": "La photorésistance (ou une photodiode) réagit à la lumière reçue, ce qui permet par exemple d'ajuster la luminosité d'un écran."
   },
   {
@@ -267,18 +279,20 @@
       "<math><msub><mi>U</mi><mn>2</mn></msub><mo>=</mo><msub><mi>U</mi><mtext>tot</mtext></msub><mo>+</mo><msub><mi>R</mi><mn>2</mn></msub></math>",
       "<math><msub><mi>U</mi><mn>2</mn></msub><mo>=</mo><mfrac><msub><mi>U</mi><mtext>tot</mtext></msub><mrow><msub><mi>R</mi><mn>1</mn></msub><mo>+</mo><msub><mi>R</mi><mn>2</mn></msub></mrow></mfrac></math>"
     ],
-    "comment": "La tension totale se répartit proportionnellement aux résistances : la part sur R₂ vaut R₂ / (R₁ + R₂) multipliée par U_tot."
+    "comment": "La tension totale se répartit proportionnellement aux résistances : la part sur <math><msub><mi>R</mi><mn>2</mn></msub></math> vaut <math><mfrac><msub><mi>R</mi><mn>2</mn></msub><mrow><msub><mi>R</mi><mn>1</mn></msub><mo>+</mo><msub><mi>R</mi><mn>2</mn></msub></mrow></mfrac></math> multipliée par <math><msub><mi>U</mi><mtext>tot</mtext></msub></math>."
   },
   {
     "id": "pc-2de-capteurs-0027",
     "question": "Vrai ou faux\u00a0? Si la tension <math><mi>U</mi></math> aux bornes d'un dipôle est proportionnelle à l'intensité <math><mi>I</mi></math> qui le traverse, ce dipôle a un comportement ohmique.",
     "right": "Vrai",
-    "wrong": ["Faux"],
-    "comment": "La proportionnalité entre U et I (U = k × I) caractérise un conducteur ohmique de résistance R = k."
+    "wrong": [
+      "Faux"
+    ],
+    "comment": "La proportionnalité entre <math><mi>U</mi></math> et <math><mi>I</mi></math> (<math><mi>U</mi><mo>=</mo><mi>k</mi><mo>×</mo><mi>I</mi></math>) caractérise un conducteur ohmique de résistance <math><mi>R</mi><mo>=</mo><mi>k</mi></math>."
   },
   {
     "id": "pc-2de-capteurs-0028",
-    "question": "À quoi sert un langage de programmation (comme Python) lors de l'exploitation d'une série de mesures tension-courant <math><mrow><mo>(</mo><mi>I</mi><mo>\u00a0;</mo><mi>U</mi><mo>)</mo></mrow></math>\u00a0?",
+    "question": "À quoi sert un langage de programmation (comme Python) lors de l'exploitation d'une série de mesures tension-courant <math><mrow><mo>(</mo><mi>I</mi><mo> ;</mo><mi>U</mi><mo>)</mo></mrow></math>\u00a0?",
     "right": "À tracer le nuage de points et modéliser la caractéristique du dipôle",
     "wrong": [
       "À supprimer les unités de mesure",
@@ -292,7 +306,7 @@
     "question": "Quelle borne d'un multimètre utilise-t-on généralement comme borne commune (référence) lors d'une mesure\u00a0?",
     "right": "La borne <math><mtext>COM</mtext></math>",
     "wrong": [
-      "La borne <math><mn>10</mn><mtext>\u00a0A</mtext></math> systématiquement pour toute mesure",
+      "La borne <math><mn>10</mn><mtext> A</mtext></math> systématiquement pour toute mesure",
       "La borne de terre de la prise murale",
       "La borne positive du générateur"
     ],
@@ -300,14 +314,14 @@
   },
   {
     "id": "pc-2de-capteurs-0030",
-    "question": "Si l'on mesure <math><mi>U</mi><mo>=</mo><mn>6,0</mn><mtext>\u00a0V</mtext></math> aux bornes d'un conducteur ohmique traversé par <math><mi>I</mi><mo>=</mo><mn>0,30</mn><mtext>\u00a0A</mtext></math>, quelle est sa résistance <math><mi>R</mi></math>\u00a0?",
-    "right": "<math><mn>20</mn><mtext>\u00a0Ω</mtext></math>",
+    "question": "Si l'on mesure <math><mi>U</mi><mo>=</mo><mn>6,0</mn><mtext> V</mtext></math> aux bornes d'un conducteur ohmique traversé par <math><mi>I</mi><mo>=</mo><mn>0,30</mn><mtext> A</mtext></math>, quelle est sa résistance <math><mi>R</mi></math>\u00a0?",
+    "right": "<math><mn>20</mn><mtext> Ω</mtext></math>",
     "wrong": [
-      "<math><mn>1,8</mn><mtext>\u00a0Ω</mtext></math>",
-      "<math><mn>0,05</mn><mtext>\u00a0Ω</mtext></math>",
-      "<math><mn>6,3</mn><mtext>\u00a0Ω</mtext></math>"
+      "<math><mn>1,8</mn><mtext> Ω</mtext></math>",
+      "<math><mn>0,05</mn><mtext> Ω</mtext></math>",
+      "<math><mn>6,3</mn><mtext> Ω</mtext></math>"
     ],
-    "comment": "De U = R × I, on tire R = U / I = 6,0 / 0,30 = 20 Ω."
+    "comment": "De <math><mi>U</mi><mo>=</mo><mi>R</mi><mo>×</mo><mi>I</mi></math>, on tire <math><mi>R</mi><mo>=</mo><mfrac><mi>U</mi><mi>I</mi></mfrac><mo>=</mo><mfrac><mn>6,0</mn><mn>0,30</mn></mfrac><mo>=</mo><mn>20</mn><mspace width=\"0.2em\"/><mi>Ω</mi></math>."
   },
   {
     "id": "pc-2de-capteurs-0031",
@@ -318,38 +332,48 @@
       "<math><mi>P</mi><mo>=</mo><mi>U</mi><mo>+</mo><mi>I</mi></math>",
       "<math><mi>P</mi><mo>=</mo><mi>R</mi><mo>×</mo><mi>I</mi></math>"
     ],
-    "comment": "En courant continu, la puissance électrique vaut le produit de la tension par l'intensité : P = U × I."
+    "comment": "En courant continu, la puissance électrique vaut le produit de la tension par l'intensité : <math><mi>P</mi><mo>=</mo><mi>U</mi><mo>×</mo><mi>I</mi></math>."
   },
   {
     "id": "pc-2de-capteurs-0032",
-    "question": "Un dipôle consomme une puissance électrique <math><mi>P</mi><mo>=</mo><mn>2,4</mn><mtext>\u00a0W</mtext></math> sous une tension <math><mi>U</mi><mo>=</mo><mn>12</mn><mtext>\u00a0V</mtext></math>. Quelle est l'intensité <math><mi>I</mi></math> du courant\u00a0?",
-    "right": "<math><mn>0,20</mn><mtext>\u00a0A</mtext></math>",
+    "question": "Un dipôle consomme une puissance électrique <math><mi>P</mi><mo>=</mo><mn>2,4</mn><mtext> W</mtext></math> sous une tension <math><mi>U</mi><mo>=</mo><mn>12</mn><mtext> V</mtext></math>. Quelle est l'intensité <math><mi>I</mi></math> du courant\u00a0?",
+    "right": "<math><mn>0,20</mn><mtext> A</mtext></math>",
     "wrong": [
-      "<math><mn>28,8</mn><mtext>\u00a0A</mtext></math>",
-      "<math><mn>5,0</mn><mtext>\u00a0A</mtext></math>",
-      "<math><mn>14,4</mn><mtext>\u00a0A</mtext></math>"
+      "<math><mn>28,8</mn><mtext> A</mtext></math>",
+      "<math><mn>5,0</mn><mtext> A</mtext></math>",
+      "<math><mn>14,4</mn><mtext> A</mtext></math>"
     ],
-    "comment": "Comme P = U × I, on a I = P / U = 2,4 / 12 = 0,20 A."
+    "comment": "Comme <math><mi>P</mi><mo>=</mo><mi>U</mi><mo>×</mo><mi>I</mi></math>, on a <math><mi>I</mi><mo>=</mo><mfrac><mi>P</mi><mi>U</mi></mfrac><mo>=</mo><mfrac><mn>2,4</mn><mn>12</mn></mfrac><mo>=</mo><mn>0,20</mn><mspace width=\"0.2em\"/><mi>A</mi></math>."
   },
   {
     "id": "pc-2de-capteurs-0033",
     "question": "Quel appareil permet d'observer l'évolution d'une tension électrique au cours du temps\u00a0?",
     "right": "Un oscilloscope (ou un dispositif d'acquisition relié à un logiciel)",
-    "wrong": ["Un ampèremètre", "Un ohmmètre", "Un générateur basse fréquence (GBF)"],
+    "wrong": [
+      "Un ampèremètre",
+      "Un ohmmètre",
+      "Un générateur basse fréquence (GBF)"
+    ],
     "comment": "L'oscilloscope (ou une interface d'acquisition) affiche la tension en fonction du temps, contrairement au multimètre qui donne une valeur instantanée."
   },
   {
     "id": "pc-2de-capteurs-0034",
     "question": "Vrai ou faux\u00a0? Un capteur associé à un microcontrôleur permet d'automatiser la lecture d'une grandeur physique et de déclencher une action.",
     "right": "Vrai",
-    "wrong": ["Faux"],
+    "wrong": [
+      "Faux"
+    ],
     "comment": "Le microcontrôleur lit le signal du capteur et exécute un programme pour commander un actionneur (LED, relais, alarme, moteur...)."
   },
   {
     "id": "pc-2de-capteurs-0035",
     "question": "Dans un circuit électrique, quelle loi permet de relier les intensités des courants qui arrivent à un nœud et de ceux qui en repartent ?",
     "right": "La loi des nœuds",
-    "wrong": ["La loi des mailles", "La loi d'Ohm", "La loi de Snell-Descartes"],
+    "wrong": [
+      "La loi des mailles",
+      "La loi d'Ohm",
+      "La loi de Snell-Descartes"
+    ],
     "comment": "C'est bien la définition de la loi des nœuds (conservation de l'intensité à un nœud)."
   }
 ]
