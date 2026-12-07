@@ -8,7 +8,7 @@
       "<math><mn>19</mn></math>",
       "<math><mo>-</mo><mn>19</mn></math>"
     ],
-    "comment": "Deux nombres de signes contraires : on soustrait les distances à zéro (12 - 7 = 5) et on garde le signe du plus grand (12 est positif)."
+    "comment": "Deux nombres de signes contraires : on soustrait les distances à zéro (<math><mn>12</mn><mo>−</mo><mn>7</mn><mo>=</mo><mn>5</mn></math>) et on garde le signe du plus grand (<math><mn>12</mn></math> est positif)."
   },
   {
     "id": "maths-3e-automatismes-0002",
@@ -19,7 +19,7 @@
       "<math><mn>3</mn></math>",
       "<math><mn>13</mn></math>"
     ],
-    "comment": "Deux nombres de même signe négatif : on additionne leurs distances à zéro (8 + 5 = 13) et le résultat reste négatif."
+    "comment": "Deux nombres de même signe négatif : on additionne leurs distances à zéro (<math><mn>8</mn><mo>+</mo><mn>5</mn><mo>=</mo><mn>13</mn></math>) et le résultat reste négatif."
   },
   {
     "id": "maths-3e-automatismes-0003",
@@ -30,7 +30,7 @@
       "<math><mn>5</mn></math>",
       "<math><mo>-</mo><mn>13</mn></math>"
     ],
-    "comment": "Soustraire un nombre négatif revient à ajouter son opposé : 4 - (-9) = 4 + 9 = 13."
+    "comment": "Soustraire un nombre négatif revient à ajouter son opposé : <math><mn>4</mn><mo>−</mo><mo>(</mo><mo>−</mo><mn>9</mn><mo>)</mo><mo>=</mo><mn>4</mn><mo>+</mo><mn>9</mn><mo>=</mo><mn>13</mn></math>."
   },
   {
     "id": "maths-3e-automatismes-0004",
@@ -41,7 +41,7 @@
       "<math><mo>-</mo><mn>13</mn></math>",
       "<math><mn>13</mn></math>"
     ],
-    "comment": "Le produit de deux nombres négatifs est positif : 6 × 7 = 42."
+    "comment": "Le produit de deux nombres négatifs est positif : <math><mn>6</mn><mo>×</mo><mn>7</mn><mo>=</mo><mn>42</mn></math>."
   },
   {
     "id": "maths-3e-automatismes-0005",
@@ -52,7 +52,7 @@
       "<math><mo>-</mo><mn>8</mn></math>",
       "<math><mo>-</mo><mn>32</mn></math>"
     ],
-    "comment": "Le quotient de deux nombres de signes contraires est négatif : 36 ÷ 4 = 9, donc -9."
+    "comment": "Le quotient de deux nombres de signes contraires est négatif : <math><mn>36</mn><mo>÷</mo><mn>4</mn><mo>=</mo><mn>9</mn></math>, donc <math><mo>−</mo><mn>9</mn></math>."
   },
   {
     "id": "maths-3e-automatismes-0006",
@@ -63,7 +63,7 @@
       "<math><mn>19</mn></math>",
       "<math><mn>60</mn></math>"
     ],
-    "comment": "La multiplication est prioritaire sur l'addition : 3 + (4 × 5) = 3 + 20 = 23."
+    "comment": "La multiplication est prioritaire sur l'addition : <math><mn>3</mn><mo>+</mo><mo>(</mo><mn>4</mn><mo>×</mo><mn>5</mn><mo>)</mo><mo>=</mo><mn>3</mn><mo>+</mo><mn>20</mn><mo>=</mo><mn>23</mn></math>."
   },
   {
     "id": "maths-3e-automatismes-0007",
@@ -74,7 +74,7 @@
       "<math><mn>8</mn></math>",
       "<math><mn>16</mn></math>"
     ],
-    "comment": "La division est prioritaire sur la soustraction : 20 - (12 ÷ 4) = 20 - 3 = 17."
+    "comment": "La division est prioritaire sur la soustraction : <math><mn>20</mn><mo>−</mo><mo>(</mo><mn>12</mn><mo>÷</mo><mn>4</mn><mo>)</mo><mo>=</mo><mn>20</mn><mo>−</mo><mn>3</mn><mo>=</mo><mn>17</mn></math>."
   },
   {
     "id": "maths-3e-automatismes-0008",
@@ -85,7 +85,7 @@
       "<math><mn>12</mn></math>",
       "<math><mn>24</mn></math>"
     ],
-    "comment": "La puissance est prioritaire : 3² = 9, puis 2 × 9 = 18."
+    "comment": "La puissance est prioritaire : <math><msup><mn>3</mn><mn>2</mn></msup><mo>=</mo><mn>9</mn></math>, puis <math><mn>2</mn><mo>×</mo><mn>9</mn><mo>=</mo><mn>18</mn></math>."
   },
   {
     "id": "maths-3e-automatismes-0009",
@@ -96,7 +96,7 @@
       "<math><mo>-</mo><mn>10</mn></math>",
       "<math><mn>10</mn></math>"
     ],
-    "comment": "Les parenthèses indiquent que le carré porte sur (-5) : (-5) × (-5) = 25."
+    "comment": "Les parenthèses indiquent que le carré porte sur <math><mo>(</mo><mo>−</mo><mn>5</mn><mo>)</mo></math> : <math><mo>(</mo><mo>−</mo><mn>5</mn><mo>)</mo><mo>×</mo><mo>(</mo><mo>−</mo><mn>5</mn><mo>)</mo><mo>=</mo><mn>25</mn></math>."
   },
   {
     "id": "maths-3e-automatismes-0010",
@@ -107,18 +107,18 @@
       "<math><mo>-</mo><mn>8</mn></math>",
       "<math><mn>8</mn></math>"
     ],
-    "comment": "Sans parenthèses, le carré porte uniquement sur 4 : -(4²) = -16."
+    "comment": "Sans parenthèses, le carré porte uniquement sur <math><mn>4</mn></math> : <math><mo>−</mo><mo>(</mo><msup><mn>4</mn><mn>2</mn></msup><mo>)</mo><mo>=</mo><mo>−</mo><mn>16</mn></math>."
   },
   {
     "id": "maths-3e-automatismes-0011",
     "question": "Quelle est la valeur de <math><msup><mn>10</mn><mn>4</mn></msup></math>\u00a0?",
-    "right": "<math><mn>10\u00a0000</mn></math>",
+    "right": "<math><mn>10 000</mn></math>",
     "wrong": [
       "<math><mn>40</mn></math>",
-      "<math><mn>1\u00a0000</mn></math>",
-      "<math><mn>100\u00a0000</mn></math>"
+      "<math><mn>1 000</mn></math>",
+      "<math><mn>100 000</mn></math>"
     ],
-    "comment": "10⁴ est égal à 1 suivi de 4 zéros : 10 × 10 × 10 × 10 = 10 000."
+    "comment": "<math><msup><mn>10</mn><mn>4</mn></msup></math> est égal à <math><mn>1</mn></math> suivi de <math><mn>4</mn></math> zéros : <math><mn>10</mn><mo>×</mo><mn>10</mn><mo>×</mo><mn>10</mn><mo>×</mo><mn>10</mn><mo>=</mo><mn>10 000</mn></math>."
   },
   {
     "id": "maths-3e-automatismes-0012",
@@ -127,9 +127,9 @@
     "wrong": [
       "<math><mo>-</mo><mn>30</mn></math>",
       "<math><mn>0,01</mn></math>",
-      "<math><mo>-</mo><mn>1\u00a0000</mn></math>"
+      "<math><mo>-</mo><mn>1 000</mn></math>"
     ],
-    "comment": "10⁻³ vaut 1 / 10³ = 1 / 1 000 = 0,001 (le chiffre 1 est à la 3e place après la virgule)."
+    "comment": "<math><msup><mn>10</mn><mrow><mo>−</mo><mn>3</mn></mrow></msup></math> vaut <math><mfrac><mn>1</mn><msup><mn>10</mn><mn>3</mn></msup></mfrac><mo>=</mo><mfrac><mn>1</mn><mrow><mn>1 000</mn></mrow></mfrac><mo>=</mo><mn>0,001</mn></math> (le chiffre <math><mn>1</mn></math> est à la <math><mn>3</mn></math>e place après la virgule)."
   },
   {
     "id": "maths-3e-automatismes-0013",
@@ -140,18 +140,18 @@
       "<math><msup><mn>10</mn><mn>7</mn></msup></math>",
       "<math><msup><mn>100</mn><mn>3</mn></msup></math>"
     ],
-    "comment": "On additionne les exposants : 10⁵ × 10⁻² = 10^(5 + (-2)) = 10³."
+    "comment": "On additionne les exposants : <math><msup><mn>10</mn><mn>5</mn></msup><mo>×</mo><msup><mn>10</mn><mrow><mo>−</mo><mn>2</mn></mrow></msup><mo>=</mo><msup><mn>10</mn><mrow><mn>5</mn><mo>+</mo><mo>(</mo><mo>−</mo><mn>2</mn><mo>)</mo></mrow></msup><mo>=</mo><msup><mn>10</mn><mn>3</mn></msup></math>."
   },
   {
     "id": "maths-3e-automatismes-0014",
-    "question": "Quelle est l'écriture scientifique de <math><mn>45\u00a0000</mn></math>\u00a0?",
+    "question": "Quelle est l'écriture scientifique de <math><mn>45 000</mn></math>\u00a0?",
     "right": "<math><mn>4,5</mn><mo>×</mo><msup><mn>10</mn><mn>4</mn></msup></math>",
     "wrong": [
       "<math><mn>45</mn><mo>×</mo><msup><mn>10</mn><mn>3</mn></msup></math>",
       "<math><mn>0,45</mn><mo>×</mo><msup><mn>10</mn><mn>5</mn></msup></math>",
       "<math><mn>4,5</mn><mo>×</mo><msup><mn>10</mn><mn>3</mn></msup></math>"
     ],
-    "comment": "Une écriture scientifique s'écrit a × 10ⁿ avec 1 ≤ a < 10 : ici 4,5 × 10⁴ (4 déplacements de virgule)."
+    "comment": "Une écriture scientifique s'écrit <math><mi>a</mi><mo>×</mo><msup><mn>10</mn><mi>n</mi></msup></math> avec <math><mn>1</mn><mo>≤</mo><mi>a</mi><mo>&lt;</mo><mn>10</mn></math> : ici <math><mn>4,5</mn><mo>×</mo><msup><mn>10</mn><mn>4</mn></msup></math> (<math><mn>4</mn></math> déplacements de virgule)."
   },
   {
     "id": "maths-3e-automatismes-0015",
@@ -162,7 +162,7 @@
       "<math><mn>7,2</mn><mo>×</mo><msup><mn>10</mn><mn>3</mn></msup></math>",
       "<math><mn>7,2</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>4</mn></mrow></msup></math>"
     ],
-    "comment": "On place la virgule après le 7 pour obtenir 7,2, puis on décale de 3 rangs vers la gauche : 7,2 × 10⁻³."
+    "comment": "On place la virgule après le <math><mn>7</mn></math> pour obtenir <math><mn>7,2</mn></math>, puis on décale de <math><mn>3</mn></math> rangs vers la gauche : <math><mn>7,2</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>−</mo><mn>3</mn></mrow></msup></math>."
   },
   {
     "id": "maths-3e-automatismes-0016",
@@ -170,21 +170,21 @@
     "right": "<math><mn>347</mn></math>",
     "wrong": [
       "<math><mn>34,7</mn></math>",
-      "<math><mn>3\u00a0470</mn></math>",
+      "<math><mn>3 470</mn></math>",
       "<math><mn>0,0347</mn></math>"
     ],
-    "comment": "Multiplier par 100 décale la virgule de 2 rangs vers la droite : 3,47 × 100 = 347."
+    "comment": "Multiplier par <math><mn>100</mn></math> décale la virgule de <math><mn>2</mn></math> rangs vers la droite : <math><mn>3,47</mn><mo>×</mo><mn>100</mn><mo>=</mo><mn>347</mn></math>."
   },
   {
     "id": "maths-3e-automatismes-0017",
-    "question": "Quel est le résultat de <math><mn>58,2</mn><mo>÷</mo><mn>1\u00a0000</mn></math>\u00a0?",
+    "question": "Quel est le résultat de <math><mn>58,2</mn><mo>÷</mo><mn>1 000</mn></math>\u00a0?",
     "right": "<math><mn>0,0582</mn></math>",
     "wrong": [
       "<math><mn>0,582</mn></math>",
-      "<math><mn>58\u00a0200</mn></math>",
+      "<math><mn>58 200</mn></math>",
       "<math><mn>0,00582</mn></math>"
     ],
-    "comment": "Diviser par 1 000 décale la virgule de 3 rangs vers la gauche : 58,2 ÷ 1 000 = 0,0582."
+    "comment": "Diviser par <math><mn>1 000</mn></math> décale la virgule de <math><mn>3</mn></math> rangs vers la gauche : <math><mn>58,2</mn><mo>÷</mo><mn>1 000</mn><mo>=</mo><mn>0,0582</mn></math>."
   },
   {
     "id": "maths-3e-automatismes-0018",
@@ -195,7 +195,7 @@
       "<math><mn>14,5</mn></math>",
       "<math><mn>0,7</mn></math>"
     ],
-    "comment": "Multiplier par 0,5 revient à prendre la moitié : la moitié de 14 est 7."
+    "comment": "Multiplier par <math><mn>0,5</mn></math> revient à prendre la moitié : la moitié de <math><mn>14</mn></math> est <math><mn>7</mn></math>."
   },
   {
     "id": "maths-3e-automatismes-0019",
@@ -206,7 +206,7 @@
       "<math><mn>36</mn></math>",
       "<math><mn>18,25</mn></math>"
     ],
-    "comment": "Comme 0,25 = 1/4, diviser par 0,25 revient à multiplier par 4 : 18 × 4 = 72."
+    "comment": "Comme <math><mn>0,25</mn><mo>=</mo><mfrac><mn>1</mn><mn>4</mn></mfrac></math>, diviser par <math><mn>0,25</mn></math> revient à multiplier par <math><mn>4</mn></math> : <math><mn>18</mn><mo>×</mo><mn>4</mn><mo>=</mo><mn>72</mn></math>."
   },
   {
     "id": "maths-3e-automatismes-0020",
@@ -217,7 +217,7 @@
       "<math><mfrac><mn>4</mn><mn>6</mn></mfrac></math>",
       "<math><mfrac><mn>3</mn><mn>2</mn></mfrac></math>"
     ],
-    "comment": "On simplifie le numérateur et le dénominateur par 12 : 24 ÷ 12 = 2 et 36 ÷ 12 = 3."
+    "comment": "On simplifie le numérateur et le dénominateur par <math><mn>12</mn></math> : <math><mn>24</mn><mo>÷</mo><mn>12</mn><mo>=</mo><mn>2</mn></math> et <math><mn>36</mn><mo>÷</mo><mn>12</mn><mo>=</mo><mn>3</mn></math>."
   },
   {
     "id": "maths-3e-automatismes-0021",
@@ -228,7 +228,7 @@
       "<math><mfrac><mn>2</mn><mn>25</mn></mfrac></math>",
       "<math><mfrac><mn>1</mn><mn>5</mn></mfrac></math>"
     ],
-    "comment": "Les fractions ont le même dénominateur (5) : on additionne les numérateurs (2 + 1 = 3) et on garde 5."
+    "comment": "Les fractions ont le même dénominateur (<math><mn>5</mn></math>) : on additionne les numérateurs (<math><mn>2</mn><mo>+</mo><mn>1</mn><mo>=</mo><mn>3</mn></math>) et on garde <math><mn>5</mn></math>."
   },
   {
     "id": "maths-3e-automatismes-0022",
@@ -239,7 +239,7 @@
       "<math><mfrac><mn>1</mn><mn>3</mn></mfrac></math>",
       "<math><mfrac><mn>2</mn><mn>4</mn></mfrac></math>"
     ],
-    "comment": "On met au même dénominateur 4 : 1/2 = 2/4, puis 2/4 + 1/4 = 3/4."
+    "comment": "On met au même dénominateur <math><mn>4</mn></math> : <math><mfrac><mn>1</mn><mn>2</mn></mfrac><mo>=</mo><mfrac><mn>2</mn><mn>4</mn></mfrac></math>, puis <math><mfrac><mn>2</mn><mn>4</mn></mfrac><mo>+</mo><mfrac><mn>1</mn><mn>4</mn></mfrac><mo>=</mo><mfrac><mn>3</mn><mn>4</mn></mfrac></math>."
   },
   {
     "id": "maths-3e-automatismes-0023",
@@ -250,7 +250,7 @@
       "<math><mfrac><mn>2</mn><mn>6</mn></mfrac></math>",
       "<math><mfrac><mn>3</mn><mn>7</mn></mfrac></math>"
     ],
-    "comment": "On écrit 1 sous la forme 7/7 : 7/7 - 3/7 = 4/7."
+    "comment": "On écrit <math><mn>1</mn></math> sous la forme <math><mfrac><mn>7</mn><mn>7</mn></mfrac></math> : <math><mfrac><mn>7</mn><mn>7</mn></mfrac><mo>−</mo><mfrac><mn>3</mn><mn>7</mn></mfrac><mo>=</mo><mfrac><mn>4</mn><mn>7</mn></mfrac></math>."
   },
   {
     "id": "maths-3e-automatismes-0024",
@@ -261,7 +261,7 @@
       "<math><mfrac><mn>6</mn><mn>20</mn></mfrac></math>",
       "<math><mfrac><mn>15</mn><mn>6</mn></mfrac></math>"
     ],
-    "comment": "On multiplie les numérateurs entre eux (3 × 5 = 15) et les dénominateurs entre eux (4 × 2 = 8)."
+    "comment": "On multiplie les numérateurs entre eux (<math><mn>3</mn><mo>×</mo><mn>5</mn><mo>=</mo><mn>15</mn></math>) et les dénominateurs entre eux (<math><mn>4</mn><mo>×</mo><mn>2</mn><mo>=</mo><mn>8</mn></math>)."
   },
   {
     "id": "maths-3e-automatismes-0025",
@@ -272,7 +272,7 @@
       "<math><mfrac><mn>15</mn><mn>14</mn></mfrac></math>",
       "<math><mfrac><mn>7</mn><mn>10</mn></mfrac></math>"
     ],
-    "comment": "Diviser par une fraction revient à multiplier par son inverse : (2/3) × (7/5) = 14/15."
+    "comment": "Diviser par une fraction revient à multiplier par son inverse : <math><mfrac><mn>2</mn><mn>3</mn></mfrac><mo>×</mo><mfrac><mn>7</mn><mn>5</mn></mfrac><mo>=</mo><mfrac><mn>14</mn><mn>15</mn></mfrac></math>."
   },
   {
     "id": "maths-3e-automatismes-0026",
@@ -283,7 +283,7 @@
       "<math><mn>15</mn></math>",
       "<math><mn>20</mn></math>"
     ],
-    "comment": "On calcule (3 × 60) ÷ 4 = 180 ÷ 4 = 45 (ou un quart vaut 15, donc trois quarts valent 45)."
+    "comment": "On calcule <math><mfrac><mrow><mn>3</mn><mo>×</mo><mn>60</mn></mrow><mn>4</mn></mfrac><mo>=</mo><mfrac><mn>180</mn><mn>4</mn></mfrac><mo>=</mo><mn>45</mn></math> (ou un quart vaut <math><mn>15</mn></math>, donc trois quarts valent <math><mn>45</mn></math>)."
   },
   {
     "id": "maths-3e-automatismes-0027",
@@ -294,7 +294,7 @@
       "<math><mn>18</mn></math>",
       "<math><mn>3</mn></math>"
     ],
-    "comment": "La racine carrée de 81 est le nombre positif dont le carré vaut 81 : 9² = 81."
+    "comment": "La racine carrée de <math><mn>81</mn></math> est le nombre positif dont le carré vaut <math><mn>81</mn></math> : <math><msup><mn>9</mn><mn>2</mn></msup><mo>=</mo><mn>81</mn></math>."
   },
   {
     "id": "maths-3e-automatismes-0028",
@@ -305,95 +305,95 @@
       "Entre <math><mn>8</mn></math> et <math><mn>9</mn></math>",
       "Entre <math><mn>24</mn></math> et <math><mn>25</mn></math>"
     ],
-    "comment": "On encadre 50 par deux carrés parfaits consécutifs : 49 < 50 < 64, donc 7 < √50 < 8."
+    "comment": "On encadre <math><mn>50</mn></math> par deux carrés parfaits consécutifs : <math><mn>49</mn><mo>&lt;</mo><mn>50</mn><mo>&lt;</mo><mn>64</mn></math>, donc <math><mn>7</mn><mo>&lt;</mo><msqrt><mn>50</mn></msqrt><mo>&lt;</mo><mn>8</mn></math>."
   },
   {
     "id": "maths-3e-automatismes-0029",
-    "question": "Combien vaut <math><mn>25</mn><mtext>\u00a0%</mtext></math> de <math><mn>84</mn></math>\u00a0?",
+    "question": "Combien vaut <math><mn>25</mn><mtext> %</mtext></math> de <math><mn>84</mn></math>\u00a0?",
     "right": "<math><mn>21</mn></math>",
     "wrong": [
       "<math><mn>42</mn></math>",
       "<math><mn>25</mn></math>",
       "<math><mn>63</mn></math>"
     ],
-    "comment": "Prendre 25 % revient à diviser par 4 (ou multiplier par 0,25) : 84 ÷ 4 = 21."
+    "comment": "Prendre <math><mn>25</mn><mtext> %</mtext></math> revient à diviser par <math><mn>4</mn></math> (ou multiplier par <math><mn>0,25</mn></math>) : <math><mn>84</mn><mo>÷</mo><mn>4</mn><mo>=</mo><mn>21</mn></math>."
   },
   {
     "id": "maths-3e-automatismes-0030",
-    "question": "Combien vaut <math><mn>10</mn><mtext>\u00a0%</mtext></math> de <math><mn>235</mn></math>\u00a0?",
+    "question": "Combien vaut <math><mn>10</mn><mtext> %</mtext></math> de <math><mn>235</mn></math>\u00a0?",
     "right": "<math><mn>23,5</mn></math>",
     "wrong": [
       "<math><mn>2,35</mn></math>",
       "<math><mn>225</mn></math>",
-      "<math><mn>2\u00a0350</mn></math>"
+      "<math><mn>2 350</mn></math>"
     ],
-    "comment": "Prendre 10 % revient à diviser par 10 : 235 ÷ 10 = 23,5."
+    "comment": "Prendre <math><mn>10</mn><mtext> %</mtext></math> revient à diviser par <math><mn>10</mn></math> : <math><mn>235</mn><mo>÷</mo><mn>10</mn><mo>=</mo><mn>23,5</mn></math>."
   },
   {
     "id": "maths-3e-automatismes-0031",
-    "question": "Un article coûte <math><mn>50</mn><mtext>\u00a0€</mtext></math>. Son prix augmente de <math><mn>20</mn><mtext>\u00a0%</mtext></math>. Quel est son nouveau prix\u00a0?",
-    "right": "<math><mn>60</mn><mtext>\u00a0€</mtext></math>",
+    "question": "Un article coûte <math><mn>50</mn><mtext> €</mtext></math>. Son prix augmente de <math><mn>20</mn><mtext> %</mtext></math>. Quel est son nouveau prix\u00a0?",
+    "right": "<math><mn>60</mn><mtext> €</mtext></math>",
     "wrong": [
-      "<math><mn>70</mn><mtext>\u00a0€</mtext></math>",
-      "<math><mn>52</mn><mtext>\u00a0€</mtext></math>",
-      "<math><mn>40</mn><mtext>\u00a0€</mtext></math>"
+      "<math><mn>70</mn><mtext> €</mtext></math>",
+      "<math><mn>52</mn><mtext> €</mtext></math>",
+      "<math><mn>40</mn><mtext> €</mtext></math>"
     ],
-    "comment": "20 % de 50 € vaut 10 €, et 50 + 10 = 60 € (ou 50 × 1,20 = 60 €)."
+    "comment": "<math><mn>20</mn><mtext> %</mtext></math> de <math><mn>50</mn><mtext> €</mtext></math> vaut <math><mn>10</mn><mtext> €</mtext></math>, et <math><mn>50</mn><mo>+</mo><mn>10</mn><mo>=</mo><mn>60</mn><mtext> €</mtext></math> (ou <math><mn>50</mn><mo>×</mo><mn>1,20</mn><mo>=</mo><mn>60</mn><mtext> €</mtext></math>)."
   },
   {
     "id": "maths-3e-automatismes-0032",
-    "question": "Un article coûte <math><mn>80</mn><mtext>\u00a0€</mtext></math>. Il est soldé à <math><mo>-</mo><mn>30</mn><mtext>\u00a0%</mtext></math>. Quel est son prix soldé\u00a0?",
-    "right": "<math><mn>56</mn><mtext>\u00a0€</mtext></math>",
+    "question": "Un article coûte <math><mn>80</mn><mtext> €</mtext></math>. Il est soldé à <math><mo>-</mo><mn>30</mn><mtext> %</mtext></math>. Quel est son prix soldé\u00a0?",
+    "right": "<math><mn>56</mn><mtext> €</mtext></math>",
     "wrong": [
-      "<math><mn>50</mn><mtext>\u00a0€</mtext></math>",
-      "<math><mn>24</mn><mtext>\u00a0€</mtext></math>",
-      "<math><mn>77</mn><mtext>\u00a0€</mtext></math>"
+      "<math><mn>50</mn><mtext> €</mtext></math>",
+      "<math><mn>24</mn><mtext> €</mtext></math>",
+      "<math><mn>77</mn><mtext> €</mtext></math>"
     ],
-    "comment": "La réduction vaut 30 % de 80 € = 24 €, donc le prix soldé est 80 - 24 = 56 € (ou 80 × 0,70 = 56 €)."
+    "comment": "La réduction vaut <math><mn>30</mn><mtext> %</mtext></math> de <math><mn>80</mn><mtext> €</mtext><mo>=</mo><mn>24</mn><mtext> €</mtext></math>, donc le prix soldé est <math><mn>80</mn><mo>−</mo><mn>24</mn><mo>=</mo><mn>56</mn><mtext> €</mtext></math> (ou <math><mn>80</mn><mo>×</mo><mn>0,70</mn><mo>=</mo><mn>56</mn><mtext> €</mtext></math>)."
   },
   {
     "id": "maths-3e-automatismes-0033",
-    "question": "Par quel coefficient multiplicateur traduit-on une hausse de <math><mn>15</mn><mtext>\u00a0%</mtext></math>\u00a0?",
+    "question": "Par quel coefficient multiplicateur traduit-on une hausse de <math><mn>15</mn><mtext> %</mtext></math>\u00a0?",
     "right": "<math><mn>1,15</mn></math>",
     "wrong": [
       "<math><mn>0,15</mn></math>",
       "<math><mn>0,85</mn></math>",
       "<math><mn>15</mn></math>"
     ],
-    "comment": "Une hausse de t % correspond au coefficient 1 + t/100 : ici 1 + 15/100 = 1,15."
+    "comment": "Une hausse de <math><mi>t</mi><mtext> %</mtext></math> correspond au coefficient <math><mn>1</mn><mo>+</mo><mfrac><mi>t</mi><mn>100</mn></mfrac></math> : ici <math><mn>1</mn><mo>+</mo><mfrac><mn>15</mn><mn>100</mn></mfrac><mo>=</mo><mn>1,15</mn></math>."
   },
   {
     "id": "maths-3e-automatismes-0034",
-    "question": "Par quel coefficient multiplicateur traduit-on une baisse de <math><mn>8</mn><mtext>\u00a0%</mtext></math>\u00a0?",
+    "question": "Par quel coefficient multiplicateur traduit-on une baisse de <math><mn>8</mn><mtext> %</mtext></math>\u00a0?",
     "right": "<math><mn>0,92</mn></math>",
     "wrong": [
       "<math><mn>0,08</mn></math>",
       "<math><mn>0,2</mn></math>",
       "<math><mn>1,08</mn></math>"
     ],
-    "comment": "Une baisse de t % correspond au coefficient 1 - t/100 : ici 1 - 8/100 = 0,92."
+    "comment": "Une baisse de <math><mi>t</mi><mtext> %</mtext></math> correspond au coefficient <math><mn>1</mn><mo>−</mo><mfrac><mi>t</mi><mn>100</mn></mfrac></math> : ici <math><mn>1</mn><mo>−</mo><mfrac><mn>8</mn><mn>100</mn></mfrac><mo>=</mo><mn>0,92</mn></math>."
   },
   {
     "id": "maths-3e-automatismes-0035",
     "question": "Quelle proportion en pourcentage correspond à la fraction <math><mfrac><mn>3</mn><mn>5</mn></mfrac></math>\u00a0?",
-    "right": "<math><mn>60</mn><mtext>\u00a0%</mtext></math>",
+    "right": "<math><mn>60</mn><mtext> %</mtext></math>",
     "wrong": [
-      "<math><mn>35</mn><mtext>\u00a0%</mtext></math>",
-      "<math><mn>30</mn><mtext>\u00a0%</mtext></math>",
-      "<math><mn>75</mn><mtext>\u00a0%</mtext></math>"
+      "<math><mn>35</mn><mtext> %</mtext></math>",
+      "<math><mn>30</mn><mtext> %</mtext></math>",
+      "<math><mn>75</mn><mtext> %</mtext></math>"
     ],
-    "comment": "On écrit la fraction sur 100 : 3/5 = 60/100, soit 60 %."
+    "comment": "On écrit la fraction sur <math><mn>100</mn></math> : <math><mfrac><mn>3</mn><mn>5</mn></mfrac><mo>=</mo><mfrac><mn>60</mn><mn>100</mn></mfrac></math>, soit <math><mn>60</mn><mtext> %</mtext></math>."
   },
   {
     "id": "maths-3e-automatismes-0036",
-    "question": "Dans un tableau de proportionnalité, <math><mn>3</mn><mtext>\u00a0kg</mtext></math> de pommes coûtent <math><mn>7,50</mn><mtext>\u00a0€</mtext></math>. Combien coûtent <math><mn>5</mn><mtext>\u00a0kg</mtext></math> de ces mêmes pommes\u00a0?",
-    "right": "<math><mn>12,50</mn><mtext>\u00a0€</mtext></math>",
+    "question": "Dans un tableau de proportionnalité, <math><mn>3</mn><mtext> kg</mtext></math> de pommes coûtent <math><mn>7,50</mn><mtext> €</mtext></math>. Combien coûtent <math><mn>5</mn><mtext> kg</mtext></math> de ces mêmes pommes\u00a0?",
+    "right": "<math><mn>12,50</mn><mtext> €</mtext></math>",
     "wrong": [
-      "<math><mn>9,50</mn><mtext>\u00a0€</mtext></math>",
-      "<math><mn>15</mn><mtext>\u00a0€</mtext></math>",
-      "<math><mn>10,50</mn><mtext>\u00a0€</mtext></math>"
+      "<math><mn>9,50</mn><mtext> €</mtext></math>",
+      "<math><mn>15</mn><mtext> €</mtext></math>",
+      "<math><mn>10,50</mn><mtext> €</mtext></math>"
     ],
-    "comment": "1 kg coûte 7,50 ÷ 3 = 2,50 €, donc 5 kg coûtent 5 × 2,50 = 12,50 €."
+    "comment": "<math><mn>1</mn><mtext> kg</mtext></math> coûte <math><mn>7,50</mn><mo>÷</mo><mn>3</mn><mo>=</mo><mn>2,50</mn><mtext> €</mtext></math>, donc <math><mn>5</mn><mtext> kg</mtext></math> coûtent <math><mn>5</mn><mo>×</mo><mn>2,50</mn><mo>=</mo><mn>12,50</mn><mtext> €</mtext></math>."
   },
   {
     "id": "maths-3e-automatismes-0037",
@@ -404,7 +404,7 @@
       "<math><mn>13</mn><mi>x</mi><mo>+</mo><mn>2</mn></math>",
       "<math><mo>-</mo><mn>3</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>2</mn></math>"
     ],
-    "comment": "On regroupe les termes en x : (5 - 8)x = -3x, et on laisse le nombre +2 à part."
+    "comment": "On regroupe les termes en <math><mi>x</mi></math> : <math><mo>(</mo><mn>5</mn><mo>−</mo><mn>8</mn><mo>)</mo><mi>x</mi><mo>=</mo><mo>−</mo><mn>3</mn><mi>x</mi></math>, et on laisse le nombre <math><mo>+</mo><mn>2</mn></math> à part."
   },
   {
     "id": "maths-3e-automatismes-0038",
@@ -415,7 +415,7 @@
       "<math><mn>7</mn><msup><mi>x</mi><mn>2</mn></msup></math>",
       "<math><mn>7</mn><mi>x</mi></math>"
     ],
-    "comment": "On multiplie les nombres entre eux (3 × 4 = 12) et les lettres entre elles (x × x = x²)."
+    "comment": "On multiplie les nombres entre eux (<math><mn>3</mn><mo>×</mo><mn>4</mn><mo>=</mo><mn>12</mn></math>) et les lettres entre elles (<math><mi>x</mi><mo>×</mo><mi>x</mi><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup></math>)."
   },
   {
     "id": "maths-3e-automatismes-0039",
@@ -426,7 +426,7 @@
       "<math><mn>6</mn><mi>x</mi><mo>-</mo><mn>7</mn></math>",
       "<math><mn>8</mn><mi>x</mi><mo>+</mo><mn>12</mn></math>"
     ],
-    "comment": "On distribue le 4 à chaque terme de la parenthèse : 4 × 2x - 4 × 3 = 8x - 12."
+    "comment": "On distribue le <math><mn>4</mn></math> à chaque terme de la parenthèse : <math><mn>4</mn><mo>×</mo><mn>2</mn><mi>x</mi><mo>−</mo><mn>4</mn><mo>×</mo><mn>3</mn><mo>=</mo><mn>8</mn><mi>x</mi><mo>−</mo><mn>12</mn></math>."
   },
   {
     "id": "maths-3e-automatismes-0040",
@@ -437,7 +437,7 @@
       "<math><msup><mi>x</mi><mn>2</mn></msup><mo>-</mo><mn>10</mn><mi>x</mi><mo>-</mo><mn>25</mn></math>",
       "<math><mn>2</mn><mi>x</mi><mo>-</mo><mn>25</mn></math>"
     ],
-    "comment": "Identité remarquable (a + b)(a - b) = a² - b² : ici x² - 5² = x² - 25."
+    "comment": "Identité remarquable <math><mo>(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo>)</mo><mo>(</mo><mi>a</mi><mo>−</mo><mi>b</mi><mo>)</mo><mo>=</mo><msup><mi>a</mi><mn>2</mn></msup><mo>−</mo><msup><mi>b</mi><mn>2</mn></msup></math> : ici <math><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><msup><mn>5</mn><mn>2</mn></msup><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>25</mn></math>."
   },
   {
     "id": "maths-3e-automatismes-0041",
@@ -448,7 +448,7 @@
       "<math><mn>21</mn><mi>x</mi></math>",
       "<math><mn>6</mn><mrow><mo>(</mo><mi>x</mi><mo>+</mo><mn>9</mn><mo>)</mo></mrow></math>"
     ],
-    "comment": "3 est un facteur commun à 6x (3 × 2x) et 15 (3 × 5) : on obtient 3(2x + 5)."
+    "comment": "<math><mn>3</mn></math> est un facteur commun à <math><mn>6</mn><mi>x</mi></math> (<math><mn>3</mn><mo>×</mo><mn>2</mn><mi>x</mi></math>) et <math><mn>15</mn></math> (<math><mn>3</mn><mo>×</mo><mn>5</mn></math>) : on obtient <math><mn>3</mn><mo>(</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>5</mn><mo>)</mo></math>."
   },
   {
     "id": "maths-3e-automatismes-0042",
@@ -459,7 +459,7 @@
       "<math><mrow><mo>(</mo><mi>x</mi><mo>-</mo><mn>49</mn><mo>)</mo></mrow><mrow><mo>(</mo><mi>x</mi><mo>+</mo><mn>49</mn><mo>)</mo></mrow></math>",
       "<math><mi>x</mi><mrow><mo>(</mo><mi>x</mi><mo>-</mo><mn>49</mn><mo>)</mo></mrow></math>"
     ],
-    "comment": "On reconnaît a² - b² avec a = x et b = 7, qui se factorise en (a - b)(a + b) = (x - 7)(x + 7)."
+    "comment": "On reconnaît <math><msup><mi>a</mi><mn>2</mn></msup><mo>−</mo><msup><mi>b</mi><mn>2</mn></msup></math> avec <math><mi>a</mi><mo>=</mo><mi>x</mi></math> et <math><mi>b</mi><mo>=</mo><mn>7</mn></math>, qui se factorise en <math><mo>(</mo><mi>a</mi><mo>−</mo><mi>b</mi><mo>)</mo><mo>(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo>)</mo><mo>=</mo><mo>(</mo><mi>x</mi><mo>−</mo><mn>7</mn><mo>)</mo><mo>(</mo><mi>x</mi><mo>+</mo><mn>7</mn><mo>)</mo></math>."
   },
   {
     "id": "maths-3e-automatismes-0043",
@@ -470,7 +470,7 @@
       "<math><mn>3</mn></math>",
       "<math><mn>23</mn></math>"
     ],
-    "comment": "On remplace x par -2 : 2 × (-2)² - 3 × (-2) + 1 = 2 × 4 + 6 + 1 = 8 + 6 + 1 = 15."
+    "comment": "On remplace <math><mi>x</mi></math> par <math><mo>−</mo><mn>2</mn></math> : <math><mn>2</mn><mo>×</mo><msup><mrow><mo>(</mo><mo>−</mo><mn>2</mn><mo>)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>3</mn><mo>×</mo><mo>(</mo><mo>−</mo><mn>2</mn><mo>)</mo><mo>+</mo><mn>1</mn><mo>=</mo><mn>2</mn><mo>×</mo><mn>4</mn><mo>+</mo><mn>6</mn><mo>+</mo><mn>1</mn><mo>=</mo><mn>8</mn><mo>+</mo><mn>6</mn><mo>+</mo><mn>1</mn><mo>=</mo><mn>15</mn></math>."
   },
   {
     "id": "maths-3e-automatismes-0044",
@@ -481,7 +481,7 @@
       "<math><mi>x</mi><mo>=</mo><mn>18</mn></math>",
       "<math><mi>x</mi><mo>=</mo><mn>54</mn></math>"
     ],
-    "comment": "On ajoute 7 de chaque côté : 3x = 18, puis on divise par 3 : x = 18 ÷ 3 = 6."
+    "comment": "On ajoute <math><mn>7</mn></math> de chaque côté : <math><mn>3</mn><mi>x</mi><mo>=</mo><mn>18</mn></math>, puis on divise par <math><mn>3</mn></math> : <math><mi>x</mi><mo>=</mo><mn>18</mn><mo>÷</mo><mn>3</mn><mo>=</mo><mn>6</mn></math>."
   },
   {
     "id": "maths-3e-automatismes-0045",
@@ -492,7 +492,7 @@
       "<math><mn>4</mn></math> et <math><mn>3</mn></math>",
       "<math><mn>4</mn></math> et <math><mo>-</mo><mn>6</mn></math>"
     ],
-    "comment": "Un produit est nul si l'un des facteurs est nul : x - 4 = 0 donne x = 4, et 2x + 6 = 0 donne x = -3."
+    "comment": "Un produit est nul si l'un des facteurs est nul : <math><mi>x</mi><mo>−</mo><mn>4</mn><mo>=</mo><mn>0</mn></math> donne <math><mi>x</mi><mo>=</mo><mn>4</mn></math>, et <math><mn>2</mn><mi>x</mi><mo>+</mo><mn>6</mn><mo>=</mo><mn>0</mn></math> donne <math><mi>x</mi><mo>=</mo><mo>−</mo><mn>3</mn></math>."
   },
   {
     "id": "maths-3e-automatismes-0046",
@@ -503,7 +503,7 @@
       "<math><mn>0,5</mn></math>",
       "<math><mn>4</mn></math>"
     ],
-    "comment": "On calcule f(3) = -4 × 3 + 5 = -12 + 5 = -7."
+    "comment": "On calcule <math><mi>f</mi><mo>(</mo><mn>3</mn><mo>)</mo><mo>=</mo><mo>−</mo><mn>4</mn><mo>×</mo><mn>3</mn><mo>+</mo><mn>5</mn><mo>=</mo><mo>−</mo><mn>12</mn><mo>+</mo><mn>5</mn><mo>=</mo><mo>−</mo><mn>7</mn></math>."
   },
   {
     "id": "maths-3e-automatismes-0047",
@@ -514,106 +514,106 @@
       "<math><mn>12,5</mn></math>",
       "<math><mn>17,5</mn></math>"
     ],
-    "comment": "On cherche x tel que 2,5x = 15 : x = 15 ÷ 2,5 = 6."
+    "comment": "On cherche <math><mi>x</mi></math> tel que <math><mn>2,5</mn><mi>x</mi><mo>=</mo><mn>15</mn></math> : <math><mi>x</mi><mo>=</mo><mn>15</mn><mo>÷</mo><mn>2,5</mn><mo>=</mo><mn>6</mn></math>."
   },
   {
     "id": "maths-3e-automatismes-0048",
-    "question": "Quelle est la conversion de <math><mn>2,4</mn><mtext>\u00a0km</mtext></math> en mètres\u00a0?",
-    "right": "<math><mn>2\u00a0400</mn><mtext>\u00a0m</mtext></math>",
+    "question": "Quelle est la conversion de <math><mn>2,4</mn><mtext> km</mtext></math> en mètres\u00a0?",
+    "right": "<math><mn>2 400</mn><mtext> m</mtext></math>",
     "wrong": [
-      "<math><mn>240</mn><mtext>\u00a0m</mtext></math>",
-      "<math><mn>24\u00a0000</mn><mtext>\u00a0m</mtext></math>",
-      "<math><mn>0,0024</mn><mtext>\u00a0m</mtext></math>"
+      "<math><mn>240</mn><mtext> m</mtext></math>",
+      "<math><mn>24 000</mn><mtext> m</mtext></math>",
+      "<math><mn>0,0024</mn><mtext> m</mtext></math>"
     ],
-    "comment": "1 km = 1 000 m, donc 2,4 km = 2,4 × 1 000 = 2 400 m."
+    "comment": "<math><mn>1</mn><mtext> km</mtext><mo>=</mo><mn>1 000</mn><mtext> m</mtext></math>, donc <math><mn>2,4</mn><mtext> km</mtext><mo>=</mo><mn>2,4</mn><mo>×</mo><mn>1 000</mn><mo>=</mo><mn>2 400</mn><mtext> m</mtext></math>."
   },
   {
     "id": "maths-3e-automatismes-0049",
-    "question": "Quelle est la conversion de <math><mn>3,5</mn><mtext>\u00a0</mtext><msup><mtext>m</mtext><mn>2</mn></msup></math> en <math><msup><mtext>cm</mtext><mn>2</mn></msup></math>\u00a0?",
-    "right": "<math><mn>35\u00a0000</mn><mtext>\u00a0</mtext><msup><mtext>cm</mtext><mn>2</mn></msup></math>",
+    "question": "Quelle est la conversion de <math><mn>3,5</mn><mtext> </mtext><msup><mtext>m</mtext><mn>2</mn></msup></math> en <math><msup><mtext>cm</mtext><mn>2</mn></msup></math>\u00a0?",
+    "right": "<math><mn>35 000</mn><mtext> </mtext><msup><mtext>cm</mtext><mn>2</mn></msup></math>",
     "wrong": [
-      "<math><mn>350</mn><mtext>\u00a0</mtext><msup><mtext>cm</mtext><mn>2</mn></msup></math>",
-      "<math><mn>3\u00a0500</mn><mtext>\u00a0</mtext><msup><mtext>cm</mtext><mn>2</mn></msup></math>",
-      "<math><mn>350\u00a0000</mn><mtext>\u00a0</mtext><msup><mtext>cm</mtext><mn>2</mn></msup></math>"
+      "<math><mn>350</mn><mtext> </mtext><msup><mtext>cm</mtext><mn>2</mn></msup></math>",
+      "<math><mn>3 500</mn><mtext> </mtext><msup><mtext>cm</mtext><mn>2</mn></msup></math>",
+      "<math><mn>350 000</mn><mtext> </mtext><msup><mtext>cm</mtext><mn>2</mn></msup></math>"
     ],
-    "comment": "1 m² = 10 000 cm² (on décale de 2 chiffres par colonne d'aire), donc 3,5 m² = 35 000 cm²."
+    "comment": "<math><mn>1</mn><mtext> </mtext><msup><mtext>m</mtext><mn>2</mn></msup><mo>=</mo><mn>10 000</mn><mtext> </mtext><msup><mtext>cm</mtext><mn>2</mn></msup></math> (on décale de <math><mn>2</mn></math> chiffres par colonne d'aire), donc <math><mn>3,5</mn><mtext> </mtext><msup><mtext>m</mtext><mn>2</mn></msup><mo>=</mo><mn>35 000</mn><mtext> </mtext><msup><mtext>cm</mtext><mn>2</mn></msup></math>."
   },
   {
     "id": "maths-3e-automatismes-0050",
-    "question": "À combien de litres correspond un volume de <math><mn>1</mn><mtext>\u00a0</mtext><msup><mtext>m</mtext><mn>3</mn></msup></math>\u00a0?",
-    "right": "<math><mn>1\u00a0000</mn><mtext>\u00a0L</mtext></math>",
+    "question": "À combien de litres correspond un volume de <math><mn>1</mn><mtext> </mtext><msup><mtext>m</mtext><mn>3</mn></msup></math>\u00a0?",
+    "right": "<math><mn>1 000</mn><mtext> L</mtext></math>",
     "wrong": [
-      "<math><mn>100</mn><mtext>\u00a0L</mtext></math>",
-      "<math><mn>10</mn><mtext>\u00a0L</mtext></math>",
-      "<math><mn>1</mn><mtext>\u00a0L</mtext></math>"
+      "<math><mn>100</mn><mtext> L</mtext></math>",
+      "<math><mn>10</mn><mtext> L</mtext></math>",
+      "<math><mn>1</mn><mtext> L</mtext></math>"
     ],
-    "comment": "Par définition, 1 L = 1 dm³ et 1 m³ = 1 000 dm³, donc 1 m³ = 1 000 L."
+    "comment": "Par définition, <math><mn>1</mn><mtext> L</mtext><mo>=</mo><mn>1</mn><mtext> </mtext><msup><mtext>dm</mtext><mn>3</mn></msup></math> et <math><mn>1</mn><mtext> </mtext><msup><mtext>m</mtext><mn>3</mn></msup><mo>=</mo><mn>1 000</mn><mtext> </mtext><msup><mtext>dm</mtext><mn>3</mn></msup></math>, donc <math><mn>1</mn><mtext> </mtext><msup><mtext>m</mtext><mn>3</mn></msup><mo>=</mo><mn>1 000</mn><mtext> L</mtext></math>."
   },
   {
     "id": "maths-3e-automatismes-0051",
-    "question": "Quelle durée en heures et minutes correspond à <math><mn>2,25</mn><mtext>\u00a0h</mtext></math>\u00a0?",
-    "right": "<math><mn>2</mn><mtext>\u00a0h </mtext><mn>15</mn><mtext>\u00a0min</mtext></math>",
+    "question": "Quelle durée en heures et minutes correspond à <math><mn>2,25</mn><mtext> h</mtext></math>\u00a0?",
+    "right": "<math><mn>2</mn><mtext> h </mtext><mn>15</mn><mtext> min</mtext></math>",
     "wrong": [
-      "<math><mn>2</mn><mtext>\u00a0h </mtext><mn>25</mn><mtext>\u00a0min</mtext></math>",
-      "<math><mn>2</mn><mtext>\u00a0h </mtext><mn>45</mn><mtext>\u00a0min</mtext></math>",
-      "<math><mn>2</mn><mtext>\u00a0h </mtext><mn>12</mn><mtext>\u00a0min</mtext></math>"
+      "<math><mn>2</mn><mtext> h </mtext><mn>25</mn><mtext> min</mtext></math>",
+      "<math><mn>2</mn><mtext> h </mtext><mn>45</mn><mtext> min</mtext></math>",
+      "<math><mn>2</mn><mtext> h </mtext><mn>12</mn><mtext> min</mtext></math>"
     ],
-    "comment": "2,25 h = 2 h + 0,25 h ; comme 0,25 × 60 min = 15 min, cela fait 2 h 15 min."
+    "comment": "<math><mn>2,25</mn><mtext> h</mtext><mo>=</mo><mn>2</mn><mtext> h</mtext><mo>+</mo><mn>0,25</mn><mtext> h</mtext></math> ; comme <math><mn>0,25</mn><mo>×</mo><mn>60</mn><mtext> min</mtext><mo>=</mo><mn>15</mn><mtext> min</mtext></math>, cela fait <math><mn>2</mn><mtext> h </mtext><mn>15</mn><mtext> min</mtext></math>."
   },
   {
     "id": "maths-3e-automatismes-0052",
-    "question": "Un cycliste roule à la vitesse moyenne de <math><mn>24</mn><mtext>\u00a0km/h</mtext></math>. Quelle distance parcourt-il en <math><mn>45</mn><mtext>\u00a0min</mtext></math>\u00a0?",
-    "right": "<math><mn>18</mn><mtext>\u00a0km</mtext></math>",
+    "question": "Un cycliste roule à la vitesse moyenne de <math><mn>24</mn><mtext> km/h</mtext></math>. Quelle distance parcourt-il en <math><mn>45</mn><mtext> min</mtext></math>\u00a0?",
+    "right": "<math><mn>18</mn><mtext> km</mtext></math>",
     "wrong": [
-      "<math><mn>32</mn><mtext>\u00a0km</mtext></math>",
-      "<math><mn>16</mn><mtext>\u00a0km</mtext></math>",
-      "<math><mn>10,8</mn><mtext>\u00a0km</mtext></math>"
+      "<math><mn>32</mn><mtext> km</mtext></math>",
+      "<math><mn>16</mn><mtext> km</mtext></math>",
+      "<math><mn>10,8</mn><mtext> km</mtext></math>"
     ],
-    "comment": "45 min = 0,75 h (ou 3/4 d'heure) : d = v × t = 24 × 0,75 = 18 km."
+    "comment": "<math><mn>45</mn><mtext> min</mtext><mo>=</mo><mn>0,75</mn><mtext> h</mtext></math> (ou <math><mfrac><mn>3</mn><mn>4</mn></mfrac></math> d'heure) : <math><mi>d</mi><mo>=</mo><mi>v</mi><mo>×</mo><mi>t</mi><mo>=</mo><mn>24</mn><mo>×</mo><mn>0,75</mn><mo>=</mo><mn>18</mn><mtext> km</mtext></math>."
   },
   {
     "id": "maths-3e-automatismes-0053",
-    "question": "Quelle est l'aire d'un triangle de base <math><mn>8</mn><mtext>\u00a0cm</mtext></math> et de hauteur relative <math><mn>5</mn><mtext>\u00a0cm</mtext></math>\u00a0?",
-    "right": "<math><mn>20</mn><mtext>\u00a0</mtext><msup><mtext>cm</mtext><mn>2</mn></msup></math>",
+    "question": "Quelle est l'aire d'un triangle de base <math><mn>8</mn><mtext> cm</mtext></math> et de hauteur relative <math><mn>5</mn><mtext> cm</mtext></math>\u00a0?",
+    "right": "<math><mn>20</mn><mtext> </mtext><msup><mtext>cm</mtext><mn>2</mn></msup></math>",
     "wrong": [
-      "<math><mn>40</mn><mtext>\u00a0</mtext><msup><mtext>cm</mtext><mn>2</mn></msup></math>",
-      "<math><mn>13</mn><mtext>\u00a0</mtext><msup><mtext>cm</mtext><mn>2</mn></msup></math>",
-      "<math><mn>26</mn><mtext>\u00a0</mtext><msup><mtext>cm</mtext><mn>2</mn></msup></math>"
+      "<math><mn>40</mn><mtext> </mtext><msup><mtext>cm</mtext><mn>2</mn></msup></math>",
+      "<math><mn>13</mn><mtext> </mtext><msup><mtext>cm</mtext><mn>2</mn></msup></math>",
+      "<math><mn>26</mn><mtext> </mtext><msup><mtext>cm</mtext><mn>2</mn></msup></math>"
     ],
-    "comment": "Aire d'un triangle = (base × hauteur) ÷ 2 = (8 × 5) ÷ 2 = 40 ÷ 2 = 20 cm²."
+    "comment": "Aire d'un triangle <math><mo>=</mo><mfrac><mrow><mtext>base</mtext><mo>×</mo><mtext>hauteur</mtext></mrow><mn>2</mn></mfrac><mo>=</mo><mfrac><mrow><mn>8</mn><mo>×</mo><mn>5</mn></mrow><mn>2</mn></mfrac><mo>=</mo><mfrac><mn>40</mn><mn>2</mn></mfrac><mo>=</mo><mn>20</mn><mtext> </mtext><msup><mtext>cm</mtext><mn>2</mn></msup></math>."
   },
   {
     "id": "maths-3e-automatismes-0054",
-    "question": "Quelle est la valeur exacte du périmètre d'un cercle de rayon <math><mn>6</mn><mtext>\u00a0cm</mtext></math>\u00a0?",
-    "right": "<math><mn>12</mn><mi>π</mi><mtext>\u00a0cm</mtext></math>",
+    "question": "Quelle est la valeur exacte du périmètre d'un cercle de rayon <math><mn>6</mn><mtext> cm</mtext></math>\u00a0?",
+    "right": "<math><mn>12</mn><mi>π</mi><mtext> cm</mtext></math>",
     "wrong": [
-      "<math><mn>36</mn><mi>π</mi><mtext>\u00a0cm</mtext></math>",
-      "<math><mn>6</mn><mi>π</mi><mtext>\u00a0cm</mtext></math>",
-      "<math><mn>24</mn><mi>π</mi><mtext>\u00a0cm</mtext></math>"
+      "<math><mn>36</mn><mi>π</mi><mtext> cm</mtext></math>",
+      "<math><mn>6</mn><mi>π</mi><mtext> cm</mtext></math>",
+      "<math><mn>24</mn><mi>π</mi><mtext> cm</mtext></math>"
     ],
-    "comment": "Périmètre du cercle = 2 × π × rayon = 2 × π × 6 = 12π cm."
+    "comment": "Périmètre du cercle <math><mo>=</mo><mn>2</mn><mo>×</mo><mi>π</mi><mo>×</mo><mtext>rayon</mtext><mo>=</mo><mn>2</mn><mo>×</mo><mi>π</mi><mo>×</mo><mn>6</mn><mo>=</mo><mn>12</mn><mi>π</mi><mtext> cm</mtext></math>."
   },
   {
     "id": "maths-3e-automatismes-0055",
-    "question": "Dans un triangle <math><mi>ABC</mi></math> rectangle en <math><mi>A</mi></math> tel que <math><mi>AB</mi><mo>=</mo><mn>3</mn><mtext>\u00a0cm</mtext></math> et <math><mi>AC</mi><mo>=</mo><mn>4</mn><mtext>\u00a0cm</mtext></math>, quelle est la longueur <math><mi>BC</mi></math>\u00a0?",
-    "right": "<math><mn>5</mn><mtext>\u00a0cm</mtext></math>",
+    "question": "Dans un triangle <math><mi>ABC</mi></math> rectangle en <math><mi>A</mi></math> tel que <math><mi>AB</mi><mo>=</mo><mn>3</mn><mtext> cm</mtext></math> et <math><mi>AC</mi><mo>=</mo><mn>4</mn><mtext> cm</mtext></math>, quelle est la longueur <math><mi>BC</mi></math>\u00a0?",
+    "right": "<math><mn>5</mn><mtext> cm</mtext></math>",
     "wrong": [
-      "<math><mn>7</mn><mtext>\u00a0cm</mtext></math>",
-      "<math><mn>25</mn><mtext>\u00a0cm</mtext></math>",
-      "<math><msqrt><mn>7</mn></msqrt><mtext>\u00a0cm</mtext></math>"
+      "<math><mn>7</mn><mtext> cm</mtext></math>",
+      "<math><mn>25</mn><mtext> cm</mtext></math>",
+      "<math><msqrt><mn>7</mn></msqrt><mtext> cm</mtext></math>"
     ],
-    "comment": "D'après le théorème de Pythagore : BC² = 3² + 4² = 9 + 16 = 25, donc BC = √25 = 5 cm."
+    "comment": "D'après le théorème de Pythagore : <math><msup><mtext>BC</mtext><mn>2</mn></msup><mo>=</mo><msup><mn>3</mn><mn>2</mn></msup><mo>+</mo><msup><mn>4</mn><mn>2</mn></msup><mo>=</mo><mn>9</mn><mo>+</mo><mn>16</mn><mo>=</mo><mn>25</mn></math>, donc <math><mtext>BC</mtext><mo>=</mo><msqrt><mn>25</mn></msqrt><mo>=</mo><mn>5</mn><mtext> cm</mtext></math>."
   },
   {
     "id": "maths-3e-automatismes-0056",
-    "question": "Dans un triangle, deux angles mesurent <math><mn>65</mn><mtext>\u00a0</mtext><mo>°</mo></math> et <math><mn>45</mn><mtext>\u00a0</mtext><mo>°</mo></math>. Quelle est la mesure du troisième angle\u00a0?",
-    "right": "<math><mn>70</mn><mtext>\u00a0</mtext><mo>°</mo></math>",
+    "question": "Dans un triangle, deux angles mesurent <math><mn>65</mn><mtext> </mtext><mo>°</mo></math> et <math><mn>45</mn><mtext> </mtext><mo>°</mo></math>. Quelle est la mesure du troisième angle\u00a0?",
+    "right": "<math><mn>70</mn><mtext> </mtext><mo>°</mo></math>",
     "wrong": [
-      "<math><mn>110</mn><mtext>\u00a0</mtext><mo>°</mo></math>",
-      "<math><mn>80</mn><mtext>\u00a0</mtext><mo>°</mo></math>",
-      "<math><mn>250</mn><mtext>\u00a0</mtext><mo>°</mo></math>"
+      "<math><mn>110</mn><mtext> </mtext><mo>°</mo></math>",
+      "<math><mn>80</mn><mtext> </mtext><mo>°</mo></math>",
+      "<math><mn>250</mn><mtext> </mtext><mo>°</mo></math>"
     ],
-    "comment": "La somme des angles d'un triangle vaut 180° : 180° - (65° + 45°) = 180° - 110° = 70°."
+    "comment": "La somme des angles d'un triangle vaut <math><mn>180</mn><mo>°</mo></math> : <math><mn>180</mn><mo>°</mo><mo>−</mo><mo>(</mo><mn>65</mn><mo>°</mo><mo>+</mo><mn>45</mn><mo>°</mo><mo>)</mo><mo>=</mo><mn>180</mn><mo>°</mo><mo>−</mo><mn>110</mn><mo>°</mo><mo>=</mo><mn>70</mn><mo>°</mo></math>."
   },
   {
     "id": "maths-3e-automatismes-0057",
@@ -624,29 +624,29 @@
       "Par <math><mn>6</mn></math>",
       "Par <math><mn>27</mn></math>"
     ],
-    "comment": "Pour un agrandissement de rapport k = 3, une aire est multipliée par k² = 3² = 9."
+    "comment": "Pour un agrandissement de rapport <math><mi>k</mi><mo>=</mo><mn>3</mn></math>, une aire est multipliée par <math><msup><mi>k</mi><mn>2</mn></msup><mo>=</mo><msup><mn>3</mn><mn>2</mn></msup><mo>=</mo><mn>9</mn></math>."
   },
   {
     "id": "maths-3e-automatismes-0058",
-    "question": "Quelle est la moyenne de la série de notes suivante\u00a0: <math><mn>8</mn><mo>\u00a0;</mo><mn>11</mn><mo>\u00a0;</mo><mn>14</mn><mo>\u00a0;</mo><mn>15</mn></math>\u00a0?",
+    "question": "Quelle est la moyenne de la série de notes suivante : <math><mn>8</mn><mo> ;</mo><mn>11</mn><mo> ;</mo><mn>14</mn><mo> ;</mo><mn>15</mn></math>\u00a0?",
     "right": "<math><mn>12</mn></math>",
     "wrong": [
       "<math><mn>12,5</mn></math>",
       "<math><mn>11</mn></math>",
       "<math><mn>13</mn></math>"
     ],
-    "comment": "Moyenne = (8 + 11 + 14 + 15) ÷ 4 = 48 ÷ 4 = 12."
+    "comment": "Moyenne <math><mo>=</mo><mfrac><mrow><mn>8</mn><mo>+</mo><mn>11</mn><mo>+</mo><mn>14</mn><mo>+</mo><mn>15</mn></mrow><mn>4</mn></mfrac><mo>=</mo><mfrac><mn>48</mn><mn>4</mn></mfrac><mo>=</mo><mn>12</mn></math>."
   },
   {
     "id": "maths-3e-automatismes-0059",
-    "question": "Quelle est la médiane de la série ordonnée suivante\u00a0: <math><mn>4</mn><mo>\u00a0;</mo><mn>7</mn><mo>\u00a0;</mo><mn>9</mn><mo>\u00a0;</mo><mn>15</mn><mo>\u00a0;</mo><mn>21</mn></math>\u00a0?",
+    "question": "Quelle est la médiane de la série ordonnée suivante : <math><mn>4</mn><mo> ;</mo><mn>7</mn><mo> ;</mo><mn>9</mn><mo> ;</mo><mn>15</mn><mo> ;</mo><mn>21</mn></math>\u00a0?",
     "right": "<math><mn>9</mn></math>",
     "wrong": [
       "<math><mn>11,2</mn></math>",
       "<math><mn>17</mn></math>",
       "<math><mn>7</mn></math>"
     ],
-    "comment": "La série compte 5 valeurs déjà triées : la médiane est la valeur centrale (3e position), soit 9."
+    "comment": "La série compte <math><mn>5</mn></math> valeurs déjà triées : la médiane est la valeur centrale (<math><mn>3</mn></math>e position), soit <math><mn>9</mn></math>."
   },
   {
     "id": "maths-3e-automatismes-0060",
@@ -657,7 +657,7 @@
       "<math><mfrac><mn>5</mn><mn>8</mn></mfrac></math>",
       "<math><mfrac><mn>1</mn><mn>3</mn></mfrac></math>"
     ],
-    "comment": "Il y a 3 boules rouges sur 3 + 5 = 8 boules au total, soit une probabilité de 3/8."
+    "comment": "Il y a <math><mn>3</mn></math> boules rouges sur <math><mn>3</mn><mo>+</mo><mn>5</mn><mo>=</mo><mn>8</mn></math> boules au total, soit une probabilité de <math><mfrac><mn>3</mn><mn>8</mn></mfrac></math>."
   },
   {
     "id": "maths-3e-automatismes-0061",
@@ -668,7 +668,7 @@
       "<math><mfrac><mn>2</mn><mn>6</mn></mfrac></math>",
       "<math><mfrac><mn>2</mn><mn>3</mn></mfrac></math>"
     ],
-    "comment": "Les nombres pairs sont 2, 4 et 6 (3 issues sur 6) : 3/6 se simplifie en 1/2."
+    "comment": "Les nombres pairs sont <math><mn>2</mn></math>, <math><mn>4</mn></math> et <math><mn>6</mn></math> (<math><mn>3</mn></math> issues sur <math><mn>6</mn></math>) : <math><mfrac><mn>3</mn><mn>6</mn></mfrac></math> se simplifie en <math><mfrac><mn>1</mn><mn>2</mn></mfrac></math>."
   },
   {
     "id": "maths-3e-automatismes-0062",
@@ -679,14 +679,16 @@
       "<math><mn>1,35</mn></math>",
       "<math><mn>0,15</mn></math>"
     ],
-    "comment": "C'est l'événement contraire : P(non gagner) = 1 - P(gagner) = 1 - 0,35 = 0,65."
+    "comment": "C'est l'événement contraire : <math><mi>P</mi><mo>(</mo><mtext>non gagner</mtext><mo>)</mo><mo>=</mo><mn>1</mn><mo>−</mo><mi>P</mi><mo>(</mo><mtext>gagner</mtext><mo>)</mo><mo>=</mo><mn>1</mn><mo>−</mo><mn>0,35</mn><mo>=</mo><mn>0,65</mn></math>."
   },
   {
     "id": "maths-3e-automatismes-0063",
     "question": "Vrai ou faux\u00a0? La probabilité d'un événement peut être égale à <math><mn>1,2</mn></math>.",
     "right": "Faux",
-    "wrong": ["Vrai"],
-    "comment": "Une probabilité est toujours comprise entre 0 et 1 (0 ≤ p ≤ 1) ; elle ne peut pas dépasser 1."
+    "wrong": [
+      "Vrai"
+    ],
+    "comment": "Une probabilité est toujours comprise entre <math><mn>0</mn></math> et <math><mn>1</mn></math> (<math><mn>0</mn><mo>≤</mo><mi>p</mi><mo>≤</mo><mn>1</mn></math>) ; elle ne peut pas dépasser <math><mn>1</mn></math>."
   },
   {
     "id": "maths-3e-automatismes-0064",
@@ -697,7 +699,7 @@
       "<math><mfrac><mn>1</mn><mn>4</mn></mfrac></math>",
       "<math><mfrac><mn>4</mn><mn>10</mn></mfrac></math>"
     ],
-    "comment": "Il y a 4 + 6 + 10 = 20 jetons au total : 4/20 se simplifie en divisant par 4, soit 1/5."
+    "comment": "Il y a <math><mn>4</mn><mo>+</mo><mn>6</mn><mo>+</mo><mn>10</mn><mo>=</mo><mn>20</mn></math> jetons au total : <math><mfrac><mn>4</mn><mn>20</mn></mfrac></math> se simplifie en divisant par <math><mn>4</mn></math>, soit <math><mfrac><mn>1</mn><mn>5</mn></mfrac></math>."
   },
   {
     "id": "maths-3e-automatismes-0065",
@@ -708,7 +710,7 @@
       "<math><mfrac><mn>3</mn><mn>5</mn></mfrac></math>",
       "<math><mfrac><mn>5</mn><mn>3</mn></mfrac></math>"
     ],
-    "comment": "Il y a 8 - 3 = 5 secteurs non rouges sur 8, soit une probabilité de 5/8."
+    "comment": "Il y a <math><mn>8</mn><mo>−</mo><mn>3</mn><mo>=</mo><mn>5</mn></math> secteurs non rouges sur <math><mn>8</mn></math>, soit une probabilité de <math><mfrac><mn>5</mn><mn>8</mn></mfrac></math>."
   },
   {
     "id": "maths-3e-automatismes-0066",
@@ -719,7 +721,7 @@
       "<math><msup><mi>a</mi><mn>2</mn></msup><mo>-</mo><mn>2</mn><mi>a</mi><mi>b</mi><mo>+</mo><msup><mi>b</mi><mn>2</mn></msup></math>",
       "<math><msup><mi>a</mi><mn>2</mn></msup><mo>+</mo><mi>a</mi><mi>b</mi><mo>+</mo><msup><mi>b</mi><mn>2</mn></msup></math>"
     ],
-    "comment": "(a + b)² = (a + b)(a + b) = a² + 2ab + b² (on n'oublie pas le double produit 2ab)."
+    "comment": "<math><msup><mrow><mo>(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo>)</mo></mrow><mn>2</mn></msup><mo>=</mo><mo>(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo>)</mo><mo>(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo>)</mo><mo>=</mo><msup><mi>a</mi><mn>2</mn></msup><mo>+</mo><mn>2</mn><mi>a</mi><mi>b</mi><mo>+</mo><msup><mi>b</mi><mn>2</mn></msup></math> (on n'oublie pas le double produit <math><mn>2</mn><mi>a</mi><mi>b</mi></math>)."
   },
   {
     "id": "maths-3e-automatismes-0067",
@@ -730,7 +732,7 @@
       "<math><mn>8</mn></math>",
       "<math><mn>4</mn></math>"
     ],
-    "comment": "Les diviseurs communs de 24 et 36 sont 1, 2, 3, 4, 6 et 12 : le plus grand est 12."
+    "comment": "Les diviseurs communs de <math><mn>24</mn></math> et <math><mn>36</mn></math> sont <math><mn>1</mn></math>, <math><mn>2</mn></math>, <math><mn>3</mn></math>, <math><mn>4</mn></math>, <math><mn>6</mn></math> et <math><mn>12</mn></math> : le plus grand est <math><mn>12</mn></math>."
   },
   {
     "id": "maths-3e-automatismes-0068",
@@ -741,7 +743,7 @@
       "<math><mn>11</mn></math>",
       "<math><mn>16</mn></math>"
     ],
-    "comment": "12 × 12 = 144, donc √144 = 12."
+    "comment": "<math><mn>12</mn><mo>×</mo><mn>12</mn><mo>=</mo><mn>144</mn></math>, donc <math><msqrt><mn>144</mn></msqrt><mo>=</mo><mn>12</mn></math>."
   },
   {
     "id": "maths-3e-automatismes-0069",
@@ -763,7 +765,7 @@
       "<math><mfrac><mtext>côté opposé</mtext><mtext>côté adjacent</mtext></mfrac></math>",
       "<math><mfrac><mtext>hypoténuse</mtext><mtext>côté adjacent</mtext></mfrac></math>"
     ],
-    "comment": "Moyen mnémotechnique « CAH » : Cosinus = Adjacent / Hypoténuse."
+    "comment": "Moyen mnémotechnique « CAH » : <math><mtext>Cosinus</mtext><mo>=</mo><mfrac><mtext>Adjacent</mtext><mtext>Hypoténuse</mtext></mfrac></math>."
   },
   {
     "id": "maths-3e-automatismes-0071",
@@ -774,7 +776,7 @@
       "<math><mn>13</mn></math>",
       "<math><mn>10</mn></math>"
     ],
-    "comment": "9 est divisible par 3 et 10 est pair (divisible par 2) : le nombre premier suivant après 7 est 11."
+    "comment": "<math><mn>9</mn></math> est divisible par <math><mn>3</mn></math> et <math><mn>10</mn></math> est pair (divisible par <math><mn>2</mn></math>) : le nombre premier suivant après <math><mn>7</mn></math> est <math><mn>11</mn></math>."
   },
   {
     "id": "maths-3e-automatismes-0072",
@@ -785,7 +787,7 @@
       "<math><msup><mi>x</mi><mn>2</mn></msup><mo>-</mo><mn>6</mn><mi>x</mi><mo>+</mo><mn>9</mn></math>",
       "<math><msup><mi>x</mi><mn>2</mn></msup><mo>-</mo><mn>3</mn><mi>x</mi><mo>-</mo><mn>9</mn></math>"
     ],
-    "comment": "Identité remarquable (a - b)(a + b) = a² - b², ici x² - 3² = x² - 9."
+    "comment": "Identité remarquable <math><mo>(</mo><mi>a</mi><mo>−</mo><mi>b</mi><mo>)</mo><mo>(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo>)</mo><mo>=</mo><msup><mi>a</mi><mn>2</mn></msup><mo>−</mo><msup><mi>b</mi><mn>2</mn></msup></math>, ici <math><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><msup><mn>3</mn><mn>2</mn></msup><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>9</mn></math>."
   },
   {
     "id": "maths-3e-automatismes-0073",
@@ -796,7 +798,7 @@
       "Une fraction primaire",
       "Une fraction unitaire"
     ],
-    "comment": "Elle est irréductible lorsque le numérateur et le dénominateur n'ont plus de diviseur commun autre que 1."
+    "comment": "Elle est irréductible lorsque le numérateur et le dénominateur n'ont plus de diviseur commun autre que <math><mn>1</mn></math>."
   },
   {
     "id": "maths-3e-automatismes-0074",
@@ -807,7 +809,7 @@
       "<math><mn>9</mn></math>",
       "<math><mn>16</mn></math>"
     ],
-    "comment": "2³ signifie 2 × 2 × 2, ce qui vaut 8 (et non 2 × 3)."
+    "comment": "<math><msup><mn>2</mn><mn>3</mn></msup></math> signifie <math><mn>2</mn><mo>×</mo><mn>2</mn><mo>×</mo><mn>2</mn></math>, ce qui vaut <math><mn>8</mn></math> (et non <math><mn>2</mn><mo>×</mo><mn>3</mn></math>)."
   },
   {
     "id": "maths-3e-automatismes-0075",
@@ -818,7 +820,7 @@
       "<math><mfrac><mn>1</mn><mn>3</mn></mfrac><mi>π</mi><msup><mi>r</mi><mn>2</mn></msup><mi>h</mi></math>",
       "<math><mi>π</mi><msup><mi>r</mi><mn>2</mn></msup><mi>h</mi></math>"
     ],
-    "comment": "Le volume d'une boule de rayon r est donné par 4/3 × π × r³ (4πr² est l'aire de la sphère)."
+    "comment": "Le volume d'une boule de rayon <math><mi>r</mi></math> est donné par <math><mfrac><mn>4</mn><mn>3</mn></mfrac><mi>π</mi><msup><mi>r</mi><mn>3</mn></msup></math> (<math><mn>4</mn><mi>π</mi><msup><mi>r</mi><mn>2</mn></msup></math> est l'aire de la sphère)."
   },
   {
     "id": "maths-3e-automatismes-0076",
@@ -829,18 +831,18 @@
       "<math><mn>4</mn></math>",
       "<math><mn>7</mn></math>"
     ],
-    "comment": "On soustrait 4 : 2x = 6, puis on divise par 2 : x = 6 / 2 = 3."
+    "comment": "On soustrait <math><mn>4</mn></math> : <math><mn>2</mn><mi>x</mi><mo>=</mo><mn>6</mn></math>, puis on divise par <math><mn>2</mn></math> : <math><mi>x</mi><mo>=</mo><mfrac><mn>6</mn><mn>2</mn></mfrac><mo>=</mo><mn>3</mn></math>."
   },
   {
     "id": "maths-3e-automatismes-0077",
-    "question": "Quelle est l'écriture scientifique de <math><mn>450\u00a0000</mn></math>\u00a0?",
+    "question": "Quelle est l'écriture scientifique de <math><mn>450 000</mn></math>\u00a0?",
     "right": "<math><mn>4,5</mn><mo>×</mo><msup><mn>10</mn><mn>5</mn></msup></math>",
     "wrong": [
       "<math><mn>45</mn><mo>×</mo><msup><mn>10</mn><mn>4</mn></msup></math>",
       "<math><mn>4,5</mn><mo>×</mo><msup><mn>10</mn><mn>4</mn></msup></math>",
       "<math><mn>0,45</mn><mo>×</mo><msup><mn>10</mn><mn>6</mn></msup></math>"
     ],
-    "comment": "Le nombre décimal doit être compris entre 1 (inclus) et 10 (exclus) : 4,5 × 10⁵."
+    "comment": "Le nombre décimal doit être compris entre <math><mn>1</mn></math> (inclus) et <math><mn>10</mn></math> (exclus) : <math><mn>4,5</mn><mo>×</mo><msup><mn>10</mn><mn>5</mn></msup></math>."
   },
   {
     "id": "maths-3e-automatismes-0078",
@@ -851,7 +853,7 @@
       "<math><mo>-</mo><mn>0,02</mn></math>",
       "<math><mn>0,1</mn></math>"
     ],
-    "comment": "10⁻² = 1 / 10² = 1 / 100 = 0,01. Un exposant négatif ne rend pas le résultat négatif."
+    "comment": "<math><msup><mn>10</mn><mrow><mo>−</mo><mn>2</mn></mrow></msup><mo>=</mo><mfrac><mn>1</mn><msup><mn>10</mn><mn>2</mn></msup></mfrac><mo>=</mo><mfrac><mn>1</mn><mn>100</mn></mfrac><mo>=</mo><mn>0,01</mn></math>. Un exposant négatif ne rend pas le résultat négatif."
   },
   {
     "id": "maths-3e-automatismes-0079",
@@ -862,13 +864,17 @@
       "<math><mn>7</mn></math>",
       "<math><mo>-</mo><mn>7</mn></math>"
     ],
-    "comment": "Le produit de deux nombres négatifs est positif : (-3) × (-4) = +12."
+    "comment": "Le produit de deux nombres négatifs est positif : <math><mo>(</mo><mo>−</mo><mn>3</mn><mo>)</mo><mo>×</mo><mo>(</mo><mo>−</mo><mn>4</mn><mo>)</mo><mo>=</mo><mo>+</mo><mn>12</mn></math>."
   },
   {
     "id": "maths-3e-automatismes-0080",
     "question": "Dans une configuration de Thalès, que permettent de comparer les rapports de longueurs\u00a0?",
     "right": "Des droites parallèles",
-    "wrong": ["Des angles droits", "Des aires de triangles", "Des périmètres"],
+    "wrong": [
+      "Des angles droits",
+      "Des aires de triangles",
+      "Des périmètres"
+    ],
     "comment": "Le théorème de Thalès sert à calculer des longueurs avec des droites parallèles, et sa réciproque à prouver qu'elles le sont."
   },
   {
@@ -880,7 +886,7 @@
       "<math><mi>π</mi><mi>r</mi></math>",
       "<math><mn>4</mn><mi>π</mi><msup><mi>r</mi><mn>2</mn></msup></math>"
     ],
-    "comment": "L'aire d'un disque de rayon r vaut π × r² (2πr correspond au périmètre du cercle)."
+    "comment": "L'aire d'un disque de rayon <math><mi>r</mi></math> vaut <math><mi>π</mi><msup><mi>r</mi><mn>2</mn></msup></math> (<math><mn>2</mn><mi>π</mi><mi>r</mi></math> correspond au périmètre du cercle)."
   },
   {
     "id": "maths-3e-automatismes-0082",
@@ -891,7 +897,7 @@
       "<math><mn>3</mn></math>",
       "<math><mo>-</mo><mn>5</mn></math>"
     ],
-    "comment": "Dans f(x) = ax + b, le coefficient directeur est a = -3 (et l'ordonnée à l'origine est b = 5)."
+    "comment": "Dans <math><mi>f</mi><mo>(</mo><mi>x</mi><mo>)</mo><mo>=</mo><mi>a</mi><mi>x</mi><mo>+</mo><mi>b</mi></math>, le coefficient directeur est <math><mi>a</mi><mo>=</mo><mo>−</mo><mn>3</mn></math> (et l'ordonnée à l'origine est <math><mi>b</mi><mo>=</mo><mn>5</mn></math>)."
   },
   {
     "id": "maths-3e-automatismes-0083",
@@ -902,7 +908,7 @@
       "<math><mn>1</mn></math>",
       "<math><mi>x</mi></math>"
     ],
-    "comment": "Une fonction linéaire s'écrit g(x) = ax + 0 : sa droite passe par l'origine du repère, donc l'ordonnée à l'origine vaut 0."
+    "comment": "Une fonction linéaire s'écrit <math><mi>g</mi><mo>(</mo><mi>x</mi><mo>)</mo><mo>=</mo><mi>a</mi><mi>x</mi><mo>+</mo><mn>0</mn></math> : sa droite passe par l'origine du repère, donc l'ordonnée à l'origine vaut <math><mn>0</mn></math>."
   },
   {
     "id": "maths-3e-automatismes-0084",
@@ -913,7 +919,7 @@
       "<math><mn>6</mn></math>",
       "<math><mn>27</mn></math>"
     ],
-    "comment": "Pour un agrandissement de rapport k, les aires sont multipliées par k² : ici 3² = 9."
+    "comment": "Pour un agrandissement de rapport <math><mi>k</mi></math>, les aires sont multipliées par <math><msup><mi>k</mi><mn>2</mn></msup></math> : ici <math><msup><mn>3</mn><mn>2</mn></msup><mo>=</mo><mn>9</mn></math>."
   },
   {
     "id": "maths-3e-automatismes-0085",
@@ -924,7 +930,7 @@
       "<math><mn>2</mn></math>",
       "<math><mn>16</mn></math>"
     ],
-    "comment": "Pour un rapport k, les volumes sont multipliés par k³ (ou divisés par k³ en réduction) : ici 2³ = 8."
+    "comment": "Pour un rapport <math><mi>k</mi></math>, les volumes sont multipliés par <math><msup><mi>k</mi><mn>3</mn></msup></math> (ou divisés par <math><msup><mi>k</mi><mn>3</mn></msup></math> en réduction) : ici <math><msup><mn>2</mn><mn>3</mn></msup><mo>=</mo><mn>8</mn></math>."
   },
   {
     "id": "maths-3e-automatismes-0086",
@@ -935,7 +941,7 @@
       "<math><msup><mrow><mo>(</mo><mi>x</mi><mo>-</mo><mn>3</mn><mo>)</mo></mrow><mn>2</mn></msup></math>",
       "<math><mrow><mo>(</mo><mi>x</mi><mo>+</mo><mn>3</mn><mo>)</mo></mrow><mrow><mo>(</mo><mi>x</mi><mo>-</mo><mn>3</mn><mo>)</mo></mrow></math>"
     ],
-    "comment": "On reconnaît a² + 2ab + b² avec a = x et b = 3, ce qui donne (a + b)² = (x + 3)²."
+    "comment": "On reconnaît <math><msup><mi>a</mi><mn>2</mn></msup><mo>+</mo><mn>2</mn><mi>a</mi><mi>b</mi><mo>+</mo><msup><mi>b</mi><mn>2</mn></msup></math> avec <math><mi>a</mi><mo>=</mo><mi>x</mi></math> et <math><mi>b</mi><mo>=</mo><mn>3</mn></math>, ce qui donne <math><msup><mrow><mo>(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo>)</mo></mrow><mn>2</mn></msup><mo>=</mo><msup><mrow><mo>(</mo><mi>x</mi><mo>+</mo><mn>3</mn><mo>)</mo></mrow><mn>2</mn></msup></math>."
   },
   {
     "id": "maths-3e-automatismes-0087",
@@ -946,7 +952,7 @@
       "<math><mn>5</mn></math>",
       "<math><mn>50</mn></math>"
     ],
-    "comment": "Par convention, pour tout nombre a non nul, a⁰ = 1."
+    "comment": "Par convention, pour tout nombre <math><mi>a</mi></math> non nul, <math><msup><mi>a</mi><mn>0</mn></msup><mo>=</mo><mn>1</mn></math>."
   },
   {
     "id": "maths-3e-automatismes-0088",
@@ -957,7 +963,7 @@
       "<math><mn>8</mn></math>",
       "<math><mn>3</mn></math>"
     ],
-    "comment": "Un tétraèdre est une pyramide à base triangulaire : il possède 4 faces triangulaires."
+    "comment": "Un tétraèdre est une pyramide à base triangulaire : il possède <math><mn>4</mn></math> faces triangulaires."
   },
   {
     "id": "maths-3e-automatismes-0089",
@@ -968,29 +974,29 @@
       "Une fonction constante",
       "Une fonction carrée"
     ],
-    "comment": "Une fonction de la forme f(x) = ax modélise une situation de proportionnalité : c'est une fonction linéaire."
+    "comment": "Une fonction de la forme <math><mi>f</mi><mo>(</mo><mi>x</mi><mo>)</mo><mo>=</mo><mi>a</mi><mi>x</mi></math> modélise une situation de proportionnalité : c'est une fonction linéaire."
   },
   {
     "id": "maths-3e-automatismes-0090",
-    "question": "Quelle est la médiane d'une série statistique ordonnée <math><mn>2</mn><mo>\u00a0;</mo><mn>4</mn><mo>\u00a0;</mo><mn>6</mn><mo>\u00a0;</mo><mn>8</mn><mo>\u00a0;</mo><mn>10</mn></math>\u00a0?",
+    "question": "Quelle est la médiane d'une série statistique ordonnée <math><mn>2</mn><mo> ;</mo><mn>4</mn><mo> ;</mo><mn>6</mn><mo> ;</mo><mn>8</mn><mo> ;</mo><mn>10</mn></math>\u00a0?",
     "right": "<math><mn>6</mn></math>",
     "wrong": [
       "<math><mn>5</mn></math>",
       "<math><mn>8</mn></math>",
       "<math><mn>4</mn></math>"
     ],
-    "comment": "La série compte 5 valeurs rangées dans l'ordre croissant : la valeur du milieu (3e position) est 6."
+    "comment": "La série compte <math><mn>5</mn></math> valeurs rangées dans l'ordre croissant : la valeur du milieu (<math><mn>3</mn></math>e position) est <math><mn>6</mn></math>."
   },
   {
     "id": "maths-3e-automatismes-0091",
-    "question": "Quelle est l'étendue de la série statistique <math><mn>3</mn><mo>\u00a0;</mo><mn>7</mn><mo>\u00a0;</mo><mn>12</mn><mo>\u00a0;</mo><mn>19</mn><mo>\u00a0;</mo><mn>25</mn></math>\u00a0?",
+    "question": "Quelle est l'étendue de la série statistique <math><mn>3</mn><mo> ;</mo><mn>7</mn><mo> ;</mo><mn>12</mn><mo> ;</mo><mn>19</mn><mo> ;</mo><mn>25</mn></math>\u00a0?",
     "right": "<math><mn>22</mn></math>",
     "wrong": [
       "<math><mn>19</mn></math>",
       "<math><mn>25</mn></math>",
       "<math><mn>14</mn></math>"
     ],
-    "comment": "L'étendue est la différence entre la plus grande et la plus petite valeur : 25 - 3 = 22."
+    "comment": "L'étendue est la différence entre la plus grande et la plus petite valeur : <math><mn>25</mn><mo>−</mo><mn>3</mn><mo>=</mo><mn>22</mn></math>."
   },
   {
     "id": "maths-3e-automatismes-0092",
@@ -1001,18 +1007,18 @@
       "<math><mfrac><mtext>côté opposé</mtext><mtext>côté adjacent</mtext></mfrac></math>",
       "<math><mfrac><mtext>hypoténuse</mtext><mtext>côté opposé</mtext></mfrac></math>"
     ],
-    "comment": "Moyen mnémotechnique SOH : Sinus = Opposé / Hypoténuse."
+    "comment": "Moyen mnémotechnique SOH : <math><mtext>Sinus</mtext><mo>=</mo><mfrac><mtext>Opposé</mtext><mtext>Hypoténuse</mtext></mfrac></math>."
   },
   {
     "id": "maths-3e-automatismes-0093",
     "question": "Quelle est la somme des mesures des trois angles d'un triangle dans le plan\u00a0?",
-    "right": "<math><mn>180</mn><mtext>\u00a0</mtext><mo>°</mo></math>",
+    "right": "<math><mn>180</mn><mtext> </mtext><mo>°</mo></math>",
     "wrong": [
-      "<math><mn>90</mn><mtext>\u00a0</mtext><mo>°</mo></math>",
-      "<math><mn>360</mn><mtext>\u00a0</mtext><mo>°</mo></math>",
-      "<math><mn>270</mn><mtext>\u00a0</mtext><mo>°</mo></math>"
+      "<math><mn>90</mn><mtext> </mtext><mo>°</mo></math>",
+      "<math><mn>360</mn><mtext> </mtext><mo>°</mo></math>",
+      "<math><mn>270</mn><mtext> </mtext><mo>°</mo></math>"
     ],
-    "comment": "Dans tout triangle du plan, la somme des trois angles est toujours égale à 180°."
+    "comment": "Dans tout triangle du plan, la somme des trois angles est toujours égale à <math><mn>180</mn><mo>°</mo></math>."
   },
   {
     "id": "maths-3e-automatismes-0094",
@@ -1023,7 +1029,7 @@
       "<math><mn>25</mn><msqrt><mn>2</mn></msqrt></math>",
       "<math><mn>10</mn><msqrt><mn>5</mn></msqrt></math>"
     ],
-    "comment": "√50 = √(25 × 2) = √25 × √2 = 5√2."
+    "comment": "<math><msqrt><mn>50</mn></msqrt><mo>=</mo><msqrt><mn>25</mn><mo>×</mo><mn>2</mn></msqrt><mo>=</mo><msqrt><mn>25</mn></msqrt><mo>×</mo><msqrt><mn>2</mn></msqrt><mo>=</mo><mn>5</mn><msqrt><mn>2</mn></msqrt></math>."
   },
   {
     "id": "maths-3e-automatismes-0095",
@@ -1034,7 +1040,7 @@
       "<math><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>4</mn><mi>x</mi><mo>+</mo><mn>1</mn></math>",
       "<math><mn>4</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>1</mn></math>"
     ],
-    "comment": "(2x + 1)² = (2x)² + 2×2x×1 + 1² = 4x² + 4x + 1 (sans oublier le double produit)."
+    "comment": "<math><msup><mrow><mo>(</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>1</mn><mo>)</mo></mrow><mn>2</mn></msup><mo>=</mo><msup><mrow><mo>(</mo><mn>2</mn><mi>x</mi><mo>)</mo></mrow><mn>2</mn></msup><mo>+</mo><mn>2</mn><mo>×</mo><mn>2</mn><mi>x</mi><mo>×</mo><mn>1</mn><mo>+</mo><msup><mn>1</mn><mn>2</mn></msup><mo>=</mo><mn>4</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>4</mn><mi>x</mi><mo>+</mo><mn>1</mn></math> (sans oublier le double produit)."
   },
   {
     "id": "maths-3e-automatismes-0096",
@@ -1045,7 +1051,7 @@
       "<math><mn>5</mn></math>",
       "<math><mn>3</mn></math>"
     ],
-    "comment": "Les diviseurs positifs de 12 sont 1, 2, 3, 4, 6 et 12, soit 6 diviseurs au total."
+    "comment": "Les diviseurs positifs de <math><mn>12</mn></math> sont <math><mn>1</mn></math>, <math><mn>2</mn></math>, <math><mn>3</mn></math>, <math><mn>4</mn></math>, <math><mn>6</mn></math> et <math><mn>12</mn></math>, soit <math><mn>6</mn></math> diviseurs au total."
   },
   {
     "id": "maths-3e-automatismes-0097",
@@ -1056,7 +1062,7 @@
       "<math><mfrac><mn>13</mn><mn>52</mn></mfrac></math>",
       "<math><mfrac><mn>1</mn><mn>4</mn></mfrac></math>"
     ],
-    "comment": "Il y a 4 rois parmi les 52 cartes, d'où la probabilité 4/52 (qui se simplifie en 1/13)."
+    "comment": "Il y a <math><mn>4</mn></math> rois parmi les <math><mn>52</mn></math> cartes, d'où la probabilité <math><mfrac><mn>4</mn><mn>52</mn></mfrac></math> (qui se simplifie en <math><mfrac><mn>1</mn><mn>13</mn></mfrac></math>)."
   },
   {
     "id": "maths-3e-automatismes-0098",
@@ -1067,7 +1073,7 @@
       "<math><mfrac><mn>4</mn><mn>3</mn></mfrac><mi>π</mi><msup><mi>r</mi><mn>3</mn></msup></math>",
       "<math><mi>π</mi><mi>r</mi><mi>h</mi></math>"
     ],
-    "comment": "Le volume d'un cône vaut le tiers de celui du cylindre de même base et hauteur : 1/3 × πr² × h."
+    "comment": "Le volume d'un cône vaut le tiers de celui du cylindre de même base et hauteur : <math><mfrac><mn>1</mn><mn>3</mn></mfrac><mi>π</mi><msup><mi>r</mi><mn>2</mn></msup><mi>h</mi></math>."
   },
   {
     "id": "maths-3e-automatismes-0099",
@@ -1089,7 +1095,7 @@
       "<math><mfrac><mn>2</mn><mn>6</mn></mfrac></math>",
       "<math><mfrac><mn>1</mn><mn>9</mn></mfrac></math>"
     ],
-    "comment": "On met au même dénominateur 6 : 2/6 + 1/6 = 3/6 = 1/2."
+    "comment": "On met au même dénominateur <math><mn>6</mn></math> : <math><mfrac><mn>2</mn><mn>6</mn></mfrac><mo>+</mo><mfrac><mn>1</mn><mn>6</mn></mfrac><mo>=</mo><mfrac><mn>3</mn><mn>6</mn></mfrac><mo>=</mo><mfrac><mn>1</mn><mn>2</mn></mfrac></math>."
   },
   {
     "id": "maths-3e-automatismes-0101",
@@ -1100,7 +1106,7 @@
       "<math><mfrac><mtext>côté opposé</mtext><mtext>hypoténuse</mtext></mfrac></math>",
       "<math><mfrac><mtext>hypoténuse</mtext><mtext>côté adjacent</mtext></mfrac></math>"
     ],
-    "comment": "Moyen mnémotechnique TOA : Tangente = Opposé / Adjacent."
+    "comment": "Moyen mnémotechnique TOA : <math><mtext>Tangente</mtext><mo>=</mo><mfrac><mtext>Opposé</mtext><mtext>Adjacent</mtext></mfrac></math>."
   },
   {
     "id": "maths-3e-automatismes-0102",
@@ -1111,7 +1117,7 @@
       "<math><mn>2</mn></math>",
       "<math><mn>18</mn></math>"
     ],
-    "comment": "Multiples de 4 : 4, 8, 12... ; multiples de 6 : 6, 12... Le plus petit commun non nul est 12."
+    "comment": "Multiples de <math><mn>4</mn></math> : <math><mn>4</mn><mo>,</mo><mn>8</mn><mo>,</mo><mn>12</mn><mo>…</mo></math> ; multiples de <math><mn>6</mn></math> : <math><mn>6</mn><mo>,</mo><mn>12</mn><mo>…</mo></math> Le plus petit commun non nul est <math><mn>12</mn></math>."
   },
   {
     "id": "maths-3e-automatismes-0103",
@@ -1122,13 +1128,17 @@
       "<math><mn>10</mn></math>",
       "<math><mn>24</mn></math>"
     ],
-    "comment": "La multiplication est prioritaire sur l'addition : 3 + (4 × 2) = 3 + 8 = 11."
+    "comment": "La multiplication est prioritaire sur l'addition : <math><mn>3</mn><mo>+</mo><mo>(</mo><mn>4</mn><mo>×</mo><mn>2</mn><mo>)</mo><mo>=</mo><mn>3</mn><mo>+</mo><mn>8</mn><mo>=</mo><mn>11</mn></math>."
   },
   {
     "id": "maths-3e-automatismes-0104",
     "question": "Comment appelle-t-on une transformation géométrique qui fait tourner une figure autour d'un point\u00a0?",
     "right": "Une rotation",
-    "wrong": ["Une translation", "Une symétrie axiale", "Une homothétie"],
+    "wrong": [
+      "Une translation",
+      "Une symétrie axiale",
+      "Une homothétie"
+    ],
     "comment": "Une rotation est définie par un centre, un angle et un sens de rotation."
   },
   {
@@ -1140,7 +1150,7 @@
       "<math><mn>12</mn></math>",
       "<math><mn>4</mn></math>"
     ],
-    "comment": "Un cube a 8 sommets (4 sur la face du haut et 4 sur la face du bas), 6 faces et 12 arêtes."
+    "comment": "Un cube a <math><mn>8</mn></math> sommets (<math><mn>4</mn></math> sur la face du haut et <math><mn>4</mn></math> sur la face du bas), <math><mn>6</mn></math> faces et <math><mn>12</mn></math> arêtes."
   },
   {
     "id": "maths-3e-automatismes-0106",
@@ -1151,7 +1161,7 @@
       "<math><mn>25</mn></math>",
       "<math><mn>12</mn></math>"
     ],
-    "comment": "√9 = 3 et √16 = 4, donc 3 + 4 = 7 (on n'additionne pas ce qui est sous les racines)."
+    "comment": "<math><msqrt><mn>9</mn></msqrt><mo>=</mo><mn>3</mn></math> et <math><msqrt><mn>16</mn></msqrt><mo>=</mo><mn>4</mn></math>, donc <math><mn>3</mn><mo>+</mo><mn>4</mn><mo>=</mo><mn>7</mn></math> (on n'additionne pas ce qui est sous les racines)."
   },
   {
     "id": "maths-3e-automatismes-0107",
@@ -1162,7 +1172,7 @@
       "<math><mfrac><mn>1</mn><mn>5</mn></mfrac></math>",
       "<math><mo>-</mo><mn>5</mn></math>"
     ],
-    "comment": "L'opposé d'un nombre s'obtient en changeant son signe : l'opposé de -5 est +5 (leur somme vaut 0)."
+    "comment": "L'opposé d'un nombre s'obtient en changeant son signe : l'opposé de <math><mo>−</mo><mn>5</mn></math> est <math><mo>+</mo><mn>5</mn></math> (leur somme vaut <math><mn>0</mn></math>)."
   },
   {
     "id": "maths-3e-automatismes-0108",
@@ -1173,18 +1183,18 @@
       "<math><mo>-</mo><mfrac><mn>1</mn><mn>4</mn></mfrac></math>",
       "<math><mn>4</mn></math>"
     ],
-    "comment": "L'inverse de 4 est 1/4 car 4 × (1/4) = 1 (à ne pas confondre avec l'opposé -4)."
+    "comment": "L'inverse de <math><mn>4</mn></math> est <math><mfrac><mn>1</mn><mn>4</mn></mfrac></math> car <math><mn>4</mn><mo>×</mo><mfrac><mn>1</mn><mn>4</mn></mfrac><mo>=</mo><mn>1</mn></math> (à ne pas confondre avec l'opposé <math><mo>−</mo><mn>4</mn></math>)."
   },
   {
     "id": "maths-3e-automatismes-0109",
-    "question": "Quelle est la moyenne de la série de notes\u00a0: <math><mn>10</mn><mo>\u00a0;</mo><mn>12</mn><mo>\u00a0;</mo><mn>14</mn></math>\u00a0?",
+    "question": "Quelle est la moyenne de la série de notes : <math><mn>10</mn><mo> ;</mo><mn>12</mn><mo> ;</mo><mn>14</mn></math>\u00a0?",
     "right": "<math><mn>12</mn></math>",
     "wrong": [
       "<math><mn>11</mn></math>",
       "<math><mn>13</mn></math>",
       "<math><mn>10</mn></math>"
     ],
-    "comment": "(10 + 12 + 14) / 3 = 36 / 3 = 12."
+    "comment": "<math><mfrac><mrow><mn>10</mn><mo>+</mo><mn>12</mn><mo>+</mo><mn>14</mn></mrow><mn>3</mn></mfrac><mo>=</mo><mfrac><mn>36</mn><mn>3</mn></mfrac><mo>=</mo><mn>12</mn></math>."
   },
   {
     "id": "maths-3e-automatismes-0110",
@@ -1195,7 +1205,7 @@
       "<math><msup><mn>10</mn><mn>1</mn></msup></math>",
       "<math><msup><mn>10</mn><mn>34</mn></msup></math>"
     ],
-    "comment": "On additionne les exposants lorsqu'on multiplie des puissances de même base : 10³⁺⁴ = 10⁷."
+    "comment": "On additionne les exposants lorsqu'on multiplie des puissances de même base : <math><msup><mn>10</mn><mrow><mn>3</mn><mo>+</mo><mn>4</mn></mrow></msup><mo>=</mo><msup><mn>10</mn><mn>7</mn></msup></math>."
   },
   {
     "id": "maths-3e-automatismes-0111",
@@ -1206,7 +1216,7 @@
       "<math><mfrac><mn>1</mn><mn>6</mn></mfrac></math>",
       "<math><mfrac><mn>2</mn><mn>3</mn></mfrac></math>"
     ],
-    "comment": "Il y a 3 issues paires (2, 4, 6) sur 6 issues équiprobables : 3/6 = 1/2."
+    "comment": "Il y a <math><mn>3</mn></math> issues paires (<math><mn>2</mn><mo>,</mo><mn>4</mn><mo>,</mo><mn>6</mn></math>) sur <math><mn>6</mn></math> issues équiprobables : <math><mfrac><mn>3</mn><mn>6</mn></mfrac><mo>=</mo><mfrac><mn>1</mn><mn>2</mn></mfrac></math>."
   },
   {
     "id": "maths-3e-automatismes-0112",
@@ -1217,7 +1227,7 @@
       "<math><mi>π</mi><mi>r</mi></math>",
       "<math><mn>4</mn><mi>π</mi><mi>r</mi></math>"
     ],
-    "comment": "Le périmètre d'un cercle de rayon r vaut 2 × π × r (ou π × diamètre)."
+    "comment": "Le périmètre d'un cercle de rayon <math><mi>r</mi></math> vaut <math><mn>2</mn><mi>π</mi><mi>r</mi></math> (ou <math><mi>π</mi><mo>×</mo><mtext>diamètre</mtext></math>)."
   },
   {
     "id": "maths-3e-automatismes-0113",
@@ -1228,7 +1238,7 @@
       "<math><mo>-</mo><mn>2</mn></math> et <math><mo>-</mo><mn>5</mn></math>",
       "<math><mn>2</mn></math> et <math><mn>5</mn></math>"
     ],
-    "comment": "Un produit est nul si l'un des facteurs est nul : x - 2 = 0 donne x = 2, et x + 5 = 0 donne x = -5."
+    "comment": "Un produit est nul si l'un des facteurs est nul : <math><mi>x</mi><mo>−</mo><mn>2</mn><mo>=</mo><mn>0</mn></math> donne <math><mi>x</mi><mo>=</mo><mn>2</mn></math>, et <math><mi>x</mi><mo>+</mo><mn>5</mn><mo>=</mo><mn>0</mn></math> donne <math><mi>x</mi><mo>=</mo><mo>−</mo><mn>5</mn></math>."
   },
   {
     "id": "maths-3e-automatismes-0114",
@@ -1239,7 +1249,7 @@
       "<math><msup><mi>a</mi><mn>2</mn></msup><mo>+</mo><mn>2</mn><mi>a</mi><mi>b</mi><mo>+</mo><msup><mi>b</mi><mn>2</mn></msup></math>",
       "<math><msup><mi>a</mi><mn>2</mn></msup><mo>-</mo><mi>a</mi><mi>b</mi><mo>+</mo><msup><mi>b</mi><mn>2</mn></msup></math>"
     ],
-    "comment": "(a - b)² = a² - 2ab + b² : le double produit est négatif et le dernier terme (+b²) est positif."
+    "comment": "<math><msup><mrow><mo>(</mo><mi>a</mi><mo>−</mo><mi>b</mi><mo>)</mo></mrow><mn>2</mn></msup><mo>=</mo><msup><mi>a</mi><mn>2</mn></msup><mo>−</mo><mn>2</mn><mi>a</mi><mi>b</mi><mo>+</mo><msup><mi>b</mi><mn>2</mn></msup></math> : le double produit est négatif et le dernier terme (<math><mo>+</mo><msup><mi>b</mi><mn>2</mn></msup></math>) est positif."
   },
   {
     "id": "maths-3e-automatismes-0115",
@@ -1250,7 +1260,7 @@
       "<math><msup><mi>a</mi><mn>2</mn></msup><mo>-</mo><mn>2</mn><mi>a</mi><mi>b</mi><mo>+</mo><msup><mi>b</mi><mn>2</mn></msup></math>",
       "<math><msup><mi>a</mi><mn>2</mn></msup><mo>+</mo><mn>2</mn><mi>a</mi><mi>b</mi><mo>+</mo><msup><mi>b</mi><mn>2</mn></msup></math>"
     ],
-    "comment": "(a + b)(a - b) = a² - b² : les termes en ab s'annulent."
+    "comment": "<math><mo>(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo>)</mo><mo>(</mo><mi>a</mi><mo>−</mo><mi>b</mi><mo>)</mo><mo>=</mo><msup><mi>a</mi><mn>2</mn></msup><mo>−</mo><msup><mi>b</mi><mn>2</mn></msup></math> : les termes en <math><mi>a</mi><mi>b</mi></math> s'annulent."
   },
   {
     "id": "maths-3e-automatismes-0116",
@@ -1261,7 +1271,7 @@
       "<math><mfrac><mn>1</mn><mn>6</mn></mfrac></math>",
       "<math><mfrac><mn>2</mn><mn>4</mn></mfrac></math>"
     ],
-    "comment": "1/2 = 2/4, donc 1/4 + 2/4 = 3/4."
+    "comment": "<math><mfrac><mn>1</mn><mn>2</mn></mfrac><mo>=</mo><mfrac><mn>2</mn><mn>4</mn></mfrac></math>, donc <math><mfrac><mn>1</mn><mn>4</mn></mfrac><mo>+</mo><mfrac><mn>2</mn><mn>4</mn></mfrac><mo>=</mo><mfrac><mn>3</mn><mn>4</mn></mfrac></math>."
   },
   {
     "id": "maths-3e-automatismes-0117",
@@ -1272,7 +1282,7 @@
       "<math><mfrac><mn>5</mn><mn>8</mn></mfrac></math>",
       "<math><mfrac><mn>5</mn><mn>15</mn></mfrac></math>"
     ],
-    "comment": "On simplifie par 3 avant ou après multiplication : (2 × 3)/(3 × 5) = 6/15 = 2/5."
+    "comment": "On simplifie par <math><mn>3</mn></math> avant ou après multiplication : <math><mfrac><mrow><mn>2</mn><mo>×</mo><mn>3</mn></mrow><mrow><mn>3</mn><mo>×</mo><mn>5</mn></mrow></mfrac><mo>=</mo><mfrac><mn>6</mn><mn>15</mn></mfrac><mo>=</mo><mfrac><mn>2</mn><mn>5</mn></mfrac></math>."
   },
   {
     "id": "maths-3e-automatismes-0118",
@@ -1283,7 +1293,7 @@
       "<math><mfrac><mn>4</mn><mn>5</mn></mfrac></math>",
       "<math><mfrac><mn>2</mn><mn>3</mn></mfrac></math>"
     ],
-    "comment": "Diviser par une fraction revient à multiplier par son inverse : (3/4) × (2/1) = 6/4 = 3/2."
+    "comment": "Diviser par une fraction revient à multiplier par son inverse : <math><mfrac><mn>3</mn><mn>4</mn></mfrac><mo>×</mo><mfrac><mn>2</mn><mn>1</mn></mfrac><mo>=</mo><mfrac><mn>6</mn><mn>4</mn></mfrac><mo>=</mo><mfrac><mn>3</mn><mn>2</mn></mfrac></math>."
   },
   {
     "id": "maths-3e-automatismes-0119",
@@ -1294,7 +1304,7 @@
       "<math><msup><mn>10</mn><mn>10</mn></msup></math>",
       "<math><msup><mn>10</mn><mrow><mo>-</mo><mn>3</mn></mrow></msup></math>"
     ],
-    "comment": "On soustrait les exposants lors d'un quotient de puissances de 10 : 10⁵⁻² = 10³."
+    "comment": "On soustrait les exposants lors d'un quotient de puissances de <math><mn>10</mn></math> : <math><msup><mn>10</mn><mrow><mn>5</mn><mo>−</mo><mn>2</mn></mrow></msup><mo>=</mo><msup><mn>10</mn><mn>3</mn></msup></math>."
   },
   {
     "id": "maths-3e-automatismes-0120",
@@ -1305,7 +1315,7 @@
       "<math><mn>3,7</mn><mo>×</mo><msup><mn>10</mn><mn>4</mn></msup></math>",
       "<math><mn>0,37</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>3</mn></mrow></msup></math>"
     ],
-    "comment": "On décale la virgule de 4 rangs vers la droite pour obtenir 3,7, d'où 3,7 × 10⁻⁴."
+    "comment": "On décale la virgule de <math><mn>4</mn></math> rangs vers la droite pour obtenir <math><mn>3,7</mn></math>, d'où <math><mn>3,7</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>−</mo><mn>4</mn></mrow></msup></math>."
   },
   {
     "id": "maths-3e-automatismes-0121",
@@ -1316,7 +1326,7 @@
       "<math><mn>144</mn></math>",
       "<math><mn>25</mn></math>"
     ],
-    "comment": "√(9 × 16) = √9 × √16 = 3 × 4 = 12 (ou √144 = 12)."
+    "comment": "<math><msqrt><mn>9</mn><mo>×</mo><mn>16</mn></msqrt><mo>=</mo><msqrt><mn>9</mn></msqrt><mo>×</mo><msqrt><mn>16</mn></msqrt><mo>=</mo><mn>3</mn><mo>×</mo><mn>4</mn><mo>=</mo><mn>12</mn></math> (ou <math><msqrt><mn>144</mn></msqrt><mo>=</mo><mn>12</mn></math>)."
   },
   {
     "id": "maths-3e-automatismes-0122",
@@ -1327,7 +1337,7 @@
       "<math><mn>3</mn><mi>x</mi><mo>+</mo><mn>12</mn></math>",
       "<math><mi>x</mi><mo>-</mo><mn>12</mn></math>"
     ],
-    "comment": "Simple distributivité : on multiplie chaque terme par 3, soit 3×x - 3×4 = 3x - 12."
+    "comment": "Simple distributivité : on multiplie chaque terme par <math><mn>3</mn></math>, soit <math><mn>3</mn><mi>x</mi><mo>−</mo><mn>3</mn><mo>×</mo><mn>4</mn><mo>=</mo><mn>3</mn><mi>x</mi><mo>−</mo><mn>12</mn></math>."
   },
   {
     "id": "maths-3e-automatismes-0123",
@@ -1338,7 +1348,7 @@
       "<math><mfrac><mn>3</mn><mn>2</mn></mfrac></math>",
       "<math><mfrac><mn>2</mn><mrow><mo>-</mo><mn>3</mn></mrow></mfrac></math>"
     ],
-    "comment": "L'opposé garde la même fraction mais change de signe : -(-2/3) = 2/3."
+    "comment": "L'opposé garde la même fraction mais change de signe : <math><mo>−</mo><mfenced><mrow><mo>−</mo><mfrac><mn>2</mn><mn>3</mn></mfrac></mrow></mfenced><mo>=</mo><mfrac><mn>2</mn><mn>3</mn></mfrac></math>."
   },
   {
     "id": "maths-3e-automatismes-0124",
@@ -1349,7 +1359,7 @@
       "<math><mn>1</mn></math>",
       "<math><mn>9</mn></math>"
     ],
-    "comment": "On ajoute 5 : 3x = 9, puis on divise par 3 : x = 9 / 3 = 3."
+    "comment": "On ajoute <math><mn>5</mn></math> : <math><mn>3</mn><mi>x</mi><mo>=</mo><mn>9</mn></math>, puis on divise par <math><mn>3</mn></math> : <math><mi>x</mi><mo>=</mo><mfrac><mn>9</mn><mn>3</mn></mfrac><mo>=</mo><mn>3</mn></math>."
   },
   {
     "id": "maths-3e-automatismes-0125",
@@ -1360,7 +1370,7 @@
       "<math><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>4</mn><mi>x</mi><mo>+</mo><mn>16</mn></math>",
       "<math><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>8</mn><mi>x</mi><mo>+</mo><mn>4</mn></math>"
     ],
-    "comment": "(x + 4)² = x² + 2×x×4 + 4² = x² + 8x + 16."
+    "comment": "<math><msup><mrow><mo>(</mo><mi>x</mi><mo>+</mo><mn>4</mn><mo>)</mo></mrow><mn>2</mn></msup><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>2</mn><mo>×</mo><mi>x</mi><mo>×</mo><mn>4</mn><mo>+</mo><msup><mn>4</mn><mn>2</mn></msup><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>8</mn><mi>x</mi><mo>+</mo><mn>16</mn></math>."
   },
   {
     "id": "maths-3e-automatismes-0126",
@@ -1371,7 +1381,7 @@
       "<math><mn>5</mn><mi>x</mi><mrow><mo>(</mo><mi>x</mi><mo>-</mo><mn>10</mn><mo>)</mo></mrow></math>",
       "<math><mi>x</mi><mrow><mo>(</mo><mn>5</mn><mi>x</mi><mo>-</mo><mn>2</mn><mo>)</mo></mrow></math>"
     ],
-    "comment": "Le facteur commun maximal est 5x : 5x×x - 5x×2 = 5x(x - 2)."
+    "comment": "Le facteur commun maximal est <math><mn>5</mn><mi>x</mi></math> : <math><mn>5</mn><mi>x</mi><mo>×</mo><mi>x</mi><mo>−</mo><mn>5</mn><mi>x</mi><mo>×</mo><mn>2</mn><mo>=</mo><mn>5</mn><mi>x</mi><mo>(</mo><mi>x</mi><mo>−</mo><mn>2</mn><mo>)</mo></math>."
   },
   {
     "id": "maths-3e-automatismes-0127",
@@ -1382,7 +1392,7 @@
       "<math><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>5</mn><mi>x</mi><mo>+</mo><mn>5</mn></math>",
       "<math><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>3</mn><mi>x</mi><mo>+</mo><mn>6</mn></math>"
     ],
-    "comment": "Double distributivité : x² + 3x + 2x + 6 = x² + 5x + 6."
+    "comment": "Double distributivité : <math><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>3</mn><mi>x</mi><mo>+</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>6</mn><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>5</mn><mi>x</mi><mo>+</mo><mn>6</mn></math>."
   },
   {
     "id": "maths-3e-automatismes-0128",
@@ -1393,7 +1403,7 @@
       "<math><mn>6</mn></math>",
       "<math><mn>14</mn></math>"
     ],
-    "comment": "On remplace x par 4 : f(4) = 3 × 4 - 2 = 12 - 2 = 10."
+    "comment": "On remplace <math><mi>x</mi></math> par <math><mn>4</mn></math> : <math><mi>f</mi><mo>(</mo><mn>4</mn><mo>)</mo><mo>=</mo><mn>3</mn><mo>×</mo><mn>4</mn><mo>−</mo><mn>2</mn><mo>=</mo><mn>12</mn><mo>−</mo><mn>2</mn><mo>=</mo><mn>10</mn></math>."
   },
   {
     "id": "maths-3e-automatismes-0129",
@@ -1404,7 +1414,7 @@
       "<math><mn>3</mn></math> et <math><mn>4</mn></math>",
       "<math><mo>-</mo><mn>3</mn></math> et <math><mo>-</mo><mn>4</mn></math>"
     ],
-    "comment": "x - 3 = 0 donne x = 3, et x + 4 = 0 donne x = -4."
+    "comment": "<math><mi>x</mi><mo>−</mo><mn>3</mn><mo>=</mo><mn>0</mn></math> donne <math><mi>x</mi><mo>=</mo><mn>3</mn></math>, et <math><mi>x</mi><mo>+</mo><mn>4</mn><mo>=</mo><mn>0</mn></math> donne <math><mi>x</mi><mo>=</mo><mo>−</mo><mn>4</mn></math>."
   },
   {
     "id": "maths-3e-automatismes-0130",
@@ -1415,7 +1425,7 @@
       "<math><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>10</mn><mi>x</mi><mo>+</mo><mn>25</mn></math>",
       "<math><msup><mi>x</mi><mn>2</mn></msup><mo>-</mo><mn>5</mn><mi>x</mi><mo>+</mo><mn>25</mn></math>"
     ],
-    "comment": "(x - 5)² = x² - 2×x×5 + 5² = x² - 10x + 25."
+    "comment": "<math><msup><mrow><mo>(</mo><mi>x</mi><mo>−</mo><mn>5</mn><mo>)</mo></mrow><mn>2</mn></msup><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>2</mn><mo>×</mo><mi>x</mi><mo>×</mo><mn>5</mn><mo>+</mo><msup><mn>5</mn><mn>2</mn></msup><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>10</mn><mi>x</mi><mo>+</mo><mn>25</mn></math>."
   },
   {
     "id": "maths-3e-automatismes-0131",
@@ -1426,18 +1436,18 @@
       "<math><mn>10</mn><mi>x</mi></math>",
       "<math><mn>2</mn><mi>x</mi><mo>-</mo><mn>2</mn></math>"
     ],
-    "comment": "On regroupe les termes en x (4x - 2x = 2x) et les nombres (3 + 5 = 8) : 2x + 8."
+    "comment": "On regroupe les termes en <math><mi>x</mi></math> (<math><mn>4</mn><mi>x</mi><mo>−</mo><mn>2</mn><mi>x</mi><mo>=</mo><mn>2</mn><mi>x</mi></math>) et les nombres (<math><mn>3</mn><mo>+</mo><mn>5</mn><mo>=</mo><mn>8</mn></math>) : <math><mn>2</mn><mi>x</mi><mo>+</mo><mn>8</mn></math>."
   },
   {
     "id": "maths-3e-automatismes-0132",
-    "question": "Dans un triangle rectangle dont les côtés de l'angle droit mesurent <math><mn>3</mn><mtext>\u00a0cm</mtext></math> et <math><mn>4</mn><mtext>\u00a0cm</mtext></math>, que vaut l'hypoténuse\u00a0?",
-    "right": "<math><mn>5</mn><mtext>\u00a0cm</mtext></math>",
+    "question": "Dans un triangle rectangle dont les côtés de l'angle droit mesurent <math><mn>3</mn><mtext> cm</mtext></math> et <math><mn>4</mn><mtext> cm</mtext></math>, que vaut l'hypoténuse\u00a0?",
+    "right": "<math><mn>5</mn><mtext> cm</mtext></math>",
     "wrong": [
-      "<math><mn>7</mn><mtext>\u00a0cm</mtext></math>",
-      "<math><mn>25</mn><mtext>\u00a0cm</mtext></math>",
-      "<math><mn>6</mn><mtext>\u00a0cm</mtext></math>"
+      "<math><mn>7</mn><mtext> cm</mtext></math>",
+      "<math><mn>25</mn><mtext> cm</mtext></math>",
+      "<math><mn>6</mn><mtext> cm</mtext></math>"
     ],
-    "comment": "D'après Pythagore : hypoténuse² = 3² + 4² = 9 + 16 = 25, donc √25 = 5 cm."
+    "comment": "D'après Pythagore : <math><msup><mtext>hypoténuse</mtext><mn>2</mn></msup><mo>=</mo><msup><mn>3</mn><mn>2</mn></msup><mo>+</mo><msup><mn>4</mn><mn>2</mn></msup><mo>=</mo><mn>9</mn><mo>+</mo><mn>16</mn><mo>=</mo><mn>25</mn></math>, donc <math><msqrt><mn>25</mn></msqrt><mo>=</mo><mn>5</mn><mtext> cm</mtext></math>."
   },
   {
     "id": "maths-3e-automatismes-0133",
@@ -1452,14 +1462,14 @@
   },
   {
     "id": "maths-3e-automatismes-0134",
-    "question": "Si deux angles d'un triangle mesurent <math><mn>50</mn><mtext>\u00a0</mtext><mo>°</mo></math> et <math><mn>60</mn><mtext>\u00a0</mtext><mo>°</mo></math>, que mesure le troisième angle\u00a0?",
-    "right": "<math><mn>70</mn><mtext>\u00a0</mtext><mo>°</mo></math>",
+    "question": "Si deux angles d'un triangle mesurent <math><mn>50</mn><mtext> </mtext><mo>°</mo></math> et <math><mn>60</mn><mtext> </mtext><mo>°</mo></math>, que mesure le troisième angle\u00a0?",
+    "right": "<math><mn>70</mn><mtext> </mtext><mo>°</mo></math>",
     "wrong": [
-      "<math><mn>80</mn><mtext>\u00a0</mtext><mo>°</mo></math>",
-      "<math><mn>60</mn><mtext>\u00a0</mtext><mo>°</mo></math>",
-      "<math><mn>90</mn><mtext>\u00a0</mtext><mo>°</mo></math>"
+      "<math><mn>80</mn><mtext> </mtext><mo>°</mo></math>",
+      "<math><mn>60</mn><mtext> </mtext><mo>°</mo></math>",
+      "<math><mn>90</mn><mtext> </mtext><mo>°</mo></math>"
     ],
-    "comment": "La somme des angles vaut 180° : 180° - (50° + 60°) = 180° - 110° = 70°."
+    "comment": "La somme des angles vaut <math><mn>180</mn><mo>°</mo></math> : <math><mn>180</mn><mo>°</mo><mo>−</mo><mo>(</mo><mn>50</mn><mo>°</mo><mo>+</mo><mn>60</mn><mo>°</mo><mo>)</mo><mo>=</mo><mn>180</mn><mo>°</mo><mo>−</mo><mn>110</mn><mo>°</mo><mo>=</mo><mn>70</mn><mo>°</mo></math>."
   },
   {
     "id": "maths-3e-automatismes-0135",
@@ -1470,7 +1480,7 @@
       "<math><mn>8</mn></math>",
       "<math><mn>64</mn></math>"
     ],
-    "comment": "Les aires sont multipliées par k² : ici 4² = 16."
+    "comment": "Les aires sont multipliées par <math><msup><mi>k</mi><mn>2</mn></msup></math> : ici <math><msup><mn>4</mn><mn>2</mn></msup><mo>=</mo><mn>16</mn></math>."
   },
   {
     "id": "maths-3e-automatismes-0136",
@@ -1481,7 +1491,7 @@
       "<math><mn>9</mn></math>",
       "<math><mn>81</mn></math>"
     ],
-    "comment": "Les volumes sont divisés par k³ : ici 3³ = 27."
+    "comment": "Les volumes sont divisés par <math><msup><mi>k</mi><mn>3</mn></msup></math> : ici <math><msup><mn>3</mn><mn>3</mn></msup><mo>=</mo><mn>27</mn></math>."
   },
   {
     "id": "maths-3e-automatismes-0137",
@@ -1497,13 +1507,13 @@
   {
     "id": "maths-3e-automatismes-0138",
     "question": "Quelle est la mesure d'un angle intérieur d'un hexagone régulier\u00a0?",
-    "right": "<math><mn>120</mn><mtext>\u00a0</mtext><mo>°</mo></math>",
+    "right": "<math><mn>120</mn><mtext> </mtext><mo>°</mo></math>",
     "wrong": [
-      "<math><mn>90</mn><mtext>\u00a0</mtext><mo>°</mo></math>",
-      "<math><mn>108</mn><mtext>\u00a0</mtext><mo>°</mo></math>",
-      "<math><mn>135</mn><mtext>\u00a0</mtext><mo>°</mo></math>"
+      "<math><mn>90</mn><mtext> </mtext><mo>°</mo></math>",
+      "<math><mn>108</mn><mtext> </mtext><mo>°</mo></math>",
+      "<math><mn>135</mn><mtext> </mtext><mo>°</mo></math>"
     ],
-    "comment": "La somme des angles d'un hexagone (6 côtés) vaut (6 - 2) × 180° = 720°, soit 720° / 6 = 120° par angle."
+    "comment": "La somme des angles d'un hexagone (<math><mn>6</mn></math> côtés) vaut <math><mo>(</mo><mn>6</mn><mo>−</mo><mn>2</mn><mo>)</mo><mo>×</mo><mn>180</mn><mo>°</mo><mo>=</mo><mn>720</mn><mo>°</mo></math>, soit <math><mfrac><mrow><mn>720</mn><mo>°</mo></mrow><mn>6</mn></mfrac><mo>=</mo><mn>120</mn><mo>°</mo></math> par angle."
   },
   {
     "id": "maths-3e-automatismes-0139",
@@ -1514,7 +1524,7 @@
       "<math><mfrac><mn>1</mn><mn>3</mn></mfrac><mi>π</mi><msup><mi>r</mi><mn>2</mn></msup><mi>h</mi></math>",
       "<math><mfrac><mn>4</mn><mn>3</mn></mfrac><mi>π</mi><msup><mi>r</mi><mn>3</mn></msup></math>"
     ],
-    "comment": "Volume du cylindre = aire de la base × hauteur = πr² × h."
+    "comment": "Volume du cylindre <math><mo>=</mo><mtext>aire de la base</mtext><mo>×</mo><mtext>hauteur</mtext><mo>=</mo><mi>π</mi><msup><mi>r</mi><mn>2</mn></msup><mi>h</mi></math>."
   },
   {
     "id": "maths-3e-automatismes-0140",
@@ -1525,53 +1535,61 @@
       "<math><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>B</mi><mo>×</mo><mi>h</mi></math>",
       "<math><mfrac><mn>4</mn><mn>3</mn></mfrac><mi>B</mi><mo>×</mo><mi>h</mi></math>"
     ],
-    "comment": "Le volume d'une pyramide vaut un tiers de l'aire de sa base multipliée par sa hauteur : 1/3 × B × h."
+    "comment": "Le volume d'une pyramide vaut un tiers de l'aire de sa base multipliée par sa hauteur : <math><mfrac><mn>1</mn><mn>3</mn></mfrac><mi>B</mi><mi>h</mi></math>."
   },
   {
     "id": "maths-3e-automatismes-0141",
-    "question": "À combien de <math><msup><mtext>cm</mtext><mn>2</mn></msup></math> correspond <math><mn>1</mn><mtext>\u00a0</mtext><msup><mtext>dm</mtext><mn>2</mn></msup></math>\u00a0?",
+    "question": "À combien de <math><msup><mtext>cm</mtext><mn>2</mn></msup></math> correspond <math><mn>1</mn><mtext> </mtext><msup><mtext>dm</mtext><mn>2</mn></msup></math>\u00a0?",
     "right": "<math><mn>100</mn></math>",
     "wrong": [
       "<math><mn>10</mn></math>",
-      "<math><mn>1\u00a0000</mn></math>",
-      "<math><mn>10\u00a0000</mn></math>"
+      "<math><mn>1 000</mn></math>",
+      "<math><mn>10 000</mn></math>"
     ],
-    "comment": "Pour les aires, on décale la virgule de <math><mn>2</mn></math> rangs par unité : <math><mn>1</mn><mtext>\u00a0</mtext><msup><mtext>dm</mtext><mn>2</mn></msup><mo>=</mo><mn>100</mn><mtext>\u00a0</mtext><msup><mtext>cm</mtext><mn>2</mn></msup></math>."
+    "comment": "Pour les aires, on décale la virgule de <math><mn>2</mn></math> rangs par unité : <math><mn>1</mn><mtext> </mtext><msup><mtext>dm</mtext><mn>2</mn></msup><mo>=</mo><mn>100</mn><mtext> </mtext><msup><mtext>cm</mtext><mn>2</mn></msup></math>."
   },
   {
     "id": "maths-3e-automatismes-0142",
-    "question": "Combien de litres y a-t-il dans <math><mn>1</mn><mtext>\u00a0</mtext><msup><mtext>m</mtext><mn>3</mn></msup></math>\u00a0?",
-    "right": "<math><mn>1\u00a0000</mn></math>",
+    "question": "Combien de litres y a-t-il dans <math><mn>1</mn><mtext> </mtext><msup><mtext>m</mtext><mn>3</mn></msup></math>\u00a0?",
+    "right": "<math><mn>1 000</mn></math>",
     "wrong": [
       "<math><mn>100</mn></math>",
       "<math><mn>10</mn></math>",
-      "<math><mn>1\u00a0000\u00a0000</mn></math>"
+      "<math><mn>1 000 000</mn></math>"
     ],
-    "comment": "Par définition, <math><mn>1</mn><mtext>\u00a0L</mtext><mo>=</mo><mn>1</mn><mtext>\u00a0</mtext><msup><mtext>dm</mtext><mn>3</mn></msup></math> et <math><mn>1</mn><mtext>\u00a0</mtext><msup><mtext>m</mtext><mn>3</mn></msup><mo>=</mo><mn>1\u00a0000</mn><mtext>\u00a0</mtext><msup><mtext>dm</mtext><mn>3</mn></msup></math>."
+    "comment": "Par définition, <math><mn>1</mn><mtext> L</mtext><mo>=</mo><mn>1</mn><mtext> </mtext><msup><mtext>dm</mtext><mn>3</mn></msup></math> et <math><mn>1</mn><mtext> </mtext><msup><mtext>m</mtext><mn>3</mn></msup><mo>=</mo><mn>1 000</mn><mtext> </mtext><msup><mtext>dm</mtext><mn>3</mn></msup></math>."
   },
   {
     "id": "maths-3e-automatismes-0143",
-    "question": "Si un véhicule parcourt <math><mn>150</mn><mtext>\u00a0km</mtext></math> en <math><mn>2</mn><mtext>\u00a0heures</mtext></math>, quelle est sa vitesse moyenne\u00a0?",
-    "right": "<math><mn>75</mn><mtext>\u00a0km/h</mtext></math>",
+    "question": "Si un véhicule parcourt <math><mn>150</mn><mtext> km</mtext></math> en <math><mn>2</mn><mtext> heures</mtext></math>, quelle est sa vitesse moyenne\u00a0?",
+    "right": "<math><mn>75</mn><mtext> km/h</mtext></math>",
     "wrong": [
-      "<math><mn>150</mn><mtext>\u00a0km/h</mtext></math>",
-      "<math><mn>300</mn><mtext>\u00a0km/h</mtext></math>",
-      "<math><mn>50</mn><mtext>\u00a0km/h</mtext></math>"
+      "<math><mn>150</mn><mtext> km/h</mtext></math>",
+      "<math><mn>300</mn><mtext> km/h</mtext></math>",
+      "<math><mn>50</mn><mtext> km/h</mtext></math>"
     ],
-    "comment": "La vitesse moyenne vaut <math><mi>v</mi><mo>=</mo><mfrac><mi>d</mi><mi>t</mi></mfrac><mo>=</mo><mfrac><mn>150</mn><mn>2</mn></mfrac><mo>=</mo><mn>75</mn><mtext>\u00a0km/h</mtext></math>."
+    "comment": "La vitesse moyenne vaut <math><mi>v</mi><mo>=</mo><mfrac><mi>d</mi><mi>t</mi></mfrac><mo>=</mo><mfrac><mn>150</mn><mn>2</mn></mfrac><mo>=</mo><mn>75</mn><mtext> km/h</mtext></math>."
   },
   {
     "id": "maths-3e-automatismes-0144",
     "question": "Quelle est la nature de la section d'un pavé droit par un plan parallèle à une face\u00a0?",
     "right": "Un rectangle identique à cette face",
-    "wrong": ["Un cercle", "Un triangle rectangle", "Un losange"],
+    "wrong": [
+      "Un cercle",
+      "Un triangle rectangle",
+      "Un losange"
+    ],
     "comment": "Couper un pavé droit parallèlement à une face conserve les dimensions et les angles droits de cette face."
   },
   {
     "id": "maths-3e-automatismes-0145",
     "question": "Quelle est la nature de la section d'une sphère par un plan\u00a0?",
     "right": "Un cercle",
-    "wrong": ["Un carré", "Une ellipse", "Un rectangle"],
+    "wrong": [
+      "Un carré",
+      "Une ellipse",
+      "Un rectangle"
+    ],
     "comment": "L'intersection d'un plan et d'une sphère est toujours un cercle (ou un point si le plan est tangent)."
   },
   {
@@ -1599,17 +1617,17 @@
   {
     "id": "maths-3e-automatismes-0148",
     "question": "Que vaut la somme des angles d'un quadrilatère quelconque dans le plan\u00a0?",
-    "right": "<math><mn>360</mn><mtext>\u00a0</mtext><mo>°</mo></math>",
+    "right": "<math><mn>360</mn><mtext> </mtext><mo>°</mo></math>",
     "wrong": [
-      "<math><mn>180</mn><mtext>\u00a0</mtext><mo>°</mo></math>",
-      "<math><mn>540</mn><mtext>\u00a0</mtext><mo>°</mo></math>",
-      "<math><mn>90</mn><mtext>\u00a0</mtext><mo>°</mo></math>"
+      "<math><mn>180</mn><mtext> </mtext><mo>°</mo></math>",
+      "<math><mn>540</mn><mtext> </mtext><mo>°</mo></math>",
+      "<math><mn>90</mn><mtext> </mtext><mo>°</mo></math>"
     ],
     "comment": "Une diagonale partage le quadrilatère en <math><mn>2</mn></math> triangles : <math><mn>2</mn><mo>×</mo><mn>180</mn><mo>°</mo><mo>=</mo><mn>360</mn><mo>°</mo></math>."
   },
   {
     "id": "maths-3e-automatismes-0149",
-    "question": "Quelle est la moyenne pondérée de la série\u00a0: <math><mn>10</mn></math> (coef <math><mn>2</mn></math>) et <math><mn>15</mn></math> (coef <math><mn>3</mn></math>)\u00a0?",
+    "question": "Quelle est la moyenne pondérée de la série : <math><mn>10</mn></math> (coef <math><mn>2</mn></math>) et <math><mn>15</mn></math> (coef <math><mn>3</mn></math>)\u00a0?",
     "right": "<math><mn>13</mn></math>",
     "wrong": [
       "<math><mn>12,5</mn></math>",
@@ -1653,7 +1671,7 @@
   },
   {
     "id": "maths-3e-automatismes-0153",
-    "question": "Quelle est la médiane de la série statistique triée <math><mn>2</mn><mo>\u00a0;</mo><mn>4</mn><mo>\u00a0;</mo><mn>6</mn><mo>\u00a0;</mo><mn>8</mn><mo>\u00a0;</mo><mn>10</mn><mo>\u00a0;</mo><mn>12</mn></math>\u00a0?",
+    "question": "Quelle est la médiane de la série statistique triée <math><mn>2</mn><mo> ;</mo><mn>4</mn><mo> ;</mo><mn>6</mn><mo> ;</mo><mn>8</mn><mo> ;</mo><mn>10</mn><mo> ;</mo><mn>12</mn></math>\u00a0?",
     "right": "<math><mn>7</mn></math>",
     "wrong": [
       "<math><mn>6</mn></math>",
@@ -1664,7 +1682,7 @@
   },
   {
     "id": "maths-3e-automatismes-0154",
-    "question": "Quelle est l'étendue de la série de notes\u00a0: <math><mn>5</mn><mo>\u00a0;</mo><mn>12</mn><mo>\u00a0;</mo><mn>8</mn><mo>\u00a0;</mo><mn>17</mn><mo>\u00a0;</mo><mn>9</mn></math>\u00a0?",
+    "question": "Quelle est l'étendue de la série de notes : <math><mn>5</mn><mo> ;</mo><mn>12</mn><mo> ;</mo><mn>8</mn><mo> ;</mo><mn>17</mn><mo> ;</mo><mn>9</mn></math>\u00a0?",
     "right": "<math><mn>12</mn></math>",
     "wrong": [
       "<math><mn>17</mn></math>",
