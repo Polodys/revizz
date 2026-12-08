@@ -2,132 +2,132 @@
   {
     "id": "maths-2de-nombres-reels-0001",
     "question": "Quel symbole désigne l'ensemble des entiers naturels\u00a0?",
-    "right": "<math><mi>&#x2115;</mi></math>",
+    "right": "<math><mi>ℕ</mi></math>",
     "wrong": [
-      "<math><mi>&#x2124;</mi></math>",
-      "<math><mi>&#x211A;</mi></math>",
-      "<math><mi>&#x211D;</mi></math>"
+      "<math><mi>ℤ</mi></math>",
+      "<math><mi>ℚ</mi></math>",
+      "<math><mi>ℝ</mi></math>"
     ],
-    "comment": "<math><mi>&#x2115;</mi></math> désigne les entiers naturels (<math><mn>0</mn><mo>;</mo><mn>1</mn><mo>;</mo><mn>2</mn><mo>;</mo><mn>3</mn><mo>...</mo></math>)."
+    "comment": "<math><mi>ℕ</mi></math> désigne les entiers naturels (<math><mn>0</mn><mo>;</mo><mn>1</mn><mo>;</mo><mn>2</mn><mo>;</mo><mn>3</mn><mo>...</mo></math>)."
   },
   {
     "id": "maths-2de-nombres-reels-0002",
     "question": "Quel symbole désigne l'ensemble des entiers relatifs\u00a0?",
-    "right": "<math><mi>&#x2124;</mi></math>",
+    "right": "<math><mi>ℤ</mi></math>",
     "wrong": [
-      "<math><mi>&#x2115;</mi></math>",
-      "<math><mi>&#x1D53B;</mi></math>",
-      "<math><mi>&#x211D;</mi></math>"
+      "<math><mi>ℕ</mi></math>",
+      "<math><mi>𝔻</mi></math>",
+      "<math><mi>ℝ</mi></math>"
     ],
-    "comment": "<math><mi>&#x2124;</mi></math> (de l'allemand <em>Zahlen</em>, «\u00a0nombres\u00a0») rassemble les entiers positifs et négatifs (<math><mo>...</mo><mo>-</mo><mn>2</mn><mo>;</mo><mo>-</mo><mn>1</mn><mo>;</mo><mn>0</mn><mo>;</mo><mn>1</mn><mo>;</mo><mn>2</mn><mo>...</mo></math>)."
+    "comment": "<math><mi>ℤ</mi></math> (de l'allemand <em>Zahlen</em>, «\u00a0nombres\u00a0») rassemble les entiers positifs et négatifs (<math><mo>...</mo><mo>-</mo><mn>2</mn><mo>;</mo><mo>-</mo><mn>1</mn><mo>;</mo><mn>0</mn><mo>;</mo><mn>1</mn><mo>;</mo><mn>2</mn><mo>...</mo></math>)."
   },
   {
     "id": "maths-2de-nombres-reels-0003",
     "question": "Quel symbole désigne l'ensemble des nombres rationnels\u00a0?",
-    "right": "<math><mi>&#x211A;</mi></math>",
+    "right": "<math><mi>ℚ</mi></math>",
     "wrong": [
-      "<math><mi>&#x211D;</mi></math>",
-      "<math><mi>&#x1D53B;</mi></math>",
-      "<math><mi>&#x2124;</mi></math>"
+      "<math><mi>ℝ</mi></math>",
+      "<math><mi>𝔻</mi></math>",
+      "<math><mi>ℤ</mi></math>"
     ],
-    "comment": "<math><mi>&#x211A;</mi></math> (comme <em>Quotient</em>) désigne les nombres qui s'écrivent sous la forme <math><mfrac><mi>a</mi><mi>b</mi></mfrac></math> avec <math><mi>a</mi><mo>&#x2208;</mo><mi>&#x2124;</mi></math> et <math><mi>b</mi><mo>&#x2208;</mo><msup><mi>&#x2124;</mi><mo>*</mo></msup></math>."
+    "comment": "<math><mi>ℚ</mi></math> (comme <em>Quotient</em>) désigne les nombres qui s'écrivent sous la forme <math><mfrac><mi>a</mi><mi>b</mi></mfrac></math> avec <math><mi>a</mi><mo>∈</mo><mi>ℤ</mi></math> et <math><mi>b</mi><mo>∈</mo><msup><mi>ℤ</mi><mo>*</mo></msup></math>."
   },
   {
     "id": "maths-2de-nombres-reels-0004",
     "question": "Quel symbole désigne l'ensemble des nombres décimaux\u00a0?",
-    "right": "<math><mi>&#x1D53B;</mi></math>",
+    "right": "<math><mi>𝔻</mi></math>",
     "wrong": [
-      "<math><mi>&#x211A;</mi></math>",
-      "<math><mi>&#x211D;</mi></math>",
-      "<math><mi>&#x2115;</mi></math>"
+      "<math><mi>ℚ</mi></math>",
+      "<math><mi>ℝ</mi></math>",
+      "<math><mi>ℕ</mi></math>"
     ],
-    "comment": "<math><mi>&#x1D53B;</mi></math> (pour <em>Décimal</em>) désigne les nombres qui peuvent s'écrire avec un nombre fini de chiffres après la virgule."
+    "comment": "<math><mi>𝔻</mi></math> (pour <em>Décimal</em>) désigne les nombres qui peuvent s'écrire avec un nombre fini de chiffres après la virgule."
   },
   {
     "id": "maths-2de-nombres-reels-0005",
     "question": "Quelle chaîne d'inclusions entre les ensembles de nombres est exacte\u00a0?",
-    "right": "<math><mi>&#x2115;</mi><mo>&#x2282;</mo><mi>&#x2124;</mi><mo>&#x2282;</mo><mi>&#x1D53B;</mi><mo>&#x2282;</mo><mi>&#x211A;</mi><mo>&#x2282;</mo><mi>&#x211D;</mi></math>",
+    "right": "<math><mi>ℕ</mi><mo>⊂</mo><mi>ℤ</mi><mo>⊂</mo><mi>𝔻</mi><mo>⊂</mo><mi>ℚ</mi><mo>⊂</mo><mi>ℝ</mi></math>",
     "wrong": [
-      "<math><mi>&#x2115;</mi><mo>&#x2282;</mo><mi>&#x2124;</mi><mo>&#x2282;</mo><mi>&#x211A;</mi><mo>&#x2282;</mo><mi>&#x1D53B;</mi><mo>&#x2282;</mo><mi>&#x211D;</mi></math>",
-      "<math><mi>&#x2124;</mi><mo>&#x2282;</mo><mi>&#x2115;</mi><mo>&#x2282;</mo><mi>&#x1D53B;</mi><mo>&#x2282;</mo><mi>&#x211A;</mi><mo>&#x2282;</mo><mi>&#x211D;</mi></math>",
-      "<math><mi>&#x2115;</mi><mo>&#x2282;</mo><mi>&#x1D53B;</mi><mo>&#x2282;</mo><mi>&#x2124;</mi><mo>&#x2282;</mo><mi>&#x211A;</mi><mo>&#x2282;</mo><mi>&#x211D;</mi></math>"
+      "<math><mi>ℕ</mi><mo>⊂</mo><mi>ℤ</mi><mo>⊂</mo><mi>ℚ</mi><mo>⊂</mo><mi>𝔻</mi><mo>⊂</mo><mi>ℝ</mi></math>",
+      "<math><mi>ℤ</mi><mo>⊂</mo><mi>ℕ</mi><mo>⊂</mo><mi>𝔻</mi><mo>⊂</mo><mi>ℚ</mi><mo>⊂</mo><mi>ℝ</mi></math>",
+      "<math><mi>ℕ</mi><mo>⊂</mo><mi>𝔻</mi><mo>⊂</mo><mi>ℤ</mi><mo>⊂</mo><mi>ℚ</mi><mo>⊂</mo><mi>ℝ</mi></math>"
     ],
-    "comment": "Chaque ensemble est contenu dans le suivant\u00a0: naturels (<math><mi>&#x2115;</mi></math>), relatifs (<math><mi>&#x2124;</mi></math>), décimaux (<math><mi>&#x1D53B;</mi></math>), rationnels (<math><mi>&#x211A;</mi></math>), puis réels (<math><mi>&#x211D;</mi></math>)."
+    "comment": "Chaque ensemble est contenu dans le suivant\u00a0: naturels (<math><mi>ℕ</mi></math>), relatifs (<math><mi>ℤ</mi></math>), décimaux (<math><mi>𝔻</mi></math>), rationnels (<math><mi>ℚ</mi></math>), puis réels (<math><mi>ℝ</mi></math>)."
   },
   {
     "id": "maths-2de-nombres-reels-0006",
     "question": "À quel plus petit ensemble de nombres appartient <math><mo>-</mo><mn>7</mn></math>\u00a0?",
-    "right": "<math><mi>&#x2124;</mi></math>",
+    "right": "<math><mi>ℤ</mi></math>",
     "wrong": [
-      "<math><mi>&#x2115;</mi></math>",
-      "<math><mi>&#x1D53B;</mi></math>",
-      "<math><mi>&#x211A;</mi></math>"
+      "<math><mi>ℕ</mi></math>",
+      "<math><mi>𝔻</mi></math>",
+      "<math><mi>ℚ</mi></math>"
     ],
-    "comment": "<math><mo>-</mo><mn>7</mn></math> est un entier négatif\u00a0: il n'est pas dans <math><mi>&#x2115;</mi></math>, mais appartient à <math><mi>&#x2124;</mi></math> (qui est le plus petit de la liste)."
+    "comment": "<math><mo>-</mo><mn>7</mn></math> est un entier négatif\u00a0: il n'est pas dans <math><mi>ℕ</mi></math>, mais appartient à <math><mi>ℤ</mi></math> (qui est le plus petit de la liste)."
   },
   {
     "id": "maths-2de-nombres-reels-0007",
     "question": "À quel plus petit ensemble de nombres appartient <math><mfrac><mn>3</mn><mn>4</mn></mfrac></math>\u00a0?",
-    "right": "<math><mi>&#x1D53B;</mi></math>",
+    "right": "<math><mi>𝔻</mi></math>",
     "wrong": [
-      "<math><mi>&#x211A;</mi></math>",
-      "<math><mi>&#x2124;</mi></math>",
-      "<math><mi>&#x211D;</mi></math>"
+      "<math><mi>ℚ</mi></math>",
+      "<math><mi>ℤ</mi></math>",
+      "<math><mi>ℝ</mi></math>"
     ],
-    "comment": "<math><mfrac><mn>3</mn><mn>4</mn></mfrac><mo>=</mo><mn>0,75</mn><mo>=</mo><mfrac><mn>75</mn><msup><mn>10</mn><mn>2</mn></msup></mfrac></math>\u00a0: son écriture décimale s'arrête, donc il appartient à <math><mi>&#x1D53B;</mi></math>."
+    "comment": "<math><mfrac><mn>3</mn><mn>4</mn></mfrac><mo>=</mo><mn>0,75</mn><mo>=</mo><mfrac><mn>75</mn><msup><mn>10</mn><mn>2</mn></msup></mfrac></math>\u00a0: son écriture décimale s'arrête, donc il appartient à <math><mi>𝔻</mi></math>."
   },
   {
     "id": "maths-2de-nombres-reels-0008",
     "question": "À quel plus petit ensemble de nombres appartient <math><mfrac><mn>1</mn><mn>3</mn></mfrac></math>\u00a0?",
-    "right": "<math><mi>&#x211A;</mi></math>",
+    "right": "<math><mi>ℚ</mi></math>",
     "wrong": [
-      "<math><mi>&#x1D53B;</mi></math>",
-      "<math><mi>&#x211D;</mi></math>",
-      "<math><mi>&#x2124;</mi></math>"
+      "<math><mi>𝔻</mi></math>",
+      "<math><mi>ℝ</mi></math>",
+      "<math><mi>ℤ</mi></math>"
     ],
-    "comment": "<math><mfrac><mn>1</mn><mn>3</mn></mfrac><mo>=</mo><mn>0,333...</mn></math> a une infinité de décimales périodiques\u00a0: c'est un quotient d'entiers non décimal, donc dans <math><mi>&#x211A;</mi></math>."
+    "comment": "<math><mfrac><mn>1</mn><mn>3</mn></mfrac><mo>=</mo><mn>0,333...</mn></math> a une infinité de décimales périodiques\u00a0: c'est un quotient d'entiers non décimal, donc dans <math><mi>ℚ</mi></math>."
   },
   {
     "id": "maths-2de-nombres-reels-0009",
     "question": "À quel plus petit ensemble de nombres appartient <math><msqrt><mn>2</mn></msqrt></math>\u00a0?",
-    "right": "<math><mi>&#x211D;</mi></math>",
+    "right": "<math><mi>ℝ</mi></math>",
     "wrong": [
-      "<math><mi>&#x211A;</mi></math>",
-      "<math><mi>&#x1D53B;</mi></math>",
-      "<math><mi>&#x2124;</mi></math>"
+      "<math><mi>ℚ</mi></math>",
+      "<math><mi>𝔻</mi></math>",
+      "<math><mi>ℤ</mi></math>"
     ],
-    "comment": "<math><msqrt><mn>2</mn></msqrt></math> est irrationnel (non rationnel)\u00a0: son plus petit ensemble d'appartenance parmi ceux proposés est <math><mi>&#x211D;</mi></math>."
+    "comment": "<math><msqrt><mn>2</mn></msqrt></math> est irrationnel (non rationnel)\u00a0: son plus petit ensemble d'appartenance parmi ceux proposés est <math><mi>ℝ</mi></math>."
   },
   {
     "id": "maths-2de-nombres-reels-0010",
     "question": "À quel plus petit ensemble de nombres appartient <math><mfrac><mn>12</mn><mn>4</mn></mfrac></math>\u00a0?",
-    "right": "<math><mi>&#x2115;</mi></math>",
+    "right": "<math><mi>ℕ</mi></math>",
     "wrong": [
-      "<math><mi>&#x211A;</mi></math>",
-      "<math><mi>&#x1D53B;</mi></math>",
-      "<math><mi>&#x2124;</mi></math>"
+      "<math><mi>ℚ</mi></math>",
+      "<math><mi>𝔻</mi></math>",
+      "<math><mi>ℤ</mi></math>"
     ],
-    "comment": "On simplifie d'abord\u00a0: <math><mfrac><mn>12</mn><mn>4</mn></mfrac><mo>=</mo><mn>3</mn></math>, qui est un entier naturel (<math><mn>3</mn><mo>&#x2208;</mo><mi>&#x2115;</mi></math>)."
+    "comment": "On simplifie d'abord\u00a0: <math><mfrac><mn>12</mn><mn>4</mn></mfrac><mo>=</mo><mn>3</mn></math>, qui est un entier naturel (<math><mn>3</mn><mo>∈</mo><mi>ℕ</mi></math>)."
   },
   {
     "id": "maths-2de-nombres-reels-0011",
     "question": "À quel plus petit ensemble de nombres appartient <math><mo>-</mo><msqrt><mn>16</mn></msqrt></math>\u00a0?",
-    "right": "<math><mi>&#x2124;</mi></math>",
+    "right": "<math><mi>ℤ</mi></math>",
     "wrong": [
-      "<math><mi>&#x211D;</mi></math>",
-      "<math><mi>&#x2115;</mi></math>",
-      "<math><mi>&#x211A;</mi></math>"
+      "<math><mi>ℝ</mi></math>",
+      "<math><mi>ℕ</mi></math>",
+      "<math><mi>ℚ</mi></math>"
     ],
-    "comment": "Comme <math><msqrt><mn>16</mn></msqrt><mo>=</mo><mn>4</mn></math>, on a <math><mo>-</mo><msqrt><mn>16</mn></msqrt><mo>=</mo><mo>-</mo><mn>4</mn></math>, qui est un entier relatif (<math><mo>-</mo><mn>4</mn><mo>&#x2208;</mo><mi>&#x2124;</mi></math>)."
+    "comment": "Comme <math><msqrt><mn>16</mn></msqrt><mo>=</mo><mn>4</mn></math>, on a <math><mo>-</mo><msqrt><mn>16</mn></msqrt><mo>=</mo><mo>-</mo><mn>4</mn></math>, qui est un entier relatif (<math><mo>-</mo><mn>4</mn><mo>∈</mo><mi>ℤ</mi></math>)."
   },
   {
     "id": "maths-2de-nombres-reels-0012",
     "question": "Un nombre décimal est un nombre qui peut s'écrire sous la forme\u00a0:",
-    "right": "<math><mfrac><mi>a</mi><msup><mn>10</mn><mi>n</mi></msup></mfrac></math> avec <math><mi>a</mi><mo>&#x2208;</mo><mi>&#x2124;</mi></math> et <math><mi>n</mi><mo>&#x2208;</mo><mi>&#x2115;</mi></math>",
+    "right": "<math><mfrac><mi>a</mi><msup><mn>10</mn><mi>n</mi></msup></mfrac></math> avec <math><mi>a</mi><mo>∈</mo><mi>ℤ</mi></math> et <math><mi>n</mi><mo>∈</mo><mi>ℕ</mi></math>",
     "wrong": [
-      "<math><mfrac><mi>a</mi><mi>b</mi></mfrac></math> avec <math><mi>a</mi><mo>&#x2208;</mo><mi>&#x2124;</mi></math> et <math><mi>b</mi><mo>&#x2208;</mo><msup><mi>&#x2124;</mi><mo>*</mo></msup></math>",
-      "<math><mfrac><mi>a</mi><msup><mn>10</mn><mi>n</mi></msup></mfrac></math> avec <math><mi>a</mi><mo>&#x2208;</mo><mi>&#x2115;</mi></math> et <math><mi>n</mi><mo>&#x2208;</mo><mi>&#x2115;</mi></math>",
-      "<math><mi>a</mi><mo>&#x00D7;</mo><msup><mn>10</mn><mi>n</mi></msup></math> avec <math><mi>a</mi><mo>&#x2208;</mo><mi>&#x211D;</mi></math> et <math><mi>n</mi><mo>&#x2208;</mo><mi>&#x2124;</mi></math>"
+      "<math><mfrac><mi>a</mi><mi>b</mi></mfrac></math> avec <math><mi>a</mi><mo>∈</mo><mi>ℤ</mi></math> et <math><mi>b</mi><mo>∈</mo><msup><mi>ℤ</mi><mo>*</mo></msup></math>",
+      "<math><mfrac><mi>a</mi><msup><mn>10</mn><mi>n</mi></msup></mfrac></math> avec <math><mi>a</mi><mo>∈</mo><mi>ℕ</mi></math> et <math><mi>n</mi><mo>∈</mo><mi>ℕ</mi></math>",
+      "<math><mi>a</mi><mo>×</mo><msup><mn>10</mn><mi>n</mi></msup></math> avec <math><mi>a</mi><mo>∈</mo><mi>ℝ</mi></math> et <math><mi>n</mi><mo>∈</mo><mi>ℤ</mi></math>"
     ],
     "comment": "Définition d'un décimal\u00a0: un entier relatif <math><mi>a</mi></math> divisé par une puissance de <math><mn>10</mn></math> d'exposant naturel <math><mi>n</mi></math>."
   },
@@ -140,18 +140,18 @@
       "<math><mfrac><mn>5</mn><mn>6</mn></mfrac></math>",
       "<math><mfrac><mn>4</mn><mn>7</mn></mfrac></math>"
     ],
-    "comment": "<math><mfrac><mn>7</mn><mn>20</mn></mfrac><mo>=</mo><mfrac><mn>35</mn><mn>100</mn></mfrac><mo>=</mo><mn>0,35</mn></math>\u00a0: son dénominateur ne contient que les facteurs <math><mn>2</mn></math> et <math><mn>5</mn></math> (<math><mn>20</mn><mo>=</mo><msup><mn>2</mn><mn>2</mn></msup><mo>&#x00D7;</mo><mn>5</mn></math>)."
+    "comment": "<math><mfrac><mn>7</mn><mn>20</mn></mfrac><mo>=</mo><mfrac><mn>35</mn><mn>100</mn></mfrac><mo>=</mo><mn>0,35</mn></math>\u00a0: son dénominateur ne contient que les facteurs <math><mn>2</mn></math> et <math><mn>5</mn></math> (<math><mn>20</mn><mo>=</mo><msup><mn>2</mn><mn>2</mn></msup><mo>×</mo><mn>5</mn></math>)."
   },
   {
     "id": "maths-2de-nombres-reels-0014",
     "question": "Parmi ces nombres, lequel est irrationnel\u00a0?",
-    "right": "<math><mfrac><mi>&#x03C0;</mi><mn>2</mn></mfrac></math>",
+    "right": "<math><mfrac><mi>π</mi><mn>2</mn></mfrac></math>",
     "wrong": [
       "<math><msqrt><mn>49</mn></msqrt></math>",
       "<math><mn>0,3333</mn></math>",
       "<math><mo>-</mo><mfrac><mn>22</mn><mn>7</mn></mfrac></math>"
     ],
-    "comment": "<math><mi>&#x03C0;</mi></math> est irrationnel, donc <math><mfrac><mi>&#x03C0;</mi><mn>2</mn></mfrac></math> aussi\u00a0; à l'inverse, <math><msqrt><mn>49</mn></msqrt><mo>=</mo><mn>7</mn></math>, <math><mn>0,3333</mn></math> est décimal et <math><mo>-</mo><mfrac><mn>22</mn><mn>7</mn></mfrac></math> est rationnel."
+    "comment": "<math><mi>π</mi></math> est irrationnel, donc <math><mfrac><mi>π</mi><mn>2</mn></mfrac></math> aussi\u00a0; à l'inverse, <math><msqrt><mn>49</mn></msqrt><mo>=</mo><mn>7</mn></math>, <math><mn>0,3333</mn></math> est décimal et <math><mo>-</mo><mfrac><mn>22</mn><mn>7</mn></mfrac></math> est rationnel."
   },
   {
     "id": "maths-2de-nombres-reels-0015",
@@ -160,93 +160,93 @@
     "wrong": [
       "Un nombre strictement inférieur à <math><mn>1</mn></math>",
       "Un nombre irrationnel",
-      "Ce nombre n'existe pas dans <math><mi>&#x211D;</mi></math>"
+      "Ce nombre n'existe pas dans <math><mi>ℝ</mi></math>"
     ],
-    "comment": "Par exemple, <math><mfrac><mn>1</mn><mn>3</mn></mfrac><mo>=</mo><mn>0,333...</mn></math>, donc <math><mn>3</mn><mo>&#x00D7;</mo><mfrac><mn>1</mn><mn>3</mn></mfrac><mo>=</mo><mn>1</mn></math> et <math><mn>3</mn><mo>&#x00D7;</mo><mn>0,333...</mn><mo>=</mo><mn>0,999...</mn></math>\u00a0: les deux écritures désignent le même réel <math><mn>1</mn></math>."
+    "comment": "Par exemple, <math><mfrac><mn>1</mn><mn>3</mn></mfrac><mo>=</mo><mn>0,333...</mn></math>, donc <math><mn>3</mn><mo>×</mo><mfrac><mn>1</mn><mn>3</mn></mfrac><mo>=</mo><mn>1</mn></math> et <math><mn>3</mn><mo>×</mo><mn>0,333...</mn><mo>=</mo><mn>0,999...</mn></math>\u00a0: les deux écritures désignent le même réel <math><mn>1</mn></math>."
   },
   {
     "id": "maths-2de-nombres-reels-0016",
-    "question": "À quel intervalle correspond l'inégalité <math><mo>-</mo><mn>2</mn><mo>&#x2264;</mo><mi>x</mi><mo>&lt;</mo><mn>5</mn></math>\u00a0?",
+    "question": "À quel intervalle correspond l'inégalité <math><mo>-</mo><mn>2</mn><mo>≤</mo><mi>x</mi><mo>&lt;</mo><mn>5</mn></math>\u00a0?",
     "right": "<math><mo>[</mo><mo>-</mo><mn>2</mn><mo>;</mo><mn>5</mn><mo>[</mo></math>",
     "wrong": [
       "<math><mo>]</mo><mo>-</mo><mn>2</mn><mo>;</mo><mn>5</mn><mo>]</mo></math>",
       "<math><mo>[</mo><mo>-</mo><mn>2</mn><mo>;</mo><mn>5</mn><mo>]</mo></math>",
       "<math><mo>]</mo><mo>-</mo><mn>2</mn><mo>;</mo><mn>5</mn><mo>[</mo></math>"
     ],
-    "comment": "L'inégalité large en <math><mo>-</mo><mn>2</mn></math> (<math><mo>&#x2264;</mo></math>) ferme le crochet vers <math><mo>-</mo><mn>2</mn></math>\u00a0; l'inégalité stricte en <math><mn>5</mn></math> (<math><mo>&lt;</mo></math>) ouvre le crochet."
+    "comment": "L'inégalité large en <math><mo>-</mo><mn>2</mn></math> (<math><mo>≤</mo></math>) ferme le crochet vers <math><mo>-</mo><mn>2</mn></math>\u00a0; l'inégalité stricte en <math><mn>5</mn></math> (<math><mo>&lt;</mo></math>) ouvre le crochet."
   },
   {
     "id": "maths-2de-nombres-reels-0017",
-    "question": "À quelle inégalité correspond l'appartenance <math><mi>x</mi><mo>&#x2208;</mo><mo>]</mo><mo>-</mo><mi>&#x221E;</mi><mo>;</mo><mn>3</mn><mo>]</mo></math>\u00a0?",
-    "right": "<math><mi>x</mi><mo>&#x2264;</mo><mn>3</mn></math>",
+    "question": "À quelle inégalité correspond l'appartenance <math><mi>x</mi><mo>∈</mo><mo>]</mo><mo>-</mo><mi>∞</mi><mo>;</mo><mn>3</mn><mo>]</mo></math>\u00a0?",
+    "right": "<math><mi>x</mi><mo>≤</mo><mn>3</mn></math>",
     "wrong": [
       "<math><mi>x</mi><mo>&lt;</mo><mn>3</mn></math>",
-      "<math><mi>x</mi><mo>&#x2265;</mo><mn>3</mn></math>",
-      "<math><mo>-</mo><mi>&#x221E;</mi><mo>&#x2264;</mo><mi>x</mi><mo>&#x2264;</mo><mn>3</mn></math>"
+      "<math><mi>x</mi><mo>≥</mo><mn>3</mn></math>",
+      "<math><mo>-</mo><mi>∞</mi><mo>≤</mo><mi>x</mi><mo>≤</mo><mn>3</mn></math>"
     ],
-    "comment": "Le crochet est fermé sur <math><mn>3</mn></math>, donc <math><mn>3</mn></math> est inclus (<math><mi>x</mi><mo>&#x2264;</mo><mn>3</mn></math>)."
+    "comment": "Le crochet est fermé sur <math><mn>3</mn></math>, donc <math><mn>3</mn></math> est inclus (<math><mi>x</mi><mo>≤</mo><mn>3</mn></math>)."
   },
   {
     "id": "maths-2de-nombres-reels-0018",
     "question": "À quel intervalle correspond l'inégalité <math><mi>x</mi><mo>&gt;</mo><mo>-</mo><mn>4</mn></math>\u00a0?",
-    "right": "<math><mo>]</mo><mo>-</mo><mn>4</mn><mo>;</mo><mo>+</mo><mi>&#x221E;</mi><mo>[</mo></math>",
+    "right": "<math><mo>]</mo><mo>-</mo><mn>4</mn><mo>;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></math>",
     "wrong": [
-      "<math><mo>[</mo><mo>-</mo><mn>4</mn><mo>;</mo><mo>+</mo><mi>&#x221E;</mi><mo>[</mo></math>",
-      "<math><mo>]</mo><mo>-</mo><mi>&#x221E;</mi><mo>;</mo><mo>-</mo><mn>4</mn><mo>[</mo></math>",
-      "<math><mo>]</mo><mo>-</mo><mn>4</mn><mo>;</mo><mo>+</mo><mi>&#x221E;</mi><mo>]</mo></math>"
+      "<math><mo>[</mo><mo>-</mo><mn>4</mn><mo>;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></math>",
+      "<math><mo>]</mo><mo>-</mo><mi>∞</mi><mo>;</mo><mo>-</mo><mn>4</mn><mo>[</mo></math>",
+      "<math><mo>]</mo><mo>-</mo><mn>4</mn><mo>;</mo><mo>+</mo><mi>∞</mi><mo>]</mo></math>"
     ],
-    "comment": "L'inégalité est stricte (<math><mo>&gt;</mo></math>), donc le crochet est ouvert en <math><mo>-</mo><mn>4</mn></math> (et toujours ouvert vers <math><mo>+</mo><mi>&#x221E;</mi></math>)."
+    "comment": "L'inégalité est stricte (<math><mo>&gt;</mo></math>), donc le crochet est ouvert en <math><mo>-</mo><mn>4</mn></math> (et toujours ouvert vers <math><mo>+</mo><mi>∞</mi></math>)."
   },
   {
     "id": "maths-2de-nombres-reels-0019",
-    "question": "Quelle est l'intersection des intervalles <math><mo>[</mo><mo>-</mo><mn>3</mn><mo>;</mo><mn>4</mn><mo>]</mo><mo>&#x2229;</mo><mo>[</mo><mn>1</mn><mo>;</mo><mn>7</mn><mo>]</mo></math>\u00a0?",
+    "question": "Quelle est l'intersection des intervalles <math><mo>[</mo><mo>-</mo><mn>3</mn><mo>;</mo><mn>4</mn><mo>]</mo><mo>∩</mo><mo>[</mo><mn>1</mn><mo>;</mo><mn>7</mn><mo>]</mo></math>\u00a0?",
     "right": "<math><mo>[</mo><mn>1</mn><mo>;</mo><mn>4</mn><mo>]</mo></math>",
     "wrong": [
       "<math><mo>[</mo><mo>-</mo><mn>3</mn><mo>;</mo><mn>7</mn><mo>]</mo></math>",
       "<math><mo>]</mo><mn>1</mn><mo>;</mo><mn>4</mn><mo>[</mo></math>",
-      "<math><mo>&#x2205;</mo></math>"
+      "<math><mo>∅</mo></math>"
     ],
-    "comment": "L'intersection (<math><mo>&#x2229;</mo></math>) regroupe les réels communs aux deux intervalles\u00a0: de <math><mn>1</mn></math> à <math><mn>4</mn></math>, bornes incluses."
+    "comment": "L'intersection (<math><mo>∩</mo></math>) regroupe les réels communs aux deux intervalles\u00a0: de <math><mn>1</mn></math> à <math><mn>4</mn></math>, bornes incluses."
   },
   {
     "id": "maths-2de-nombres-reels-0020",
-    "question": "Quelle est la réunion des intervalles <math><mo>[</mo><mo>-</mo><mn>3</mn><mo>;</mo><mn>4</mn><mo>]</mo><mo>&#x222A;</mo><mo>[</mo><mn>1</mn><mo>;</mo><mn>7</mn><mo>]</mo></math>\u00a0?",
+    "question": "Quelle est la réunion des intervalles <math><mo>[</mo><mo>-</mo><mn>3</mn><mo>;</mo><mn>4</mn><mo>]</mo><mo>∪</mo><mo>[</mo><mn>1</mn><mo>;</mo><mn>7</mn><mo>]</mo></math>\u00a0?",
     "right": "<math><mo>[</mo><mo>-</mo><mn>3</mn><mo>;</mo><mn>7</mn><mo>]</mo></math>",
     "wrong": [
       "<math><mo>[</mo><mn>1</mn><mo>;</mo><mn>4</mn><mo>]</mo></math>",
       "<math><mo>]</mo><mo>-</mo><mn>3</mn><mo>;</mo><mn>7</mn><mo>[</mo></math>",
       "<math><mo>[</mo><mo>-</mo><mn>3</mn><mo>;</mo><mn>1</mn><mo>]</mo></math>"
     ],
-    "comment": "La réunion (<math><mo>&#x222A;</mo></math>) rassemble les réels appartenant à l'un ou l'autre intervalle, ici de <math><mo>-</mo><mn>3</mn></math> à <math><mn>7</mn></math>."
+    "comment": "La réunion (<math><mo>∪</mo></math>) rassemble les réels appartenant à l'un ou l'autre intervalle, ici de <math><mo>-</mo><mn>3</mn></math> à <math><mn>7</mn></math>."
   },
   {
     "id": "maths-2de-nombres-reels-0021",
-    "question": "Quelle est l'intersection <math><mo>]</mo><mo>-</mo><mi>&#x221E;</mi><mo>;</mo><mn>2</mn><mo>[</mo><mo>&#x2229;</mo><mo>[</mo><mn>2</mn><mo>;</mo><mn>5</mn><mo>]</mo></math>\u00a0?",
-    "right": "<math><mo>&#x2205;</mo></math>",
+    "question": "Quelle est l'intersection <math><mo>]</mo><mo>-</mo><mi>∞</mi><mo>;</mo><mn>2</mn><mo>[</mo><mo>∩</mo><mo>[</mo><mn>2</mn><mo>;</mo><mn>5</mn><mo>]</mo></math>\u00a0?",
+    "right": "<math><mo>∅</mo></math>",
     "wrong": [
       "<math><mo>{</mo><mn>2</mn><mo>}</mo></math>",
-      "<math><mo>]</mo><mo>-</mo><mi>&#x221E;</mi><mo>;</mo><mn>5</mn><mo>]</mo></math>",
+      "<math><mo>]</mo><mo>-</mo><mi>∞</mi><mo>;</mo><mn>5</mn><mo>]</mo></math>",
       "<math><mo>[</mo><mn>2</mn><mo>;</mo><mn>2</mn><mo>]</mo></math>"
     ],
-    "comment": "<math><mn>2</mn></math> n'appartient pas à <math><mo>]</mo><mo>-</mo><mi>&#x221E;</mi><mo>;</mo><mn>2</mn><mo>[</mo></math> (crochet ouvert), donc aucun réel n'est dans les deux intervalles."
+    "comment": "<math><mn>2</mn></math> n'appartient pas à <math><mo>]</mo><mo>-</mo><mi>∞</mi><mo>;</mo><mn>2</mn><mo>[</mo></math> (crochet ouvert), donc aucun réel n'est dans les deux intervalles."
   },
   {
     "id": "maths-2de-nombres-reels-0022",
-    "question": "Quelle est la réunion <math><mo>]</mo><mo>-</mo><mi>&#x221E;</mi><mo>;</mo><mn>2</mn><mo>[</mo><mo>&#x222A;</mo><mo>[</mo><mn>2</mn><mo>;</mo><mn>5</mn><mo>]</mo></math>\u00a0?",
-    "right": "<math><mo>]</mo><mo>-</mo><mi>&#x221E;</mi><mo>;</mo><mn>5</mn><mo>]</mo></math>",
+    "question": "Quelle est la réunion <math><mo>]</mo><mo>-</mo><mi>∞</mi><mo>;</mo><mn>2</mn><mo>[</mo><mo>∪</mo><mo>[</mo><mn>2</mn><mo>;</mo><mn>5</mn><mo>]</mo></math>\u00a0?",
+    "right": "<math><mo>]</mo><mo>-</mo><mi>∞</mi><mo>;</mo><mn>5</mn><mo>]</mo></math>",
     "wrong": [
-      "<math><mo>&#x2205;</mo></math>",
-      "<math><mo>]</mo><mo>-</mo><mi>&#x221E;</mi><mo>;</mo><mn>5</mn><mo>[</mo></math>",
+      "<math><mo>∅</mo></math>",
+      "<math><mo>]</mo><mo>-</mo><mi>∞</mi><mo>;</mo><mn>5</mn><mo>[</mo></math>",
       "<math><mo>[</mo><mn>2</mn><mo>;</mo><mn>5</mn><mo>]</mo></math>"
     ],
-    "comment": "Les deux intervalles se rejoignent sans trou en <math><mn>2</mn></math>\u00a0: la réunion va de <math><mo>-</mo><mi>&#x221E;</mi></math> à <math><mn>5</mn></math> inclus."
+    "comment": "Les deux intervalles se rejoignent sans trou en <math><mn>2</mn></math>\u00a0: la réunion va de <math><mo>-</mo><mi>∞</mi></math> à <math><mn>5</mn></math> inclus."
   },
   {
     "id": "maths-2de-nombres-reels-0023",
-    "question": "Quelle est l'intersection <math><mo>[</mo><mn>0</mn><mo>;</mo><mn>4</mn><mo>]</mo><mo>&#x2229;</mo><mo>[</mo><mn>4</mn><mo>;</mo><mn>8</mn><mo>]</mo></math>\u00a0?",
+    "question": "Quelle est l'intersection <math><mo>[</mo><mn>0</mn><mo>;</mo><mn>4</mn><mo>]</mo><mo>∩</mo><mo>[</mo><mn>4</mn><mo>;</mo><mn>8</mn><mo>]</mo></math>\u00a0?",
     "right": "<math><mo>{</mo><mn>4</mn><mo>}</mo></math>",
     "wrong": [
-      "<math><mo>&#x2205;</mo></math>",
+      "<math><mo>∅</mo></math>",
       "<math><mo>[</mo><mn>0</mn><mo>;</mo><mn>8</mn><mo>]</mo></math>",
       "<math><mn>4</mn></math>"
     ],
@@ -254,14 +254,14 @@
   },
   {
     "id": "maths-2de-nombres-reels-0024",
-    "question": "Quel ensemble représente <math><msup><mi>&#x211D;</mi><mo>*</mo></msup></math>\u00a0?",
-    "right": "<math><mo>]</mo><mo>-</mo><mi>&#x221E;</mi><mo>;</mo><mn>0</mn><mo>[</mo><mo>&#x222A;</mo><mo>]</mo><mn>0</mn><mo>;</mo><mo>+</mo><mi>&#x221E;</mi><mo>[</mo></math>",
+    "question": "Quel ensemble représente <math><msup><mi>ℝ</mi><mo>*</mo></msup></math>\u00a0?",
+    "right": "<math><mo>]</mo><mo>-</mo><mi>∞</mi><mo>;</mo><mn>0</mn><mo>[</mo><mo>∪</mo><mo>]</mo><mn>0</mn><mo>;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></math>",
     "wrong": [
-      "<math><mo>[</mo><mn>0</mn><mo>;</mo><mo>+</mo><mi>&#x221E;</mi><mo>[</mo></math>",
-      "<math><mo>]</mo><mn>0</mn><mo>;</mo><mo>+</mo><mi>&#x221E;</mi><mo>[</mo></math>",
-      "<math><mo>]</mo><mo>-</mo><mi>&#x221E;</mi><mo>;</mo><mn>0</mn><mo>]</mo></math>"
+      "<math><mo>[</mo><mn>0</mn><mo>;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></math>",
+      "<math><mo>]</mo><mn>0</mn><mo>;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></math>",
+      "<math><mo>]</mo><mo>-</mo><mi>∞</mi><mo>;</mo><mn>0</mn><mo>]</mo></math>"
     ],
-    "comment": "L'exposant <math><mo>*</mo></math> exclut <math><mn>0</mn></math>\u00a0: <math><msup><mi>&#x211D;</mi><mo>*</mo></msup></math> est l'ensemble des réels non nuls."
+    "comment": "L'exposant <math><mo>*</mo></math> exclut <math><mn>0</mn></math>\u00a0: <math><msup><mi>ℝ</mi><mo>*</mo></msup></math> est l'ensemble des réels non nuls."
   },
   {
     "id": "maths-2de-nombres-reels-0025",
@@ -276,14 +276,14 @@
   },
   {
     "id": "maths-2de-nombres-reels-0026",
-    "question": "Quelle est la valeur de <math><mo>|</mo><mn>3</mn><mo>-</mo><mi>&#x03C0;</mi><mo>|</mo></math>\u00a0?",
-    "right": "<math><mi>&#x03C0;</mi><mo>-</mo><mn>3</mn></math>",
+    "question": "Quelle est la valeur de <math><mo>|</mo><mn>3</mn><mo>-</mo><mi>π</mi><mo>|</mo></math>\u00a0?",
+    "right": "<math><mi>π</mi><mo>-</mo><mn>3</mn></math>",
     "wrong": [
-      "<math><mn>3</mn><mo>-</mo><mi>&#x03C0;</mi></math>",
-      "<math><mn>3</mn><mo>+</mo><mi>&#x03C0;</mi></math>",
+      "<math><mn>3</mn><mo>-</mo><mi>π</mi></math>",
+      "<math><mn>3</mn><mo>+</mo><mi>π</mi></math>",
       "<math><mo>-</mo><mn>0,14</mn></math>"
     ],
-    "comment": "Comme <math><mi>&#x03C0;</mi><mo>&#x2248;</mo><mn>3,14</mn><mo>&gt;</mo><mn>3</mn></math>, <math><mn>3</mn><mo>-</mo><mi>&#x03C0;</mi></math> est négatif\u00a0: sa valeur absolue vaut <math><mo>-</mo><mo>(</mo><mn>3</mn><mo>-</mo><mi>&#x03C0;</mi><mo>)</mo><mo>=</mo><mi>&#x03C0;</mi><mo>-</mo><mn>3</mn></math>."
+    "comment": "Comme <math><mi>π</mi><mo>≈</mo><mn>3,14</mn><mo>&gt;</mo><mn>3</mn></math>, <math><mn>3</mn><mo>-</mo><mi>π</mi></math> est négatif\u00a0: sa valeur absolue vaut <math><mo>-</mo><mo>(</mo><mn>3</mn><mo>-</mo><mi>π</mi><mo>)</mo><mo>=</mo><mi>π</mi><mo>-</mo><mn>3</mn></math>."
   },
   {
     "id": "maths-2de-nombres-reels-0027",
@@ -320,14 +320,14 @@
   },
   {
     "id": "maths-2de-nombres-reels-0030",
-    "question": "À quelle double inégalité équivaut <math><mo>|</mo><mi>x</mi><mo>-</mo><mn>3</mn><mo>|</mo><mo>&#x2264;</mo><mn>2</mn></math>\u00a0?",
-    "right": "<math><mn>1</mn><mo>&#x2264;</mo><mi>x</mi><mo>&#x2264;</mo><mn>5</mn></math>",
+    "question": "À quelle double inégalité équivaut <math><mo>|</mo><mi>x</mi><mo>-</mo><mn>3</mn><mo>|</mo><mo>≤</mo><mn>2</mn></math>\u00a0?",
+    "right": "<math><mn>1</mn><mo>≤</mo><mi>x</mi><mo>≤</mo><mn>5</mn></math>",
     "wrong": [
-      "<math><mo>-</mo><mn>2</mn><mo>&#x2264;</mo><mi>x</mi><mo>&#x2264;</mo><mn>2</mn></math>",
-      "<math><mo>-</mo><mn>5</mn><mo>&#x2264;</mo><mi>x</mi><mo>&#x2264;</mo><mo>-</mo><mn>1</mn></math>",
+      "<math><mo>-</mo><mn>2</mn><mo>≤</mo><mi>x</mi><mo>≤</mo><mn>2</mn></math>",
+      "<math><mo>-</mo><mn>5</mn><mo>≤</mo><mi>x</mi><mo>≤</mo><mo>-</mo><mn>1</mn></math>",
       "<math><mn>1</mn><mo>&lt;</mo><mi>x</mi><mo>&lt;</mo><mn>5</mn></math>"
     ],
-    "comment": "La distance de <math><mi>x</mi></math> à <math><mn>3</mn></math> est au plus <math><mn>2</mn></math>\u00a0: <math><mn>3</mn><mo>-</mo><mn>2</mn><mo>&#x2264;</mo><mi>x</mi><mo>&#x2264;</mo><mn>3</mn><mo>+</mo><mn>2</mn></math>, soit <math><mn>1</mn><mo>&#x2264;</mo><mi>x</mi><mo>&#x2264;</mo><mn>5</mn></math>."
+    "comment": "La distance de <math><mi>x</mi></math> à <math><mn>3</mn></math> est au plus <math><mn>2</mn></math>\u00a0: <math><mn>3</mn><mo>-</mo><mn>2</mn><mo>≤</mo><mi>x</mi><mo>≤</mo><mn>3</mn><mo>+</mo><mn>2</mn></math>, soit <math><mn>1</mn><mo>≤</mo><mi>x</mi><mo>≤</mo><mn>5</mn></math>."
   },
   {
     "id": "maths-2de-nombres-reels-0031",
@@ -338,18 +338,18 @@
       "<math><mo>[</mo><mo>-</mo><mn>7</mn><mo>;</mo><mo>-</mo><mn>1</mn><mo>]</mo></math>",
       "<math><mo>]</mo><mo>-</mo><mn>3</mn><mo>;</mo><mn>3</mn><mo>[</mo></math>"
     ],
-    "comment": "<math><mo>|</mo><mi>x</mi><mo>-</mo><mo>(</mo><mo>-</mo><mn>4</mn><mo>)</mo><mo>|</mo><mo>&lt;</mo><mn>3</mn></math> signifie <math><mo>-</mo><mn>4</mn><mo>-</mo><mn>3</mn><mo>&lt;</mo><mi>x</mi><mo>&lt;</mo><mo>-</mo><mn>4</mn><mo>+</mo><mn>3</mn></math>, soit <math><mi>x</mi><mo>&#x2208;</mo><mo>]</mo><mo>-</mo><mn>7</mn><mo>;</mo><mo>-</mo><mn>1</mn><mo>[</mo></math>."
+    "comment": "<math><mo>|</mo><mi>x</mi><mo>-</mo><mo>(</mo><mo>-</mo><mn>4</mn><mo>)</mo><mo>|</mo><mo>&lt;</mo><mn>3</mn></math> signifie <math><mo>-</mo><mn>4</mn><mo>-</mo><mn>3</mn><mo>&lt;</mo><mi>x</mi><mo>&lt;</mo><mo>-</mo><mn>4</mn><mo>+</mo><mn>3</mn></math>, soit <math><mi>x</mi><mo>∈</mo><mo>]</mo><mo>-</mo><mn>7</mn><mo>;</mo><mo>-</mo><mn>1</mn><mo>[</mo></math>."
   },
   {
     "id": "maths-2de-nombres-reels-0032",
-    "question": "Comment traduire l'appartenance <math><mi>x</mi><mo>&#x2208;</mo><mo>[</mo><mn>2</mn><mo>;</mo><mn>10</mn><mo>]</mo></math> à l'aide d'une valeur absolue\u00a0?",
-    "right": "<math><mo>|</mo><mi>x</mi><mo>-</mo><mn>6</mn><mo>|</mo><mo>&#x2264;</mo><mn>4</mn></math>",
+    "question": "Comment traduire l'appartenance <math><mi>x</mi><mo>∈</mo><mo>[</mo><mn>2</mn><mo>;</mo><mn>10</mn><mo>]</mo></math> à l'aide d'une valeur absolue\u00a0?",
+    "right": "<math><mo>|</mo><mi>x</mi><mo>-</mo><mn>6</mn><mo>|</mo><mo>≤</mo><mn>4</mn></math>",
     "wrong": [
-      "<math><mo>|</mo><mi>x</mi><mo>-</mo><mn>4</mn><mo>|</mo><mo>&#x2264;</mo><mn>6</mn></math>",
-      "<math><mo>|</mo><mi>x</mi><mo>+</mo><mn>6</mn><mo>|</mo><mo>&#x2264;</mo><mn>4</mn></math>",
-      "<math><mo>|</mo><mi>x</mi><mo>-</mo><mn>2</mn><mo>|</mo><mo>&#x2264;</mo><mn>10</mn></math>"
+      "<math><mo>|</mo><mi>x</mi><mo>-</mo><mn>4</mn><mo>|</mo><mo>≤</mo><mn>6</mn></math>",
+      "<math><mo>|</mo><mi>x</mi><mo>+</mo><mn>6</mn><mo>|</mo><mo>≤</mo><mn>4</mn></math>",
+      "<math><mo>|</mo><mi>x</mi><mo>-</mo><mn>2</mn><mo>|</mo><mo>≤</mo><mn>10</mn></math>"
     ],
-    "comment": "Le centre de <math><mo>[</mo><mn>2</mn><mo>;</mo><mn>10</mn><mo>]</mo></math> est <math><mfrac><mrow><mn>2</mn><mo>+</mo><mn>10</mn></mrow><mn>2</mn></mfrac><mo>=</mo><mn>6</mn></math> et le rayon vaut <math><mn>10</mn><mo>-</mo><mn>6</mn><mo>=</mo><mn>4</mn></math>, d'où <math><mo>|</mo><mi>x</mi><mo>-</mo><mn>6</mn><mo>|</mo><mo>&#x2264;</mo><mn>4</mn></math>."
+    "comment": "Le centre de <math><mo>[</mo><mn>2</mn><mo>;</mo><mn>10</mn><mo>]</mo></math> est <math><mfrac><mrow><mn>2</mn><mo>+</mo><mn>10</mn></mrow><mn>2</mn></mfrac><mo>=</mo><mn>6</mn></math> et le rayon vaut <math><mn>10</mn><mo>-</mo><mn>6</mn><mo>=</mo><mn>4</mn></math>, d'où <math><mo>|</mo><mi>x</mi><mo>-</mo><mn>6</mn><mo>|</mo><mo>≤</mo><mn>4</mn></math>."
   },
   {
     "id": "maths-2de-nombres-reels-0033",
@@ -365,7 +365,7 @@
   {
     "id": "maths-2de-nombres-reels-0034",
     "question": "Quelles sont les solutions de l'équation <math><mo>|</mo><mi>x</mi><mo>+</mo><mn>2</mn><mo>|</mo><mo>=</mo><mo>-</mo><mn>4</mn></math>\u00a0?",
-    "right": "<math><mi>S</mi><mo>=</mo><mo>&#x2205;</mo></math>",
+    "right": "<math><mi>S</mi><mo>=</mo><mo>∅</mo></math>",
     "wrong": [
       "<math><mi>S</mi><mo>=</mo><mo>{</mo><mo>-</mo><mn>6</mn><mo>;</mo><mn>2</mn><mo>}</mo></math>",
       "<math><mi>S</mi><mo>=</mo><mo>{</mo><mo>-</mo><mn>6</mn><mo>}</mo></math>",
@@ -382,7 +382,7 @@
       "<math><mo>-</mo><mi>x</mi></math>",
       "<math><msup><mi>x</mi><mn>2</mn></msup></math>"
     ],
-    "comment": "La racine carrée est positive\u00a0: <math><msqrt><msup><mi>x</mi><mn>2</mn></msup></msqrt></math> vaut <math><mi>x</mi></math> si <math><mi>x</mi><mo>&#x2265;</mo><mn>0</mn></math> et <math><mo>-</mo><mi>x</mi></math> si <math><mi>x</mi><mo>&lt;</mo><mn>0</mn></math>, soit <math><mo>|</mo><mi>x</mi><mo>|</mo></math>."
+    "comment": "La racine carrée est positive\u00a0: <math><msqrt><msup><mi>x</mi><mn>2</mn></msup></msqrt></math> vaut <math><mi>x</mi></math> si <math><mi>x</mi><mo>≥</mo><mn>0</mn></math> et <math><mo>-</mo><mi>x</mi></math> si <math><mi>x</mi><mo>&lt;</mo><mn>0</mn></math>, soit <math><mo>|</mo><mi>x</mi><mo>|</mo></math>."
   },
   {
     "id": "maths-2de-nombres-reels-0036",
@@ -397,18 +397,18 @@
   },
   {
     "id": "maths-2de-nombres-reels-0037",
-    "question": "Quel est l'encadrement décimal de <math><mi>&#x03C0;</mi></math> à <math><msup><mn>10</mn><mrow><mo>-</mo><mn>2</mn></mrow></msup></math> près\u00a0?",
-    "right": "<math><mn>3,14</mn><mo>&#x2264;</mo><mi>&#x03C0;</mi><mo>&#x2264;</mo><mn>3,15</mn></math>",
+    "question": "Quel est l'encadrement décimal de <math><mi>π</mi></math> à <math><msup><mn>10</mn><mrow><mo>-</mo><mn>2</mn></mrow></msup></math> près\u00a0?",
+    "right": "<math><mn>3,14</mn><mo>≤</mo><mi>π</mi><mo>≤</mo><mn>3,15</mn></math>",
     "wrong": [
-      "<math><mn>3,1</mn><mo>&#x2264;</mo><mi>&#x03C0;</mi><mo>&#x2264;</mo><mn>3,2</mn></math>",
-      "<math><mn>3,141</mn><mo>&#x2264;</mo><mi>&#x03C0;</mi><mo>&#x2264;</mo><mn>3,142</mn></math>",
-      "<math><mn>3,13</mn><mo>&#x2264;</mo><mi>&#x03C0;</mi><mo>&#x2264;</mo><mn>3,15</mn></math>"
+      "<math><mn>3,1</mn><mo>≤</mo><mi>π</mi><mo>≤</mo><mn>3,2</mn></math>",
+      "<math><mn>3,141</mn><mo>≤</mo><mi>π</mi><mo>≤</mo><mn>3,142</mn></math>",
+      "<math><mn>3,13</mn><mo>≤</mo><mi>π</mi><mo>≤</mo><mn>3,15</mn></math>"
     ],
-    "comment": "<math><mi>&#x03C0;</mi><mo>&#x2248;</mo><mn>3,14159...</mn></math> se situe entre deux décimaux consécutifs à <math><mn>0,01</mn></math>\u00a0: <math><mn>3,14</mn></math> et <math><mn>3,15</mn></math>."
+    "comment": "<math><mi>π</mi><mo>≈</mo><mn>3,14159...</mn></math> se situe entre deux décimaux consécutifs à <math><mn>0,01</mn></math>\u00a0: <math><mn>3,14</mn></math> et <math><mn>3,15</mn></math>."
   },
   {
     "id": "maths-2de-nombres-reels-0038",
-    "question": "Quel est l'arrondi de <math><msqrt><mn>2</mn></msqrt><mo>&#x2248;</mo><mn>1,41421</mn></math> au millième près\u00a0?",
+    "question": "Quel est l'arrondi de <math><msqrt><mn>2</mn></msqrt><mo>≈</mo><mn>1,41421</mn></math> au millième près\u00a0?",
     "right": "<math><mn>1,414</mn></math>",
     "wrong": [
       "<math><mn>1,415</mn></math>",
@@ -419,14 +419,14 @@
   },
   {
     "id": "maths-2de-nombres-reels-0039",
-    "question": "Quel est l'arrondi de <math><mfrac><mn>5</mn><mn>3</mn></mfrac><mo>&#x2248;</mo><mn>1,6666</mn></math> au centième près\u00a0?",
+    "question": "Quel est l'arrondi de <math><mfrac><mn>5</mn><mn>3</mn></mfrac><mo>≈</mo><mn>1,6666</mn></math> au centième près\u00a0?",
     "right": "<math><mn>1,67</mn></math>",
     "wrong": [
       "<math><mn>1,66</mn></math>",
       "<math><mn>1,7</mn></math>",
       "<math><mn>1,667</mn></math>"
     ],
-    "comment": "Le centième est le 2e chiffre après la virgule (<math><mn>6</mn></math>) et le suivant est <math><mn>6</mn><mo>&#x2265;</mo><mn>5</mn></math>\u00a0: on arrondit au-dessus à <math><mn>1,67</mn></math>."
+    "comment": "Le centième est le 2e chiffre après la virgule (<math><mn>6</mn></math>) et le suivant est <math><mn>6</mn><mo>≥</mo><mn>5</mn></math>\u00a0: on arrondit au-dessus à <math><mn>1,67</mn></math>."
   },
   {
     "id": "maths-2de-nombres-reels-0040",
@@ -452,25 +452,25 @@
   },
   {
     "id": "maths-2de-nombres-reels-0042",
-    "question": "Sachant que <math><mn>2</mn><mo>&#x2264;</mo><mi>x</mi><mo>&#x2264;</mo><mn>5</mn></math>, quel encadrement obtient-on pour <math><mo>-</mo><mn>3</mn><mi>x</mi><mo>+</mo><mn>1</mn></math>\u00a0?",
-    "right": "<math><mo>-</mo><mn>14</mn><mo>&#x2264;</mo><mo>-</mo><mn>3</mn><mi>x</mi><mo>+</mo><mn>1</mn><mo>&#x2264;</mo><mo>-</mo><mn>5</mn></math>",
+    "question": "Sachant que <math><mn>2</mn><mo>≤</mo><mi>x</mi><mo>≤</mo><mn>5</mn></math>, quel encadrement obtient-on pour <math><mo>-</mo><mn>3</mn><mi>x</mi><mo>+</mo><mn>1</mn></math>\u00a0?",
+    "right": "<math><mo>-</mo><mn>14</mn><mo>≤</mo><mo>-</mo><mn>3</mn><mi>x</mi><mo>+</mo><mn>1</mn><mo>≤</mo><mo>-</mo><mn>5</mn></math>",
     "wrong": [
-      "<math><mo>-</mo><mn>5</mn><mo>&#x2264;</mo><mo>-</mo><mn>3</mn><mi>x</mi><mo>+</mo><mn>1</mn><mo>&#x2264;</mo><mo>-</mo><mn>14</mn></math>",
-      "<math><mn>7</mn><mo>&#x2264;</mo><mo>-</mo><mn>3</mn><mi>x</mi><mo>+</mo><mn>1</mn><mo>&#x2264;</mo><mn>16</mn></math>",
-      "<math><mo>-</mo><mn>15</mn><mo>&#x2264;</mo><mo>-</mo><mn>3</mn><mi>x</mi><mo>+</mo><mn>1</mn><mo>&#x2264;</mo><mo>-</mo><mn>6</mn></math>"
+      "<math><mo>-</mo><mn>5</mn><mo>≤</mo><mo>-</mo><mn>3</mn><mi>x</mi><mo>+</mo><mn>1</mn><mo>≤</mo><mo>-</mo><mn>14</mn></math>",
+      "<math><mn>7</mn><mo>≤</mo><mo>-</mo><mn>3</mn><mi>x</mi><mo>+</mo><mn>1</mn><mo>≤</mo><mn>16</mn></math>",
+      "<math><mo>-</mo><mn>15</mn><mo>≤</mo><mo>-</mo><mn>3</mn><mi>x</mi><mo>+</mo><mn>1</mn><mo>≤</mo><mo>-</mo><mn>6</mn></math>"
     ],
-    "comment": "Multiplier par <math><mo>-</mo><mn>3</mn></math> donne <math><mo>-</mo><mn>15</mn><mo>&#x2264;</mo><mo>-</mo><mn>3</mn><mi>x</mi><mo>&#x2264;</mo><mo>-</mo><mn>6</mn></math>, puis ajouter <math><mn>1</mn></math> donne <math><mo>-</mo><mn>14</mn><mo>&#x2264;</mo><mo>-</mo><mn>3</mn><mi>x</mi><mo>+</mo><mn>1</mn><mo>&#x2264;</mo><mo>-</mo><mn>5</mn></math>."
+    "comment": "Multiplier par <math><mo>-</mo><mn>3</mn></math> donne <math><mo>-</mo><mn>15</mn><mo>≤</mo><mo>-</mo><mn>3</mn><mi>x</mi><mo>≤</mo><mo>-</mo><mn>6</mn></math>, puis ajouter <math><mn>1</mn></math> donne <math><mo>-</mo><mn>14</mn><mo>≤</mo><mo>-</mo><mn>3</mn><mi>x</mi><mo>+</mo><mn>1</mn><mo>≤</mo><mo>-</mo><mn>5</mn></math>."
   },
   {
     "id": "maths-2de-nombres-reels-0043",
-    "question": "Sachant que <math><mn>1</mn><mo>&#x2264;</mo><mi>x</mi><mo>&#x2264;</mo><mn>4</mn></math> et <math><mn>2</mn><mo>&#x2264;</mo><mi>y</mi><mo>&#x2264;</mo><mn>5</mn></math>, quel encadrement obtient-on pour <math><mi>x</mi><mo>-</mo><mi>y</mi></math>\u00a0?",
-    "right": "<math><mo>-</mo><mn>4</mn><mo>&#x2264;</mo><mi>x</mi><mo>-</mo><mi>y</mi><mo>&#x2264;</mo><mn>2</mn></math>",
+    "question": "Sachant que <math><mn>1</mn><mo>≤</mo><mi>x</mi><mo>≤</mo><mn>4</mn></math> et <math><mn>2</mn><mo>≤</mo><mi>y</mi><mo>≤</mo><mn>5</mn></math>, quel encadrement obtient-on pour <math><mi>x</mi><mo>-</mo><mi>y</mi></math>\u00a0?",
+    "right": "<math><mo>-</mo><mn>4</mn><mo>≤</mo><mi>x</mi><mo>-</mo><mi>y</mi><mo>≤</mo><mn>2</mn></math>",
     "wrong": [
-      "<math><mo>-</mo><mn>1</mn><mo>&#x2264;</mo><mi>x</mi><mo>-</mo><mi>y</mi><mo>&#x2264;</mo><mo>-</mo><mn>1</mn></math>",
-      "<math><mo>-</mo><mn>2</mn><mo>&#x2264;</mo><mi>x</mi><mo>-</mo><mi>y</mi><mo>&#x2264;</mo><mn>4</mn></math>",
-      "<math><mn>3</mn><mo>&#x2264;</mo><mi>x</mi><mo>-</mo><mi>y</mi><mo>&#x2264;</mo><mn>9</mn></math>"
+      "<math><mo>-</mo><mn>1</mn><mo>≤</mo><mi>x</mi><mo>-</mo><mi>y</mi><mo>≤</mo><mo>-</mo><mn>1</mn></math>",
+      "<math><mo>-</mo><mn>2</mn><mo>≤</mo><mi>x</mi><mo>-</mo><mi>y</mi><mo>≤</mo><mn>4</mn></math>",
+      "<math><mn>3</mn><mo>≤</mo><mi>x</mi><mo>-</mo><mi>y</mi><mo>≤</mo><mn>9</mn></math>"
     ],
-    "comment": "On encadre <math><mo>-</mo><mi>y</mi></math> (<math><mo>-</mo><mn>5</mn><mo>&#x2264;</mo><mo>-</mo><mi>y</mi><mo>&#x2264;</mo><mo>-</mo><mn>2</mn></math>) puis on additionne avec <math><mi>x</mi></math>\u00a0: <math><mn>1</mn><mo>-</mo><mn>5</mn><mo>&#x2264;</mo><mi>x</mi><mo>-</mo><mi>y</mi><mo>&#x2264;</mo><mn>4</mn><mo>-</mo><mn>2</mn></math>."
+    "comment": "On encadre <math><mo>-</mo><mi>y</mi></math> (<math><mo>-</mo><mn>5</mn><mo>≤</mo><mo>-</mo><mi>y</mi><mo>≤</mo><mo>-</mo><mn>2</mn></math>) puis on additionne avec <math><mi>x</mi></math>\u00a0: <math><mn>1</mn><mo>-</mo><mn>5</mn><mo>≤</mo><mi>x</mi><mo>-</mo><mi>y</mi><mo>≤</mo><mn>4</mn><mo>-</mo><mn>2</mn></math>."
   },
   {
     "id": "maths-2de-nombres-reels-0044",
@@ -496,7 +496,7 @@
   },
   {
     "id": "maths-2de-nombres-reels-0046",
-    "question": "Si <math><mi>a</mi></math> et <math><mi>b</mi></math> sont deux entiers pairs, de quelle forme s'écrit leur somme <math><mi>a</mi><mo>+</mo><mi>b</mi></math> (avec <math><mi>k</mi><mo>&#x2208;</mo><mi>&#x2124;</mi></math>)\u00a0?",
+    "question": "Si <math><mi>a</mi></math> et <math><mi>b</mi></math> sont deux entiers pairs, de quelle forme s'écrit leur somme <math><mi>a</mi><mo>+</mo><mi>b</mi></math> (avec <math><mi>k</mi><mo>∈</mo><mi>ℤ</mi></math>)\u00a0?",
     "right": "<math><mn>2</mn><mi>k</mi></math>",
     "wrong": [
       "<math><mn>2</mn><mi>k</mi><mo>+</mo><mn>1</mn></math>",
@@ -519,11 +519,11 @@
   {
     "id": "maths-2de-nombres-reels-0048",
     "question": "Quelle expression littérale traduit le fait qu'un entier <math><mi>n</mi></math> est un multiple de <math><mn>7</mn></math>\u00a0?",
-    "right": "<math><mi>n</mi><mo>=</mo><mn>7</mn><mi>k</mi></math> avec <math><mi>k</mi><mo>&#x2208;</mo><mi>&#x2124;</mi></math>",
+    "right": "<math><mi>n</mi><mo>=</mo><mn>7</mn><mi>k</mi></math> avec <math><mi>k</mi><mo>∈</mo><mi>ℤ</mi></math>",
     "wrong": [
-      "<math><mi>n</mi><mo>=</mo><mi>k</mi><mo>+</mo><mn>7</mn></math> avec <math><mi>k</mi><mo>&#x2208;</mo><mi>&#x2124;</mi></math>",
-      "<math><mi>n</mi><mo>=</mo><mfrac><mn>7</mn><mi>k</mi></mfrac></math> avec <math><mi>k</mi><mo>&#x2208;</mo><msup><mi>&#x2124;</mi><mo>*</mo></msup></math>",
-      "<math><mi>n</mi><mo>=</mo><msup><mn>7</mn><mi>k</mi></msup></math> avec <math><mi>k</mi><mo>&#x2208;</mo><mi>&#x2115;</mi></math>"
+      "<math><mi>n</mi><mo>=</mo><mi>k</mi><mo>+</mo><mn>7</mn></math> avec <math><mi>k</mi><mo>∈</mo><mi>ℤ</mi></math>",
+      "<math><mi>n</mi><mo>=</mo><mfrac><mn>7</mn><mi>k</mi></mfrac></math> avec <math><mi>k</mi><mo>∈</mo><msup><mi>ℤ</mi><mo>*</mo></msup></math>",
+      "<math><mi>n</mi><mo>=</mo><msup><mn>7</mn><mi>k</mi></msup></math> avec <math><mi>k</mi><mo>∈</mo><mi>ℕ</mi></math>"
     ],
     "comment": "Un multiple de <math><mn>7</mn></math> s'écrit <math><mn>7</mn></math> multiplié par un entier relatif <math><mi>k</mi></math>."
   },
@@ -547,6 +547,6 @@
       "<math><mo>-</mo><msqrt><mn>63</mn></msqrt></math>",
       "<math><mn>3</mn><msqrt><mn>3</mn></msqrt></math>"
     ],
-    "comment": "<math><msqrt><mn>75</mn></msqrt><mo>=</mo><mn>5</mn><msqrt><mn>3</mn></msqrt></math> et <math><mn>2</mn><msqrt><mn>12</mn></msqrt><mo>=</mo><mn>2</mn><mo>&#x00D7;</mo><mn>2</mn><msqrt><mn>3</mn></msqrt><mo>=</mo><mn>4</mn><msqrt><mn>3</mn></msqrt></math>, donc <math><mn>5</mn><msqrt><mn>3</mn></msqrt><mo>-</mo><mn>4</mn><msqrt><mn>3</mn></msqrt><mo>=</mo><msqrt><mn>3</mn></msqrt></math>."
+    "comment": "<math><msqrt><mn>75</mn></msqrt><mo>=</mo><mn>5</mn><msqrt><mn>3</mn></msqrt></math> et <math><mn>2</mn><msqrt><mn>12</mn></msqrt><mo>=</mo><mn>2</mn><mo>×</mo><mn>2</mn><msqrt><mn>3</mn></msqrt><mo>=</mo><mn>4</mn><msqrt><mn>3</mn></msqrt></math>, donc <math><mn>5</mn><msqrt><mn>3</mn></msqrt><mo>-</mo><mn>4</mn><msqrt><mn>3</mn></msqrt><mo>=</mo><msqrt><mn>3</mn></msqrt></math>."
   }
 ]

@@ -8,7 +8,7 @@
       "<math><mo>-</mo><mfrac><mn>1</mn><mrow><mn>7,4</mn></mrow></mfrac></math>",
       "<math><mo>-</mo><mn>7,4</mn></math>"
     ],
-    "comment": "L'opposé d'un nombre s'obtient en changeant son signe : l'opposé de -7,4 est +7,4 (leur somme vaut 0)."
+    "comment": "L'opposé d'un nombre s'obtient en changeant son signe : l'opposé de <math><mo>-</mo><mn>7,4</mn></mo></math> est <math><mo>+</mo><mn>7,4</mn></math> (leur somme vaut <math><mn>0</mn></math>)."
   },
   {
     "id": "maths-3e-nombres-calculs-0002",
@@ -30,7 +30,7 @@
       "Oui, son inverse est <math><mn>1</mn></math>",
       "Oui, son inverse est infini"
     ],
-    "comment": "Deux nombres sont inverses quand leur produit vaut 1. Or 0 multiplié par n'importe quel nombre donne toujours 0."
+    "comment": "Deux nombres sont inverses quand leur produit vaut <math><mn>1</mn></math>. Or <math><mn>0</mn></math> multiplié par n'importe quel nombre donne toujours <math><mn>0</mn></math>."
   },
   {
     "id": "maths-3e-nombres-calculs-0004",
@@ -41,7 +41,7 @@
       "<math><mn>12,7</mn></math>",
       "<math><mo>-</mo><mn>12,7</mn></math>"
     ],
-    "comment": "Les deux nombres sont de signes contraires : on soustrait les distances à zéro (8,2 - 4,5 = 3,7) et on garde le signe du plus grand (8,2)."
+    "comment": "Les deux nombres sont de signes contraires : on soustrait les distances à zéro (<math><mn>8,2</mn><mo>-</mo><mn>4,5</mn><mo>=</mo><mn>3,7</mn></math>) et on garde le signe du plus grand (<math><mn>8,2</mn></math>)."
   },
   {
     "id": "maths-3e-nombres-calculs-0005",
@@ -52,7 +52,7 @@
       "<math><mn>3</mn></math>",
       "<math><mo>-</mo><mn>15</mn></math>"
     ],
-    "comment": "Soustraire un nombre relatif revient à ajouter son opposé : 6 - (-9) = 6 + 9 = 15."
+    "comment": "Soustraire un nombre relatif revient à ajouter son opposé : <math><mn>6</mn><mo>-</mo><mrow><mo>(</mo><mo>-</mo><mn>9</mn><mo>)</mo></mrow><mo>=</mo><mn>6</mn><mo>+</mo><mn>9</mn><mo>=</mo><mn>15</mn></math>."
   },
   {
     "id": "maths-3e-nombres-calculs-0006",
@@ -63,7 +63,7 @@
       "<math><mfrac><mn>7</mn><mn>18</mn></mfrac></math>",
       "<math><mfrac><mn>10</mn><mn>18</mn></mfrac></math>"
     ],
-    "comment": "On met au même dénominateur 6 : 4/6 + 5/6 = 9/6, qui se simplifie par 3 en 3/2."
+    "comment": "On met au même dénominateur <math><mn>6</mn></math> : <math><mfrac><mn>4</mn><mn>6</mn></mfrac><mo>+</mo><mfrac><mn>5</mn><mn>6</mn></mfrac><mo>=</mo><mfrac><mn>9</mn><mn>6</mn></mfrac></math>, qui se simplifie par <math><mn>3</mn></math> en <math><mfrac><mn>3</mn><mn>2</mn></mfrac></math>."
   },
   {
     "id": "maths-3e-nombres-calculs-0007",
@@ -74,7 +74,7 @@
       "<math><mfrac><mn>2</mn><mn>4</mn></mfrac></math>",
       "<math><mo>-</mo><mfrac><mn>6</mn><mn>21</mn></mfrac></math>"
     ],
-    "comment": "Avec le dénominateur commun 21 : 12/21 - 14/21 = -2/21."
+    "comment": "Avec le dénominateur commun <math><mn>21</mn></math> : <math><mfrac><mn>12</mn><mn>21</mn></mfrac><mo>-</mo><mfrac><mn>14</mn><mn>21</mn></mfrac><mo>=</mo><mo>-</mo><mfrac><mn>2</mn><mn>21</mn></mfrac></math>."
   },
   {
     "id": "maths-3e-nombres-calculs-0008",
@@ -85,7 +85,7 @@
       "<math><mo>-</mo><mfrac><mn>24</mn><mn>36</mn></mfrac></math>",
       "<math><mo>-</mo><mfrac><mn>27</mn><mn>32</mn></mfrac></math>"
     ],
-    "comment": "Le produit est négatif. En simplifiant avant de multiplier (8/4 = 2 et 3/9 = 1/3), on obtient -2/3."
+    "comment": "Le produit est négatif. En simplifiant avant de multiplier (<math><mfrac><mn>8</mn><mn>4</mn></mfrac><mo>=</mo><mn>2</mn></math> et <math><mfrac><mn>3</mn><mn>9</mn></mfrac><mo>=</mo><mfrac><mn>1</mn><mn>3</mn></mfrac></math>), on obtient <math><mo>-</mo><mfrac><mn>2</mn><mn>3</mn></mfrac></math>."
   },
   {
     "id": "maths-3e-nombres-calculs-0009",
@@ -96,14 +96,16 @@
       "<math><mfrac><mn>1</mn><mn>4</mn></mfrac></math>",
       "<math><mo>-</mo><mfrac><mn>15</mn><mn>60</mn></mfrac></math>"
     ],
-    "comment": "Diviser par une fraction revient à multiplier par son inverse : (5/6) × (-3/10) = -15/60 = -1/4."
+    "comment": "Diviser par une fraction revient à multiplier par son inverse : <math><mrow><mo>(</mo><mfrac><mn>5</mn><mn>6</mn></mfrac><mo>)</mo></mrow><mo>×</mo><mrow><mo>(</mo><mo>-</mo><mfrac><mn>3</mn><mn>10</mn></mfrac><mo>)</mo></mrow><mo>=</mo><mo>-</mo><mfrac><mn>15</mn><mn>60</mn></mfrac><mo>=</mo><mo>-</mo><mfrac><mn>1</mn><mn>4</mn></mfrac></math>."
   },
   {
     "id": "maths-3e-nombres-calculs-0010",
     "question": "Vrai ou faux\u00a0? Si <math><mi>a</mi><mi>d</mi><mo>=</mo><mi>b</mi><mi>c</mi></math> (avec <math><mi>b</mi><mo>≠</mo><mn>0</mn></math> et <math><mi>d</mi><mo>≠</mo><mn>0</mn></math>), alors <math><mfrac><mi>a</mi><mi>b</mi></mfrac><mo>=</mo><mfrac><mi>c</mi><mi>d</mi></mfrac></math>.",
     "right": "Vrai",
-    "wrong": ["Faux"],
-    "comment": "C'est l'égalité des produits en croix : si ad = bc avec b et d non nuls, les deux fractions sont égales."
+    "wrong": [
+      "Faux"
+    ],
+    "comment": "C'est l'égalité des produits en croix : si <math><mi>ad</mi><mo>=</mo><mi>bc</mi></math> avec <math><mi>b</mi></math> et <math><mi>d</mi></math> non nuls, les deux fractions sont égales."
   },
   {
     "id": "maths-3e-nombres-calculs-0011",
@@ -114,7 +116,7 @@
       "<math><mo>-</mo><mfrac><mn>3</mn><mn>4</mn></mfrac></math>",
       "<math><mo>-</mo><mfrac><mn>4</mn><mn>5</mn></mfrac></math>"
     ],
-    "comment": "En écriture décimale : -2/5 = -0,4 ; -1/2 = -0,5 ; -3/4 = -0,75 ; -4/5 = -0,8. Le plus proche de 0 est le plus grand : -0,4."
+    "comment": "En écriture décimale : <math><mo>-</mo><mfrac><mn>2</mn><mn>5</mn></mfrac><mo>=</mo><mo>-</mo><mn>0,4</mn></math> ; <math><mo>-</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mo>=</mo><mo>-</mo><mn>0,5</mn></math> ; <math><mo>-</mo><mfrac><mn>3</mn><mn>4</mn></mfrac><mo>=</mo><mo>-</mo><mn>0,75</mn></math> ; <math><mo>-</mo><mfrac><mn>4</mn><mn>5</mn></mfrac><mo>=</mo><mo>-</mo><mn>0,8</mn></math>. Le plus proche de <math><mn>0</mn></math> est le plus grand : <math><mo>-</mo><mn>0,4</mn></math>."
   },
   {
     "id": "maths-3e-nombres-calculs-0012",
@@ -125,7 +127,7 @@
       "<math><msup><mn>5</mn><mn>8</mn></msup></math>",
       "<math><msup><mn>40</mn><mn>5</mn></msup></math>"
     ],
-    "comment": "Le facteur 8 est répété 5 fois en multiplication, ce qui s'écrit 8 puissance 5."
+    "comment": "Le facteur <math><mn>8</mn></math> est répété <math><mn>5</mn></math> fois en multiplication, ce qui s'écrit <math><msup><mn>8</mn><mn>5</mn></msup></math>."
   },
   {
     "id": "maths-3e-nombres-calculs-0013",
@@ -136,7 +138,7 @@
       "<math><msup><mn>6</mn><mn>5</mn></msup></math>",
       "<math><msup><mrow><mo>(</mo><mo>-</mo><mn>6</mn><mo>)</mo></mrow><mn>5</mn></msup></math>"
     ],
-    "comment": "Le dénominateur vaut 6⁵. Par définition, 1 / aⁿ = a⁻ⁿ, donc ici 6⁻⁵."
+    "comment": "Le dénominateur vaut <math><msup><mn>6</mn><mn>5</mn></msup></math>. Par définition, <math><mfrac><mn>1</mn><msup><mi>a</mi><mi>n</mi></msup></mfrac><mo>=</mo><msup><mi>a</mi><mrow><mo>-</mo><mi>n</mi></mrow></msup></math>, donc ici <math><msup><mn>6</mn><mrow><mo>-</mo><mn>5</mn></mrow></msup></math>."
   },
   {
     "id": "maths-3e-nombres-calculs-0014",
@@ -147,14 +149,16 @@
       "<math><mo>-</mo><mn>0,001</mn></math>",
       "<math><mn>0,0001</mn></math>"
     ],
-    "comment": "10⁻³ = 1 / 10³ = 1 / 1000 = 0,001 (un exposant négatif ne rend pas le nombre négatif)."
+    "comment": "<math><msup><mn>10</mn><mrow><mo>-</mo><mn>3</mn></mrow></msup><mo>=</mo><mfrac><mn>1</mn><msup><mn>10</mn><mn>3</mn></msup></mfrac><mo>=</mo><mfrac><mn>1</mn><mn>1000</mn></mfrac><mo>=</mo><mn>0,001</mn></math> (un exposant négatif ne rend pas le nombre négatif)."
   },
   {
     "id": "maths-3e-nombres-calculs-0015",
     "question": "Vrai ou faux\u00a0? <math><msup><mrow><mo>(</mo><mo>-</mo><mn>3</mn><mo>)</mo></mrow><mn>4</mn></msup><mo>=</mo><mo>-</mo><mn>81</mn></math>.",
     "right": "Faux",
-    "wrong": ["Vrai"],
-    "comment": "L'exposant 4 est pair : (-3)⁴ = (-3)×(-3)×(-3)×(-3) = +81."
+    "wrong": [
+      "Vrai"
+    ],
+    "comment": "L'exposant <math><mn>4</mn></math> est pair : <math><msup><mrow><mo>(</mo><mo>-</mo><mn>3</mn><mo>)</mo></mrow><mn>4</mn></msup><mo>=</mo><mrow><mo>(</mo><mo>-</mo><mn>3</mn><mo>)</mo></mrow><mo>×</mo><mrow><mo>(</mo><mo>-</mo><mn>3</mn><mo>)</mo></mrow><mo>×</mo><mrow><mo>(</mo><mo>-</mo><mn>3</mn><mo>)</mo></mrow><mo>×</mo><mrow><mo>(</mo><mo>-</mo><mn>3</mn><mo>)</mo></mrow><mo>=</mo><mo>+</mo><mn>81</mn></math>."
   },
   {
     "id": "maths-3e-nombres-calculs-0016",
@@ -165,7 +169,7 @@
       "<math><msup><mn>10</mn><mn>11</mn></msup></math>",
       "<math><msup><mn>10</mn><mn>3</mn></msup></math>"
     ],
-    "comment": "On additionne les exposants d'un produit de puissances de même base : 4 + (-7) = -3, soit 10⁻³."
+    "comment": "On additionne les exposants d'un produit de puissances de même base : <math><mn>4</mn><mo>+</mo><mrow><mo>(</mo><mo>-</mo><mn>7</mn><mo>)</mo></mrow><mo>=</mo><mo>-</mo><mn>3</mn></math>, soit <math><msup><mn>10</mn><mrow><mo>-</mo><mn>3</mn></mrow></msup></math>."
   },
   {
     "id": "maths-3e-nombres-calculs-0017",
@@ -176,7 +180,7 @@
       "<math><msup><mn>5</mn><mn>8</mn></msup></math>",
       "<math><msup><mn>1</mn><mn>3</mn></msup></math>"
     ],
-    "comment": "On soustrait les exposants d'un quotient de puissances de même base : 6 - 2 = 4, soit 5⁴."
+    "comment": "On soustrait les exposants d'un quotient de puissances de même base : <math><mn>6</mn><mo>-</mo><mn>2</mn><mo>=</mo><mn>4</mn></math>, soit <math><msup><mn>5</mn><mn>4</mn></msup></math>."
   },
   {
     "id": "maths-3e-nombres-calculs-0018",
@@ -187,7 +191,7 @@
       "<math><mn>45</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>5</mn></mrow></msup></math>",
       "<math><mn>0,45</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>3</mn></mrow></msup></math>"
     ],
-    "comment": "On décale la virgule de 4 rangs vers la droite pour obtenir 4,5 (entre 1 et 10), d'où le facteur 10⁻⁴."
+    "comment": "On décale la virgule de <math><mn>4</mn></math> rangs vers la droite pour obtenir <math><mn>4,5</mn></math> (entre <math><mn>1</mn></math> et <math><mn>10</mn></math>), d'où le facteur <math><msup><mn>10</mn><mrow><mo>-</mo><mn>4</mn></mrow></msup></math>."
   },
   {
     "id": "maths-3e-nombres-calculs-0019",
@@ -198,29 +202,29 @@
       "<math><mn>32</mn><mo>×</mo><msup><mn>10</mn><mn>6</mn></msup></math>",
       "<math><mn>3,2</mn><mo>×</mo><msup><mn>10</mn><mn>5</mn></msup></math>"
     ],
-    "comment": "320 = 3,2 × 10², donc 320 × 10⁵ = 3,2 × 10² × 10⁵ = 3,2 × 10⁷."
+    "comment": "<math><mn>320</mn><mo>=</mo><mn>3,2</mn><mo>×</mo><msup><mn>10</mn><mn>2</mn></msup></math>, donc <math><mn>320</mn><mo>×</mo><msup><mn>10</mn><mn>5</mn></msup><mo>=</mo><mn>3,2</mn><mo>×</mo><msup><mn>10</mn><mn>2</mn></msup><mo>×</mo><msup><mn>10</mn><mn>5</mn></msup><mo>=</mo><mn>3,2</mn><mo>×</mo><msup><mn>10</mn><mn>7</mn></msup></math>."
   },
   {
     "id": "maths-3e-nombres-calculs-0020",
-    "question": "À quelle puissance de <math><mn>10</mn></math> correspond le préfixe «\u00a0nano\u00a0» (<math><mtext>n</mtext></math>)\u00a0?",
+    "question": "À quelle puissance de <math><mn>10</mn></math> correspond le préfixe « nano » (<math><mtext>n</mtext></math>)\u00a0?",
     "right": "<math><msup><mn>10</mn><mrow><mo>-</mo><mn>9</mn></mrow></msup></math>",
     "wrong": [
       "<math><msup><mn>10</mn><mn>9</mn></msup></math>",
       "<math><msup><mn>10</mn><mrow><mo>-</mo><mn>6</mn></mrow></msup></math>",
       "<math><msup><mn>10</mn><mrow><mo>-</mo><mn>12</mn></mrow></msup></math>"
     ],
-    "comment": "Le préfixe « nano » (n) correspond à un milliardième, soit 10⁻⁹."
+    "comment": "Le préfixe « nano » (<math><mi>n</mi></math>) correspond à un milliardième, soit <math><msup><mn>10</mn><mrow><mo>-</mo><mn>9</mn></mrow></msup></math>."
   },
   {
     "id": "maths-3e-nombres-calculs-0021",
-    "question": "À quelle puissance de <math><mn>10</mn></math> correspond le préfixe «\u00a0giga\u00a0» (<math><mtext>G</mtext></math>)\u00a0?",
+    "question": "À quelle puissance de <math><mn>10</mn></math> correspond le préfixe « giga » (<math><mtext>G</mtext></math>)\u00a0?",
     "right": "<math><msup><mn>10</mn><mn>9</mn></msup></math>",
     "wrong": [
       "<math><msup><mn>10</mn><mn>6</mn></msup></math>",
       "<math><msup><mn>10</mn><mn>12</mn></msup></math>",
       "<math><msup><mn>10</mn><mrow><mo>-</mo><mn>9</mn></mrow></msup></math>"
     ],
-    "comment": "Le préfixe « giga » (G) correspond à un milliard, soit 10⁹."
+    "comment": "Le préfixe « giga » (<math><mi>G</mi></math>) correspond à un milliard, soit <math><msup><mn>10</mn><mn>9</mn></msup></math>."
   },
   {
     "id": "maths-3e-nombres-calculs-0022",
@@ -231,7 +235,7 @@
       "<math><mn>2,11</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>11</mn></mrow></msup><mtext> g</mtext></math>",
       "<math><mn>2,11</mn><mo>×</mo><msup><mn>10</mn><mn>7</mn></msup><mtext> g</mtext></math>"
     ],
-    "comment": "211 ng = 211 × 10⁻⁹ g = (2,11 × 10²) × 10⁻⁹ g = 2,11 × 10⁻⁷ g."
+    "comment": "<math><mn>211</mn><mtext> ng</mtext><mo>=</mo><mn>211</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>9</mn></mrow></msup><mtext> g</mtext><mo>=</mo><mrow><mo>(</mo><mn>2,11</mn><mo>×</mo><msup><mn>10</mn><mn>2</mn></msup><mo>)</mo></mrow><mo>×</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>9</mn></mrow></msup><mtext> g</mtext><mo>=</mo><mn>2,11</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>7</mn></mrow></msup><mtext> g</mtext></math>."
   },
   {
     "id": "maths-3e-nombres-calculs-0023",
@@ -242,7 +246,7 @@
       "<math><mn>2</mn><mo>×</mo><mn>3</mn><mo>=</mo><mn>6</mn></math>",
       "<math><msup><mn>2</mn><mn>12</mn></msup><mo>=</mo><mn>4096</mn></math>"
     ],
-    "comment": "En 3 heures, il y a 6 périodes de 30 minutes : le nombre de bactéries est multiplié par 2 six fois, soit 2⁶ = 64."
+    "comment": "En <math><mn>3</mn></math> heures, il y a <math><mn>6</mn></math> périodes de <math><mn>30</mn></math> minutes : le nombre de bactéries est multiplié par <math><mn>2</mn></math> six fois, soit <math><msup><mn>2</mn><mn>6</mn></msup><mo>=</mo><mn>64</mn></math>."
   },
   {
     "id": "maths-3e-nombres-calculs-0024",
@@ -253,7 +257,7 @@
       "<math><mfrac><mn>9</mn><mn>4</mn></mfrac><mtext> m</mtext></math>",
       "<math><mfrac><mn>3</mn><mn>4</mn></mfrac><mtext> m</mtext></math>"
     ],
-    "comment": "À chaque rebond, la hauteur est multipliée par 3/4 : au 3e rebond, elle vaut (3/4)³ = 27/64 m."
+    "comment": "À chaque rebond, la hauteur est multipliée par <math><mfrac><mn>3</mn><mn>4</mn></mfrac></math> : au <math><mn>3</mn></math>e rebond, elle vaut <math><msup><mrow><mo>(</mo><mfrac><mn>3</mn><mn>4</mn></mfrac><mo>)</mo></mrow><mn>3</mn></msup><mo>=</mo><mfrac><mn>27</mn><mn>64</mn></mfrac><mtext> m</mtext></math>."
   },
   {
     "id": "maths-3e-nombres-calculs-0025",
@@ -264,7 +268,7 @@
       "<math><mn>121</mn></math>",
       "<math><mn>144</mn></math>"
     ],
-    "comment": "81 = 9², 121 = 11² et 144 = 12² sont des carrés d'entiers, alors qu'aucun entier au carré ne vaut 108 (10² = 100 et 11² = 121)."
+    "comment": "<math><mn>81</mn><mo>=</mo><msup><mn>9</mn><mn>2</mn></msup></math>, <math><mn>121</mn><mo>=</mo><msup><mn>11</mn><mn>2</mn></msup></math> et <math><mn>144</mn><mo>=</mo><msup><mn>12</mn><mn>2</mn></msup></math> sont des carrés d'entiers, alors qu'aucun entier au carré ne vaut <math><mn>108</mn></math> (<math><msup><mn>10</mn><mn>2</mn></msup><mo>=</mo><mn>100</mn></math> et <math><msup><mn>11</mn><mn>2</mn></msup><mo>=</mo><mn>121</mn></math>)."
   },
   {
     "id": "maths-3e-nombres-calculs-0026",
@@ -275,14 +279,16 @@
       "<math><mo>-</mo><mn>11</mn></math>",
       "<math><mn>12</mn></math>"
     ],
-    "comment": "La racine carrée de 121 est le nombre positif dont le carré vaut 121 : 11² = 121."
+    "comment": "La racine carrée de <math><mn>121</mn></math> est le nombre positif dont le carré vaut <math><mn>121</mn></math> : <math><msup><mn>11</mn><mn>2</mn></msup><mo>=</mo><mn>121</mn></math>."
   },
   {
     "id": "maths-3e-nombres-calculs-0027",
     "question": "Vrai ou faux\u00a0? <math><msqrt><mn>9</mn></msqrt><mo>+</mo><msqrt><mn>16</mn></msqrt><mo>=</mo><msqrt><mn>25</mn></msqrt></math>.",
     "right": "Faux",
-    "wrong": ["Vrai"],
-    "comment": "À gauche : √9 + √16 = 3 + 4 = 7. À droite : √25 = 5. La racine carrée ne se distribue pas sur une addition."
+    "wrong": [
+      "Vrai"
+    ],
+    "comment": "À gauche : <math><msqrt><mn>9</mn></msqrt><mo>+</mo><msqrt><mn>16</mn></msqrt><mo>=</mo><mn>3</mn><mo>+</mo><mn>4</mn><mo>=</mo><mn>7</mn></math>. À droite : <math><msqrt><mn>25</mn></msqrt><mo>=</mo><mn>5</mn></math>. La racine carrée ne se distribue pas sur une addition."
   },
   {
     "id": "maths-3e-nombres-calculs-0028",
@@ -293,7 +299,7 @@
       "<math><msup><mn>17</mn><mn>2</mn></msup><mtext> cm</mtext></math>",
       "<math><mfrac><mn>17</mn><mn>4</mn></mfrac><mtext> cm</mtext></math>"
     ],
-    "comment": "Si c est la longueur du côté, c² = 17, donc c = √17 cm (17 n'étant pas un carré parfait)."
+    "comment": "Si <math><mi>c</mi></math> est la longueur du côté, <math><msup><mi>c</mi><mn>2</mn></msup><mo>=</mo><mn>17</mn></math>, donc <math><mi>c</mi><mo>=</mo><msqrt><mn>17</mn></msqrt><mtext> cm</mtext></math> (<math><mn>17</mn></math> n'étant pas un carré parfait)."
   },
   {
     "id": "maths-3e-nombres-calculs-0029",
@@ -304,7 +310,7 @@
       "<math><mn>24</mn></math> et <math><mn>26</mn></math>",
       "<math><mn>49</mn></math> et <math><mn>51</mn></math>"
     ],
-    "comment": "Comme 49 < 50 < 64, on a 7² < 50 < 8², donc √50 est compris entre 7 et 8."
+    "comment": "Comme <math><mn>49</mn><mo>&lt;</mo><mn>50</mn><mo>&lt;</mo><mn>64</mn></math>, on a <math><msup><mn>7</mn><mn>2</mn></msup><mo>&lt;</mo><mn>50</mn><mo>&lt;</mo><msup><mn>8</mn><mn>2</mn></msup></math>, donc <math><msqrt><mn>50</mn></msqrt></math> est compris entre <math><mn>7</mn></math> et <math><mn>8</mn></math>."
   },
   {
     "id": "maths-3e-nombres-calculs-0030",
@@ -315,7 +321,7 @@
       "<math><mn>26</mn></math>",
       "<math><msqrt><mn>169</mn></msqrt></math>"
     ],
-    "comment": "Par définition de la racine carrée d'un nombre positif, (√a)² = a pour tout a ≥ 0."
+    "comment": "Par définition de la racine carrée d'un nombre positif, <math><msup><mrow><mo>(</mo><msqrt><mi>a</mi></msqrt><mo>)</mo></mrow><mn>2</mn></msup><mo>=</mo><mi>a</mi></math> pour tout <math><mi>a</mi><mo>≥</mo><mn>0</mn></math>."
   },
   {
     "id": "maths-3e-nombres-calculs-0031",
@@ -326,7 +332,7 @@
       "Quotient <math><mn>12,25</mn></math> et reste <math><mn>0</mn></math>",
       "Quotient <math><mn>13</mn></math> et reste <math><mn>9</mn></math>"
     ],
-    "comment": "147 = 12 × 12 + 3, avec un reste entier 3 strictement inférieur au diviseur 12."
+    "comment": "<math><mn>147</mn><mo>=</mo><mn>12</mn><mo>×</mo><mn>12</mn><mo>+</mo><mn>3</mn></math>, avec un reste entier <math><mn>3</mn></math> strictement inférieur au diviseur <math><mn>12</mn></math>."
   },
   {
     "id": "maths-3e-nombres-calculs-0032",
@@ -337,14 +343,16 @@
       "<math><mn>423</mn></math>",
       "<math><mn>128</mn></math>"
     ],
-    "comment": "Pour être divisible par 5, il faut finir par 0 ou 5 (435 et 415). Pour être divisible par 3, la somme des chiffres est multiple de 3 : 4 + 3 + 5 = 12."
+    "comment": "Pour être divisible par <math><mn>5</mn></math>, il faut finir par <math><mn>0</mn></math> ou <math><mn>5</mn></math> (<math><mn>435</mn></math> et <math><mn>415</mn></math>). Pour être divisible par <math><mn>3</mn></math>, la somme des chiffres est multiple de <math><mn>3</mn></math> : <math><mn>4</mn><mo>+</mo><mn>3</mn><mo>+</mo><mn>5</mn><mo>=</mo><mn>12</mn></math>."
   },
   {
     "id": "maths-3e-nombres-calculs-0033",
     "question": "Vrai ou faux\u00a0? Tout nombre divisible par <math><mn>9</mn></math> est divisible par <math><mn>3</mn></math>.",
     "right": "Vrai",
-    "wrong": ["Faux"],
-    "comment": "9 est un multiple de 3 (9 = 3 × 3), donc tout multiple de 9 est aussi un multiple de 3."
+    "wrong": [
+      "Faux"
+    ],
+    "comment": "<math><mn>9</mn></math> est un multiple de <math><mn>3</mn></math> (<math><mn>9</mn><mo>=</mo><mn>3</mn><mo>×</mo><mn>3</mn></math>), donc tout multiple de <math><mn>9</mn></math> est aussi un multiple de <math><mn>3</mn></math>."
   },
   {
     "id": "maths-3e-nombres-calculs-0034",
@@ -355,7 +363,7 @@
       "<math><mn>27</mn></math>",
       "<math><mn>1</mn></math>"
     ],
-    "comment": "29 n'a que deux diviseurs positifs : 1 et lui-même. (21 = 3×7, 27 = 3×9, et 1 n'est pas premier par convention.)"
+    "comment": "<math><mn>29</mn></math> n'a que deux diviseurs positifs : <math><mn>1</mn></math> et lui-même (<math><mn>21</mn><mo>=</mo><mn>3</mn><mo>×</mo><mn>7</mn></math>, <math><mn>27</mn><mo>=</mo><mn>3</mn><mo>×</mo><mn>9</mn></math>, et <math><mn>1</mn></math> n'est pas premier par convention)."
   },
   {
     "id": "maths-3e-nombres-calculs-0035",
@@ -366,7 +374,7 @@
       "<math><mn>11</mn></math>",
       "<math><mn>12</mn></math>"
     ],
-    "comment": "Ce sont 2, 3, 5, 7, 11, 13, 17, 19, 23 et 29, soit 10 nombres premiers."
+    "comment": "Ce sont <math><mn>2</mn></math>, <math><mn>3</mn></math>, <math><mn>5</mn></math>, <math><mn>7</mn></math>, <math><mn>11</mn></math>, <math><mn>13</mn></math>, <math><mn>17</mn></math>, <math><mn>19</mn></math>, <math><mn>23</mn></math> et <math><mn>29</mn></math>, soit <math><mn>10</mn></math> nombres premiers."
   },
   {
     "id": "maths-3e-nombres-calculs-0036",
@@ -377,7 +385,7 @@
       "<math><mn>4</mn><mo>×</mo><mn>31</mn></math>",
       "<math><msup><mn>2</mn><mn>2</mn></msup><mo>×</mo><mn>3</mn><mo>×</mo><mn>11</mn></math>"
     ],
-    "comment": "124 = 2 × 62 = 2 × 2 × 31 = 2² × 31, et 31 est un nombre premier."
+    "comment": "<math><mn>124</mn><mo>=</mo><mn>2</mn><mo>×</mo><mn>62</mn><mo>=</mo><mn>2</mn><mo>×</mo><mn>2</mn><mo>×</mo><mn>31</mn><mo>=</mo><msup><mn>2</mn><mn>2</mn></msup><mo>×</mo><mn>31</mn></math>, et <math><mn>31</mn></math> est un nombre premier."
   },
   {
     "id": "maths-3e-nombres-calculs-0037",
@@ -388,7 +396,7 @@
       "<math><msup><mn>2</mn><mn>2</mn></msup><mo>×</mo><mn>3</mn><mo>×</mo><mn>17</mn></math>",
       "<math><mn>6</mn><mo>×</mo><msup><mn>3</mn><mn>2</mn></msup><mo>×</mo><mn>17</mn></math>"
     ],
-    "comment": "306 = 2 × 153 = 2 × 9 × 17 = 2 × 3² × 17 (2, 3 et 17 sont tous premiers)."
+    "comment": "<math><mn>306</mn><mo>=</mo><mn>2</mn><mo>×</mo><mn>153</mn><mo>=</mo><mn>2</mn><mo>×</mo><mn>9</mn><mo>×</mo><mn>17</mn><mo>=</mo><mn>2</mn><mo>×</mo><msup><mn>3</mn><mn>2</mn></msup><mo>×</mo><mn>17</mn></math> (<math><mn>2</mn></math>, <math><mn>3</mn></math> et <math><mn>17</mn></math> sont tous premiers)."
   },
   {
     "id": "maths-3e-nombres-calculs-0038",
@@ -399,7 +407,7 @@
       "<math><mfrac><mn>10</mn><mn>22</mn></mfrac></math>",
       "<math><mfrac><mn>11</mn><mn>5</mn></mfrac></math>"
     ],
-    "comment": "On simplifie par le plus grand diviseur commun, qui est 6 : 30 ÷ 6 = 5 et 66 ÷ 6 = 11."
+    "comment": "On simplifie par le plus grand diviseur commun, qui est <math><mn>6</mn></math> : <math><mn>30</mn><mo>÷</mo><mn>6</mn><mo>=</mo><mn>5</mn></math> et <math><mn>66</mn><mo>÷</mo><mn>6</mn><mo>=</mo><mn>11</mn></math>."
   },
   {
     "id": "maths-3e-nombres-calculs-0039",
@@ -410,7 +418,7 @@
       "<math><mfrac><mn>25</mn><mn>6</mn></mfrac></math>",
       "<math><mfrac><mn>51</mn><mn>12</mn></mfrac></math>"
     ],
-    "comment": "51 et 12 sont divisibles par 3 (51 = 3 × 17 et 12 = 3 × 4), d'où la fraction irréductible 17/4."
+    "comment": "<math><mn>51</mn></math> et <math><mn>12</mn></math> sont divisibles par <math><mn>3</mn></math> (<math><mn>51</mn><mo>=</mo><mn>3</mn><mo>×</mo><mn>17</mn></math> et <math><mn>12</mn><mo>=</mo><mn>3</mn><mo>×</mo><mn>4</mn></math>), d'où la fraction irréductible <math><mfrac><mn>17</mn><mn>4</mn></mfrac></math>."
   },
   {
     "id": "maths-3e-nombres-calculs-0040",
@@ -421,7 +429,7 @@
       "<math><mfrac><mn>7</mn><mn>17</mn></mfrac></math>",
       "<math><mfrac><mn>24</mn><mn>10</mn></mfrac></math>"
     ],
-    "comment": "On simplifie d'abord par 10 (34/14), puis par 2 pour obtenir 17/7."
+    "comment": "On simplifie d'abord par <math><mn>10</mn></math> (<math><mfrac><mn>34</mn><mn>14</mn></mfrac></math>), puis par <math><mn>2</mn></math> pour obtenir <math><mfrac><mn>17</mn><mn>7</mn></mfrac></math>."
   },
   {
     "id": "maths-3e-nombres-calculs-0041",
@@ -432,7 +440,7 @@
       "<math><mn>72</mn></math>",
       "<math><mn>216</mn></math>"
     ],
-    "comment": "Multiples de 12 : 12, 24, 36... Multiples de 18 : 18, 36... Le plus petit multiple commun est 36."
+    "comment": "Multiples de <math><mn>12</mn></math> : <math><mn>12</mn></math>, <math><mn>24</mn></math>, <math><mn>36</mn><mo>…</mo></math> Multiples de <math><mn>18</mn></math> : <math><mn>18</mn></math>, <math><mn>36</mn><mo>…</mo></math> Le plus petit multiple commun est <math><mn>36</mn></math>."
   },
   {
     "id": "maths-3e-nombres-calculs-0042",
@@ -443,25 +451,27 @@
       "<math><mn>6</mn></math> tours",
       "<math><mn>18</mn></math> tours"
     ],
-    "comment": "Le plus petit multiple commun de 12 et 18 est 36 dents : 36 ÷ 12 = 3 tours pour la roue A (et 2 tours pour B)."
+    "comment": "Le plus petit multiple commun de <math><mn>12</mn></math> et <math><mn>18</mn></math> est <math><mn>36</mn></math> dents : <math><mn>36</mn><mo>÷</mo><mn>12</mn><mo>=</mo><mn>3</mn></math> tours pour la roue <math><mi>A</mi></math> (et <math><mn>2</mn></math> tours pour <math><mi>B</mi></math>)."
   },
   {
     "id": "maths-3e-nombres-calculs-0043",
-    "question": "Deux feux clignotent\u00a0: l'un toutes les <math><mn>6</mn></math> secondes et l'autre toutes les <math><mn>8</mn></math> secondes. S'ils clignotent ensemble à <math><mn>0</mn><mtext> s</mtext></math>, au bout de combien de secondes clignoteront-ils à nouveau ensemble pour la première fois\u00a0?",
+    "question": "Deux feux clignotent : l'un toutes les <math><mn>6</mn></math> secondes et l'autre toutes les <math><mn>8</mn></math> secondes. S'ils clignotent ensemble à <math><mn>0</mn><mtext> s</mtext></math>, au bout de combien de secondes clignoteront-ils à nouveau ensemble pour la première fois\u00a0?",
     "right": "<math><mn>24</mn><mtext> s</mtext></math>",
     "wrong": [
       "<math><mn>14</mn><mtext> s</mtext></math>",
       "<math><mn>48</mn><mtext> s</mtext></math>",
       "<math><mn>12</mn><mtext> s</mtext></math>"
     ],
-    "comment": "On cherche le plus petit multiple commun non nul de 6 et 8 : c'est 24 (6 × 4 = 24 et 8 × 3 = 24)."
+    "comment": "On cherche le plus petit multiple commun non nul de <math><mn>6</mn></math> et <math><mn>8</mn></math> : c'est <math><mn>24</mn></math> (<math><mn>6</mn><mo>×</mo><mn>4</mn><mo>=</mo><mn>24</mn></math> et <math><mn>8</mn><mo>×</mo><mn>3</mn><mo>=</mo><mn>24</mn></math>)."
   },
   {
     "id": "maths-3e-nombres-calculs-0044",
     "question": "Vrai ou faux\u00a0? <math><mn>91</mn></math> est un nombre premier.",
     "right": "Faux",
-    "wrong": ["Vrai"],
-    "comment": "Piège classique : 91 n'est pas premier car 91 = 7 × 13."
+    "wrong": [
+      "Vrai"
+    ],
+    "comment": "Piège classique : <math><mn>91</mn></math> n'est pas premier car <math><mn>91</mn><mo>=</mo><mn>7</mn><mo>×</mo><mn>13</mn></math>."
   },
   {
     "id": "maths-3e-nombres-calculs-0045",
@@ -472,7 +482,7 @@
       "<math><mn>3</mn><mi>x</mi><mo>+</mo><mn>7</mn></math>",
       "<math><mn>3</mn><mi>x</mi><mo>-</mo><mn>7</mn></math>"
     ],
-    "comment": "Un signe « - » devant des parenthèses change le signe de chaque terme à l'intérieur : -3x + 7."
+    "comment": "Un signe <math><mo>-</mo></math> devant des parenthèses change le signe de chaque terme à l'intérieur : <math><mo>-</mo><mn>3</mn><mi>x</mi><mo>+</mo><mn>7</mn></math>."
   },
   {
     "id": "maths-3e-nombres-calculs-0046",
@@ -483,7 +493,7 @@
       "<math><mn>12</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>24</mn><mi>x</mi></math>",
       "<math><mo>-</mo><mn>24</mn><mi>x</mi><mo>-</mo><mn>12</mn><msup><mi>x</mi><mn>2</mn></msup></math>"
     ],
-    "comment": "On distribue -4x : (-4x) × 6 = -24x et (-4x) × (-3x) = +12x²."
+    "comment": "On distribue <math><mo>-</mo><mn>4</mn><mi>x</mi></math> : <math><mrow><mo>(</mo><mo>-</mo><mn>4</mn><mi>x</mi><mo>)</mo></mrow><mo>×</mo><mn>6</mn><mo>=</mo><mo>-</mo><mn>24</mn><mi>x</mi></math> et <math><mrow><mo>(</mo><mo>-</mo><mn>4</mn><mi>x</mi><mo>)</mo></mrow><mo>×</mo><mrow><mo>(</mo><mo>-</mo><mn>3</mn><mi>x</mi><mo>)</mo></mrow><mo>=</mo><mo>+</mo><mn>12</mn><msup><mi>x</mi><mn>2</mn></msup></math>."
   },
   {
     "id": "maths-3e-nombres-calculs-0047",
@@ -494,7 +504,7 @@
       "<math><mn>10</mn><msup><mi>x</mi><mn>2</mn></msup><mo>-</mo><mn>29</mn><mi>x</mi><mo>-</mo><mn>21</mn></math>",
       "<math><mn>7</mn><mi>x</mi><mo>+</mo><mn>4</mn></math>"
     ],
-    "comment": "Double distributivité : 10x² + 14x - 15x - 21 = 10x² - x - 21."
+    "comment": "Double distributivité : <math><mn>10</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>14</mn><mi>x</mi><mo>-</mo><mn>15</mn><mi>x</mi><mo>-</mo><mn>21</mn><mo>=</mo><mn>10</mn><msup><mi>x</mi><mn>2</mn></msup><mo>-</mo><mi>x</mi><mo>-</mo><mn>21</mn></math>."
   },
   {
     "id": "maths-3e-nombres-calculs-0048",
@@ -505,7 +515,7 @@
       "<math><mn>7</mn><mi>x</mi><mo>+</mo><mn>9</mn></math>",
       "<math><mn>5</mn><mi>x</mi><mo>+</mo><mn>9</mn></math>"
     ],
-    "comment": "On développe : 6x + 3 - 6 + x = (6x + x) + (3 - 6) = 7x - 3."
+    "comment": "On développe : <math><mn>6</mn><mi>x</mi><mo>+</mo><mn>3</mn><mo>-</mo><mn>6</mn><mo>+</mo><mi>x</mi><mo>=</mo><mrow><mo>(</mo><mn>6</mn><mi>x</mi><mo>+</mo><mi>x</mi><mo>)</mo></mrow><mo>+</mo><mrow><mo>(</mo><mn>3</mn><mo>-</mo><mn>6</mn><mo>)</mo></mrow><mo>=</mo><mn>7</mn><mi>x</mi><mo>-</mo><mn>3</mn></math>."
   },
   {
     "id": "maths-3e-nombres-calculs-0049",
@@ -516,7 +526,7 @@
       "<math><msup><mrow><mo>(</mo><mi>x</mi><mo>+</mo><mn>8</mn><mo>)</mo></mrow><mn>2</mn></msup></math>",
       "<math><mrow><mo>(</mo><mi>x</mi><mo>+</mo><mn>32</mn><mo>)</mo></mrow><mrow><mo>(</mo><mi>x</mi><mo>-</mo><mn>32</mn><mo>)</mo></mrow></math>"
     ],
-    "comment": "On reconnaît a² - b² avec a = x et b = 8 : a² - b² = (a + b)(a - b) = (x + 8)(x - 8)."
+    "comment": "On reconnaît <math><msup><mi>a</mi><mn>2</mn></msup><mo>-</mo><msup><mi>b</mi><mn>2</mn></msup></math> avec <math><mi>a</mi><mo>=</mo><mi>x</mi></math> et <math><mi>b</mi><mo>=</mo><mn>8</mn></math> : <math><msup><mi>a</mi><mn>2</mn></msup><mo>-</mo><msup><mi>b</mi><mn>2</mn></msup><mo>=</mo><mrow><mo>(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo>)</mo></mrow><mrow><mo>(</mo><mi>a</mi><mo>-</mo><mi>b</mi><mo>)</mo></mrow><mo>=</mo><mrow><mo>(</mo><mi>x</mi><mo>+</mo><mn>8</mn><mo>)</mo></mrow><mrow><mo>(</mo><mi>x</mi><mo>-</mo><mn>8</mn><mo>)</mo></mrow></math>."
   },
   {
     "id": "maths-3e-nombres-calculs-0050",
@@ -527,7 +537,7 @@
       "<math><msup><mrow><mo>(</mo><mn>2</mn><mi>x</mi><mo>-</mo><mn>7</mn><mo>)</mo></mrow><mn>2</mn></msup></math>",
       "<math><mrow><mo>(</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>49</mn><mo>)</mo></mrow><mrow><mo>(</mo><mn>2</mn><mi>x</mi><mo>-</mo><mn>49</mn><mo>)</mo></mrow></math>"
     ],
-    "comment": "4x² = (2x)² et 49 = 7² : on applique a² - b² = (a + b)(a - b) avec a = 2x et b = 7."
+    "comment": "<math><mn>4</mn><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><msup><mrow><mo>(</mo><mn>2</mn><mi>x</mi><mo>)</mo></mrow><mn>2</mn></msup></math> et <math><mn>49</mn><mo>=</mo><msup><mn>7</mn><mn>2</mn></msup></math> : on applique <math><msup><mi>a</mi><mn>2</mn></msup><mo>-</mo><msup><mi>b</mi><mn>2</mn></msup><mo>=</mo><mrow><mo>(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo>)</mo></mrow><mrow><mo>(</mo><mi>a</mi><mo>-</mo><mi>b</mi><mo>)</mo></mrow></math> avec <math><mi>a</mi><mo>=</mo><mn>2</mn><mi>x</mi></math> et <math><mi>b</mi><mo>=</mo><mn>7</mn></math>."
   },
   {
     "id": "maths-3e-nombres-calculs-0051",
@@ -538,7 +548,7 @@
       "<math><msup><mrow><mo>(</mo><mi>x</mi><mo>-</mo><msqrt><mn>13</mn></msqrt><mo>)</mo></mrow><mn>2</mn></msup></math>",
       "Impossible à factoriser"
     ],
-    "comment": "Comme 13 = (√13)², on a x² - (√13)² = (x + √13)(x - √13)."
+    "comment": "Comme <math><mn>13</mn><mo>=</mo><msup><mrow><mo>(</mo><msqrt><mn>13</mn></msqrt><mo>)</mo></mrow><mn>2</mn></msup></math>, on a <math><msup><mi>x</mi><mn>2</mn></msup><mo>-</mo><msup><mrow><mo>(</mo><msqrt><mn>13</mn></msqrt><mo>)</mo></mrow><mn>2</mn></msup><mo>=</mo><mrow><mo>(</mo><mi>x</mi><mo>+</mo><msqrt><mn>13</mn></msqrt><mo>)</mo></mrow><mrow><mo>(</mo><mi>x</mi><mo>-</mo><msqrt><mn>13</mn></msqrt><mo>)</mo></mrow></math>."
   },
   {
     "id": "maths-3e-nombres-calculs-0052",
@@ -549,7 +559,7 @@
       "<math><mn>3</mn><mrow><mo>(</mo><mn>4</mn><msup><mi>x</mi><mn>2</mn></msup><mo>-</mo><mn>5</mn><mi>x</mi><mo>)</mo></mrow></math>",
       "<math><mn>3</mn><msup><mi>x</mi><mn>2</mn></msup><mrow><mo>(</mo><mn>4</mn><mo>-</mo><mn>5</mn><mi>x</mi><mo>)</mo></mrow></math>"
     ],
-    "comment": "Le facteur commun maximal à 12x² et 15x est 3x : 12x² - 15x = 3x(4x - 5)."
+    "comment": "Le facteur commun maximal à <math><mn>12</mn><msup><mi>x</mi><mn>2</mn></msup></math> et <math><mn>15</mn><mi>x</mi></math> est <math><mn>3</mn><mi>x</mi></math> : <math><mn>12</mn><msup><mi>x</mi><mn>2</mn></msup><mo>-</mo><mn>15</mn><mi>x</mi><mo>=</mo><mn>3</mn><mi>x</mi><mrow><mo>(</mo><mn>4</mn><mi>x</mi><mo>-</mo><mn>5</mn><mo>)</mo></mrow></math>."
   },
   {
     "id": "maths-3e-nombres-calculs-0053",
@@ -560,7 +570,7 @@
       "<math><mn>15</mn><mrow><mo>(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo>)</mo></mrow></math>",
       "<math><mn>5</mn><mrow><mo>(</mo><mi>a</mi><mo>+</mo><mn>10</mn><mi>b</mi><mo>)</mo></mrow></math>"
     ],
-    "comment": "5 est un facteur commun à 5a et 15b (15b = 5 × 3b), d'où 5(a + 3b)."
+    "comment": "<math><mn>5</mn></math> est un facteur commun à <math><mn>5</mn><mi>a</mi></math> et <math><mn>15</mn><mi>b</mi></math> (<math><mn>15</mn><mi>b</mi><mo>=</mo><mn>5</mn><mo>×</mo><mn>3</mn><mi>b</mi></math>), d'où <math><mn>5</mn><mrow><mo>(</mo><mi>a</mi><mo>+</mo><mn>3</mn><mi>b</mi><mo>)</mo></mrow></math>."
   },
   {
     "id": "maths-3e-nombres-calculs-0054",
@@ -571,14 +581,16 @@
       "<math><mn>4</mn><msup><mi>x</mi><mn>2</mn></msup><mo>-</mo><mn>20</mn><mi>x</mi><mo>-</mo><mn>25</mn></math>",
       "<math><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup><mo>-</mo><mn>25</mn></math>"
     ],
-    "comment": "Identité (a - b)(a + b) = a² - b² avec a = 2x et b = 5 : (2x)² - 5² = 4x² - 25."
+    "comment": "Identité <math><mrow><mo>(</mo><mi>a</mi><mo>-</mo><mi>b</mi><mo>)</mo></mrow><mrow><mo>(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo>)</mo></mrow><mo>=</mo><msup><mi>a</mi><mn>2</mn></msup><mo>-</mo><msup><mi>b</mi><mn>2</mn></msup></math> avec <math><mi>a</mi><mo>=</mo><mn>2</mn><mi>x</mi></math> et <math><mi>b</mi><mo>=</mo><mn>5</mn></math> : <math><msup><mrow><mo>(</mo><mn>2</mn><mi>x</mi><mo>)</mo></mrow><mn>2</mn></msup><mo>-</mo><msup><mn>5</mn><mn>2</mn></msup><mo>=</mo><mn>4</mn><msup><mi>x</mi><mn>2</mn></msup><mo>-</mo><mn>25</mn></math>."
   },
   {
     "id": "maths-3e-nombres-calculs-0055",
     "question": "Vrai ou faux\u00a0? La somme de trois entiers consécutifs est toujours un multiple de <math><mn>3</mn></math>.",
     "right": "Vrai",
-    "wrong": ["Faux"],
-    "comment": "Pour tout entier n : n + (n + 1) + (n + 2) = 3n + 3 = 3(n + 1), qui est toujours un multiple de 3."
+    "wrong": [
+      "Faux"
+    ],
+    "comment": "Pour tout entier <math><mi>n</mi></math> : <math><mi>n</mi><mo>+</mo><mrow><mo>(</mo><mi>n</mi><mo>+</mo><mn>1</mn><mo>)</mo></mrow><mo>+</mo><mrow><mo>(</mo><mi>n</mi><mo>+</mo><mn>2</mn><mo>)</mo></mrow><mo>=</mo><mn>3</mn><mi>n</mi><mo>+</mo><mn>3</mn><mo>=</mo><mn>3</mn><mrow><mo>(</mo><mi>n</mi><mo>+</mo><mn>1</mn><mo>)</mo></mrow></math>, qui est toujours un multiple de <math><mn>3</mn></math>."
   },
   {
     "id": "maths-3e-nombres-calculs-0056",
@@ -589,7 +601,7 @@
       "<math><mi>x</mi><mo>=</mo><mo>-</mo><mn>9</mn></math>",
       "<math><mi>x</mi><mo>=</mo><mo>-</mo><mn>36</mn></math>"
     ],
-    "comment": "On divise chaque membre par -3 : x = 12 / (-3) = -4."
+    "comment": "On divise chaque membre par <math><mo>-</mo><mn>3</mn></math> : <math><mi>x</mi><mo>=</mo><mfrac><mn>12</mn><mrow><mo>-</mo><mn>3</mn></mrow></mfrac><mo>=</mo><mo>-</mo><mn>4</mn></math>."
   },
   {
     "id": "maths-3e-nombres-calculs-0057",
@@ -600,7 +612,7 @@
       "<math><mi>x</mi><mo>=</mo><mn>14</mn></math>",
       "<math><mi>x</mi><mo>=</mo><mo>-</mo><mn>14</mn></math>"
     ],
-    "comment": "On soustrait 9 à chaque membre : x = 5 - 9 = -4."
+    "comment": "On soustrait <math><mn>9</mn></math> à chaque membre : <math><mi>x</mi><mo>=</mo><mn>5</mn><mo>-</mo><mn>9</mn><mo>=</mo><mo>-</mo><mn>4</mn></math>."
   },
   {
     "id": "maths-3e-nombres-calculs-0058",
@@ -611,7 +623,7 @@
       "<math><mi>x</mi><mo>=</mo><mo>-</mo><mn>2</mn></math>",
       "<math><mi>x</mi><mo>=</mo><mn>35</mn></math>"
     ],
-    "comment": "On divise par 7 : x = 5/7 (attention à ne pas inverser numérateur et dénominateur)."
+    "comment": "On divise par <math><mn>7</mn></math> : <math><mi>x</mi><mo>=</mo><mfrac><mn>5</mn><mn>7</mn></mfrac></math> (attention à ne pas inverser numérateur et dénominateur)."
   },
   {
     "id": "maths-3e-nombres-calculs-0059",
@@ -622,7 +634,7 @@
       "<math><mi>x</mi><mo>=</mo><mo>-</mo><mfrac><mn>4</mn><mn>11</mn></mfrac></math>",
       "<math><mi>x</mi><mo>=</mo><mfrac><mn>12</mn><mn>11</mn></mfrac></math>"
     ],
-    "comment": "On regroupe les x et les nombres : -8 - 4 = 7x - 4x, soit -12 = 3x, donc x = -4."
+    "comment": "On regroupe les <math><mi>x</mi></math> et les nombres : <math><mo>-</mo><mn>8</mn><mo>-</mo><mn>4</mn><mo>=</mo><mn>7</mn><mi>x</mi><mo>-</mo><mn>4</mn><mi>x</mi></math>, soit <math><mo>-</mo><mn>12</mn><mo>=</mo><mn>3</mn><mi>x</mi></math>, donc <math><mi>x</mi><mo>=</mo><mo>-</mo><mn>4</mn></math>."
   },
   {
     "id": "maths-3e-nombres-calculs-0060",
@@ -633,7 +645,7 @@
       "<math><mi>x</mi><mo>=</mo><mn>3</mn></math> et <math><mi>x</mi><mo>=</mo><mo>-</mo><mn>5</mn></math>",
       "<math><mi>x</mi><mo>=</mo><mn>6</mn></math> ou <math><mi>x</mi><mo>=</mo><mo>-</mo><mn>5</mn></math>"
     ],
-    "comment": "Un produit est nul si l'un des facteurs est nul : 2x - 6 = 0 donne x = 3, et x + 5 = 0 donne x = -5."
+    "comment": "Un produit est nul si l'un des facteurs est nul : <math><mn>2</mn><mi>x</mi><mo>-</mo><mn>6</mn><mo>=</mo><mn>0</mn></math> donne <math><mi>x</mi><mo>=</mo><mn>3</mn></math>, et <math><mi>x</mi><mo>+</mo><mn>5</mn><mo>=</mo><mn>0</mn></math> donne <math><mi>x</mi><mo>=</mo><mo>-</mo><mn>5</mn></math>."
   },
   {
     "id": "maths-3e-nombres-calculs-0061",
@@ -644,7 +656,7 @@
       "<math><mi>x</mi><mo>=</mo><mn>18</mn></math> ou <math><mi>x</mi><mo>=</mo><mo>-</mo><mn>18</mn></math>",
       "<math><mi>x</mi><mo>=</mo><mo>-</mo><mn>6</mn></math> uniquement"
     ],
-    "comment": "Deux nombres ont pour carré 36 : 6 et son opposé -6 (car 6² = 36 et (-6)² = 36)."
+    "comment": "Deux nombres ont pour carré <math><mn>36</mn></math> : <math><mn>6</mn></math> et son opposé <math><mo>-</mo><mn>6</mn></math> (car <math><msup><mn>6</mn><mn>2</mn></msup><mo>=</mo><mn>36</mn></math> et <math><msup><mrow><mo>(</mo><mo>-</mo><mn>6</mn><mo>)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>36</mn></math>)."
   },
   {
     "id": "maths-3e-nombres-calculs-0062",
@@ -655,25 +667,27 @@
       "<math><mi>x</mi><mo>=</mo><mn>10</mn></math> ou <math><mi>x</mi><mo>=</mo><mo>-</mo><mn>10</mn></math>",
       "<math><mi>x</mi><mo>=</mo><mn>400</mn></math> ou <math><mi>x</mi><mo>=</mo><mo>-</mo><mn>400</mn></math>"
     ],
-    "comment": "Comme 20 > 0, l'équation x² = 20 admet deux solutions opposées : √20 et -√20."
+    "comment": "Comme <math><mn>20</mn><mo>&gt;</mo><mn>0</mn></math>, l'équation <math><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>20</mn></math> admet deux solutions opposées : <math><msqrt><mn>20</mn></msqrt></math> et <math><mo>-</mo><msqrt><mn>20</mn></msqrt></math>."
   },
   {
     "id": "maths-3e-nombres-calculs-0063",
     "question": "Combien l'équation <math><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mo>-</mo><mn>9</mn></math> a-t-elle de solutions réelles\u00a0?",
     "right": "Aucune solution",
     "wrong": [
-      "Deux solutions\u00a0: <math><mn>3</mn></math> et <math><mo>-</mo><mn>3</mn></math>",
-      "Une seule solution\u00a0: <math><mo>-</mo><mn>3</mn></math>",
-      "Une seule solution\u00a0: <math><mn>3</mn></math>"
+      "Deux solutions : <math><mn>3</mn></math> et <math><mo>-</mo><mn>3</mn></math>",
+      "Une seule solution : <math><mo>-</mo><mn>3</mn></math>",
+      "Une seule solution : <math><mn>3</mn></math>"
     ],
-    "comment": "Le carré d'un nombre réel est toujours positif ou nul : il ne peut jamais être égal à -9."
+    "comment": "Le carré d'un nombre réel est toujours positif ou nul : il ne peut jamais être égal à <math><mo>-</mo><mn>9</mn></math>."
   },
   {
     "id": "maths-3e-nombres-calculs-0064",
     "question": "Vrai ou faux\u00a0? Un produit de facteurs est nul si et seulement si l'un au moins des facteurs est nul.",
     "right": "Vrai",
-    "wrong": ["Faux"],
-    "comment": "C'est la propriété du produit nul : A × B = 0 équivaut à A = 0 ou B = 0."
+    "wrong": [
+      "Faux"
+    ],
+    "comment": "C'est la propriété du produit nul : <math><mi>A</mi><mo>×</mo><mi>B</mi><mo>=</mo><mn>0</mn></math> équivaut à <math><mi>A</mi><mo>=</mo><mn>0</mn></math> ou <math><mi>B</mi><mo>=</mo><mn>0</mn></math>."
   },
   {
     "id": "maths-3e-nombres-calculs-0065",
@@ -684,7 +698,7 @@
       "<math><mo>-</mo><mn>100</mn></math>",
       "<math><mn>0,1</mn></math>"
     ],
-    "comment": "1 / 10² = 1 / 100 = 0,01 (un centième)."
+    "comment": "<math><mfrac><mn>1</mn><msup><mn>10</mn><mn>2</mn></msup></mfrac><mo>=</mo><mfrac><mn>1</mn><mn>100</mn></mfrac><mo>=</mo><mn>0,01</mn></math> (un centième)."
   },
   {
     "id": "maths-3e-nombres-calculs-0066",
@@ -778,7 +792,9 @@
     "id": "maths-3e-nombres-calculs-0074",
     "question": "Vrai ou faux\u00a0? <math><msup><mn>10</mn><mn>3</mn></msup><mo>+</mo><msup><mn>10</mn><mn>2</mn></msup><mo>=</mo><msup><mn>10</mn><mn>5</mn></msup></math>.",
     "right": "Faux",
-    "wrong": ["Vrai"],
+    "wrong": [
+      "Vrai"
+    ],
     "comment": "Il n'y a pas de règle pour additionner des puissances : <math><mn>1000</mn><mo>+</mo><mn>100</mn><mo>=</mo><mn>1100</mn></math>, alors que <math><msup><mn>10</mn><mn>5</mn></msup><mo>=</mo><mn>100000</mn></math>."
   },
   {

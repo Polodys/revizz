@@ -135,9 +135,7 @@
     "id": "maths-2de-geometrie-plane-0013",
     "question": "Vrai ou faux\u00a0? La formule <math><mi>AB</mi><mo>=</mo><msqrt><msup><mrow><mo>(</mo><msub><mi>x</mi><mi>B</mi></msub><mo>-</mo><msub><mi>x</mi><mi>A</mi></msub><mo>)</mo></mrow><mn>2</mn></msup><mo>+</mo><msup><mrow><mo>(</mo><msub><mi>y</mi><mi>B</mi></msub><mo>-</mo><msub><mi>y</mi><mi>A</mi></msub><mo>)</mo></mrow><mn>2</mn></msup></msqrt></math> est valable dans n'importe quel repère, même non orthonormé.",
     "right": "Faux",
-    "wrong": [
-      "Vrai"
-    ],
+    "wrong": ["Vrai"],
     "comment": "Elle nécessite un repère orthonormé pour que les axes soient perpendiculaires et gradués avec la même unité."
   },
   {
@@ -265,9 +263,7 @@
     "id": "maths-2de-geometrie-plane-0025",
     "question": "Vrai ou faux\u00a0? Pour tout angle aigu <math><mi>α</mi></math>, on a <math><mn>0</mn><mo>&lt;</mo><mi>cos</mi><mrow><mo>(</mo><mi>α</mi><mo>)</mo></mrow><mo>&lt;</mo><mn>1</mn></math> et <math><mn>0</mn><mo>&lt;</mo><mi>sin</mi><mrow><mo>(</mo><mi>α</mi><mo>)</mo></mrow><mo>&lt;</mo><mn>1</mn></math>.",
     "right": "Vrai",
-    "wrong": [
-      "Faux"
-    ],
+    "wrong": ["Faux"],
     "comment": "Dans un triangle rectangle, un côté de l'angle droit est strictement positif et strictement plus court que l'hypoténuse."
   },
   {
@@ -478,8 +474,7 @@
       "Toutes les dimensions donnent la même aire"
     ],
     "comment": "Si un côté mesure <math><mi>x</mi></math>, l'autre vaut <math><mn>10</mn><mo>-</mo><mi>x</mi></math> et l'aire vaut <math><mi>x</mi><mrow><mo>(</mo><mn>10</mn><mo>-</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><mn>25</mn><mo>-</mo><msup><mrow><mo>(</mo><mi>x</mi><mo>-</mo><mn>5</mn><mo>)</mo></mrow><mn>2</mn></msup></math>, maximale pour <math><mi>x</mi><mo>=</mo><mn>5</mn></math>."
-  }
-,
+  },
   {
     "id": "maths-2de-geometrie-plane-0045",
     "question": "Dans un problème d'optimisation, on considère un point <math><mi>A</mi></math> extérieur à une droite <math><mi>d</mi></math> et un point <math><mi>M</mi></math> mobile sur <math><mi>d</mi></math>. Pour quelle position de <math><mi>M</mi></math> la longueur <math><mi>AM</mi></math> est-elle minimale\u00a0?",
@@ -526,7 +521,7 @@
   },
   {
     "id": "maths-2de-geometrie-plane-0049",
-    "question": "Dans un repère, quelle partie du plan est décrite par l'inéquation <math><mi>y</mi><mo>≥</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>1</mn></math> ?",
+    "question": "Dans un repère, quelle partie du plan est décrite par l'inéquation <math><mi>y</mi><mo>≥</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>1</mn></math>\u00a0?",
     "right": "Le demi-plan situé au-dessus de la droite d'équation <math><mi>y</mi><mo>=</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>1</mn></math> (droite incluse)",
     "wrong": [
       "Le demi-plan situé en dessous de la droite d’équation <math><mi>y</mi><mo>=</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>1</mn></math> (droite incluse)",
@@ -539,9 +534,7 @@
     "id": "maths-2de-geometrie-plane-0050",
     "question": "Vrai ou faux\u00a0? Si <math><mi>ABCD</mi></math> est un quadrilatère dont les diagonales <math><mrow><mo>[</mo><mi>AC</mi><mo>]</mo></mrow></math> et <math><mrow><mo>[</mo><mi>BD</mi><mo>]</mo></mrow></math> ont le même milieu, alors <math><mi>ABCD</mi></math> est un parallélogramme.",
     "right": "Vrai",
-    "wrong": [
-      "Faux"
-    ],
+    "wrong": ["Faux"],
     "comment": "C'est une propriété caractéristique du parallélogramme (équivalente à l'égalité vectorielle <math><mover><mi>AB</mi><mo>→</mo></mover><mo>=</mo><mover><mi>DC</mi><mo>→</mo></mover></math>)."
   }
 ]

@@ -25,7 +25,9 @@
     "id": "pc-2de-son-0003",
     "question": "Vrai ou faux\u00a0? Un signal sonore peut se propager dans le vide.",
     "right": "Faux",
-    "wrong": ["Vrai"],
+    "wrong": [
+      "Vrai"
+    ],
     "comment": "Le son est une onde mécanique : il a besoin d'un milieu matériel (solide, liquide ou gaz) pour se propager."
   },
   {
@@ -41,18 +43,18 @@
   },
   {
     "id": "pc-2de-son-0005",
-    "question": "Quelle est une valeur approchée de la vitesse de propagation du son dans l'air à température ambiante (<math><mn>20</mn><mtext>\u00a0°C</mtext></math>)\u00a0?",
-    "right": "<math><mn>340</mn><mtext>\u00a0m/s</mtext></math>",
+    "question": "Quelle est une valeur approchée de la vitesse de propagation du son dans l'air à température ambiante (<math><mn>20</mn><mtext> °C</mtext></math>)\u00a0?",
+    "right": "<math><mn>340</mn><mtext> m/s</mtext></math>",
     "wrong": [
-      "<math><mn>3,0</mn><mo>×</mo><msup><mn>10</mn><mn>8</mn></msup><mtext>\u00a0m/s</mtext></math>",
-      "<math><mn>34</mn><mtext>\u00a0m/s</mtext></math>",
-      "<math><mn>1\u00a0500</mn><mtext>\u00a0m/s</mtext></math>"
+      "<math><mn>3,0</mn><mo>×</mo><msup><mn>10</mn><mn>8</mn></msup><mtext> m/s</mtext></math>",
+      "<math><mn>34</mn><mtext> m/s</mtext></math>",
+      "<math><mn>1 500</mn><mtext> m/s</mtext></math>"
     ],
-    "comment": "Dans l'air à 20 °C, la célérité du son vaut environ 340 m/s (3,0×10⁸ m/s est la vitesse de la lumière)."
+    "comment": "Dans l'air à <math><mn>20</mn><mspace width=\"0.2em\"/><mi>°C</mi></math>, la célérité du son vaut environ <math><mn>340</mn><mspace width=\"0.2em\"/><mi>m/s</mi></math> (<math><mn>3,0</mn><mo>×</mo><msup><mn>10</mn><mn>8</mn></msup><mspace width=\"0.2em\"/><mi>m/s</mi></math> est la vitesse de la lumière)."
   },
   {
     "id": "pc-2de-son-0006",
-    "question": "Comment se compare la vitesse du son dans l'air (<math><mn>340</mn><mtext>\u00a0m/s</mtext></math>) à celle dans l'eau liquide (environ <math><mn>1\u00a0500</mn><mtext>\u00a0m/s</mtext></math>)\u00a0?",
+    "question": "Comment se compare la vitesse du son dans l'air (<math><mn>340</mn><mtext> m/s</mtext></math>) à celle dans l'eau liquide (environ <math><mn>1 500</mn><mtext> m/s</mtext></math>)\u00a0?",
     "right": "Le son se propage plus vite dans l'eau que dans l'air",
     "wrong": [
       "Le son se propage plus lentement dans l'eau que dans l'air",
@@ -70,29 +72,29 @@
       "<math><mi>f</mi><mo>=</mo><mfrac><mi>v</mi><mi>T</mi></mfrac></math>",
       "<math><mi>f</mi><mo>=</mo><msup><mi>T</mi><mn>2</mn></msup></math>"
     ],
-    "comment": "La fréquence est l'inverse de la période, à condition d'exprimer T en secondes (s) pour obtenir f en hertz (Hz)."
+    "comment": "La fréquence est l'inverse de la période, à condition d'exprimer <math><mi>T</mi></math> en secondes (<math><mi>s</mi></math>) pour obtenir <math><mi>f</mi></math> en hertz (<math><mi>Hz</mi></math>)."
   },
   {
     "id": "pc-2de-son-0008",
-    "question": "Un signal sonore périodique a une période <math><mi>T</mi><mo>=</mo><mn>2,5</mn><mtext>\u00a0ms</mtext></math>. Quelle est sa fréquence <math><mi>f</mi></math>\u00a0?",
-    "right": "<math><mn>400</mn><mtext>\u00a0Hz</mtext></math>",
+    "question": "Un signal sonore périodique a une période <math><mi>T</mi><mo>=</mo><mn>2,5</mn><mtext> ms</mtext></math>. Quelle est sa fréquence <math><mi>f</mi></math>\u00a0?",
+    "right": "<math><mn>400</mn><mtext> Hz</mtext></math>",
     "wrong": [
-      "<math><mn>0,4</mn><mtext>\u00a0Hz</mtext></math>",
-      "<math><mn>2\u00a0500</mn><mtext>\u00a0Hz</mtext></math>",
-      "<math><mn>25</mn><mtext>\u00a0Hz</mtext></math>"
+      "<math><mn>0,4</mn><mtext> Hz</mtext></math>",
+      "<math><mn>2 500</mn><mtext> Hz</mtext></math>",
+      "<math><mn>25</mn><mtext> Hz</mtext></math>"
     ],
-    "comment": "On convertit d'abord T = 2,5 ms = 2,5×10⁻³ s, puis f = 1 / 0,0025 = 400 Hz."
+    "comment": "On convertit d'abord <math><mi>T</mi><mo>=</mo><mn>2,5</mn><mspace width=\"0.2em\"/><mi>ms</mi><mo>=</mo><mn>2,5</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>3</mn></mrow></msup><mspace width=\"0.2em\"/><mi>s</mi></math>, puis <math><mi>f</mi><mo>=</mo><mfrac><mn>1</mn><mn>0,0025</mn></mfrac><mo>=</mo><mn>400</mn><mspace width=\"0.2em\"/><mi>Hz</mi></math>."
   },
   {
     "id": "pc-2de-son-0009",
-    "question": "Un diapason vibre à la fréquence <math><mi>f</mi><mo>=</mo><mn>440</mn><mtext>\u00a0Hz</mtext></math>. Quelle est sa période <math><mi>T</mi></math> arrondie au millième de milliseconde\u00a0?",
-    "right": "<math><mn>2,273</mn><mtext>\u00a0ms</mtext></math>",
+    "question": "Un diapason vibre à la fréquence <math><mi>f</mi><mo>=</mo><mn>440</mn><mtext> Hz</mtext></math>. Quelle est sa période <math><mi>T</mi></math> arrondie au millième de milliseconde\u00a0?",
+    "right": "<math><mn>2,273</mn><mtext> ms</mtext></math>",
     "wrong": [
-      "<math><mn>440</mn><mtext>\u00a0ms</mtext></math>",
-      "<math><mn>0,443</mn><mtext>\u00a0ms</mtext></math>",
-      "<math><mn>22,7</mn><mtext>\u00a0ms</mtext></math>"
+      "<math><mn>440</mn><mtext> ms</mtext></math>",
+      "<math><mn>0,443</mn><mtext> ms</mtext></math>",
+      "<math><mn>22,7</mn><mtext> ms</mtext></math>"
     ],
-    "comment": "T = 1 / 440 ≈ 2,2727×10⁻³ s, soit environ 2,273 ms."
+    "comment": "<math><mi>T</mi><mo>=</mo><mfrac><mn>1</mn><mn>440</mn></mfrac><mo>≈</mo><mn>2,2727</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>3</mn></mrow></msup><mspace width=\"0.2em\"/><mi>s</mi></math>, soit environ <math><mn>2,273</mn><mspace width=\"0.2em\"/><mi>ms</mi></math>."
   },
   {
     "id": "pc-2de-son-0010",
@@ -103,32 +105,40 @@
       "L'amplitude maximale de la tension mesurée",
       "Le nombre d'oscillations par seconde"
     ],
-    "comment": "La période s'exprime en secondes (s) et correspond à la durée d'un seul motif élémentaire."
+    "comment": "La période s'exprime en secondes (<math><mi>s</mi></math>) et correspond à la durée d'un seul motif élémentaire."
   },
   {
     "id": "pc-2de-son-0011",
     "question": "Quel est approximativement le domaine de fréquences des sons audibles par l'oreille humaine\u00a0?",
-    "right": "De <math><mn>20</mn><mtext>\u00a0Hz</mtext></math> à <math><mn>20\u00a0000</mn><mtext>\u00a0Hz</mtext></math> (soit <math><mn>20</mn><mtext>\u00a0kHz</mtext></math>)",
+    "right": "De <math><mn>20</mn><mtext> Hz</mtext></math> à <math><mn>20 000</mn><mtext> Hz</mtext></math> (soit <math><mn>20</mn><mtext> kHz</mtext></math>)",
     "wrong": [
-      "De <math><mn>0</mn><mtext>\u00a0Hz</mtext></math> à <math><mn>20</mn><mtext>\u00a0Hz</mtext></math>",
-      "Au-delà de <math><mn>20\u00a0000</mn><mtext>\u00a0Hz</mtext></math>",
-      "De <math><mn>100</mn><mtext>\u00a0Hz</mtext></math> à <math><mn>1\u00a0000</mn><mtext>\u00a0Hz</mtext></math>"
+      "De <math><mn>0</mn><mtext> Hz</mtext></math> à <math><mn>20</mn><mtext> Hz</mtext></math>",
+      "Au-delà de <math><mn>20 000</mn><mtext> Hz</mtext></math>",
+      "De <math><mn>100</mn><mtext> Hz</mtext></math> à <math><mn>1 000</mn><mtext> Hz</mtext></math>"
     ],
-    "comment": "L'oreille humaine perçoit en moyenne les fréquences comprises entre 20 Hz et 20 kHz (avec une baisse dans les aigus en vieillissant)."
+    "comment": "L'oreille humaine perçoit en moyenne les fréquences comprises entre <math><mn>20</mn><mspace width=\"0.2em\"/><mi>Hz</mi></math> et <math><mn>20</mn><mspace width=\"0.2em\"/><mi>kHz</mi></math> (avec une baisse dans les aigus en vieillissant)."
   },
   {
     "id": "pc-2de-son-0012",
-    "question": "Comment appelle-t-on une onde sonore dont la fréquence est supérieure à <math><mn>20</mn><mtext>\u00a0kHz</mtext></math>\u00a0?",
+    "question": "Comment appelle-t-on une onde sonore dont la fréquence est supérieure à <math><mn>20</mn><mtext> kHz</mtext></math>\u00a0?",
     "right": "Un ultrason",
-    "wrong": ["Un infrason", "Un son grave", "Une onde radio"],
-    "comment": "Le préfixe « ultra- » désigne les fréquences au-dessus de la limite supérieure d'audition humaine (20 kHz)."
+    "wrong": [
+      "Un infrason",
+      "Un son grave",
+      "Une onde radio"
+    ],
+    "comment": "Le préfixe « ultra- » désigne les fréquences au-dessus de la limite supérieure d'audition humaine (<math><mn>20</mn><mspace width=\"0.2em\"/><mi>kHz</mi></math>)."
   },
   {
     "id": "pc-2de-son-0013",
-    "question": "Comment appelle-t-on une onde sonore dont la fréquence est inférieure à <math><mn>20</mn><mtext>\u00a0Hz</mtext></math>\u00a0?",
+    "question": "Comment appelle-t-on une onde sonore dont la fréquence est inférieure à <math><mn>20</mn><mtext> Hz</mtext></math>\u00a0?",
     "right": "Un infrason",
-    "wrong": ["Un ultrason", "Un son aigu", "Une onde lumineuse"],
-    "comment": "Le préfixe « infra- » désigne les ondes mécaniques de fréquence trop basse (< 20 Hz) pour être entendues par l'humain."
+    "wrong": [
+      "Un ultrason",
+      "Un son aigu",
+      "Une onde lumineuse"
+    ],
+    "comment": "Le préfixe « infra- » désigne les ondes mécaniques de fréquence trop basse (<math><mo>&lt;</mo><mn>20</mn><mspace width=\"0.2em\"/><mi>Hz</mi></math>) pour être entendues par l'humain."
   },
   {
     "id": "pc-2de-son-0014",
@@ -145,7 +155,9 @@
     "id": "pc-2de-son-0015",
     "question": "Vrai ou faux\u00a0? Deux notes jouées à la même fréquence ont nécessairement le même timbre.",
     "right": "Faux",
-    "wrong": ["Vrai"],
+    "wrong": [
+      "Vrai"
+    ],
     "comment": "Une même fréquence donne la même hauteur (note), mais deux instruments différents produisent des signaux de formes distinctes (timbres différents)."
   },
   {
@@ -179,14 +191,16 @@
       "Le newton (<math><mtext>N</mtext></math>)",
       "Le watt par mètre carré (<math><mtext>W</mtext><mo>⋅</mo><msup><mtext>m</mtext><mn>-2</mn></msup></math>)"
     ],
-    "comment": "Le niveau d'intensité sonore L se mesure en décibels (dB), tandis que l'intensité sonore I s'exprime en W/m²."
+    "comment": "Le niveau d'intensité sonore <math><mi>L</mi></math> se mesure en décibels (<math><mi>dB</mi></math>), tandis que l'intensité sonore <math><mi>I</mi></math> s'exprime en <math><msup><mi>W/m</mi><mn>2</mn></msup></math>."
   },
   {
     "id": "pc-2de-son-0019",
     "question": "Vrai ou faux\u00a0? L'échelle des niveaux d'intensité sonore en décibels est une échelle linéaire.",
     "right": "Faux",
-    "wrong": ["Vrai"],
-    "comment": "L'échelle en décibels est logarithmique : doubler l'intensité sonore n'ajoute qu'environ +3 dB."
+    "wrong": [
+      "Vrai"
+    ],
+    "comment": "L'échelle en décibels est logarithmique : doubler l'intensité sonore n'ajoute qu'environ <math><mo>+</mo><mn>3</mn><mspace width=\"0.2em\"/><mi>dB</mi></math>."
   },
   {
     "id": "pc-2de-son-0020",
@@ -197,18 +211,18 @@
       "<math><mn>40</mn><mtext> dB</mtext></math>",
       "<math><mn>80</mn><mtext> dB</mtext></math>"
     ],
-    "comment": "Doubler l'intensité sonore (deux sources identiques) augmente le niveau sonore d'environ 3 dB : 80 + 3 = 83 dB."
+    "comment": "Doubler l'intensité sonore (deux sources identiques) augmente le niveau sonore d'environ <math><mn>3</mn><mspace width=\"0.2em\"/><mi>dB</mi></math> : <math><mn>80</mn><mo>+</mo><mn>3</mn><mo>=</mo><mn>83</mn><mspace width=\"0.2em\"/><mi>dB</mi></math>."
   },
   {
     "id": "pc-2de-son-0021",
     "question": "À partir de quel niveau sonore environ une exposition prolongée présente-t-elle un risque pour l'audition\u00a0?",
-    "right": "À partir d'environ <math><mn>85</mn><mtext>\u00a0dB</mtext></math>",
+    "right": "À partir d'environ <math><mn>85</mn><mtext> dB</mtext></math>",
     "wrong": [
-      "À partir d'environ <math><mn>30</mn><mtext>\u00a0dB</mtext></math>",
-      "À partir d'environ <math><mn>60</mn><mtext>\u00a0dB</mtext></math>",
-      "À partir d'environ <math><mn>120</mn><mtext>\u00a0dB</mtext></math>"
+      "À partir d'environ <math><mn>30</mn><mtext> dB</mtext></math>",
+      "À partir d'environ <math><mn>60</mn><mtext> dB</mtext></math>",
+      "À partir d'environ <math><mn>120</mn><mtext> dB</mtext></math>"
     ],
-    "comment": "Au-delà d'environ 85 dB sur la durée, les cellules ciliées de l'oreille interne peuvent être endommagées."
+    "comment": "Au-delà d'environ <math><mn>85</mn><mspace width=\"0.2em\"/><mi>dB</mi></math> sur la durée, les cellules ciliées de l'oreille interne peuvent être endommagées."
   },
   {
     "id": "pc-2de-son-0022",
@@ -219,7 +233,7 @@
       "La vitesse de la lumière et la masse de l'air",
       "La pression atmosphérique uniquement"
     ],
-    "comment": "Le risque auditif dépend à la fois de l'intensité (en dB) et du temps pendant lequel l'oreille y est exposée."
+    "comment": "Le risque auditif dépend à la fois de l'intensité (en <math><mi>dB</mi></math>) et du temps pendant lequel l'oreille y est exposée."
   },
   {
     "id": "pc-2de-son-0023",
@@ -256,25 +270,25 @@
   },
   {
     "id": "pc-2de-son-0026",
-    "question": "Si un écho ultrasonore revient au récepteur <math><mn>0,20</mn><mtext>\u00a0s</mtext></math> après l'émission dans l'eau où la célérité vaut <math><mn>1\u00a0500</mn><mtext>\u00a0m/s</mtext></math>, quelle est la distance à l'obstacle\u00a0?",
-    "right": "<math><mn>150</mn><mtext>\u00a0m</mtext></math>",
+    "question": "Si un écho ultrasonore revient au récepteur <math><mn>0,20</mn><mtext> s</mtext></math> après l'émission dans l'eau où la célérité vaut <math><mn>1 500</mn><mtext> m/s</mtext></math>, quelle est la distance à l'obstacle\u00a0?",
+    "right": "<math><mn>150</mn><mtext> m</mtext></math>",
     "wrong": [
-      "<math><mn>300</mn><mtext>\u00a0m</mtext></math>",
-      "<math><mn>7\u00a0500</mn><mtext>\u00a0m</mtext></math>",
-      "<math><mn>75</mn><mtext>\u00a0m</mtext></math>"
+      "<math><mn>300</mn><mtext> m</mtext></math>",
+      "<math><mn>7 500</mn><mtext> m</mtext></math>",
+      "<math><mn>75</mn><mtext> m</mtext></math>"
     ],
-    "comment": "L'onde fait un aller-retour : d = v × (Δt / 2) = 1500 × (0,20 / 2) = 150 m."
+    "comment": "L'onde fait un aller-retour : <math><mi>d</mi><mo>=</mo><mi>v</mi><mo>×</mo><mfrac><mrow><mi>Δ</mi><mi>t</mi></mrow><mn>2</mn></mfrac><mo>=</mo><mn>1500</mn><mo>×</mo><mfrac><mn>0,20</mn><mn>2</mn></mfrac><mo>=</mo><mn>150</mn><mspace width=\"0.2em\"/><mi>m</mi></math>."
   },
   {
     "id": "pc-2de-son-0027",
-    "question": "Comment se compare la vitesse du son dans l'air (<math><mn>340</mn><mtext>\u00a0m/s</mtext></math>) à celle de la lumière dans l'air (<math><mn>3,0</mn><mo>×</mo><msup><mn>10</mn><mn>8</mn></msup><mtext>\u00a0m/s</mtext></math>)\u00a0?",
+    "question": "Comment se compare la vitesse du son dans l'air (<math><mn>340</mn><mtext> m/s</mtext></math>) à celle de la lumière dans l'air (<math><mn>3,0</mn><mo>×</mo><msup><mn>10</mn><mn>8</mn></msup><mtext> m/s</mtext></math>)\u00a0?",
     "right": "La lumière est environ un million de fois plus rapide que le son dans l'air",
     "wrong": [
       "Le son est plus rapide que la lumière dans l'air",
       "Elles ont le même ordre de grandeur",
       "La lumière est environ <math><mn>100</mn></math> fois plus rapide que le son"
     ],
-    "comment": "3,0×10⁸ / 340 ≈ 8,8×10⁵, soit de l'ordre d'un million de fois plus rapide."
+    "comment": "<math><mfrac><mrow><mn>3,0</mn><mo>×</mo><msup><mn>10</mn><mn>8</mn></msup></mrow><mn>340</mn></mfrac><mo>≈</mo><mn>8,8</mn><mo>×</mo><msup><mn>10</mn><mn>5</mn></msup></math>, soit de l'ordre d'un million de fois plus rapide."
   },
   {
     "id": "pc-2de-son-0028",
@@ -291,8 +305,10 @@
     "id": "pc-2de-son-0029",
     "question": "Vrai ou faux\u00a0? Sur un oscillogramme, si la période <math><mi>T</mi></math> d'un son pur diminue, la fréquence <math><mi>f</mi></math> augmente et le son devient plus aigu.",
     "right": "Vrai",
-    "wrong": ["Faux"],
-    "comment": "Comme f = 1/T, une période plus courte signifie une fréquence plus élevée, donc un son plus aigu."
+    "wrong": [
+      "Faux"
+    ],
+    "comment": "Comme <math><mi>f</mi><mo>=</mo><mfrac><mn>1</mn><mi>T</mi></mfrac></math>, une période plus courte signifie une fréquence plus élevée, donc un son plus aigu."
   },
   {
     "id": "pc-2de-son-0030",
@@ -303,7 +319,7 @@
       "Le niveau sonore en <math><mtext>dB</mtext></math>",
       "La distance en <math><mtext>m</mtext></math>"
     ],
-    "comment": "L'axe horizontal (abscisses) représente l'écoulement du temps, ce qui permet de mesurer la période T."
+    "comment": "L'axe horizontal (abscisses) représente l'écoulement du temps, ce qui permet de mesurer la période <math><mi>T</mi></math>."
   },
   {
     "id": "pc-2de-son-0031",
@@ -325,7 +341,7 @@
       "<math><mi>s</mi><mrow><mo>(</mo><mi>t</mi><mo>+</mo><mi>T</mi><mo>)</mo></mrow><mo>=</mo><mo>-</mo><mi>s</mi><mrow><mo>(</mo><mi>t</mi><mo>)</mo></mrow></math>",
       "<math><mi>s</mi><mrow><mo>(</mo><mi>T</mi><mo>)</mo></mrow><mo>=</mo><mi>t</mi></math>"
     ],
-    "comment": "Par définition d'une fonction périodique de période T, le signal retrouve exactement la même valeur après chaque durée T."
+    "comment": "Par définition d'une fonction périodique de période <math><mi>T</mi></math>, le signal retrouve exactement la même valeur après chaque durée <math><mi>T</mi></math>."
   },
   {
     "id": "pc-2de-son-0033",
@@ -340,14 +356,14 @@
   },
   {
     "id": "pc-2de-son-0034",
-    "question": "Si un motif élémentaire dure <math><mn>5,0</mn><mtext>\u00a0ms</mtext></math> et que l'on observe <math><mn>4</mn></math> motifs complets sur un écran, quelle est la durée totale occupée par ces <math><mn>4</mn></math> motifs\u00a0?",
-    "right": "<math><mn>20</mn><mtext>\u00a0ms</mtext></math>",
+    "question": "Si un motif élémentaire dure <math><mn>5,0</mn><mtext> ms</mtext></math> et que l'on observe <math><mn>4</mn></math> motifs complets sur un écran, quelle est la durée totale occupée par ces <math><mn>4</mn></math> motifs\u00a0?",
+    "right": "<math><mn>20</mn><mtext> ms</mtext></math>",
     "wrong": [
-      "<math><mn>1,25</mn><mtext>\u00a0ms</mtext></math>",
-      "<math><mn>5,0</mn><mtext>\u00a0ms</mtext></math>",
-      "<math><mn>200</mn><mtext>\u00a0ms</mtext></math>"
+      "<math><mn>1,25</mn><mtext> ms</mtext></math>",
+      "<math><mn>5,0</mn><mtext> ms</mtext></math>",
+      "<math><mn>200</mn><mtext> ms</mtext></math>"
     ],
-    "comment": "4 motifs de durée T = 5,0 ms occupent une durée totale de 4 × 5,0 ms = 20 ms."
+    "comment": "<math><mn>4</mn></math> motifs de durée <math><mi>T</mi><mo>=</mo><mn>5,0</mn><mspace width=\"0.2em\"/><mi>ms</mi></math> occupent une durée totale de <math><mn>4</mn><mo>×</mo><mn>5,0</mn><mspace width=\"0.2em\"/><mi>ms</mi><mo>=</mo><mn>20</mn><mspace width=\"0.2em\"/><mi>ms</mi></math>."
   },
   {
     "id": "pc-2de-son-0035",

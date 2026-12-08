@@ -1,18 +1,18 @@
 [
   {
     "id": "pc-2de-mvt-decrire-0001",
-    "question": "Qu'appelle-t-on le « système » en mécanique ?",
+    "question": "Qu'appelle-t-on le « système » en mécanique\u00a0?",
     "right": "L'objet (ou l'ensemble d'objets) dont on étudie le mouvement ou l'équilibre",
     "wrong": [
       "Le chronomètre utilisé lors de l'expérience",
       "L'ensemble des objets situés en dehors de la salle",
       "Uniquement le sol terrestre"
     ],
-    "comment": "Pour décrire un mouvement, on précise le référentiel, la trajectoire et l'évolution du vecteur vitesse."
+    "comment": "Pour décrire un mouvement, on précise le référentiel, la trajectoire et l'évolution du <math><mover><mi>v</mi><mo>→</mo></mover></math> vecteur vitesse."
   },
   {
     "id": "pc-2de-mvt-decrire-0002",
-    "question": "Qu'est-ce qu'un référentiel en physique ?",
+    "question": "Qu'est-ce qu'un référentiel en physique\u00a0?",
     "right": "Un solide de référence, un repère spatial et une horloge.",
     "wrong": [
       "Une unité de mesure de vitesse",
@@ -23,40 +23,40 @@
   },
   {
     "id": "pc-2de-mvt-decrire-0003",
-    "question": "Que signifie la relativité du mouvement ?",
+    "question": "Que signifie la relativité du mouvement\u00a0?",
     "right": "La trajectoire et la vitesse d'un système dépendent du référentiel choisi pour l'étudier",
     "wrong": [
       "Un objet est toujours immobile quel que soit l'observateur",
       "La masse d'un objet change selon le référentiel",
       "La vitesse est toujours identique dans tous les référentiels"
     ],
-    "comment": "La description d'un mouvement dépend du référentiel choisi ; une même situation peut donc avoir des trajectoires ou vitesses différentes."
+    "comment": "La description d'un mouvement dépend du référentiel choisi ; une même situation peut donc avoir des trajectoires ou des <math><mi>v</mi></math> vitesses différentes."
   },
   {
     "id": "pc-2de-mvt-decrire-0004",
-    "question": "Un voyageur est assis dans un train roulant à <math><mn>120</mn><mtext> km/h</mtext></math> en ligne droite par rapport au quai. Quel est l'état du voyageur dans le référentiel du train ?",
+    "question": "Un voyageur est assis dans un train roulant à <math><mn>120</mn><mtext> km/h</mtext></math> en ligne droite par rapport au quai. Quel est l'état du voyageur dans le référentiel du train\u00a0?",
     "right": "Il est immobile",
     "wrong": [
       "Il a un mouvement rectiligne uniforme à <math><mn>120</mn><mtext> km/h</mtext></math>",
       "Il a un mouvement circulaire",
       "Il a un mouvement accéléré à <math><mn>240</mn><mtext> km/h</mtext></math>"
     ],
-    "comment": "La description d'un mouvement dépend du référentiel choisi ; une même situation peut donc avoir des trajectoires ou vitesses différentes."
+    "comment": "La description d'un mouvement dépend du référentiel choisi ; une même situation peut donc avoir des trajectoires ou des <math><mi>v</mi></math> vitesses différentes."
   },
   {
     "id": "pc-2de-mvt-decrire-0005",
-    "question": "Dans la situation précédente (voyageur assis dans un train roulant en ligne droite à vitesse constante par rapport au sol), quel est le mouvement du voyageur dans le référentiel terrestre (lié au quai) ?",
+    "question": "Dans la situation précédente (voyageur assis dans un train roulant en ligne droite à vitesse constante par rapport au sol), quel est le mouvement du voyageur dans le référentiel terrestre (lié au quai)\u00a0?",
     "right": "Un mouvement rectiligne uniforme à <math><mn>120</mn><mtext> km/h</mtext></math>",
     "wrong": [
       "Il est immobile",
       "Un mouvement circulaire uniforme",
       "Un mouvement rectiligne ralenti"
     ],
-    "comment": "La description d'un mouvement dépend du référentiel choisi ; une même situation peut donc avoir des trajectoires ou vitesses différentes."
+    "comment": "La description d'un mouvement dépend du référentiel choisi ; une même situation peut donc avoir des trajectoires ou des <math><mi>v</mi></math> vitesses différentes."
   },
   {
     "id": "pc-2de-mvt-decrire-0006",
-    "question": "Un cycliste roule en ligne droite à vitesse constante sur une route plate. Quelle est la trajectoire de la valve de sa roue dans le référentiel lié au cadre du vélo ?",
+    "question": "Un cycliste roule en ligne droite à vitesse constante sur une route plate. Quelle est la trajectoire de la valve de sa roue dans le référentiel lié au cadre du vélo\u00a0?",
     "right": "Un cercle.",
     "wrong": [
       "Une droite horizontale dans le référentiel lié au cadre du vélo",
@@ -67,7 +67,7 @@
   },
   {
     "id": "pc-2de-mvt-decrire-0007",
-    "question": "Dans le référentiel terrestre, quelle forme a la trajectoire de cette même valve de roue de vélo lorsque le cycliste avance en ligne droite ?",
+    "question": "Dans le référentiel terrestre, quelle forme a la trajectoire de cette même valve de roue de vélo lorsque le cycliste avance en ligne droite\u00a0?",
     "right": "Une courbe en arches successives (une cycloïde)",
     "wrong": [
       "Un cercle parfait centré sur la route",
@@ -78,7 +78,7 @@
   },
   {
     "id": "pc-2de-mvt-decrire-0008",
-    "question": "Quel référentiel est le plus adapté pour étudier la chute d'une pomme ou le déplacement d'une voiture sur une route ?",
+    "question": "Quel référentiel est le plus adapté pour étudier la chute d'une pomme ou le déplacement d'une voiture sur une route\u00a0?",
     "right": "Le référentiel terrestre.",
     "wrong": [
       "Le référentiel héliocentrique",
@@ -89,7 +89,7 @@
   },
   {
     "id": "pc-2de-mvt-decrire-0009",
-    "question": "Quel référentiel est le plus adapté pour étudier le mouvement d'un satellite artificiel autour de la Terre ?",
+    "question": "Quel référentiel est le plus adapté pour étudier le mouvement d'un satellite artificiel autour de la Terre\u00a0?",
     "right": "Le référentiel géocentrique.",
     "wrong": [
       "Le référentiel terrestre",
@@ -100,7 +100,7 @@
   },
   {
     "id": "pc-2de-mvt-decrire-0010",
-    "question": "Quel référentiel est le plus adapté pour étudier le mouvement des planètes autour du Soleil ?",
+    "question": "Quel référentiel est le plus adapté pour étudier le mouvement des planètes autour du Soleil\u00a0?",
     "right": "Le référentiel héliocentrique.",
     "wrong": [
       "Le référentiel terrestre",
@@ -111,7 +111,7 @@
   },
   {
     "id": "pc-2de-mvt-decrire-0011",
-    "question": "Pourquoi choisit-on souvent d'identifier les échelles spatiales et temporelles pertinentes avant d'étudier un mouvement ?",
+    "question": "Pourquoi choisit-on souvent d'identifier les échelles spatiales et temporelles pertinentes avant d'étudier un mouvement\u00a0?",
     "right": "Pour adapter les instruments de mesure et choisir une modélisation pertinente.",
     "wrong": [
       "Pour choisir une échelle adaptée aux mesures (sans avoir à déterminer la nature chimique du système)",
@@ -122,7 +122,7 @@
   },
   {
     "id": "pc-2de-mvt-decrire-0012",
-    "question": "Quelle perte d'information entraîne la modélisation d'un système réel (comme un ballon ou une voiture) par un seul point ?",
+    "question": "Quelle perte d'information entraîne la modélisation d'un système réel (comme un ballon ou une voiture) par un seul point\u00a0?",
     "right": "On perd les informations sur la forme, la taille et les mouvements propres du système.",
     "wrong": [
       "On perd les informations sur l'orientation et la rotation du système, mais pas sa position",
@@ -133,71 +133,71 @@
   },
   {
     "id": "pc-2de-mvt-decrire-0013",
-    "question": "Qu'est-ce que la trajectoire d'un point mobile dans un référentiel donné ?",
+    "question": "Qu'est-ce que la trajectoire d'un point mobile dans un référentiel donné\u00a0?",
     "right": "L'ensemble des positions successives occupées par ce point au cours du temps",
     "wrong": [
       "La distance totale parcourue divisée par la durée",
       "La flèche représentant la force exercée sur le point",
       "La durée du trajet"
     ],
-    "comment": "La description d'un mouvement dépend du référentiel choisi ; une même situation peut donc avoir des trajectoires ou vitesses différentes."
+    "comment": "La description d'un mouvement dépend du référentiel choisi ; une même situation peut donc avoir des trajectoires ou des <math><mi>v</mi></math> vitesses différentes."
   },
   {
     "id": "pc-2de-mvt-decrire-0014",
-    "question": "Comment qualifie-t-on un mouvement dont la trajectoire est une droite ?",
+    "question": "Comment qualifie-t-on un mouvement dont la trajectoire est une droite\u00a0?",
     "right": "Un mouvement rectiligne",
     "wrong": [
       "Un mouvement circulaire",
       "Un mouvement curviligne quelconque",
       "Un mouvement uniforme"
     ],
-    "comment": "Pour décrire un mouvement, on précise le référentiel, la trajectoire et l'évolution du vecteur vitesse."
+    "comment": "Pour décrire un mouvement, on précise le référentiel, la trajectoire et l'évolution du <math><mover><mi>v</mi><mo>→</mo></mover></math> vecteur vitesse."
   },
   {
     "id": "pc-2de-mvt-decrire-0015",
-    "question": "Comment qualifie-t-on un mouvement dont la trajectoire est un cercle ?",
+    "question": "Comment qualifie-t-on un mouvement dont la trajectoire est un cercle\u00a0?",
     "right": "Un mouvement circulaire",
     "wrong": [
       "Un mouvement rectiligne",
       "Un mouvement parabolique",
       "Un mouvement ralenti"
     ],
-    "comment": "Pour décrire un mouvement, on précise le référentiel, la trajectoire et l'évolution du vecteur vitesse."
+    "comment": "Pour décrire un mouvement, on précise le référentiel, la trajectoire et l'évolution du <math><mover><mi>v</mi><mo>→</mo></mover></math> vecteur vitesse."
   },
   {
     "id": "pc-2de-mvt-decrire-0016",
-    "question": "Comment qualifie-t-on un mouvement dont la trajectoire est une courbe quelconque (ni une droite, ni un cercle) ?",
+    "question": "Comment qualifie-t-on un mouvement dont la trajectoire est une courbe quelconque (ni une droite, ni un cercle)\u00a0?",
     "right": "Un mouvement curviligne",
     "wrong": [
       "Un mouvement rectiligne",
       "Un mouvement uniforme",
       "Un mouvement stationnaire"
     ],
-    "comment": "Pour décrire un mouvement, on précise le référentiel, la trajectoire et l'évolution du vecteur vitesse."
+    "comment": "Pour décrire un mouvement, on précise le référentiel, la trajectoire et l'évolution du <math><mover><mi>v</mi><mo>→</mo></mover></math> vecteur vitesse."
   },
   {
     "id": "pc-2de-mvt-decrire-0017",
-    "question": "Qu'est-ce qu'un mouvement uniforme ?",
+    "question": "Qu'est-ce qu'un mouvement uniforme\u00a0?",
     "right": "Un mouvement au cours duquel la valeur (norme) de la vitesse reste constante au cours du temps",
     "wrong": [
       "Un mouvement dont la trajectoire est forcément une droite",
       "Un mouvement au cours duquel la vitesse augmente régulièrement",
       "Un mouvement sans déplacement"
     ],
-    "comment": "Pour décrire un mouvement, on précise le référentiel, la trajectoire et l'évolution du vecteur vitesse."
+    "comment": "Pour décrire un mouvement, on précise le référentiel, la trajectoire et l'évolution du <math><mover><mi>v</mi><mo>→</mo></mover></math> vecteur vitesse."
   },
   {
     "id": "pc-2de-mvt-decrire-0018",
-    "question": "Vrai ou faux ? Un mouvement circulaire uniforme possède un vecteur vitesse constant.",
+    "question": "Vrai ou faux\u00a0? Un mouvement circulaire uniforme possède un vecteur vitesse constant.",
     "right": "Faux (sa norme est constante, mais sa direction change continuellement)",
     "wrong": [
       "Vrai"
     ],
-    "comment": "Le vecteur vitesse combine une valeur, une direction et un sens ; pour une vitesse moyenne, on divise le déplacement par la durée."
+    "comment": "Le vecteur vitesse <math><mover><mi>v</mi><mo>→</mo></mover></math> combine une valeur, une direction et un sens ; pour une vitesse moyenne, on divise le déplacement par la durée."
   },
   {
     "id": "pc-2de-mvt-decrire-0019",
-    "question": "Sur une chronophotographie prise à intervalles de temps <math><mi>Δ</mi><mi>t</mi></math> égaux, comment reconnaît-on un mouvement rectiligne uniforme ?",
+    "question": "Sur une chronophotographie prise à intervalles de temps <math><mi>Δ</mi><mi>t</mi></math> égaux, comment reconnaît-on un mouvement rectiligne uniforme\u00a0?",
     "right": "Les positions sont alignées et régulièrement espacées.",
     "wrong": [
       "Les positions sont alignées et de plus en plus écartées",
@@ -208,7 +208,7 @@
   },
   {
     "id": "pc-2de-mvt-decrire-0020",
-    "question": "Sur une chronophotographie prise à intervalles de temps <math><mi>Δ</mi><mi>t</mi></math> égaux, comment reconnaît-on un mouvement rectiligne accéléré ?",
+    "question": "Sur une chronophotographie prise à intervalles de temps <math><mi>Δ</mi><mi>t</mi></math> égaux, comment reconnaît-on un mouvement rectiligne accéléré\u00a0?",
     "right": "Les positions sont alignées et de plus en plus espacées.",
     "wrong": [
       "Les positions sont alignées et la distance entre deux positions consécutives diminue",
@@ -219,7 +219,7 @@
   },
   {
     "id": "pc-2de-mvt-decrire-0021",
-    "question": "Sur une chronophotographie prise à intervalles de temps <math><mi>Δ</mi><mi>t</mi></math> égaux, comment reconnaît-on un mouvement rectiligne ralenti (décéléré) ?",
+    "question": "Sur une chronophotographie prise à intervalles de temps <math><mi>Δ</mi><mi>t</mi></math> égaux, comment reconnaît-on un mouvement rectiligne ralenti (décéléré)\u00a0?",
     "right": "Les positions sont alignées et de moins en moins espacées.",
     "wrong": [
       "Les positions sont alignées et la distance entre deux positions consécutives augmente",
@@ -230,150 +230,150 @@
   },
   {
     "id": "pc-2de-mvt-decrire-0022",
-    "question": "Un point passe d'une position <math><mi>M</mi></math> à une position <math><mi>M'</mi></math>. Quelles sont les caractéristiques du vecteur déplacement <math><mover><mrow><mi>M</mi><mi>M'</mi></mrow><mo>→</mo></mover></math> ?",
+    "question": "Un point passe d'une position <math><mi>M</mi></math> à une position <math><mi>M'</mi></math>. Quelles sont les caractéristiques du vecteur déplacement <math><mover><mrow><mi>M</mi><mi>M'</mi></mrow><mo>→</mo></mover></math>\u00a0?",
     "right": "Direction : la droite (MM') ; sens : de M vers M' ; norme : longueur MM'.",
     "wrong": [
       "Direction : perpendiculaire à (MM') ; sens : de M' vers M ; norme : longueur MM'",
       "Norme égale à la durée Δt écoulée entre les deux positions",
       "Toujours vertical vers le bas, quelle que soit l'orientation du déplacement"
     ],
-    "comment": "Le vecteur déplacement va de la position initiale M à la position finale M' ; sa norme est la distance MM'."
+    "comment": "Le vecteur déplacement <math><mover><mrow><mi>M</mi><mi>M</mi><mo>′</mo></mrow><mo>→</mo></mover></math> va de la position initiale <math><mi>M</mi></math> à la position finale <math><mrow><mi>M</mi><mo>′</mo></mrow></math> ; sa norme est la distance <math><mrow><mi>M</mi><mi>M</mi><mo>′</mo></mrow></math>."
   },
   {
     "id": "pc-2de-mvt-decrire-0023",
-    "question": "Quelle expression définit le vecteur vitesse moyenne <math><msub><mover><mi>v</mi><mo>→</mo></mover><mtext>moy</mtext></msub></math> d'un point entre deux positions <math><mi>M</mi></math> (à l'instant <math><mi>t</mi></math>) et <math><mi>M'</mi></math> (à l'instant <math><mi>t'</mi><mo>=</mo><mi>t</mi><mo>+</mo><mi>Δ</mi><mi>t</mi></math>) ?",
+    "question": "Quelle expression définit le vecteur vitesse moyenne <math><msub><mover><mi>v</mi><mo>→</mo></mover><mtext>moy</mtext></msub></math> d'un point entre deux positions <math><mi>M</mi></math> (à l'instant <math><mi>t</mi></math>) et <math><mi>M'</mi></math> (à l'instant <math><mi>t'</mi><mo>=</mo><mi>t</mi><mo>+</mo><mi>Δ</mi><mi>t</mi></math>)\u00a0?",
     "right": "<math><msub><mover><mi>v</mi><mo>→</mo></mover><mtext>moy</mtext></msub><mo>=</mo><mfrac><mover><mrow><mi>M</mi><mi>M'</mi></mrow><mo>→</mo></mover><mrow><mi>Δ</mi><mi>t</mi></mrow></mfrac></math>",
     "wrong": [
       "<math><msub><mover><mi>v</mi><mo>→</mo></mover><mtext>moy</mtext></msub><mo>=</mo><mover><mrow><mi>M</mi><mi>M'</mi></mrow><mo>→</mo></mover><mo>×</mo><mi>Δ</mi><mi>t</mi></math>",
       "<math><msub><mover><mi>v</mi><mo>→</mo></mover><mtext>moy</mtext></msub><mo>=</mo><mfrac><mrow><mi>Δ</mi><mi>t</mi></mrow><mover><mrow><mi>M</mi><mi>M'</mi></mrow><mo>→</mo></mover></mfrac></math>",
       "<math><msub><mover><mi>v</mi><mo>→</mo></mover><mtext>moy</mtext></msub><mo>=</mo><mover><mrow><mi>M</mi><mi>M'</mi></mrow><mo>→</mo></mover><mo>+</mo><mi>Δ</mi><mi>t</mi></math>"
     ],
-    "comment": "Le vecteur vitesse moyenne est le vecteur déplacement divisé par la durée correspondante."
+    "comment": "Le vecteur vitesse moyenne <math><msub><mover><mi>v</mi><mo>→</mo></mover><mtext>moy</mtext></msub></math> est le vecteur déplacement divisé par la durée correspondante."
   },
   {
     "id": "pc-2de-mvt-decrire-0024",
-    "question": "Comment approche-t-on le vecteur vitesse <math><mover><mi>v</mi><mo>→</mo></mover><mrow><mo>(</mo><mi>t</mi><mo>)</mo></mrow></math> d'un point en une position <math><mi>M</mi></math> à l'aide de la position voisine <math><mi>M'</mi></math> séparée d'une courte durée <math><mi>Δ</mi><mi>t</mi></math> ?",
+    "question": "Comment approche-t-on le vecteur vitesse <math><mover><mi>v</mi><mo>→</mo></mover><mrow><mo>(</mo><mi>t</mi><mo>)</mo></mrow></math> d'un point en une position <math><mi>M</mi></math> à l'aide de la position voisine <math><mi>M'</mi></math> séparée d'une courte durée <math><mi>Δ</mi><mi>t</mi></math>\u00a0?",
     "right": "<math><mover><mi>v</mi><mo>→</mo></mover><mrow><mo>(</mo><mi>t</mi><mo>)</mo></mrow><mo>≈</mo><mfrac><mover><mrow><mi>M</mi><mi>M'</mi></mrow><mo>→</mo></mover><mrow><mi>Δ</mi><mi>t</mi></mrow></mfrac></math>",
     "wrong": [
       "<math><mover><mi>v</mi><mo>→</mo></mover><mrow><mo>(</mo><mi>t</mi><mo>)</mo></mrow><mo>≈</mo><mover><mrow><mi>M'</mi><mi>M</mi></mrow><mo>→</mo></mover><mo>×</mo><mi>Δ</mi><mi>t</mi></math>",
       "<math><mover><mi>v</mi><mo>→</mo></mover><mrow><mo>(</mo><mi>t</mi><mo>)</mo></mrow><mo>≈</mo><mfrac><mover><mrow><mi>O</mi><mi>M</mi></mrow><mo>→</mo></mover><mrow><mi>Δ</mi><mi>t</mi></mrow></mfrac></math>",
       "<math><mover><mi>v</mi><mo>→</mo></mover><mrow><mo>(</mo><mi>t</mi><mo>)</mo></mrow><mo>≈</mo><mover><mn>0</mn><mo>→</mo></mover></math>"
     ],
-    "comment": "Sur un court intervalle, le vecteur déplacement divisé par Δt approche le vecteur vitesse instantanée."
+    "comment": "Sur un court intervalle, le vecteur déplacement divisé par <math><mrow><mi mathvariant=\"normal\">Δ</mi><mi>t</mi></mrow></math> approche le vecteur vitesse instantanée <math><mover><mi>v</mi><mo>→</mo></mover></math>."
   },
   {
     "id": "pc-2de-mvt-decrire-0025",
-    "question": "Quelles sont la direction et le sens du vecteur vitesse <math><mover><mi>v</mi><mo>→</mo></mover></math> en un point d'une trajectoire courbe ?",
+    "question": "Quelles sont la direction et le sens du vecteur vitesse <math><mover><mi>v</mi><mo>→</mo></mover></math> en un point d'une trajectoire courbe\u00a0?",
     "right": "Il est tangent à la trajectoire en ce point et orienté dans le sens du mouvement",
     "wrong": [
       "Il est perpendiculaire à la trajectoire et dirigé vers l'extérieur",
       "Il est toujours horizontal vers la droite",
       "Il est orienté dans le sens opposé au mouvement"
     ],
-    "comment": "Le vecteur vitesse est tangent à la trajectoire et orienté dans le sens du déplacement."
+    "comment": "Le vecteur vitesse <math><mover><mi>v</mi><mo>→</mo></mover></math> est tangent à la trajectoire et orienté dans le sens du déplacement."
   },
   {
     "id": "pc-2de-mvt-decrire-0026",
-    "question": "Quelle est l'unité légale (SI) de la valeur (norme) de la vitesse ?",
+    "question": "Quelle est l'unité légale (SI) de la valeur (norme) de la vitesse\u00a0?",
     "right": "Le mètre par seconde (m/s).",
     "wrong": [
       "Le kilomètre par heure (<math><mtext>km/h</mtext></math>)",
       "Le mètre carré par seconde (<math><msup><mtext>m</mtext><mn>2</mn></msup><mtext>/s</mtext></math>)",
       "Le newton (<math><mtext>N</mtext></math>)"
     ],
-    "comment": "L'unité SI de vitesse est m/s ; le km/h est une unité usuelle mais non l'unité SI."
+    "comment": "L'unité SI de vitesse est le <math><mrow><mtext>m</mtext><mo>/</mo><mtext>s</mtext></mrow></math> ; le <math><mrow><mtext>km</mtext><mo>/</mo><mtext>h</mtext></mrow></math> est une unité usuelle mais non l'unité SI."
   },
   {
     "id": "pc-2de-mvt-decrire-0027",
-    "question": "Comment convertit-on une vitesse de <math><mn>72</mn><mtext> km/h</mtext></math> en <math><mtext>m/s</mtext></math> ?",
+    "question": "Comment convertit-on une vitesse de <math><mn>72</mn><mtext> km/h</mtext></math> en <math><mtext>m/s</mtext></math>\u00a0?",
     "right": "<math><mn>20</mn><mtext> m/s</mtext></math>.",
     "wrong": [
       "<math><mn>259,2</mn><mtext> m/s</mtext></math>",
       "<math><mn>7,2</mn><mtext> m/s</mtext></math>",
       "<math><mn>2,0</mn><mtext> m/s</mtext></math>"
     ],
-    "comment": "On divise par 3,6 pour convertir des km/h en m/s."
+    "comment": "On divise par <math><mrow><mn>3</mn><mo>,</mo><mn>6</mn></mrow></math> pour convertir des <math><mrow><mtext>km</mtext><mo>/</mo><mtext>h</mtext></mrow></math> en <math><mrow><mtext>m</mtext><mo>/</mo><mtext>s</mtext></mrow></math>."
   },
   {
     "id": "pc-2de-mvt-decrire-0028",
-    "question": "Comment convertit-on une vitesse de <math><mn>15</mn><mtext> m/s</mtext></math> en <math><mtext>km/h</mtext></math> ?",
+    "question": "Comment convertit-on une vitesse de <math><mn>15</mn><mtext> m/s</mtext></math> en <math><mtext>km/h</mtext></math>\u00a0?",
     "right": "<math><mn>54</mn><mtext> km/h</mtext></math>.",
     "wrong": [
       "<math><mn>4,17</mn><mtext> km/h</mtext></math>",
       "<math><mn>150</mn><mtext> km/h</mtext></math>",
       "<math><mn>36</mn><mtext> km/h</mtext></math>"
     ],
-    "comment": "On multiplie par 3,6 pour convertir des m/s en km/h."
+    "comment": "On multiplie par <math><mrow><mn>3</mn><mo>,</mo><mn>6</mn></mrow></math> pour convertir des <math><mrow><mtext>m</mtext><mo>/</mo><mtext>s</mtext></mrow></math> en <math><mrow><mtext>km</mtext><mo>/</mo><mtext>h</mtext></mrow></math>."
   },
   {
     "id": "pc-2de-mvt-decrire-0029",
-    "question": "Sur un enregistrement vidéo, deux positions successives <math><msub><mi>M</mi><mn>2</mn></msub></math> et <math><msub><mi>M</mi><mn>3</mn></msub></math> sont séparées d'une distance réelle <math><msub><mi>M</mi><mn>2</mn></msub><msub><mi>M</mi><mn>3</mn></msub><mo>=</mo><mn>12</mn><mtext> cm</mtext></math> et l'intervalle de temps entre deux images vaut <math><mi>Δ</mi><mi>t</mi><mo>=</mo><mn>40</mn><mtext> ms</mtext></math>. Quelle est la valeur de la vitesse approchée <math><msub><mi>v</mi><mn>2</mn></msub></math> ?",
+    "question": "Sur un enregistrement vidéo, deux positions successives <math><msub><mi>M</mi><mn>2</mn></msub></math> et <math><msub><mi>M</mi><mn>3</mn></msub></math> sont séparées d'une distance réelle <math><msub><mi>M</mi><mn>2</mn></msub><msub><mi>M</mi><mn>3</mn></msub><mo>=</mo><mn>12</mn><mtext> cm</mtext></math> et l'intervalle de temps entre deux images vaut <math><mi>Δ</mi><mi>t</mi><mo>=</mo><mn>40</mn><mtext> ms</mtext></math>. Quelle est la valeur de la vitesse approchée <math><msub><mi>v</mi><mn>2</mn></msub></math>\u00a0?",
     "right": "<math><mn>3,0</mn><mtext> m/s</mtext></math>",
     "wrong": [
       "<math><mn>0,30</mn><mtext> m/s</mtext></math>",
       "<math><mn>4,8</mn><mtext> m/s</mtext></math>",
       "<math><mn>300</mn><mtext> m/s</mtext></math>"
     ],
-    "comment": "On convertit 12 cm en 0,12 m et 40 ms en 0,040 s ; v≈0,12/0,040=3,0 m/s."
+    "comment": "On convertit <math><mrow><mn>12</mn><mtext> cm</mtext></mrow></math> en <math><mrow><mn>0</mn><mo>,</mo><mn>12</mn><mtext> m</mtext></mrow></math> et <math><mrow><mn>40</mn><mtext> ms</mtext></mrow></math> en <math><mrow><mn>0</mn><mo>,</mo><mn>040</mn><mtext> s</mtext></mrow></math> ; <math><mrow><mi>v</mi><mo>≈</mo><mfrac><mrow><mn>0</mn><mo>,</mo><mn>12</mn></mrow><mrow><mn>0</mn><mo>,</mo><mn>040</mn></mrow></mfrac><mo>=</mo><mn>3</mn><mo>,</mo><mn>0</mn><mtext> m/s</mtext></mrow></math>."
   },
   {
     "id": "pc-2de-mvt-decrire-0030",
-    "question": "Pour représenter sur un schéma un vecteur vitesse de norme <math><mi>v</mi><mo>=</mo><mn>6,0</mn><mtext> m/s</mtext></math> avec l'échelle <math><mn>1,0</mn><mtext> cm</mtext></math> pour <math><mn>2,0</mn><mtext> m/s</mtext></math>, quelle doit être la longueur de la flèche ?",
+    "question": "Pour représenter sur un schéma un vecteur vitesse de norme <math><mi>v</mi><mo>=</mo><mn>6,0</mn><mtext> m/s</mtext></math> avec l'échelle <math><mn>1,0</mn><mtext> cm</mtext></math> pour <math><mn>2,0</mn><mtext> m/s</mtext></math>, quelle doit être la longueur de la flèche\u00a0?",
     "right": "<math><mn>3,0</mn><mtext> cm</mtext></math>",
     "wrong": [
       "<math><mn>12</mn><mtext> cm</mtext></math>",
       "<math><mn>6,0</mn><mtext> cm</mtext></math>",
       "<math><mn>0,33</mn><mtext> cm</mtext></math>"
     ],
-    "comment": "Le vecteur vitesse combine une valeur, une direction et un sens ; pour une vitesse moyenne, on divise le déplacement par la durée."
+    "comment": "Le vecteur vitesse <math><mover><mi>v</mi><mo>→</mo></mover></math> combine une valeur, une direction et un sens ; pour une vitesse moyenne, on divise le déplacement par la durée."
   },
   {
     "id": "pc-2de-mvt-decrire-0031",
-    "question": "Quel est le point d'application (l'origine) du vecteur vitesse <math><msub><mover><mi>v</mi><mo>→</mo></mover><mi>i</mi></msub></math> lorsqu'on le trace sur une trajectoire ?",
+    "question": "Quel est le point d'application (l'origine) du vecteur vitesse <math><msub><mover><mi>v</mi><mo>→</mo></mover><mi>i</mi></msub></math> lorsqu'on le trace sur une trajectoire\u00a0?",
     "right": "La position <math><msub><mi>M</mi><mi>i</mi></msub></math> du point mobile à l'instant considéré",
     "wrong": [
       "L'origine du repère spatial choisi pour décrire le mouvement",
       "La position occupée à la fin de l'ensemble de la trajectoire",
       "Le centre géométrique du référentiel terrestre, quel que soit le système"
     ],
-    "comment": "Le vecteur vitesse combine une valeur, une direction et un sens ; pour une vitesse moyenne, on divise le déplacement par la durée."
+    "comment": "Le vecteur vitesse <math><mover><mi>v</mi><mo>→</mo></mover></math> combine une valeur, une direction et un sens ; pour une vitesse moyenne, on divise le déplacement par la durée."
   },
   {
     "id": "pc-2de-mvt-decrire-0032",
-    "question": "Dans un mouvement rectiligne uniforme, comment évolue le vecteur vitesse <math><mover><mi>v</mi><mo>→</mo></mover></math> au cours du temps ?",
+    "question": "Dans un mouvement rectiligne uniforme, comment évolue le vecteur vitesse <math><mover><mi>v</mi><mo>→</mo></mover></math> au cours du temps\u00a0?",
     "right": "Le vecteur vitesse garde la même direction, le même sens et la même norme.",
     "wrong": [
       "Sa norme augmente mais sa direction reste fixe",
       "Sa direction tourne mais sa norme reste fixe",
       "Il est toujours égal au vecteur nul"
     ],
-    "comment": "Un mouvement rectiligne uniforme conserve la direction, le sens et la norme du vecteur vitesse."
+    "comment": "Un mouvement rectiligne uniforme conserve la direction, le sens et la norme du vecteur vitesse <math><mover><mi>v</mi><mo>→</mo></mover></math>."
   },
   {
     "id": "pc-2de-mvt-decrire-0033",
-    "question": "Dans un mouvement rectiligne accéléré, comment évolue le vecteur vitesse <math><mover><mi>v</mi><mo>→</mo></mover></math> au cours du temps ?",
+    "question": "Dans un mouvement rectiligne accéléré, comment évolue le vecteur vitesse <math><mover><mi>v</mi><mo>→</mo></mover></math> au cours du temps\u00a0?",
     "right": "Sa direction et son sens restent constants, mais sa norme augmente",
     "wrong": [
       "Sa norme diminue et sa direction change",
       "Sa norme reste constante",
       "Son sens s'inverse à chaque instant"
     ],
-    "comment": "Le vecteur vitesse combine une valeur, une direction et un sens ; pour une vitesse moyenne, on divise le déplacement par la durée."
+    "comment": "Le vecteur vitesse <math><mover><mi>v</mi><mo>→</mo></mover></math> combine une valeur, une direction et un sens ; pour une vitesse moyenne, on divise le déplacement par la durée."
   },
   {
     "id": "pc-2de-mvt-decrire-0034",
-    "question": "Dans un mouvement curviligne uniforme, comment évolue le vecteur vitesse <math><mover><mi>v</mi><mo>→</mo></mover></math> au cours du temps ?",
+    "question": "Dans un mouvement curviligne uniforme, comment évolue le vecteur vitesse <math><mover><mi>v</mi><mo>→</mo></mover></math> au cours du temps\u00a0?",
     "right": "Sa norme reste constante, mais sa direction change au cours du temps",
     "wrong": [
       "Sa direction reste constante et sa norme varie",
       "Il est parfaitement constant",
       "Sa norme devient nulle à chaque virage"
     ],
-    "comment": "Le vecteur vitesse combine une valeur, une direction et un sens ; pour une vitesse moyenne, on divise le déplacement par la durée."
+    "comment": "Le vecteur vitesse <math><mover><mi>v</mi><mo>→</mo></mover></math> combine une valeur, une direction et un sens ; pour une vitesse moyenne, on divise le déplacement par la durée."
   },
   {
     "id": "pc-2de-mvt-decrire-0035",
-    "question": "Qu'est-ce qu'une grandeur algébrique (par exemple la coordonnée <math><msub><mi>v</mi><mi>x</mi></msub></math> de la vitesse sur un axe orienté <math><mo>(</mo><mi>O</mi><mi>x</mi><mo>)</mo></math>) ?",
+    "question": "Qu'est-ce qu'une grandeur algébrique (par exemple la coordonnée <math><msub><mi>v</mi><mi>x</mi></msub></math> de la vitesse sur un axe orienté <math><mo>(</mo><mi>O</mi><mi>x</mi><mo>)</mo></math>)\u00a0?",
     "right": "Un nombre réel signé, selon l'orientation choisie pour l'axe.",
     "wrong": [
       "Une grandeur toujours strictement positive",
@@ -384,71 +384,71 @@
   },
   {
     "id": "pc-2de-mvt-decrire-0036",
-    "question": "Sur un axe horizontal <math><mo>(</mo><mi>O</mi><mi>x</mi><mo>)</mo></math> orienté vers la droite, un mobile se déplace vers la gauche à la vitesse de valeur <math><mn>4,0</mn><mtext> m/s</mtext></math>. Que vaut la coordonnée algébrique <math><msub><mi>v</mi><mi>x</mi></msub></math> ?",
+    "question": "Sur un axe horizontal <math><mo>(</mo><mi>O</mi><mi>x</mi><mo>)</mo></math> orienté vers la droite, un mobile se déplace vers la gauche à la vitesse de valeur <math><mn>4,0</mn><mtext> m/s</mtext></math>. Que vaut la coordonnée algébrique <math><msub><mi>v</mi><mi>x</mi></msub></math>\u00a0?",
     "right": "<math><msub><mi>v</mi><mi>x</mi></msub><mo>=</mo><mo>-</mo><mn>4,0</mn><mtext> m/s</mtext></math>",
     "wrong": [
       "<math><msub><mi>v</mi><mi>x</mi></msub><mo>=</mo><mo>+</mo><mn>4,0</mn><mtext> m/s</mtext></math>",
       "<math><msub><mi>v</mi><mi>x</mi></msub><mo>=</mo><mn>0</mn><mtext> m/s</mtext></math>",
       "<math><msub><mi>v</mi><mi>x</mi></msub><mo>=</mo><mn>16</mn><mtext> m/s</mtext></math>"
     ],
-    "comment": "Le vecteur vitesse combine une valeur, une direction et un sens ; pour une vitesse moyenne, on divise le déplacement par la durée."
+    "comment": "Le vecteur vitesse <math><mover><mi>v</mi><mo>→</mo></mover></math> combine une valeur, une direction et un sens ; pour une vitesse moyenne, on divise le déplacement par la durée."
   },
   {
     "id": "pc-2de-mvt-decrire-0037",
-    "question": "Vrai ou faux ? La norme (valeur) d'un vecteur vitesse est toujours positive ou nulle.",
+    "question": "Vrai ou faux\u00a0? La norme (valeur) d'un vecteur vitesse est toujours positive ou nulle.",
     "right": "Vrai",
     "wrong": [
       "Faux"
     ],
-    "comment": "Le vecteur vitesse combine une valeur, une direction et un sens ; pour une vitesse moyenne, on divise le déplacement par la durée."
+    "comment": "Le vecteur vitesse <math><mover><mi>v</mi><mo>→</mo></mover></math> combine une valeur, une direction et un sens ; pour une vitesse moyenne, on divise le déplacement par la durée."
   },
   {
     "id": "pc-2de-mvt-decrire-0038",
-    "question": "Dans un programme Python exploitant les listes des coordonnées `x` et `y` d'un point relevées toutes les `dt` secondes, quelle expression calcule la coordonnée `vx[i]` du vecteur vitesse entre l'indice `i` et l'indice `i+1` ?",
+    "question": "Dans un programme Python exploitant les listes des coordonnées `x` et `y` d'un point relevées toutes les `dt` secondes, quelle expression calcule la coordonnée `vx[i]` du vecteur vitesse entre l'indice `i` et l'indice `i+1`\u00a0?",
     "right": "`(x[i+1] - x[i]) / dt`",
     "wrong": [
       "`(x[i+1] - x[i]) * dt`",
       "`(x[i] - x[i+1]) / dt`",
       "`dt / (x[i+1] - x[i])`"
     ],
-    "comment": "Le vecteur vitesse combine une valeur, une direction et un sens ; pour une vitesse moyenne, on divise le déplacement par la durée."
+    "comment": "Le vecteur vitesse <math><mover><mi>v</mi><mo>→</mo></mover></math> combine une valeur, une direction et un sens ; pour une vitesse moyenne, on divise le déplacement par la durée."
   },
   {
     "id": "pc-2de-mvt-decrire-0039",
-    "question": "En Python (avec `matplotlib.pyplot as plt`), quelle fonction permet de tracer une flèche représentant un vecteur vitesse à partir d'un point `(x[i], y[i])` ?",
+    "question": "En Python (avec `matplotlib.pyplot as plt`), quelle fonction permet de tracer une flèche représentant un vecteur vitesse à partir d'un point `(x[i], y[i])`\u00a0?",
     "right": "`plt.quiver(x[i], y[i], vx[i], vy[i], ...)`",
     "wrong": [
       "`plt.arrow(x[i], y[i], vx[i], vy[i])` (pour tracer une flèche isolée)",
       "`plt.scatter(x[i], y[i])` (pour représenter un point sans vecteur)",
       "`plt.plot(x[i], y[i])` (pour relier des points par une courbe)"
     ],
-    "comment": "Le vecteur vitesse combine une valeur, une direction et un sens ; pour une vitesse moyenne, on divise le déplacement par la durée."
+    "comment": "Le vecteur vitesse <math><mover><mi>v</mi><mo>→</mo></mover></math> combine une valeur, une direction et un sens ; pour une vitesse moyenne, on divise le déplacement par la durée."
   },
   {
     "id": "pc-2de-mvt-decrire-0040",
-    "question": "Deux voitures A et B roulent côte à côte sur une autoroute rectiligne dans le même sens, toutes deux à <math><mn>110</mn><mtext> km/h</mtext></math> par rapport à la route. Quel est le mouvement de la voiture B dans le référentiel lié à la voiture A ?",
+    "question": "Deux voitures A et B roulent côte à côte sur une autoroute rectiligne dans le même sens, toutes deux à <math><mn>110</mn><mtext> km/h</mtext></math> par rapport à la route. Quel est le mouvement de la voiture B dans le référentiel lié à la voiture A\u00a0?",
     "right": "La voiture B est immobile par rapport à la voiture A",
     "wrong": [
       "La voiture B avance à <math><mn>220</mn><mtext> km/h</mtext></math>",
       "La voiture B recule à <math><mn>110</mn><mtext> km/h</mtext></math>",
       "La voiture B décrit un cercle autour de A"
     ],
-    "comment": "La description d'un mouvement dépend du référentiel choisi ; une même situation peut donc avoir des trajectoires ou vitesses différentes."
+    "comment": "La description d'un mouvement dépend du référentiel choisi ; une même situation peut donc avoir des trajectoires ou des <math><mi>v</mi></math> vitesses différentes."
   },
   {
     "id": "pc-2de-mvt-decrire-0041",
-    "question": "Si la voiture A roule à <math><mn>110</mn><mtext> km/h</mtext></math> et que la voiture B roule dans le même sens à <math><mn>130</mn><mtext> km/h</mtext></math> par rapport à la route, à quelle vitesse la voiture B dépasse-t-elle la voiture A (vitesse de B dans le référentiel de A) ?",
+    "question": "Si la voiture A roule à <math><mn>110</mn><mtext> km/h</mtext></math> et que la voiture B roule dans le même sens à <math><mn>130</mn><mtext> km/h</mtext></math> par rapport à la route, à quelle vitesse la voiture B dépasse-t-elle la voiture A (vitesse de B dans le référentiel de A)\u00a0?",
     "right": "<math><mn>20</mn><mtext> km/h</mtext></math>",
     "wrong": [
       "<math><mn>240</mn><mtext> km/h</mtext></math>",
       "<math><mn>130</mn><mtext> km/h</mtext></math>",
       "<math><mn>0</mn><mtext> km/h</mtext></math>"
     ],
-    "comment": "La description d'un mouvement dépend du référentiel choisi ; une même situation peut donc avoir des trajectoires ou vitesses différentes."
+    "comment": "La description d'un mouvement dépend du référentiel choisi ; une même situation peut donc avoir des trajectoires ou des <math><mi>v</mi></math> vitesses différentes."
   },
   {
     "id": "pc-2de-mvt-decrire-0042",
-    "question": "Un avion vole horizontalement en ligne droite à vitesse constante et lâche un colis (en négligeant les frottements de l'air). Quelle est la trajectoire du colis dans le référentiel de l'avion ?",
+    "question": "Un avion vole horizontalement en ligne droite à vitesse constante et lâche un colis (en négligeant les frottements de l'air). Quelle est la trajectoire du colis dans le référentiel de l'avion\u00a0?",
     "right": "Une droite verticale.",
     "wrong": [
       "Une parabole",
@@ -459,7 +459,7 @@
   },
   {
     "id": "pc-2de-mvt-decrire-0043",
-    "question": "Dans la situation précédente (colis lâché par un avion en vol horizontal uniforme, sans frottement), quelle est la trajectoire du colis dans le référentiel terrestre ?",
+    "question": "Dans la situation précédente (colis lâché par un avion en vol horizontal uniforme, sans frottement), quelle est la trajectoire du colis dans le référentiel terrestre\u00a0?",
     "right": "Une portion de parabole.",
     "wrong": [
       "Une droite verticale",
@@ -470,7 +470,7 @@
   },
   {
     "id": "pc-2de-mvt-decrire-0044",
-    "question": "Sur une chronophotographie réalisée à intervalles de temps égaux, on mesure <math><msub><mi>M</mi><mn>0</mn></msub><msub><mi>M</mi><mn>1</mn></msub><mo>=</mo><msub><mi>M</mi><mn>1</mn></msub><msub><mi>M</mi><mn>2</mn></msub><mo>=</mo><msub><mi>M</mi><mn>2</mn></msub><msub><mi>M</mi><mn>3</mn></msub><mo>=</mo><mn>5,0</mn><mtext> cm</mtext></math>. Les points sont alignés. Quelle est la nature du mouvement ?",
+    "question": "Sur une chronophotographie réalisée à intervalles de temps égaux, on mesure <math><msub><mi>M</mi><mn>0</mn></msub><msub><mi>M</mi><mn>1</mn></msub><mo>=</mo><msub><mi>M</mi><mn>1</mn></msub><msub><mi>M</mi><mn>2</mn></msub><mo>=</mo><msub><mi>M</mi><mn>2</mn></msub><msub><mi>M</mi><mn>3</mn></msub><mo>=</mo><mn>5,0</mn><mtext> cm</mtext></math>. Les points sont alignés. Quelle est la nature du mouvement\u00a0?",
     "right": "Mouvement rectiligne uniforme",
     "wrong": [
       "Mouvement rectiligne accéléré",
@@ -481,66 +481,66 @@
   },
   {
     "id": "pc-2de-mvt-decrire-0045",
-    "question": "Pour calculer une vitesse précise à partir d'une vidéo, pourquoi faut-il étalonner l'image (mesurer un objet de longueur réelle connue sur la vidéo) ?",
+    "question": "Pour calculer une vitesse précise à partir d'une vidéo, pourquoi faut-il étalonner l'image (mesurer un objet de longueur réelle connue sur la vidéo)\u00a0?",
     "right": "Pour convertir les distances mesurées à l'écran en distances réelles.",
     "wrong": [
       "Pour connaître la fréquence d'images par seconde de la caméra",
       "Pour calculer la masse du mobile",
       "Pour supprimer la gravité"
     ],
-    "comment": "L'étalonnage établit l'échelle pixels/mètres ; la fréquence d'images sert séparément à déterminer la durée entre deux images."
+    "comment": "L'étalonnage établit l'échelle <math><mrow><mtext>pixels</mtext><mo>/</mo><mtext>mètres</mtext></mrow></math> ; la fréquence d'images sert séparément à déterminer la durée entre deux images."
   },
   {
     "id": "pc-2de-mvt-decrire-0046",
-    "question": "Si une caméra filme à <math><mn>25</mn></math> images par seconde (<math><mn>25</mn><mtext> ips</mtext></math>), quelle est la durée <math><mi>Δ</mi><mi>t</mi></math> séparant deux images consécutives ?",
+    "question": "Si une caméra filme à <math><mn>25</mn></math> images par seconde (<math><mn>25</mn><mtext> ips</mtext></math>), quelle est la durée <math><mi>Δ</mi><mi>t</mi></math> séparant deux images consécutives\u00a0?",
     "right": "<math><mn>0,040</mn><mtext> s</mtext></math>.",
     "wrong": [
       "<math><mn>25</mn><mtext> s</mtext></math>",
       "<math><mn>0,25</mn><mtext> s</mtext></math>",
       "<math><mn>2,5</mn><mtext> ms</mtext></math>"
     ],
-    "comment": "La durée entre deux images est l'inverse de la fréquence : 1/25=0,040 s."
+    "comment": "La durée entre deux images est l'inverse de la fréquence : <math><mrow><mfrac><mn>1</mn><mn>25</mn></mfrac><mo>=</mo><mn>0</mn><mo>,</mo><mn>040</mn><mtext> s</mtext></mrow></math>."
   },
   {
     "id": "pc-2de-mvt-decrire-0047",
-    "question": "Un athlète court le <math><mn>100</mn><mtext> m</mtext></math> en <math><mn>10,0</mn><mtext> s</mtext></math>. Quelle est sa vitesse moyenne sur cette course ?",
+    "question": "Un athlète court le <math><mn>100</mn><mtext> m</mtext></math> en <math><mn>10,0</mn><mtext> s</mtext></math>. Quelle est sa vitesse moyenne sur cette course\u00a0?",
     "right": "<math><mn>10,0</mn><mtext> m/s</mtext></math>.",
     "wrong": [
       "<math><mn>1,00</mn><mtext> m/s</mtext></math>",
       "<math><mn>100</mn><mtext> m/s</mtext></math>",
       "<math><mn>0,10</mn><mtext> m/s</mtext></math>"
     ],
-    "comment": "La vitesse moyenne est la distance divisée par la durée : 100/10,0=10,0 m/s."
+    "comment": "La vitesse moyenne est la distance divisée par la durée : <math><mrow><mfrac><mn>100</mn><mrow><mn>10</mn><mo>,</mo><mn>0</mn></mrow></mfrac><mo>=</mo><mn>10</mn><mo>,</mo><mn>0</mn><mtext> m/s</mtext></mrow></math>."
   },
   {
     "id": "pc-2de-mvt-decrire-0048",
-    "question": "Vrai ou faux ? Si la vitesse moyenne d'une voiture sur un trajet est de <math><mn>80</mn><mtext> km/h</mtext></math>, cela signifie que sa vitesse instantanée a été égale à <math><mn>80</mn><mtext> km/h</mtext></math> à chaque instant du trajet.",
+    "question": "Vrai ou faux\u00a0? Si la vitesse moyenne d'une voiture sur un trajet est de <math><mn>80</mn><mtext> km/h</mtext></math>, cela signifie que sa vitesse instantanée a été égale à <math><mn>80</mn><mtext> km/h</mtext></math> à chaque instant du trajet.",
     "right": "Faux",
     "wrong": [
       "Vrai"
     ],
-    "comment": "Le vecteur vitesse combine une valeur, une direction et un sens ; pour une vitesse moyenne, on divise le déplacement par la durée."
+    "comment": "Le vecteur vitesse <math><mover><mi>v</mi><mo>→</mo></mover></math> combine une valeur, une direction et un sens ; pour une vitesse moyenne, on divise le déplacement par la durée."
   },
   {
     "id": "pc-2de-mvt-decrire-0049",
-    "question": "Dans un repère orthonormé <math><mo>(</mo><mi>O</mi><mo>,</mo><mover><mi>i</mi><mo>→</mo></mover><mo>,</mo><mover><mi>j</mi><mo>→</mo></mover><mo>)</mo></math>, si les coordonnées du vecteur vitesse sont <math><msub><mi>v</mi><mi>x</mi></msub><mo>=</mo><mn>3,0</mn><mtext> m/s</mtext></math> et <math><msub><mi>v</mi><mi>y</mi></msub><mo>=</mo><mn>4,0</mn><mtext> m/s</mtext></math>, quelle est la valeur (norme) <math><mi>v</mi></math> de la vitesse ?",
+    "question": "Dans un repère orthonormé <math><mo>(</mo><mi>O</mi><mo>,</mo><mover><mi>i</mi><mo>→</mo></mover><mo>,</mo><mover><mi>j</mi><mo>→</mo></mover><mo>)</mo></math>, si les coordonnées du vecteur vitesse sont <math><msub><mi>v</mi><mi>x</mi></msub><mo>=</mo><mn>3,0</mn><mtext> m/s</mtext></math> et <math><msub><mi>v</mi><mi>y</mi></msub><mo>=</mo><mn>4,0</mn><mtext> m/s</mtext></math>, quelle est la valeur (norme) <math><mi>v</mi></math> de la vitesse\u00a0?",
     "right": "<math><mn>5,0</mn><mtext> m/s</mtext></math>.",
     "wrong": [
       "7,0 m/s (somme des deux composantes de vitesse)",
       "1,0 m/s (différence entre les deux composantes de vitesse)",
       "25 m/s (somme des carrés des composantes, sans racine carrée)"
     ],
-    "comment": "La norme se calcule avec le théorème de Pythagore : v=√(3,0²+4,0²)=5,0 m/s."
+    "comment": "La norme se calcule avec le théorème de Pythagore : <math><mrow><mi>v</mi><mo>=</mo><msqrt><mrow><mn>3</mn><mo>,</mo><msup><mn>0</mn><mn>2</mn></msup><mo>+</mo><mn>4</mn><mo>,</mo><msup><mn>0</mn><mn>2</mn></msup></mrow></msqrt><mo>=</mo><mn>5</mn><mo>,</mo><mn>0</mn><mtext> m/s</mtext></mrow></math>."
   },
   {
     "id": "pc-2de-mvt-decrire-0050",
-    "question": "Quel capteur intégré dans un smartphone permet de mesurer directement les variations de vitesse (accélération) lors d'un mouvement ?",
+    "question": "Quel capteur intégré dans un smartphone permet de mesurer directement les variations de vitesse (accélération) lors d'un mouvement\u00a0?",
     "right": "L'accéléromètre",
     "wrong": [
       "Le gyroscope (qui renseigne sur l'orientation et la rotation)",
       "Le magnétomètre (qui mesure le champ magnétique ambiant)",
       "Le baromètre (qui mesure la pression atmosphérique)"
     ],
-    "comment": "Pour décrire un mouvement, on précise le référentiel, la trajectoire et l'évolution du vecteur vitesse."
+    "comment": "Pour décrire un mouvement, on précise le référentiel, la trajectoire et l'évolution du <math><mover><mi>v</mi><mo>→</mo></mover></math> vecteur vitesse."
   }
 ]

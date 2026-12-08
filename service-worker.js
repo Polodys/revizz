@@ -1,4 +1,4 @@
-const CACHE_NAME = "revizz-v6";
+const CACHE_NAME = "revizz-v6-1";
 const CACHE_PREFIX = "revizz-";
 const STATIC_ASSETS = [
   "./",

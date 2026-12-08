@@ -1,128 +1,128 @@
 [
   {
     "id": "pc-2de-mvt-inertie-0001",
-    "question": "Qu'est-ce que le modèle du point matériel en mécanique ?",
+    "question": "Qu'est-ce que le modèle du point matériel en mécanique\u00a0?",
     "right": "Un modèle dans lequel tout le système étudié est assimilé à un point géométrique auquel on affecte toute la masse <math><mi>m</mi></math> du système",
     "wrong": [
       "Un modèle dans lequel la masse du système est négligée et considérée comme nulle",
       "Un modèle dans lequel le système est représenté par un point choisi à son extrémité",
       "Un modèle dans lequel le système est représenté par un point qui reste fixe dans le référentiel"
     ],
-    "comment": "Le principe d'inertie relie l'évolution du vecteur vitesse à la résultante des forces extérieures dans un référentiel galiléen."
+    "comment": "Le principe d'inertie relie l'évolution du <math><mover><mi>v</mi><mo>→</mo></mover></math> à la résultante des forces extérieures <math><mo>∑</mo><msub><mover><mi>F</mi><mo>→</mo></mover><mtext>ext</mtext></msub></math> dans un référentiel galiléen."
   },
   {
     "id": "pc-2de-mvt-inertie-0002",
-    "question": "Quel est l'énoncé du principe d'inertie (première loi de Newton) dans un référentiel galiléen (comme le référentiel terrestre sur de courtes durées) ?",
+    "question": "Quel est l'énoncé du principe d'inertie (première loi de Newton) dans un référentiel galiléen (comme le référentiel terrestre sur de courtes durées)\u00a0?",
     "right": "Dans un référentiel galiléen, le repos ou le mouvement rectiligne uniforme correspond à une résultante des forces nulle.",
     "wrong": [
       "Tout corps en mouvement fini toujours par s'arrêter même si aucune force ne s'exerce sur lui",
       "Un mouvement rectiligne uniforme nécessite toujours une force résultante non nulle dans le sens du mouvement",
       "Si la somme des forces est nulle, le corps a nécessairement un mouvement circulaire"
     ],
-    "comment": "Dans un référentiel galiléen, une résultante nulle correspond au repos ou à un mouvement rectiligne uniforme."
+    "comment": "Dans un référentiel galiléen, une résultante nulle (<math><mo>∑</mo><msub><mover><mi>F</mi><mo>→</mo></mover><mtext>ext</mtext></msub><mo>=</mo><mover><mn>0</mn><mo>→</mo></mover></math>) correspond au repos ou à un mouvement rectiligne uniforme."
   },
   {
     "id": "pc-2de-mvt-inertie-0003",
-    "question": "Mathématiquement, que signifie l'expression « les forces extérieures qui s'exercent sur le système se compensent » ?",
+    "question": "Mathématiquement, que signifie l'expression « les forces extérieures qui s'exercent sur le système se compensent »\u00a0?",
     "right": "La somme vectorielle des forces extérieures est égale au vecteur nul : <math><mo>∑</mo><msub><mover><mi>F</mi><mo>→</mo></mover><mtext>ext</mtext></msub><mo>=</mo><mover><mn>0</mn><mo>→</mo></mover></math>",
     "wrong": [
       "Aucune force ne s'exerce jamais sur le système",
       "La somme des normes des forces est égale à <math><mn>1</mn><mtext> N</mtext></math>",
       "Toutes les forces ont la même direction et le même sens"
     ],
-    "comment": "Un ion se forme par gain ou perte d'électrons ; dans un composé ionique, les charges positives et négatives doivent se compenser."
+    "comment": "Un ion se forme par gain ou perte d'électrons ; dans un composé ionique, les charges positives et négatives doivent se compenser (<math><msub><mi>q</mi><mtext>totale</mtext></msub><mo>=</mo><mn>0</mn></math>)."
   },
   {
     "id": "pc-2de-mvt-inertie-0004",
-    "question": "Selon le principe d'inertie, si un système modélisé par un point matériel est soumis à des forces qui se compensent (<math><mo>∑</mo><msub><mover><mi>F</mi><mo>→</mo></mover><mtext>ext</mtext></msub><mo>=</mo><mover><mn>0</mn><mo>→</mo></mover></math>), quelles sont les deux natures de mouvement possibles dans un référentiel galiléen ?",
+    "question": "Selon le principe d'inertie, si un système modélisé par un point matériel est soumis à des forces qui se compensent (<math><mo>∑</mo><msub><mover><mi>F</mi><mo>→</mo></mover><mtext>ext</mtext></msub><mo>=</mo><mover><mn>0</mn><mo>→</mo></mover></math>), quelles sont les deux natures de mouvement possibles dans un référentiel galiléen\u00a0?",
     "right": "Le repos ou un mouvement rectiligne uniforme.",
     "wrong": [
       "Soit un mouvement circulaire uniforme, soit une chute libre",
       "Soit un mouvement rectiligne accéléré, soit un mouvement rectiligne ralenti",
       "Uniquement l'immobilité absolue"
     ],
-    "comment": "Lorsque la résultante est nulle, le vecteur vitesse reste constant : il peut être nul ou non nul."
+    "comment": "Lorsque la résultante est nulle, le <math><mover><mi>v</mi><mo>→</mo></mover></math> reste constant : il peut être nul (<math><mover><mi>v</mi><mo>→</mo></mover><mo>=</mo><mover><mn>0</mn><mo>→</mo></mover></math>) ou non nul."
   },
   {
     "id": "pc-2de-mvt-inertie-0005",
-    "question": "Quel est l'énoncé de la contraposée du principe d'inertie ?",
+    "question": "Quel est l'énoncé de la contraposée du principe d'inertie\u00a0?",
     "right": "Si le vecteur vitesse varie, la résultante des forces extérieures n'est pas nulle.",
     "wrong": [
       "Si le vecteur vitesse varie, alors la somme des forces extérieures est nulle",
       "Si les forces se compensent, alors la trajectoire est parabolique",
       "Si un corps tourne en rond à vitesse constante, aucune force ne s'exerce sur lui"
     ],
-    "comment": "C'est la contraposée du principe d'inertie : si le vecteur vitesse varie, la résultante des forces n'est pas nulle."
+    "comment": "C'est la contraposée du principe d'inertie : si <math><mover><mi>v</mi><mo>→</mo></mover></math> varie, la résultante des forces n'est pas nulle (<math><mo>∑</mo><msub><mover><mi>F</mi><mo>→</mo></mover><mtext>ext</mtext></msub><mo>≠</mo><mover><mn>0</mn><mo>→</mo></mover></math>)."
   },
   {
     "id": "pc-2de-mvt-inertie-0006",
-    "question": "Un palet glisse sur une table à coussin d'air horizontale (frottements négligeables) et décrit un mouvement rectiligne uniforme. Que peut-on en déduire sur les forces exercées sur le palet ?",
+    "question": "Un palet glisse sur une table à coussin d'air horizontale (frottements négligeables) et décrit un mouvement rectiligne uniforme. Que peut-on en déduire sur les forces exercées sur le palet\u00a0?",
     "right": "Les forces extérieures (son poids <math><mover><mi>P</mi><mo>→</mo></mover></math> et la réaction de la table <math><mover><mi>R</mi><mo>→</mo></mover></math>) se compensent : <math><mover><mi>P</mi><mo>→</mo></mover><mo>+</mo><mover><mi>R</mi><mo>→</mo></mover><mo>=</mo><mover><mn>0</mn><mo>→</mo></mover></math>",
     "wrong": [
       "Il existe nécessairement une force horizontale qui pousse le palet vers l'avant",
       "Le poids du palet est nul",
       "La table n'exerce aucune force sur le palet"
     ],
-    "comment": "Le principe d'inertie relie l'évolution du vecteur vitesse à la résultante des forces extérieures dans un référentiel galiléen."
+    "comment": "Le principe d'inertie relie l'évolution du <math><mover><mi>v</mi><mo>→</mo></mover></math> à la résultante des forces extérieures dans un référentiel galiléen."
   },
   {
     "id": "pc-2de-mvt-inertie-0007",
-    "question": "Un parachutiste descend verticalement à vitesse constante (mouvement rectiligne uniforme) après l'ouverture de son parachute. Que vaut la somme vectorielle des forces extérieures (poids <math><mover><mi>P</mi><mo>→</mo></mover></math> et frottements de l'air <math><mover><mi>f</mi><mo>→</mo></mover></math>) agissant sur lui ?",
+    "question": "Un parachutiste descend verticalement à vitesse constante (mouvement rectiligne uniforme) après l'ouverture de son parachute. Que vaut la somme vectorielle des forces extérieures (poids <math><mover><mi>P</mi><mo>→</mo></mover></math> et frottements de l'air <math><mover><mi>f</mi><mo>→</mo></mover></math>) agissant sur lui\u00a0?",
     "right": "Elle est égale au vecteur nul (<math><mover><mi>P</mi><mo>→</mo></mover><mo>+</mo><mover><mi>f</mi><mo>→</mo></mover><mo>=</mo><mover><mn>0</mn><mo>→</mo></mover></math>), donc <math><mi>f</mi><mo>=</mo><mi>P</mi></math>",
     "wrong": [
       "Le poids est strictement supérieur aux frottements (<math><mi>P</mi><mo>&gt;</mo><mi>f</mi></math>)",
       "Les frottements sont nuls (<math><mi>f</mi><mo>=</mo><mn>0</mn></math>)",
       "Les frottements sont deux fois plus grands que le poids"
     ],
-    "comment": "Dans un référentiel galiléen, une résultante nulle correspond au repos ou au mouvement rectiligne uniforme ; une variation de vitesse indique une résultante non nulle."
+    "comment": "Dans un référentiel galiléen, une résultante nulle correspond au repos ou à un mouvement rectiligne uniforme ; une variation de vitesse indique une résultante non nulle."
   },
   {
     "id": "pc-2de-mvt-inertie-0008",
-    "question": "Un satellite tourne autour de la Terre avec un mouvement circulaire uniforme. Les forces qui s'exercent sur lui se compensent-elles ?",
+    "question": "Un satellite tourne autour de la Terre avec un mouvement circulaire uniforme. Les forces qui s'exercent sur lui se compensent-elles\u00a0?",
     "right": "Non : le vecteur vitesse change de direction.",
     "wrong": [
       "Oui, car la valeur de sa vitesse est constante",
       "Oui, car il est dans le vide spatial",
       "Oui, car la gravité s'annule en orbite"
     ],
-    "comment": "Un mouvement circulaire uniforme conserve la norme de la vitesse, mais pas sa direction ; la résultante des forces n'est donc pas nulle."
+    "comment": "Un mouvement circulaire uniforme conserve la norme de la vitesse (<math><mi>v</mi><mo>=</mo><mtext>cte</mtext></math>), mais pas sa direction ; la résultante des forces n'est donc pas nulle."
   },
   {
     "id": "pc-2de-mvt-inertie-0009",
-    "question": "Une voiture freine en ligne droite jusqu'à l'arrêt (mouvement rectiligne ralenti). Que peut-on dire de la somme des forces extérieures qui s'exercent sur elle pendant le freinage ?",
+    "question": "Une voiture freine en ligne droite jusqu'à l'arrêt (mouvement rectiligne ralenti). Que peut-on dire de la somme des forces extérieures qui s'exercent sur elle pendant le freinage\u00a0?",
     "right": "Elle est non nulle et dirigée vers l'arrière.",
     "wrong": [
       "Elle est nulle",
       "Elle est orientée vers l'avant",
       "Elle est uniquement verticale"
     ],
-    "comment": "Lors d'un freinage rectiligne, la résultante est opposée au vecteur vitesse et provoque sa diminution."
+    "comment": "Lors d'un freinage rectiligne, la résultante est opposée au <math><mover><mi>v</mi><mo>→</mo></mover></math> et provoque sa diminution."
   },
   {
     "id": "pc-2de-mvt-inertie-0010",
-    "question": "Un train démarre sur une voie rectiligne horizontale (mouvement rectiligne accéléré). Que peut-on dire de la somme des forces extérieures agissant sur le train ?",
+    "question": "Un train démarre sur une voie rectiligne horizontale (mouvement rectiligne accéléré). Que peut-on dire de la somme des forces extérieures agissant sur le train\u00a0?",
     "right": "Elle est non nulle et dirigée vers l'avant.",
     "wrong": [
       "Elle est nulle",
       "Elle est orientée vers l'arrière",
       "Le poids est supérieur à la réaction des rails"
     ],
-    "comment": "Lors d'un démarrage rectiligne, la résultante est dans le sens de l'accélération et du mouvement."
+    "comment": "Lors d'un démarrage rectiligne, la résultante est dans le sens de l'accélération <math><mover><mi>a</mi><mo>→</mo></mover></math> et du mouvement."
   },
   {
     "id": "pc-2de-mvt-inertie-0011",
-    "question": "Qu'appelle-t-on un mouvement de chute libre en physique ?",
+    "question": "Qu'appelle-t-on un mouvement de chute libre en physique\u00a0?",
     "right": "Un mouvement d'un système soumis uniquement à son poids.",
     "wrong": [
       "Tout mouvement d'un objet qui descend, même avec un parachute ouvert",
       "Un mouvement dans lequel le poids est nul",
       "Un mouvement rectiligne uniforme vers le bas"
     ],
-    "comment": "Les autres actions, notamment les frottements de l'air, sont supposées nulles ou négligeables."
+    "comment": "Les autres actions, notamment les frottements de l'air (<math><mover><mi>f</mi><mo>→</mo></mover></math>), sont supposées nulles ou négligeables."
   },
   {
     "id": "pc-2de-mvt-inertie-0012",
-    "question": "Lors d'une chute libre verticale sans vitesse initiale, quelle est la nature du mouvement du système dans le référentiel terrestre ?",
+    "question": "Lors d'une chute libre verticale sans vitesse initiale, quelle est la nature du mouvement du système dans le référentiel terrestre\u00a0?",
     "right": "Un mouvement rectiligne accéléré vers le bas",
     "wrong": [
       "Un mouvement rectiligne uniforme",
@@ -133,84 +133,84 @@
   },
   {
     "id": "pc-2de-mvt-inertie-0013",
-    "question": "Une bille est lancée verticalement vers le haut (chute libre verticale à une dimension avec vitesse initiale vers le haut). Pendant la phase de montée, comment évolue la valeur de sa vitesse ?",
+    "question": "Une bille est lancée verticalement vers le haut (chute libre verticale à une dimension avec vitesse initiale vers le haut). Pendant la phase de montée, comment évolue la valeur de sa vitesse\u00a0?",
     "right": "Elle diminue jusqu'à s'annuler au sommet.",
     "wrong": [
       "Elle reste constante pendant toute la montée",
       "Elle augmente pendant la montée",
       "La bille s'arrête instantanément dès qu'elle quitte la main"
     ],
-    "comment": "Au cours de la montée, le poids est opposé au mouvement ; au sommet, la vitesse est momentanément nulle."
+    "comment": "Au cours de la montée, le poids <math><mover><mi>P</mi><mo>→</mo></mover></math> est opposé au mouvement ; au sommet, la vitesse est momentanément nulle (<math><mi>v</mi><mo>=</mo><mn>0</mn></math>)."
   },
   {
     "id": "pc-2de-mvt-inertie-0014",
-    "question": "Au sommet exact de la trajectoire de cette bille lancée verticalement vers le haut en chute libre, la somme des forces extérieures qui s'exercent sur elle est-elle nulle ?",
+    "question": "Au sommet exact de la trajectoire de cette bille lancée verticalement vers le haut en chute libre, la somme des forces extérieures qui s'exercent sur elle est-elle nulle\u00a0?",
     "right": "Non : le poids agit toujours vers le bas.",
     "wrong": [
       "Oui, car sa vitesse est nulle à cet instant précis",
       "Oui, car la gravité s'annule au point le plus haut",
       "Non, car une force la pousse encore vers le haut"
     ],
-    "comment": "La vitesse peut être nulle à un instant sans que la résultante des forces soit nulle."
+    "comment": "La vitesse peut être nulle à un instant sans que la résultante des forces soit nulle (<math><mo>∑</mo><msub><mover><mi>F</mi><mo>→</mo></mover><mtext>ext</mtext></msub><mo>≠</mo><mover><mn>0</mn><mo>→</mo></mover></math>)."
   },
   {
     "id": "pc-2de-mvt-inertie-0015",
-    "question": "Dans un tube sous vide (expérience du tube de Newton), on lâche simultanément sans vitesse initiale une plume et une bille de plomb de la même hauteur. Que se passe-t-il ?",
+    "question": "Dans un tube sous vide (expérience du tube de Newton), on lâche simultanément sans vitesse initiale une plume et une bille de plomb de la même hauteur. Que se passe-t-il\u00a0?",
     "right": "Elles atteignent le fond du tube au même instant.",
     "wrong": [
       "La bille de plomb arrive beaucoup plus vite que la plume",
       "La plume flotte et ne tombe pas",
       "La plume arrive avant la bille"
     ],
-    "comment": "Dans le vide, la plume et la bille sont toutes deux en chute libre et ont la même accélération, indépendamment de leur masse."
+    "comment": "Dans le vide, la plume et la bille sont toutes deux en chute libre et ont la même accélération <math><mover><mi>g</mi><mo>→</mo></mover></math>, indépendamment de leur masse <math><mi>m</mi></math>."
   },
   {
     "id": "pc-2de-mvt-inertie-0016",
-    "question": "Comment se manifeste graphiquement une variation du vecteur vitesse entre deux instants voisins <math><mi>t</mi></math> et <math><mi>t'</mi></math> ?",
+    "question": "Comment se manifeste graphiquement une variation du vecteur vitesse entre deux instants voisins <math><mi>t</mi></math> et <math><mi>t'</mi></math>\u00a0?",
     "right": "Par le vecteur variation de vitesse <math><mi>Δ</mi><mover><mi>v</mi><mo>→</mo></mover><mo>=</mo><mover><mi>v</mi><mo>→</mo></mover><mrow><mo>(</mo><mi>t'</mi><mo>)</mo></mrow><mo>-</mo><mover><mi>v</mi><mo>→</mo></mover><mrow><mo>(</mo><mi>t</mi><mo>)</mo></mrow><mo>≠</mo><mover><mn>0</mn><mo>→</mo></mover></math>",
     "wrong": [
       "Par un vecteur variation de vitesse toujours nul",
       "Uniquement par un changement de masse",
       "Par l'égalité <math><mover><mi>v</mi><mo>→</mo></mover><mrow><mo>(</mo><mi>t'</mi><mo>)</mo></mrow><mo>=</mo><mover><mi>v</mi><mo>→</mo></mover><mrow><mo>(</mo><mi>t</mi><mo>)</mo></mrow></math>"
     ],
-    "comment": "Le vecteur vitesse combine une valeur, une direction et un sens ; pour une vitesse moyenne, on divise le déplacement par la durée."
+    "comment": "Le <math><mover><mi>v</mi><mo>→</mo></mover></math> combine une valeur, une direction et un sens ; pour une vitesse moyenne, on divise le déplacement par la durée (<math><msub><mi>v</mi><mtext>moy</mtext></msub><mo>=</mo><mfrac><mi>d</mi><mrow><mo>Δ</mo><mi>t</mi></mrow></mfrac></math>)."
   },
   {
     "id": "pc-2de-mvt-inertie-0017",
-    "question": "Dans un référentiel galiléen, qu'indique une variation du vecteur vitesse d'un point matériel entre deux instants voisins au sujet des forces extérieures ?",
+    "question": "Dans un référentiel galiléen, qu'indique une variation du vecteur vitesse d'un point matériel entre deux instants voisins au sujet des forces extérieures\u00a0?",
     "right": "La résultante des forces extérieures n'est pas nulle.",
     "wrong": [
       "La somme vectorielle des forces extérieures est nulle",
       "Aucune force extérieure ne s'exerce sur le système",
       "Le système est nécessairement immobile"
     ],
-    "comment": "Dans un référentiel galiléen, une variation du vecteur vitesse implique une résultante des forces extérieures non nulle."
+    "comment": "Dans un référentiel galiléen, une variation du <math><mover><mi>v</mi><mo>→</mo></mover></math> implique une résultante des forces extérieures non nulle."
   },
   {
     "id": "pc-2de-mvt-inertie-0018",
-    "question": "Lors d'une chute libre verticale, quelles sont la direction et le sens du vecteur variation de vitesse <math><mi>Δ</mi><mover><mi>v</mi><mo>→</mo></mover></math> entre deux instants consécutifs ?",
+    "question": "Lors d'une chute libre verticale, quelles sont la direction et le sens du vecteur variation de vitesse <math><mi>Δ</mi><mover><mi>v</mi><mo>→</mo></mover></math> entre deux instants consécutifs\u00a0?",
     "right": "Verticale et dirigée vers le bas.",
     "wrong": [
       "Verticale vers le haut (comme le mouvement de la bille pendant la montée)",
       "Horizontale (perpendiculaire à la direction verticale de la chute)",
       "Nulle (la vitesse ne varie pas entre deux instants voisins)"
     ],
-    "comment": "En chute libre, l'accélération est verticale vers le bas ; le vecteur variation de vitesse a donc cette même direction et ce même sens."
+    "comment": "En chute libre, l'accélération <math><mover><mi>a</mi><mo>→</mo></mover></math> est verticale vers le bas ; le vecteur variation de vitesse <math><mo>Δ</mo><mover><mi>v</mi><mo>→</mo></mover></math> a donc cette même direction et ce même sens."
   },
   {
     "id": "pc-2de-mvt-inertie-0019",
-    "question": "Un palet de hockey glisse sur la glace (frottements négligeables) à <math><mn>12</mn><mtext> m/s</mtext></math> en ligne droite. Un joueur le frappe brièvement sur le côté, perpendiculairement à sa trajectoire initiale. Que se passe-t-il juste après le choc ?",
+    "question": "Un palet de hockey glisse sur la glace (frottements négligeables) à <math><mn>12</mn><mtext> m/s</mtext></math> en ligne droite. Un joueur le frappe brièvement sur le côté, perpendiculairement à sa trajectoire initiale. Que se passe-t-il juste après le choc\u00a0?",
     "right": "Le palet est dévié pendant le choc, puis poursuit en ligne droite dans la nouvelle direction.",
     "wrong": [
       "Le palet continue tout droit dans sa direction initiale sans dévier",
       "Le palet décrit un cercle fermé indéfiniment",
       "Le palet s'arrête net sur place"
     ],
-    "comment": "Le choc latéral change la direction du vecteur vitesse ; après le choc, en l'absence de frottements notables, le mouvement redevient rectiligne uniforme."
+    "comment": "Le choc latéral change la direction du <math><mover><mi>v</mi><mo>→</mo></mover></math> ; après le choc, en l'absence de frottements notables, le mouvement redevient rectiligne uniforme."
   },
   {
     "id": "pc-2de-mvt-inertie-0020",
-    "question": "Dans un autobus qui démarre brusquement vers l'avant, un passager debout a l'impression d'être projeté vers l'arrière. Comment explique-t-on ce phénomène grâce au principe d'inertie ?",
+    "question": "Dans un autobus qui démarre brusquement vers l'avant, un passager debout a l'impression d'être projeté vers l'arrière. Comment explique-t-on ce phénomène grâce au principe d'inertie\u00a0?",
     "right": "Le haut du corps tend à conserver son immobilité initiale tandis que le bus accélère.",
     "wrong": [
       "Une force mystérieuse pousse le passager vers l'arrière",
@@ -221,7 +221,7 @@
   },
   {
     "id": "pc-2de-mvt-inertie-0021",
-    "question": "Dans une voiture qui freine brutalement, pourquoi le port de la ceinture de sécurité est-il indispensable selon le principe d'inertie ?",
+    "question": "Dans une voiture qui freine brutalement, pourquoi le port de la ceinture de sécurité est-il indispensable selon le principe d'inertie\u00a0?",
     "right": "Sans ceinture, le passager conserve sa vitesse initiale vers l'avant.",
     "wrong": [
       "Parce que la ceinture annule le poids du passager",
@@ -232,56 +232,56 @@
   },
   {
     "id": "pc-2de-mvt-inertie-0022",
-    "question": "Qu'est-ce qu'un système « isolé » en mécanique ?",
+    "question": "Qu'est-ce qu'un système « isolé » en mécanique\u00a0?",
     "right": "Un système qui n'est soumis à aucune force extérieure",
     "wrong": [
       "Un système soumis uniquement à son poids, sans aucune autre interaction",
       "Un système fermé qui n'échange pas de matière avec le milieu extérieur, même s'il subit des forces",
       "Un système dont les forces extérieures se compensent, même si elles ne sont pas nulles"
     ],
-    "comment": "Le principe d'inertie relie l'évolution du vecteur vitesse à la résultante des forces extérieures dans un référentiel galiléen."
+    "comment": "Le principe d'inertie relie l'évolution du <math><mover><mi>v</mi><mo>→</mo></mover></math> à la résultante des forces extérieures dans un référentiel galiléen."
   },
   {
     "id": "pc-2de-mvt-inertie-0023",
-    "question": "Qu'est-ce qu'un système « pseudo-isolé » en mécanique ?",
+    "question": "Qu'est-ce qu'un système « pseudo-isolé » en mécanique\u00a0?",
     "right": "Un système soumis à plusieurs forces non nulles dont la somme est nulle.",
     "wrong": [
       "Un système en chute libre",
       "Un système soumis à une seule force verticale",
       "Un système en mouvement circulaire uniforme"
     ],
-    "comment": "Pseudo-isolé signifie que les forces se compensent ; isolé signifie qu'aucune force extérieure n'agit."
+    "comment": "Pseudo-isolé signifie que les forces se compensent (<math><mo>∑</mo><msub><mover><mi>F</mi><mo>→</mo></mover><mtext>ext</mtext></msub><mo>=</mo><mover><mn>0</mn><mo>→</mo></mover></math>) ; isolé signifie qu'aucune force extérieure n'agit."
   },
   {
     "id": "pc-2de-mvt-inertie-0024",
-    "question": "Une sonde spatiale éloignée de tout astre (forces gravitationnelles négligeables) coupe ses moteurs alors qu'elle se déplace à <math><mn>15</mn><mtext> km/s</mtext></math>. Quel mouvement adopte-t-elle ensuite ?",
+    "question": "Une sonde spatiale éloignée de tout astre (forces gravitationnelles négligeables) coupe ses moteurs alors qu'elle se déplace à <math><mn>15</mn><mtext> km/s</mtext></math>. Quel mouvement adopte-t-elle ensuite\u00a0?",
     "right": "Un mouvement rectiligne uniforme à <math><mn>15</mn><mtext> km/s</mtext></math>",
     "wrong": [
       "Elle ralentit progressivement jusqu'à s'arrêter dans le vide",
       "Elle tombe verticalement",
       "Elle accélère indéfiniment"
     ],
-    "comment": "Une force est une grandeur vectorielle ; il faut distinguer son point d'application, sa direction, son sens et sa valeur. Pour le poids, P=m×g."
+    "comment": "Une force est une grandeur vectorielle ; il faut distinguer son point d'application, sa direction, son sens et sa valeur. Pour le poids, <math><mi>P</mi><mo>=</mo><mi>m</mi><mo>×</mo><mi>g</mi></math>."
   },
   {
     "id": "pc-2de-mvt-inertie-0025",
-    "question": "Une bille en acier roule sur un rail horizontal, puis passe à proximité d'un aimant placé sur le côté du rail. Sa trajectoire s'incurve vers l'aimant. Quelle conclusion tire-t-on grâce à la contraposée du principe d'inertie ?",
+    "question": "Une bille en acier roule sur un rail horizontal, puis passe à proximité d'un aimant placé sur le côté du rail. Sa trajectoire s'incurve vers l'aimant. Quelle conclusion tire-t-on grâce à la contraposée du principe d'inertie\u00a0?",
     "right": "La trajectoire courbe indique que le vecteur vitesse varie ; les forces ne se compensent pas.",
     "wrong": [
       "Les forces exercées sur la bille se compensent toujours",
       "La bille est un système isolé",
       "L'aimant n'exerce aucune force sur la bille"
     ],
-    "comment": "Une trajectoire courbe signifie que la direction du vecteur vitesse varie ; les forces extérieures ne se compensent donc pas."
+    "comment": "Une trajectoire courbe signifie que la direction du <math><mover><mi>v</mi><mo>→</mo></mover></math> varie ; les forces extérieures ne se compensent donc pas."
   },
   {
     "id": "pc-2de-mvt-inertie-0026",
-    "question": "Vrai ou faux ? Si un mobile a une vitesse de valeur constante (<math><mi>v</mi><mo>=</mo><mtext>constante</mtext></math>), alors les forces extérieures qui s'exercent sur lui se compensent forcément.",
+    "question": "Vrai ou faux\u00a0? Si un mobile a une vitesse de valeur constante (<math><mi>v</mi><mo>=</mo><mtext>constante</mtext></math>), alors les forces extérieures qui s'exercent sur lui se compensent forcément.",
     "right": "Faux.",
     "wrong": [
       "Vrai"
     ],
-    "comment": "Une norme constante ne suffit pas : dans un mouvement circulaire, la direction du vecteur vitesse change."
+    "comment": "Une norme constante ne suffit pas : dans un mouvement circulaire, la direction du <math><mover><mi>v</mi><mo>→</mo></mover></math> change."
   },
   {
     "id": "pc-2de-mvt-inertie-0027",
@@ -292,22 +292,22 @@
       "Horizontaux et de normes croissantes",
       "Verticaux et dirigés vers le haut"
     ],
-    "comment": "La chute libre sans vitesse initiale est accélérée vers le bas ; les normes des vitesses successives augmentent."
+    "comment": "La chute libre sans vitesse initiale (<math><msub><mi>v</mi><mn>0</mn></msub><mo>=</mo><mn>0</mn></math>) est accélérée vers le bas ; les normes des vitesses successives augmentent."
   },
   {
     "id": "pc-2de-mvt-inertie-0028",
-    "question": "Lors d'une chute libre verticale à une dimension, si l'on mesure <math><msub><mi>v</mi><mn>2</mn></msub><mo>=</mo><mn>2,0</mn><mtext> m/s</mtext></math> à <math><msub><mi>t</mi><mn>2</mn></msub></math> et <math><msub><mi>v</mi><mn>3</mn></msub><mo>=</mo><mn>3,0</mn><mtext> m/s</mtext></math> à <math><msub><mi>t</mi><mn>3</mn></msub></math> (tous deux dirigés vers le bas), quelle est la norme du vecteur variation de vitesse <math><mi>Δ</mi><mover><mi>v</mi><mo>→</mo></mover><mo>=</mo><msub><mover><mi>v</mi><mo>→</mo></mover><mn>3</mn></msub><mo>-</mo><msub><mover><mi>v</mi><mo>→</mo></mover><mn>2</mn></msub></math> ?",
+    "question": "Lors d'une chute libre verticale à une dimension, si l'on mesure <math><msub><mi>v</mi><mn>2</mn></msub><mo>=</mo><mn>2,0</mn><mtext> m/s</mtext></math> à <math><msub><mi>t</mi><mn>2</mn></msub></math> et <math><msub><mi>v</mi><mn>3</mn></msub><mo>=</mo><mn>3,0</mn><mtext> m/s</mtext></math> à <math><msub><mi>t</mi><mn>3</mn></msub></math> (tous deux dirigés vers le bas), quelle est la norme du vecteur variation de vitesse <math><mi>Δ</mi><mover><mi>v</mi><mo>→</mo></mover><mo>=</mo><msub><mover><mi>v</mi><mo>→</mo></mover><mn>3</mn></msub><mo>-</mo><msub><mover><mi>v</mi><mo>→</mo></mover><mn>2</mn></msub></math>\u00a0?",
     "right": "<math><mn>1,0</mn><mtext> m/s</mtext></math>.",
     "wrong": [
       "5,0 m/s vers le bas (addition des deux valeurs de vitesse)",
       "0 m/s (les deux vecteurs vitesse seraient identiques)",
       "6,0 m/s vers le bas (somme des deux normes de vitesse)"
     ],
-    "comment": "Les vecteurs sont colinéaires et dirigés vers le bas : la variation a pour norme 3,0−2,0=1,0 m/s."
+    "comment": "Les vecteurs sont colinéaires et dirigés vers le bas : la variation a pour norme <math><mn>3,0</mn><mo>−</mo><mn>2,0</mn><mo>=</mo><mn>1,0</mn><mtext> m/s</mtext></math>."
   },
   {
     "id": "pc-2de-mvt-inertie-0029",
-    "question": "Dans quel cas le principe d'inertie s'applique-t-il directement sans correction ?",
+    "question": "Dans quel cas le principe d'inertie s'applique-t-il directement sans correction\u00a0?",
     "right": "Dans un référentiel galiléen.",
     "wrong": [
       "Dans un manège en rotation rapide",
@@ -318,7 +318,7 @@
   },
   {
     "id": "pc-2de-mvt-inertie-0030",
-    "question": "Un skieur descend une piste rectiligne inclinée d'un angle <math><mi>α</mi></math> avec un mouvement rectiligne uniforme. Que vaut la somme vectorielle des forces extérieures s'exerçant sur le skieur (poids <math><mover><mi>P</mi><mo>→</mo></mover></math>, réaction de la neige <math><mover><mi>R</mi><mo>→</mo></mover></math> et frottements de l'air <math><mover><mi>f</mi><mo>→</mo></mover></math>) ?",
+    "question": "Un skieur descend une piste rectiligne inclinée d'un angle <math><mi>α</mi></math> avec un mouvement rectiligne uniforme. Que vaut la somme vectorielle des forces extérieures s'exerçant sur le skieur (poids <math><mover><mi>P</mi><mo>→</mo></mover></math>, réaction de la neige <math><mover><mi>R</mi><mo>→</mo></mover></math> et frottements de l'air <math><mover><mi>f</mi><mo>→</mo></mover></math>)\u00a0?",
     "right": "<math><mover><mi>P</mi><mo>→</mo></mover><mo>+</mo><mover><mi>R</mi><mo>→</mo></mover><mo>+</mo><mover><mi>f</mi><mo>→</mo></mover><mo>=</mo><mover><mn>0</mn><mo>→</mo></mover></math>",
     "wrong": [
       "<math><mover><mi>P</mi><mo>→</mo></mover><mo>+</mo><mover><mi>R</mi><mo>→</mo></mover><mo>+</mo><mover><mi>f</mi><mo>→</mo></mover><mo>=</mo><mover><mi>P</mi><mo>→</mo></mover></math>",
@@ -329,29 +329,29 @@
   },
   {
     "id": "pc-2de-mvt-inertie-0031",
-    "question": "Un objet est suspendu immobile au plafond d'un ascenseur qui monte à vitesse constante (mouvement rectiligne uniforme). Que peut-on dire de la tension du fil <math><mi>T</mi></math> par rapport au poids <math><mi>P</mi></math> de l'objet ?",
+    "question": "Un objet est suspendu immobile au plafond d'un ascenseur qui monte à vitesse constante (mouvement rectiligne uniforme). Que peut-on dire de la tension du fil <math><mi>T</mi></math> par rapport au poids <math><mi>P</mi></math> de l'objet\u00a0?",
     "right": "<math><mi>T</mi><mo>=</mo><mi>P</mi></math>.",
     "wrong": [
       "<math><mi>T</mi><mo>&gt;</mo><mi>P</mi></math>",
       "<math><mi>T</mi><mo>&lt;</mo><mi>P</mi></math>",
       "<math><mi>T</mi><mo>=</mo><mn>0</mn></math>"
     ],
-    "comment": "À vitesse constante en ligne droite, la résultante est nulle et la tension équilibre le poids."
+    "comment": "À vitesse constante en ligne droite, la résultante est nulle et la tension <math><mover><mi>T</mi><mo>→</mo></mover></math> équilibre le poids <math><mover><mi>P</mi><mo>→</mo></mover></math>."
   },
   {
     "id": "pc-2de-mvt-inertie-0032",
-    "question": "Si cet ascenseur monte en accélérant vers le haut (mouvement rectiligne accéléré vers le haut), comment se compare la tension du fil <math><mi>T</mi></math> au poids <math><mi>P</mi></math> ?",
+    "question": "Si cet ascenseur monte en accélérant vers le haut (mouvement rectiligne accéléré vers le haut), comment se compare la tension du fil <math><mi>T</mi></math> au poids <math><mi>P</mi></math>\u00a0?",
     "right": "<math><mi>T</mi><mo>&gt;</mo><mi>P</mi></math>.",
     "wrong": [
       "<math><mi>T</mi><mo>=</mo><mi>P</mi></math>",
       "<math><mi>T</mi><mo>&lt;</mo><mi>P</mi></math>",
       "<math><mi>T</mi><mo>=</mo><mn>0</mn></math>"
     ],
-    "comment": "L'accélération vers le haut nécessite une résultante vers le haut : T doit donc être supérieure à P."
+    "comment": "L'accélération vers le haut nécessite une résultante vers le haut : <math><mi>T</mi></math> doit donc être supérieure à <math><mi>P</mi></math> (<math><mi>T</mi><mo>&gt;</mo><mi>P</mi></math>)."
   },
   {
     "id": "pc-2de-mvt-inertie-0033",
-    "question": "Quel savant a formulé historiquement les bases du principe d'inertie au XVIIe siècle, ensuite formalisé par Isaac Newton ?",
+    "question": "Quel savant a formulé historiquement les bases du principe d'inertie au XVIIe siècle, ensuite formalisé par Isaac Newton\u00a0?",
     "right": "Galilée (et Descartes).",
     "wrong": [
       "Antoine Lavoisier",
@@ -362,24 +362,24 @@
   },
   {
     "id": "pc-2de-mvt-inertie-0034",
-    "question": "Quelle erreur fréquente de raisonnement spontané le principe d'inertie permet-il de corriger ?",
+    "question": "Quelle erreur fréquente de raisonnement spontané le principe d'inertie permet-il de corriger\u00a0?",
     "right": "Croire qu'un mouvement à vitesse constante nécessite nécessairement une force résultante non nulle dans le sens du mouvement",
     "wrong": [
       "Croire qu'un objet immobile est nécessairement dépourvu de toute force extérieure",
       "Croire que la vitesse s'exprime en m/s",
       "Croire qu'un mouvement rectiligne uniforme est impossible en l'absence de frottements"
     ],
-    "comment": "Une vitesse constante en valeur ne suffit pas : si la direction change, le vecteur vitesse varie et une résultante non nulle est nécessaire."
+    "comment": "Une vitesse constante en valeur ne suffit pas : si la direction change, le <math><mover><mi>v</mi><mo>→</mo></mover></math> varie et une résultante non nulle est nécessaire."
   },
   {
     "id": "pc-2de-mvt-inertie-0035",
-    "question": "Lorsqu'un système modélisé par un point matériel est en chute libre verticale à une dimension, quelle est la seule force extérieure qui s'exerce sur lui ?",
+    "question": "Lorsqu'un système modélisé par un point matériel est en chute libre verticale à une dimension, quelle est la seule force extérieure qui s'exerce sur lui\u00a0?",
     "right": "Son poids <math><mover><mi>P</mi><mo>→</mo></mover></math>",
     "wrong": [
       "La réaction du support <math><mover><mi>R</mi><mo>→</mo></mover></math>",
       "La tension d'un fil <math><mover><mi>T</mi><mo>→</mo></mover></math>",
       "La force de frottement fluide <math><mover><mi>f</mi><mo>→</mo></mover></math>"
     ],
-    "comment": "En chute libre, le poids est la seule force prise en compte ; l'accélération est donc dirigée vers le bas, indépendamment de la masse."
+    "comment": "En chute libre, le poids <math><mover><mi>P</mi><mo>→</mo></mover></math> est la seule force prise en compte ; l'accélération est donc dirigée vers le bas, indépendamment de la masse."
   }
 ]

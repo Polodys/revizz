@@ -1,7 +1,7 @@
 [
   {
     "id": "maths-2de-vecteurs-0001",
-    "question": "Quelles sont les trois caractéristiques qui définissent un vecteur non nul <math><mover><mi>AB</mi><mo>→</mo></mover></math> ?",
+    "question": "Quelles sont les trois caractéristiques qui définissent un vecteur non nul <math><mover><mi>AB</mi><mo>→</mo></mover></math>\u00a0?",
     "right": "Sa direction, son sens et sa norme (longueur)",
     "wrong": [
       "Sa direction, son sens et son point d’application",

@@ -8,21 +8,29 @@
       "<math><msub><mi>E</mi><mi>c</mi></msub><mo>=</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><msup><mi>m</mi><mn>2</mn></msup><mi>v</mi></math>",
       "<math><msub><mi>E</mi><mi>c</mi></msub><mo>=</mo><mi>m</mi><mi>g</mi><mi>h</mi></math>"
     ],
-    "comment": "L'énergie cinétique (en J) dépend de la masse m (en kg) et du carré de la vitesse v² (en m/s)."
+    "comment": "L'énergie cinétique (en <math><mi mathvariant=\"normal\">J</mi></math>) dépend de la masse <math><mi>m</mi></math> (en <math><mi mathvariant=\"normal\">kg</mi></math>) et du carré de la vitesse <math><msup><mi>v</mi><mn>2</mn></msup></math> (en <math><mi mathvariant=\"normal\">m/s</mi></math>)."
   },
   {
     "id": "phys-chimie-3e-energie-0002",
     "question": "Si la vitesse d'un véhicule est doublée, par combien son énergie cinétique est-elle multipliée\u00a0?",
     "right": "4",
-    "wrong": ["2", "8", "6"],
-    "comment": "Comme v est au carré dans ½mv², doubler la vitesse multiplie l'énergie cinétique par 2² = 4."
+    "wrong": [
+      "2",
+      "8",
+      "6"
+    ],
+    "comment": "Comme <math><mi>v</mi></math> est au carré dans <math><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>m</mi><msup><mi>v</mi><mn>2</mn></msup></math>, doubler la vitesse multiplie l'énergie cinétique par <math><msup><mn>2</mn><mn>2</mn></msup><mo>=</mo><mn>4</mn></math>."
   },
   {
     "id": "phys-chimie-3e-energie-0003",
     "question": "Quelle est l'unité légale (SI) de l'énergie\u00a0?",
     "right": "Le Joule (J)",
-    "wrong": ["Le Watt (W)", "Le Volt (V)", "Le Newton (N)"],
-    "comment": "Dans le Système international, toute forme d'énergie se mesure en joules (J)."
+    "wrong": [
+      "Le Watt (W)",
+      "Le Volt (V)",
+      "Le Newton (N)"
+    ],
+    "comment": "Dans le Système international, toute forme d'énergie se mesure en joules (<math><mi mathvariant=\"normal\">J</mi></math>)."
   },
   {
     "id": "phys-chimie-3e-energie-0004",
@@ -33,7 +41,7 @@
       "L'énergie électrique et l'énergie lumineuse",
       "L'énergie nucléaire et l'énergie cinétique"
     ],
-    "comment": "On retient : Em = Ec + Ep (énergie cinétique liée au mouvement + énergie potentielle de position)."
+    "comment": "On retient : <math><msub><mi>E</mi><mi mathvariant=\"normal\">m</mi></msub><mo>=</mo><msub><mi>E</mi><mi mathvariant=\"normal\">c</mi></msub><mo>+</mo><msub><mi>E</mi><mi mathvariant=\"normal\">p</mi></msub></math> (énergie cinétique liée au mouvement + énergie potentielle de position)."
   },
   {
     "id": "phys-chimie-3e-energie-0005",
@@ -44,7 +52,7 @@
       "Elle reste constante sans rien changer",
       "Elle disparaît totalement sans se transformer"
     ],
-    "comment": "L'altitude diminue (Ep baisse) tandis que la vitesse augmente (Ec croît) : Em reste constante."
+    "comment": "L'altitude diminue (<math><msub><mi>E</mi><mi mathvariant=\"normal\">p</mi></msub></math> baisse) tandis que la vitesse augmente (<math><msub><mi>E</mi><mi mathvariant=\"normal\">c</mi></msub></math> croît) : <math><msub><mi>E</mi><mi mathvariant=\"normal\">m</mi></msub></math> reste constante."
   },
   {
     "id": "phys-chimie-3e-energie-0006",
@@ -55,21 +63,29 @@
       "Environ 300 m/s",
       "Environ 3 000 000 km/h"
     ],
-    "comment": "Attention à l'unité : la lumière va à environ 300 000 km/s (soit 3 × 10⁸ m/s)."
+    "comment": "Attention à l'unité : la lumière va à environ <math><mn>300 000</mn><mi mathvariant=\"normal\"> km/s</mi></math> (soit <math><mn>3</mn><mo>×</mo><msup><mn>10</mn><mn>8</mn></msup><mi mathvariant=\"normal\"> m/s</mi></math>)."
   },
   {
     "id": "phys-chimie-3e-energie-0007",
     "question": "Quelle est la vitesse approximative du son dans l'air à température ambiante\u00a0?",
     "right": "340 m/s",
-    "wrong": ["300 000 km/s", "1 500 m/s", "3 000 m/s"],
-    "comment": "Dans l'air à environ 20 °C, le son se propage à près de 340 m/s (bien plus lent que la lumière)."
+    "wrong": [
+      "300 000 km/s",
+      "1 500 m/s",
+      "3 000 m/s"
+    ],
+    "comment": "Dans l'air à environ <math><mn>20</mn><mtext> °C</mtext></math>, le son se propage à près de <math><mn>340</mn><mi mathvariant=\"normal\"> m/s</mi></math> (bien plus lent que la lumière)."
   },
   {
     "id": "phys-chimie-3e-energie-0008",
     "question": "Comment appelle-t-on le signal sonore dont la fréquence est supérieure à 20 000 Hz\u00a0?",
     "right": "Un ultrason",
-    "wrong": ["Un infrason", "Un son audible", "Un écho"],
-    "comment": "L'oreille humaine entend de 20 Hz à 20 000 Hz ; au-dessus de 20 000 Hz, ce sont des ultrasons."
+    "wrong": [
+      "Un infrason",
+      "Un son audible",
+      "Un écho"
+    ],
+    "comment": "L'oreille humaine entend de <math><mn>20</mn><mi mathvariant=\"normal\"> Hz</mi></math> à <math><mn>20 000</mn><mi mathvariant=\"normal\"> Hz</mi></math> ; au-dessus de <math><mn>20 000</mn><mi mathvariant=\"normal\"> Hz</mi></math>, ce sont des ultrasons."
   },
   {
     "id": "phys-chimie-3e-energie-0009",
@@ -78,15 +94,19 @@
     "wrong": [
       "<math><mi>f</mi><mo>=</mo><mi>T</mi></math>",
       "<math><mi>f</mi><mo>=</mo><msup><mi>T</mi><mn>2</mn></msup></math>",
-      "<math><mi>f</mi><mo>=</mo><mn>2</mn><mo>&pi;</mo><mi>T</mi></math>"
+      "<math><mi>f</mi><mo>=</mo><mn>2</mn><mo>π</mo><mi>T</mi></math>"
     ],
-    "comment": "La fréquence f (en Hz) est l'inverse de la période T (en s) : f = 1 / T."
+    "comment": "La fréquence <math><mi>f</mi></math> (en <math><mi mathvariant=\"normal\">Hz</mi></math>) est l'inverse de la période <math><mi>T</mi></math> (en <math><mi mathvariant=\"normal\">s</mi></math>) : <math><mi>f</mi><mo>=</mo><mfrac><mn>1</mn><mi>T</mi></mfrac></math>."
   },
   {
     "id": "phys-chimie-3e-energie-0010",
     "question": "Quelle est l'unité de mesure de la fréquence d'un signal\u00a0?",
     "right": "Le Hertz (Hz)",
-    "wrong": ["La seconde (s)", "Le Decibel (dB)", "Le Mètre (m)"],
-    "comment": "La fréquence s'exprime en hertz (Hz), qui correspond au nombre de motifs par seconde."
+    "wrong": [
+      "La seconde (s)",
+      "Le Decibel (dB)",
+      "Le Mètre (m)"
+    ],
+    "comment": "La fréquence s'exprime en hertz (<math><mi mathvariant=\"normal\">Hz</mi></math>), qui correspond au nombre de motifs par seconde."
   }
 ]

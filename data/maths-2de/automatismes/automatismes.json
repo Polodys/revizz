@@ -8,11 +8,11 @@
       "<math><mfrac><mrow><mn>15</mn></mrow><mrow><mn>24</mn></mrow></mfrac></math>",
       "<math><mfrac><mrow><mn>17</mn></mrow><mrow><mn>12</mn></mrow></mfrac></math>"
     ],
-    "comment": "Mettre au même dénominateur 12 : 9/12 + 10/12 = 19/12."
+    "comment": "Mettre au même dénominateur 12 : <math><mfrac><mn>9</mn><mn>12</mn></mfrac><mo>+</mo><mfrac><mn>10</mn><mn>12</mn></mfrac><mo>=</mo><mfrac><mn>19</mn><mn>12</mn></mfrac></math>."
   },
   {
     "id": "math-2de-automatismes-0002",
-    "question": "Quel est le résultat de <math><mfrac><mrow><mn>7</mn></mrow><mrow><mn>5</mn></mrow></mfrac><mo>÷</mo><mfrac><mrow><mn>2</mn></mrow><mrow><mn>3</mn></mrow></mfrac></math> ?",
+    "question": "Quel est le résultat de <math><mfrac><mrow><mn>7</mn></mrow><mrow><mn>5</mn></mrow></mfrac><mo>÷</mo><mfrac><mrow><mn>2</mn></mrow><mrow><mn>3</mn></mrow></mfrac></math>\u00a0?",
     "right": "<math><mfrac><mrow><mn>21</mn></mrow><mrow><mn>10</mn></mrow></mfrac></math>",
     "wrong": [
       "<math><mfrac><mrow><mn>14</mn></mrow><mrow><mn>15</mn></mrow></mfrac></math>",
@@ -30,16 +30,16 @@
       "<math><msup><mn>10</mn><mrow><mo>-</mo><mn>2</mn></mrow></msup></math>",
       "<math><msup><mn>10</mn><mn>6</mn></msup></math>"
     ],
-    "comment": "Numérateur : 10^(7 - 2) = 10^5 ; puis 10^(5 - 3) = 10^2."
+    "comment": "Numérateur : <math><msup><mn>10</mn><mrow><mn>7</mn><mo>−</mo><mn>2</mn></mrow></msup><mo>=</mo><msup><mn>10</mn><mn>5</mn></msup></math> ; puis <math><msup><mn>10</mn><mrow><mn>5</mn><mo>−</mo><mn>3</mn></mrow></msup><mo>=</mo><msup><mn>10</mn><mn>2</mn></msup></math>."
   },
   {
     "id": "math-2de-automatismes-0004",
-    "question": "Vrai ou faux ? Pour tous réels <math><mi>a</mi></math> et <math><mi>b</mi></math>, <math><msup><mrow><mo>(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo>)</mo></mrow><mn>2</mn></msup><mo>=</mo><msup><mi>a</mi><mn>2</mn></msup><mo>+</mo><msup><mi>b</mi><mn>2</mn></msup></math>.",
+    "question": "Vrai ou faux\u00a0? Pour tous réels <math><mi>a</mi></math> et <math><mi>b</mi></math>, <math><msup><mrow><mo>(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo>)</mo></mrow><mn>2</mn></msup><mo>=</mo><msup><mi>a</mi><mn>2</mn></msup><mo>+</mo><msup><mi>b</mi><mn>2</mn></msup></math>.",
     "right": "Faux",
     "wrong": [
       "Vrai"
     ],
-    "comment": "Il ne faut pas oublier le double produit 2ab."
+    "comment": "Il ne faut pas oublier le double produit <math><mn>2</mn><mi>a</mi><mi>b</mi></math>."
   },
   {
     "id": "math-2de-automatismes-0005",
@@ -50,7 +50,7 @@
       "<math><mn>4</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>12</mn><mi>x</mi><mo>+</mo><mn>9</mn></math>",
       "<math><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup><mo>-</mo><mn>12</mn><mi>x</mi><mo>+</mo><mn>9</mn></math>"
     ],
-    "comment": "Identité (a - b)² = a² - 2ab + b² avec a = 2x et b = 3."
+    "comment": "Identité <math><msup><mrow><mo>(</mo><mi>a</mi><mo>−</mo><mi>b</mi><mo>)</mo></mrow><mn>2</mn></msup><mo>=</mo><msup><mi>a</mi><mn>2</mn></msup><mo>−</mo><mn>2</mn><mi>a</mi><mi>b</mi><mo>+</mo><msup><mi>b</mi><mn>2</mn></msup></math> avec <math><mi>a</mi><mo>=</mo><mn>2</mn><mi>x</mi></math> et <math><mi>b</mi><mo>=</mo><mn>3</mn></math>."
   },
   {
     "id": "math-2de-automatismes-0006",
@@ -61,7 +61,7 @@
       "<math><mrow><mo>(</mo><mn>9</mn><mi>x</mi><mo>-</mo><mn>5</mn><mo>)</mo></mrow><mrow><mo>(</mo><mi>x</mi><mo>+</mo><mn>5</mn><mo>)</mo></mrow></math>",
       "<math><mrow><mo>(</mo><mn>3</mn><mi>x</mi><mo>-</mo><mn>5</mn><mo>)</mo></mrow><mrow><mo>(</mo><mn>3</mn><mi>x</mi><mo>-</mo><mn>5</mn><mo>)</mo></mrow></math>"
     ],
-    "comment": "Reconnaître a² - b² = (a - b)(a + b) avec 3x et 5."
+    "comment": "Reconnaître <math><msup><mi>a</mi><mn>2</mn></msup><mo>−</mo><msup><mi>b</mi><mn>2</mn></msup><mo>=</mo><mrow><mo>(</mo><mi>a</mi><mo>−</mo><mi>b</mi><mo>)</mo></mrow><mrow><mo>(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo>)</mo></mrow></math> avec <math><mn>3</mn><mi>x</mi></math> et <math><mn>5</mn></math>."
   },
   {
     "id": "math-2de-automatismes-0007",
@@ -72,16 +72,16 @@
       "<math><mn>12</mn><msqrt><mn>2</mn></msqrt></math>",
       "<math><mn>8</mn><msqrt><mn>2</mn></msqrt></math>"
     ],
-    "comment": "72 = 36 × 2 et √36 = 6."
+    "comment": "<math><mn>72</mn><mo>=</mo><mn>36</mn><mo>×</mo><mn>2</mn></math> et <math><msqrt><mn>36</mn></msqrt><mo>=</mo><mn>6</mn></math>."
   },
   {
     "id": "math-2de-automatismes-0008",
-    "question": "Vrai ou faux ? Pour tout réel <math><mi>x</mi></math>, <math><msqrt><msup><mi>x</mi><mn>2</mn></msup></msqrt><mo>=</mo><mi>x</mi></math>.",
+    "question": "Vrai ou faux\u00a0? Pour tout réel <math><mi>x</mi></math>, <math><msqrt><msup><mi>x</mi><mn>2</mn></msup></msqrt><mo>=</mo><mi>x</mi></math>.",
     "right": "Faux",
     "wrong": [
       "Vrai"
     ],
-    "comment": "La racine carrée est toujours positive : √(x²) = |x|."
+    "comment": "La racine carrée est toujours positive : <math><msqrt><msup><mi>x</mi><mn>2</mn></msup></msqrt><mo>=</mo><mrow><mo>|</mo><mi>x</mi><mo>|</mo></mrow></math>."
   },
   {
     "id": "math-2de-automatismes-0009",
@@ -92,11 +92,11 @@
       "<math><mi>x</mi><mo>=</mo><mo>-</mo><mn>5</mn></math>",
       "<math><mi>x</mi><mo>=</mo><mfrac><mrow><mn>15</mn></mrow><mrow><mn>7</mn></mrow></mfrac></math>"
     ],
-    "comment": "3x = 15, donc x = 5."
+    "comment": "<math><mn>3</mn><mi>x</mi><mo>=</mo><mn>15</mn></math>, donc <math><mi>x</mi><mo>=</mo><mn>5</mn></math>."
   },
   {
     "id": "math-2de-automatismes-0010",
-    "question": "Quelles sont les solutions dans <math><mi mathvariant='double-struck'>R</mi></math> de l'équation <math><mrow><mo>(</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>6</mn><mo>)</mo></mrow><mrow><mo>(</mo><mn>4</mn><mo>-</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><mn>0</mn></math> ?",
+    "question": "Quelles sont les solutions dans <math><mi mathvariant='double-struck'>R</mi></math> de l'équation <math><mrow><mo>(</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>6</mn><mo>)</mo></mrow><mrow><mo>(</mo><mn>4</mn><mo>-</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><mn>0</mn></math>\u00a0?",
     "right": "<math><mi>x</mi><mo>=</mo><mo>-</mo><mn>3</mn></math> ou <math><mi>x</mi><mo>=</mo><mn>4</mn></math>",
     "wrong": [
       "<math><mi>x</mi><mo>=</mo><mn>3</mn></math> ou <math><mi>x</mi><mo>=</mo><mo>-</mo><mn>4</mn></math>",
@@ -114,7 +114,7 @@
       "<math><mi>x</mi><mo>≤</mo><mo>-</mo><mn>2</mn></math>",
       "<math><mi>x</mi><mo>≥</mo><mo>-</mo><mn>2</mn></math>"
     ],
-    "comment": "Diviser par -3 inverse le sens de l'inégalité."
+    "comment": "Diviser par <math><mo>−</mo><mn>3</mn></math> inverse le sens de l'inégalité."
   },
   {
     "id": "math-2de-automatismes-0012",
@@ -125,55 +125,55 @@
       "<math><mrow><mo>]</mo><mo>-</mo><mn>1</mn><mo>;</mo><mn>4</mn><mo>[</mo></mrow></math>",
       "<math><mrow><mo>[</mo><mo>-</mo><mn>1</mn><mo>;</mo><mn>4</mn><mo>]</mo></mrow></math>"
     ],
-    "comment": "Crochet ouvert en -1 (inégalité stricte) et fermé en 4 (inégalité large)."
+    "comment": "Crochet ouvert en <math><mo>−</mo><mn>1</mn></math> (inégalité stricte) et fermé en <math><mn>4</mn></math> (inégalité large)."
   },
   {
     "id": "math-2de-automatismes-0013",
-    "question": "Quel est le centre et le rayon de l'intervalle <math><mrow><mo>[</mo><mn>2</mn><mo>;</mo><mn>10</mn><mo>]</mo></mrow></math> ?",
+    "question": "Quel est le centre et le rayon de l'intervalle <math><mrow><mo>[</mo><mn>2</mn><mo>;</mo><mn>10</mn><mo>]</mo></mrow></math>\u00a0?",
     "right": "Centre <math><mn>6</mn></math> et rayon <math><mn>4</mn></math>",
     "wrong": [
       "Centre <math><mn>4</mn></math> et rayon <math><mn>6</mn></math>",
       "Centre <math><mn>5</mn></math> et rayon <math><mn>4</mn></math>",
       "Centre <math><mn>6</mn></math> et rayon <math><mn>8</mn></math>"
     ],
-    "comment": "Centre : (2 + 10)/2 = 6 ; rayon : (10 - 2)/2 = 4."
+    "comment": "Centre : <math><mfrac><mrow><mn>2</mn><mo>+</mo><mn>10</mn></mrow><mn>2</mn></mfrac><mo>=</mo><mn>6</mn></math> ; rayon : <math><mfrac><mrow><mn>10</mn><mo>−</mo><mn>2</mn></mrow><mn>2</mn></mfrac><mo>=</mo><mn>4</mn></math>."
   },
   {
     "id": "math-2de-automatismes-0014",
-    "question": "Quelle égalité traduit le fait que <math><mrow><mo>|</mo><mi>x</mi><mo>-</mo><mn>3</mn><mo>|</mo></mrow><mo>=</mo><mn>5</mn></math> en termes de distance ?",
+    "question": "Quelle égalité traduit le fait que <math><mrow><mo>|</mo><mi>x</mi><mo>-</mo><mn>3</mn><mo>|</mo></mrow><mo>=</mo><mn>5</mn></math> en termes de distance\u00a0?",
     "right": "La distance entre <math><mi>x</mi></math> et <math><mn>3</mn></math> vaut <math><mn>5</mn></math>.",
     "wrong": [
       "La distance entre <math><mi>x</mi></math> et <math><mo>-</mo><mn>3</mn></math> vaut <math><mn>5</mn></math>.",
       "La distance entre <math><mi>x</mi></math> et <math><mn>5</mn></math> vaut <math><mn>3</mn></math>.",
       "La distance entre <math><mi>x</mi></math> et <math><mn>0</mn></math> vaut <math><mn>8</mn></math>."
     ],
-    "comment": "|x - a| représente la distance entre x et a sur la droite réelle."
+    "comment": "<math><mrow><mo>|</mo><mi>x</mi><mo>−</mo><mi>a</mi><mo>|</mo></mrow></math> représente la distance entre <math><mi>x</mi></math> et <math><mi>a</mi></math> sur la droite réelle."
   },
   {
     "id": "math-2de-automatismes-0015",
-    "question": "Soit <math><mi>f</mi></math> la fonction définie sur <math><mi mathvariant='double-struck'>R</mi></math> par <math><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup><mo>-</mo><mn>3</mn></math>. Quelle est l'image de <math><mo>-</mo><mn>2</mn></math> par <math><mi>f</mi></math> ?",
+    "question": "Soit <math><mi>f</mi></math> la fonction définie sur <math><mi mathvariant='double-struck'>R</mi></math> par <math><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup><mo>-</mo><mn>3</mn></math>. Quelle est l'image de <math><mo>-</mo><mn>2</mn></math> par <math><mi>f</mi></math>\u00a0?",
     "right": "<math><mn>5</mn></math>",
     "wrong": [
       "<math><mo>-</mo><mn>11</mn></math>",
       "<math><mo>-</mo><mn>7</mn></math>",
       "<math><mn>11</mn></math>"
     ],
-    "comment": "f(-2) = 2 × (-2)² - 3 = 2 × 4 - 3 = 5."
+    "comment": "<math><mi>f</mi><mrow><mo>(</mo><mo>−</mo><mn>2</mn><mo>)</mo></mrow><mo>=</mo><mn>2</mn><mo>×</mo><msup><mrow><mo>(</mo><mo>−</mo><mn>2</mn><mo>)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>3</mn><mo>=</mo><mn>2</mn><mo>×</mo><mn>4</mn><mo>−</mo><mn>3</mn><mo>=</mo><mn>5</mn></math>."
   },
   {
     "id": "math-2de-automatismes-0016",
-    "question": "Soit <math><mi>g</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><mn>4</mn><mi>x</mi><mo>-</mo><mn>7</mn></math>. Quel est l'antécédent de <math><mn>9</mn></math> par <math><mi>g</mi></math> ?",
+    "question": "Soit <math><mi>g</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><mn>4</mn><mi>x</mi><mo>-</mo><mn>7</mn></math>. Quel est l'antécédent de <math><mn>9</mn></math> par <math><mi>g</mi></math>\u00a0?",
     "right": "<math><mn>4</mn></math>",
     "wrong": [
       "<math><mn>29</mn></math>",
       "<math><mfrac><mrow><mn>1</mn></mrow><mrow><mn>2</mn></mrow></mfrac></math>",
       "<math><mo>-</mo><mn>4</mn></math>"
     ],
-    "comment": "Résoudre 4x - 7 = 9 donne 4x = 16, soit x = 4."
+    "comment": "Résoudre <math><mn>4</mn><mi>x</mi><mo>−</mo><mn>7</mn><mo>=</mo><mn>9</mn></math> donne <math><mn>4</mn><mi>x</mi><mo>=</mo><mn>16</mn></math>, soit <math><mi>x</mi><mo>=</mo><mn>4</mn></math>."
   },
   {
     "id": "math-2de-automatismes-0017",
-    "question": "Vrai ou faux ? Un nombre peut avoir plusieurs images par une fonction.",
+    "question": "Vrai ou faux\u00a0? Un nombre peut avoir plusieurs images par une fonction.",
     "right": "Faux",
     "wrong": [
       "Vrai"
@@ -182,25 +182,25 @@
   },
   {
     "id": "math-2de-automatismes-0018",
-    "question": "Quel est l'ensemble de définition de la fonction <math><mi>h</mi></math> définie par <math><mi>h</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mi>x</mi><mo>-</mo><mn>3</mn></mrow></mfrac></math> ?",
+    "question": "Quel est l'ensemble de définition de la fonction <math><mi>h</mi></math> définie par <math><mi>h</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mi>x</mi><mo>-</mo><mn>3</mn></mrow></mfrac></math>\u00a0?",
     "right": "<math><mi mathvariant='double-struck'>R</mi><mo>&#x2216</mo><mrow><mo>{</mo><mn>3</mn><mo>}</mo></mrow></math>",
     "wrong": [
       "<math><mi mathvariant='double-struck'>R</mi><mo>&#x2216</mo><mrow><mo>{</mo><mo>-</mo><mn>3</mn><mo>}</mo></mrow></math>",
       "<math><mrow><mo>]</mo><mn>3</mn><mo>;</mo><mo>+</mo><mo>∞</mo><mo>[</mo></mrow></math>",
       "<math><mrow><mo>]</mo><mo>-</mo><mo>∞</mo><mo>;</mo><mn>3</mn><mo>[</mo></mrow></math>"
     ],
-    "comment": "Le dénominateur ne doit pas s'annuler, donc x ≠ 3."
+    "comment": "Le dénominateur ne doit pas s'annuler, donc <math><mi>x</mi><mo>≠</mo><mn>3</mn></math>."
   },
   {
     "id": "math-2de-automatismes-0019",
-    "question": "Quel est l'ensemble de définition de la fonction <math><mi>k</mi></math> définie par <math><mi>k</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><msqrt><mn>6</mn><mo>-</mo><mn>2</mn><mi>x</mi></msqrt></math> ?",
+    "question": "Quel est l'ensemble de définition de la fonction <math><mi>k</mi></math> définie par <math><mi>k</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><msqrt><mn>6</mn><mo>-</mo><mn>2</mn><mi>x</mi></msqrt></math>\u00a0?",
     "right": "<math><mrow><mo>]</mo><mo>-</mo><mo>∞</mo><mo>;</mo><mn>3</mn><mo>]</mo></mrow></math>",
     "wrong": [
       "<math><mrow><mo>[</mo><mn>3</mn><mo>;</mo><mo>+</mo><mo>∞</mo><mo>[</mo></mrow></math>",
       "<math><mrow><mo>]</mo><mo>-</mo><mo>∞</mo><mo>;</mo><mo>-</mo><mn>3</mn><mo>]</mo></mrow></math>",
       "<math><mi mathvariant='double-struck'>R</mi><mo>&#x2216</mo><mrow><mo>{</mo><mn>3</mn><mo>}</mo></mrow></math>"
     ],
-    "comment": "Il faut 6 - 2x ≥ 0, soit 2x ≤ 6 donc x ≤ 3."
+    "comment": "Il faut <math><mn>6</mn><mo>−</mo><mn>2</mn><mi>x</mi><mo>≥</mo><mn>0</mn></math>, soit <math><mn>2</mn><mi>x</mi><mo>≤</mo><mn>6</mn></math> donc <math><mi>x</mi><mo>≤</mo><mn>3</mn></math>."
   },
   {
     "id": "math-2de-automatismes-0020",
@@ -215,7 +215,7 @@
   },
   {
     "id": "math-2de-automatismes-0021",
-    "question": "Vrai ou faux ? Si une fonction est décroissante sur <math><mi mathvariant='double-struck'>R</mi></math>, alors elle est négative sur <math><mi mathvariant='double-struck'>R</mi></math>.",
+    "question": "Vrai ou faux\u00a0? Si une fonction est décroissante sur <math><mi mathvariant='double-struck'>R</mi></math>, alors elle est négative sur <math><mi mathvariant='double-struck'>R</mi></math>.",
     "right": "Faux",
     "wrong": [
       "Vrai"
@@ -224,29 +224,29 @@
   },
   {
     "id": "math-2de-automatismes-0022",
-    "question": "Quel est le sens de variation de la fonction affine <math><mi>x</mi><mo>↦</mo><mo>-</mo><mn>3</mn><mi>x</mi><mo>+</mo><mn>2</mn></math> sur <math><mi mathvariant='double-struck'>R</mi></math> ?",
+    "question": "Quel est le sens de variation de la fonction affine <math><mi>x</mi><mo>↦</mo><mo>-</mo><mn>3</mn><mi>x</mi><mo>+</mo><mn>2</mn></math> sur <math><mi mathvariant='double-struck'>R</mi></math>\u00a0?",
     "right": "Strictement décroissante sur <math><mi mathvariant='double-struck'>R</mi></math>",
     "wrong": [
       "Strictement croissante sur <math><mi mathvariant='double-struck'>R</mi></math>",
       "Constante sur <math><mi mathvariant='double-struck'>R</mi></math>",
       "Croissante puis décroissante sur <math><mi mathvariant='double-struck'>R</mi></math>"
     ],
-    "comment": "Le coefficient directeur m = -3 est strictement négatif."
+    "comment": "Le coefficient directeur <math><mi>m</mi><mo>=</mo><mo>−</mo><mn>3</mn></math> est strictement négatif."
   },
   {
     "id": "math-2de-automatismes-0023",
-    "question": "Pour quel réel <math><mi>x</mi></math> l'expression <math><mo>-</mo><mn>4</mn><mi>x</mi><mo>+</mo><mn>12</mn></math> s'annule-t-elle ?",
+    "question": "Pour quel réel <math><mi>x</mi></math> l'expression <math><mo>-</mo><mn>4</mn><mi>x</mi><mo>+</mo><mn>12</mn></math> s'annule-t-elle\u00a0?",
     "right": "<math><mi>x</mi><mo>=</mo><mn>3</mn></math>",
     "wrong": [
       "<math><mi>x</mi><mo>=</mo><mo>-</mo><mn>3</mn></math>",
       "<math><mi>x</mi><mo>=</mo><mn>8</mn></math>",
       "<math><mi>x</mi><mo>=</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mn>3</mn></mrow></mfrac></math>"
     ],
-    "comment": "-4x + 12 = 0 donne 4x = 12, soit x = 3."
+    "comment": "<math><mo>−</mo><mn>4</mn><mi>x</mi><mo>+</mo><mn>12</mn><mo>=</mo><mn>0</mn></math> donne <math><mn>4</mn><mi>x</mi><mo>=</mo><mn>12</mn></math>, soit <math><mi>x</mi><mo>=</mo><mn>3</mn></math>."
   },
   {
     "id": "math-2de-automatismes-0024",
-    "question": "Quel est le sens de variation de la fonction carré <math><mi>x</mi><mo>↦</mo><msup><mi>x</mi><mn>2</mn></msup></math> sur <math><mrow><mo>]</mo><mo>-</mo><mo>∞</mo><mo>;</mo><mn>0</mn><mo>]</mo></mrow></math> ?",
+    "question": "Quel est le sens de variation de la fonction carré <math><mi>x</mi><mo>↦</mo><msup><mi>x</mi><mn>2</mn></msup></math> sur <math><mrow><mo>]</mo><mo>-</mo><mo>∞</mo><mo>;</mo><mn>0</mn><mo>]</mo></mrow></math>\u00a0?",
     "right": "Décroissante",
     "wrong": [
       "Croissante",
@@ -257,111 +257,111 @@
   },
   {
     "id": "math-2de-automatismes-0025",
-    "question": "Quel est le sens de variation de la fonction inverse <math><mi>x</mi><mo>↦</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mi>x</mi></mrow></mfrac></math> sur <math><mrow><mo>]</mo><mn>0</mn><mo>;</mo><mo>+</mo><mo>∞</mo><mo>[</mo></mrow></math> ?",
+    "question": "Quel est le sens de variation de la fonction inverse <math><mi>x</mi><mo>↦</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mi>x</mi></mrow></mfrac></math> sur <math><mrow><mo>]</mo><mn>0</mn><mo>;</mo><mo>+</mo><mo>∞</mo><mo>[</mo></mrow></math>\u00a0?",
     "right": "Décroissante",
     "wrong": [
       "Croissante",
       "Constante",
       "Positive puis négative"
     ],
-    "comment": "Sur ]0 ; +∞[, plus x augmente, plus 1/x diminue."
+    "comment": "Sur <math><mrow><mo>]</mo><mn>0</mn><mo>;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></mrow></math>, plus <math><mi>x</mi></math> augmente, plus <math><mfrac><mn>1</mn><mi>x</mi></mfrac></math> diminue."
   },
   {
     "id": "math-2de-automatismes-0026",
-    "question": "Quel est le sens de variation de la fonction racine carrée <math><mi>x</mi><mo>↦</mo><msqrt><mi>x</mi></msqrt></math> sur <math><mrow><mo>[</mo><mn>0</mn><mo>;</mo><mo>+</mo><mo>∞</mo><mo>[</mo></mrow></math> ?",
+    "question": "Quel est le sens de variation de la fonction racine carrée <math><mi>x</mi><mo>↦</mo><msqrt><mi>x</mi></msqrt></math> sur <math><mrow><mo>[</mo><mn>0</mn><mo>;</mo><mo>+</mo><mo>∞</mo><mo>[</mo></mrow></math>\u00a0?",
     "right": "Croissante",
     "wrong": [
       "Décroissante",
       "Constante",
       "Décroissante puis croissante"
     ],
-    "comment": "Sur [0 ; +∞[, la fonction racine carrée est strictement croissante."
+    "comment": "Sur <math><mrow><mo>[</mo><mn>0</mn><mo>;</mo><mo>+</mo><mi>∞</mi><mo>[</mo></mrow></math>, la fonction racine carrée est strictement croissante."
   },
   {
     "id": "math-2de-automatismes-0027",
-    "question": "Comment s'écrit la courbe représentative de la fonction cube <math><mi>x</mi><mo>↦</mo><msup><mi>x</mi><mn>3</mn></msup></math> ?",
+    "question": "Comment s'écrit la courbe représentative de la fonction cube <math><mi>x</mi><mo>↦</mo><msup><mi>x</mi><mn>3</mn></msup></math>\u00a0?",
     "right": "Elle est symétrique par rapport à l'origine du repère.",
     "wrong": [
       "Elle est symétrique par rapport à l'axe des ordonnées.",
       "C'est une parabole tournée vers le haut.",
       "C'est une hyperbole à deux branches."
     ],
-    "comment": "La fonction cube est impaire : (-x)³ = -x³."
+    "comment": "La fonction cube est impaire : <math><msup><mrow><mo>(</mo><mo>−</mo><mi>x</mi><mo>)</mo></mrow><mn>3</mn></msup><mo>=</mo><mo>−</mo><msup><mi>x</mi><mn>3</mn></msup></math>."
   },
   {
     "id": "math-2de-automatismes-0028",
-    "question": "Un article coûte <math><mn>1 200</mn><mtext> €</mtext></math>. Il subit une hausse de <math><mn>15</mn><mtext> %</mtext></math>. Quel est son nouveau prix ?",
+    "question": "Un article coûte <math><mn>1 200</mn><mtext> €</mtext></math>. Il subit une hausse de <math><mn>15</mn><mtext> %</mtext></math>. Quel est son nouveau prix\u00a0?",
     "right": "<math><mn>1 380</mn><mtext> €</mtext></math>",
     "wrong": [
       "<math><mn>1 020</mn><mtext> €</mtext></math>",
       "<math><mn>1 215</mn><mtext> €</mtext></math>",
       "<math><mn>1 800</mn><mtext> €</mtext></math>"
     ],
-    "comment": "Coefficient multiplicateur 1 + 0,15 = 1,15 ; 1 200 × 1,15 = 1 380 €."
+    "comment": "Coefficient multiplicateur <math><mn>1</mn><mo>+</mo><mn>0,15</mn><mo>=</mo><mn>1,15</mn></math> ; <math><mn>1&#x202F;200</mn><mo>×</mo><mn>1,15</mn><mo>=</mo><mn>1&#x202F;380</mn><mtext> €</mtext></math>."
   },
   {
     "id": "math-2de-automatismes-0029",
-    "question": "Un pantalon passe de <math><mn>80</mn><mtext> €</mtext></math> à <math><mn>60</mn><mtext> €</mtext></math>. Quel est le pourcentage de réduction ?",
+    "question": "Un pantalon passe de <math><mn>80</mn><mtext> €</mtext></math> à <math><mn>60</mn><mtext> €</mtext></math>. Quel est le pourcentage de réduction\u00a0?",
     "right": "<math><mn>25</mn><mtext> %</mtext></math>",
     "wrong": [
       "<math><mn>20</mn><mtext> %</mtext></math>",
       "<math><mn>33,3</mn><mtext> %</mtext></math>",
       "<math><mn>75</mn><mtext> %</mtext></math>"
     ],
-    "comment": "Variation absolue : -20 ; taux d'évolution : -20 / 80 = -0,25, soit -25 %."
+    "comment": "Variation absolue : <math><mo>−</mo><mn>20</mn></math> ; taux d'évolution : <math><mfrac><mrow><mo>−</mo><mn>20</mn></mrow><mn>80</mn></mfrac><mo>=</mo><mo>−</mo><mn>0,25</mn></math>, soit <math><mo>−</mo><mn>25</mn><mtext> %</mtext></math>."
   },
   {
     "id": "math-2de-automatismes-0030",
-    "question": "Un prix augmente de <math><mn>20</mn><mtext> %</mtext></math> puis baisse de <math><mn>20</mn><mtext> %</mtext></math>. Quel est le taux d'évolution global ?",
+    "question": "Un prix augmente de <math><mn>20</mn><mtext> %</mtext></math> puis baisse de <math><mn>20</mn><mtext> %</mtext></math>. Quel est le taux d'évolution global\u00a0?",
     "right": "<math><mo>-</mo><mn>4</mn><mtext> %</mtext></math>",
     "wrong": [
       "<math><mn>0</mn><mtext> %</mtext></math>",
       "<math><mo>-</mo><mn>2</mn><mtext> %</mtext></math>",
       "<math><mo>+</mo><mn>4</mn><mtext> %</mtext></math>"
     ],
-    "comment": "Coefficient global : 1,20 × 0,80 = 0,96, soit une baisse de 4 %."
+    "comment": "Coefficient global : <math><mn>1,20</mn><mo>×</mo><mn>0,80</mn><mo>=</mo><mn>0,96</mn></math>, soit une baisse de <math><mn>4</mn><mtext> %</mtext></math>."
   },
   {
     "id": "math-2de-automatismes-0031",
-    "question": "Vrai ou faux ? Si un prix augmente de <math><mn>50</mn><mtext> %</mtext></math>, il suffit ensuite de le diminuer de <math><mn>50</mn><mtext> %</mtext></math> pour retrouver sa valeur initiale.",
+    "question": "Vrai ou faux\u00a0? Si un prix augmente de <math><mn>50</mn><mtext> %</mtext></math>, il suffit ensuite de le diminuer de <math><mn>50</mn><mtext> %</mtext></math> pour retrouver sa valeur initiale.",
     "right": "Faux",
     "wrong": [
       "Vrai"
     ],
-    "comment": "1,50 × 0,50 = 0,75 : on perd 25 % par rapport au départ."
+    "comment": "<math><mn>1,50</mn><mo>×</mo><mn>0,50</mn><mo>=</mo><mn>0,75</mn></math> : on perd <math><mn>25</mn><mtext> %</mtext></math> par rapport au départ."
   },
   {
     "id": "math-2de-automatismes-0032",
-    "question": "Quel coefficient multiplicateur correspond à une baisse de <math><mn>12</mn><mtext> %</mtext></math> ?",
+    "question": "Quel coefficient multiplicateur correspond à une baisse de <math><mn>12</mn><mtext> %</mtext></math>\u00a0?",
     "right": "<math><mn>0,88</mn></math>",
     "wrong": [
       "<math><mn>1,12</mn></math>",
       "<math><mo>-</mo><mn>0,12</mn></math>",
       "<math><mn>0,12</mn></math>"
     ],
-    "comment": "CM = 1 - 12/100 = 1 - 0,12 = 0,88."
+    "comment": "<math><mi>CM</mi><mo>=</mo><mn>1</mn><mo>−</mo><mfrac><mn>12</mn><mn>100</mn></mfrac><mo>=</mo><mn>1</mn><mo>−</mo><mn>0,12</mn><mo>=</mo><mn>0,88</mn></math>."
   },
   {
     "id": "math-2de-automatismes-0033",
-    "question": "Un produit est multiplié par <math><mn>1,08</mn></math>. Quelle est l'évolution en pourcentage ?",
+    "question": "Un produit est multiplié par <math><mn>1,08</mn></math>. Quelle est l'évolution en pourcentage\u00a0?",
     "right": "Une hausse de <math><mn>8</mn><mtext> %</mtext></math>",
     "wrong": [
       "Une hausse de <math><mn>108</mn><mtext> %</mtext></math>",
       "Une baisse de <math><mn>8</mn><mtext> %</mtext></math>",
       "Une hausse de <math><mn>0,8</mn><mtext> %</mtext></math>"
     ],
-    "comment": "1,08 - 1 = +0,08, soit +8 %."
+    "comment": "<math><mn>1,08</mn><mo>−</mo><mn>1</mn><mo>=</mo><mo>+</mo><mn>0,08</mn></math>, soit <math><mo>+</mo><mn>8</mn><mtext> %</mtext></math>."
   },
   {
     "id": "math-2de-automatismes-0034",
-    "question": "Dans un lycée de <math><mn>1 500</mn></math> élèves, <math><mn>60</mn><mtext> %</mtext></math> sont internes, et parmi les internes, <math><mn>25</mn><mtext> %</mtext></math> sont en seconde. Quelle proportion de l'ensemble des élèves représentent les internes de seconde ?",
+    "question": "Dans un lycée de <math><mn>1 500</mn></math> élèves, <math><mn>60</mn><mtext> %</mtext></math> sont internes, et parmi les internes, <math><mn>25</mn><mtext> %</mtext></math> sont en seconde. Quelle proportion de l'ensemble des élèves représentent les internes de seconde\u00a0?",
     "right": "<math><mn>15</mn><mtext> %</mtext></math>",
     "wrong": [
       "<math><mn>85</mn><mtext> %</mtext></math>",
       "<math><mn>35</mn><mtext> %</mtext></math>",
       "<math><mn>40</mn><mtext> %</mtext></math>"
     ],
-    "comment": "Proportion d'une sous-partie : 0,60 × 0,25 = 0,15, soit 15 %."
+    "comment": "Proportion d'une sous-partie : <math><mn>0,60</mn><mo>×</mo><mn>0,25</mn><mo>=</mo><mn>0,15</mn></math>, soit <math><mn>15</mn><mtext> %</mtext></math>."
   },
   {
     "id": "math-2de-automatismes-0035",
@@ -372,141 +372,141 @@
       "<math><mover><mrow><mi>B</mi><mi>A</mi></mrow><mo>→</mo></mover></math>",
       "<math><mover><mrow><mi>A</mi><mi>B</mi><mi>C</mi></mrow><mo>→</mo></mover></math>"
     ],
-    "comment": "Relation de Chasles : AB + BC = AC."
+    "comment": "Relation de Chasles : <math><mover><mrow><mi>A</mi><mi>B</mi></mrow><mo>→</mo></mover><mo>+</mo><mover><mrow><mi>B</mi><mi>C</mi></mrow><mo>→</mo></mover><mo>=</mo><mover><mrow><mi>A</mi><mi>C</mi></mrow><mo>→</mo></mover></math>."
   },
   {
     "id": "math-2de-automatismes-0036",
-    "question": "À quelle égalité vectorielle équivaut le fait que <math><mi>M</mi></math> est le milieu du segment <math><mrow><mo>[</mo><mi>A</mi><mi>B</mi><mo>]</mo></mrow></math> ?",
+    "question": "À quelle égalité vectorielle équivaut le fait que <math><mi>M</mi></math> est le milieu du segment <math><mrow><mo>[</mo><mi>A</mi><mi>B</mi><mo>]</mo></mrow></math>\u00a0?",
     "right": "<math><mover><mrow><mi>A</mi><mi>M</mi></mrow><mo>→</mo></mover><mo>=</mo><mover><mrow><mi>M</mi><mi>B</mi></mrow><mo>→</mo></mover></math>",
     "wrong": [
       "<math><mover><mrow><mi>A</mi><mi>M</mi></mrow><mo>→</mo></mover><mo>=</mo><mover><mrow><mi>B</mi><mi>M</mi></mrow><mo>→</mo></mover></math>",
       "<math><mover><mrow><mi>M</mi><mi>A</mi></mrow><mo>→</mo></mover><mo>=</mo><mover><mrow><mi>M</mi><mi>B</mi></mrow><mo>→</mo></mover></math>",
       "<math><mover><mrow><mi>A</mi><mi>B</mi></mrow><mo>→</mo></mover><mo>=</mo><mn>2</mn><mover><mrow><mi>M</mi><mi>B</mi></mrow><mo>→</mo></mover></math>"
     ],
-    "comment": "M étant au milieu de [AB], les vecteurs AM et MB ont même direction, sens et norme."
+    "comment": "<math><mi>M</mi></math> étant au milieu de <math><mrow><mo>[</mo><mi>A</mi><mi>B</mi><mo>]</mo></mrow></math>, les vecteurs <math><mover><mrow><mi>A</mi><mi>M</mi></mrow><mo>→</mo></mover></math> et <math><mover><mrow><mi>M</mi><mi>B</mi></mrow><mo>→</mo></mover></math> ont même direction, sens et norme."
   },
   {
     "id": "math-2de-automatismes-0037",
-    "question": "Dans un repère, on donne <math><mi>A</mi><mrow><mo>(</mo><mo>-</mo><mn>2</mn><mo>;</mo><mn>3</mn><mo>)</mo></mrow></math> et <math><mi>B</mi><mrow><mo>(</mo><mn>4</mn><mo>;</mo><mo>-</mo><mn>1</mn><mo>)</mo></mrow></math>. Quelles sont les coordonnées du vecteur <math><mover><mrow><mi>A</mi><mi>B</mi></mrow><mo>→</mo></mover></math> ?",
+    "question": "Dans un repère, on donne <math><mi>A</mi><mrow><mo>(</mo><mo>-</mo><mn>2</mn><mo>;</mo><mn>3</mn><mo>)</mo></mrow></math> et <math><mi>B</mi><mrow><mo>(</mo><mn>4</mn><mo>;</mo><mo>-</mo><mn>1</mn><mo>)</mo></mrow></math>. Quelles sont les coordonnées du vecteur <math><mover><mrow><mi>A</mi><mi>B</mi></mrow><mo>→</mo></mover></math>\u00a0?",
     "right": "<math><mrow><mo>(</mo><mn>6</mn><mo>;</mo><mo>-</mo><mn>4</mn><mo>)</mo></mrow></math>",
     "wrong": [
       "<math><mrow><mo>(</mo><mo>-</mo><mn>6</mn><mo>;</mo><mn>4</mn><mo>)</mo></mrow></math>",
       "<math><mrow><mo>(</mo><mn>2</mn><mo>;</mo><mn>2</mn><mo>)</mo></mrow></math>",
       "<math><mrow><mo>(</mo><mn>1</mn><mo>;</mo><mn>1</mn><mo>)</mo></mrow></math>"
     ],
-    "comment": "xB - xA = 4 - (-2) = 6 et yB - yA = -1 - 3 = -4."
+    "comment": "<math><msub><mi>x</mi><mi>B</mi></msub><mo>−</mo><msub><mi>x</mi><mi>A</mi></msub><mo>=</mo><mn>4</mn><mo>−</mo><mrow><mo>(</mo><mo>−</mo><mn>2</mn><mo>)</mo></mrow><mo>=</mo><mn>6</mn></math> et <math><msub><mi>y</mi><mi>B</mi></msub><mo>−</mo><msub><mi>y</mi><mi>A</mi></msub><mo>=</mo><mo>−</mo><mn>1</mn><mo>−</mo><mn>3</mn><mo>=</mo><mo>−</mo><mn>4</mn></math>."
   },
   {
     "id": "math-2de-automatismes-0038",
-    "question": "Avec <math><mi>A</mi><mrow><mo>(</mo><mo>-</mo><mn>2</mn><mo>;</mo><mn>4</mn><mo>)</mo></mrow></math> et <math><mi>B</mi><mrow><mo>(</mo><mn>6</mn><mo>;</mo><mn>2</mn><mo>)</mo></mrow></math>, quelles sont les coordonnées du milieu <math><mi>I</mi></math> de <math><mrow><mo>[</mo><mi>A</mi><mi>B</mi><mo>]</mo></mrow></math> ?",
+    "question": "Avec <math><mi>A</mi><mrow><mo>(</mo><mo>-</mo><mn>2</mn><mo>;</mo><mn>4</mn><mo>)</mo></mrow></math> et <math><mi>B</mi><mrow><mo>(</mo><mn>6</mn><mo>;</mo><mn>2</mn><mo>)</mo></mrow></math>, quelles sont les coordonnées du milieu <math><mi>I</mi></math> de <math><mrow><mo>[</mo><mi>A</mi><mi>B</mi><mo>]</mo></mrow></math>\u00a0?",
     "right": "<math><mrow><mo>(</mo><mn>2</mn><mo>;</mo><mn>3</mn><mo>)</mo></mrow></math>",
     "wrong": [
       "<math><mrow><mo>(</mo><mn>4</mn><mo>;</mo><mo>-</mo><mn>1</mn><mo>)</mo></mrow></math>",
       "<math><mrow><mo>(</mo><mn>8</mn><mo>;</mo><mo>-</mo><mn>2</mn><mo>)</mo></mrow></math>",
       "<math><mrow><mo>(</mo><mn>3</mn><mo>;</mo><mn>2</mn><mo>)</mo></mrow></math>"
     ],
-    "comment": "Moyenne des abscisses : (-2 + 6)/2 = 2 ; des ordonnées : (4 + 2)/2 = 3."
+    "comment": "Moyenne des abscisses : <math><mfrac><mrow><mo>−</mo><mn>2</mn><mo>+</mo><mn>6</mn></mrow><mn>2</mn></mfrac><mo>=</mo><mn>2</mn></math> ; des ordonnées : <math><mfrac><mrow><mn>4</mn><mo>+</mo><mn>2</mn></mrow><mn>2</mn></mfrac><mo>=</mo><mn>3</mn></math>."
   },
   {
     "id": "math-2de-automatismes-0039",
-    "question": "Dans un repère orthonormé, quelle est la distance <math><mi>A</mi><mi>B</mi></math> pour <math><mi>A</mi><mrow><mo>(</mo><mn>1</mn><mo>;</mo><mn>2</mn><mo>)</mo></mrow></math> et <math><mi>B</mi><mrow><mo>(</mo><mn>4</mn><mo>;</mo><mn>6</mn><mo>)</mo></mrow></math> ?",
+    "question": "Dans un repère orthonormé, quelle est la distance <math><mi>A</mi><mi>B</mi></math> pour <math><mi>A</mi><mrow><mo>(</mo><mn>1</mn><mo>;</mo><mn>2</mn><mo>)</mo></mrow></math> et <math><mi>B</mi><mrow><mo>(</mo><mn>4</mn><mo>;</mo><mn>6</mn><mo>)</mo></mrow></math>\u00a0?",
     "right": "<math><mn>5</mn></math>",
     "wrong": [
       "<math><msqrt><mn>13</mn></msqrt></math>",
       "<math><mn>7</mn></math>",
       "<math><msqrt><mn>7</mn></msqrt></math>"
     ],
-    "comment": "AB = √((4 - 1)² + (6 - 2)²) = √(9 + 16) = √25 = 5."
+    "comment": "<math><mi>A</mi><mi>B</mi><mo>=</mo><msqrt><msup><mrow><mo>(</mo><mn>4</mn><mo>−</mo><mn>1</mn><mo>)</mo></mrow><mn>2</mn></msup><mo>+</mo><msup><mrow><mo>(</mo><mn>6</mn><mo>−</mo><mn>2</mn><mo>)</mo></mrow><mn>2</mn></msup></msqrt><mo>=</mo><msqrt><mn>9</mn><mo>+</mo><mn>16</mn></msqrt><mo>=</mo><msqrt><mn>25</mn></msqrt><mo>=</mo><mn>5</mn></math>."
   },
   {
     "id": "math-2de-automatismes-0040",
-    "question": "Deux vecteurs <math><mover><mi>u</mi><mo>→</mo></mover><mrow><mo>(</mo><mn>2</mn><mo>;</mo><mo>-</mo><mn>3</mn><mo>)</mo></mrow></math> et <math><mover><mi>v</mi><mo>→</mo></mover><mrow><mo>(</mo><mo>-</mo><mn>6</mn><mo>;</mo><mi>y</mi><mo>)</mo></mrow></math> sont colinéaires. Quelle est la valeur de <math><mi>y</mi></math> ?",
+    "question": "Deux vecteurs <math><mover><mi>u</mi><mo>→</mo></mover><mrow><mo>(</mo><mn>2</mn><mo>;</mo><mo>-</mo><mn>3</mn><mo>)</mo></mrow></math> et <math><mover><mi>v</mi><mo>→</mo></mover><mrow><mo>(</mo><mo>-</mo><mn>6</mn><mo>;</mo><mi>y</mi><mo>)</mo></mrow></math> sont colinéaires. Quelle est la valeur de <math><mi>y</mi></math>\u00a0?",
     "right": "<math><mn>9</mn></math>",
     "wrong": [
       "<math><mo>-</mo><mn>9</mn></math>",
       "<math><mn>1</mn></math>",
       "<math><mo>-</mo><mn>1</mn></math>"
     ],
-    "comment": "Déterminant nul : 2y - (-3)(-6) = 0, soit 2y - 18 = 0 donc y = 9."
+    "comment": "Déterminant nul : <math><mn>2</mn><mi>y</mi><mo>−</mo><mrow><mo>(</mo><mo>−</mo><mn>3</mn><mo>)</mo></mrow><mrow><mo>(</mo><mo>−</mo><mn>6</mn><mo>)</mo></mrow><mo>=</mo><mn>0</mn></math>, soit <math><mn>2</mn><mi>y</mi><mo>−</mo><mn>18</mn><mo>=</mo><mn>0</mn></math> donc <math><mi>y</mi><mo>=</mo><mn>9</mn></math>."
   },
   {
     "id": "math-2de-automatismes-0041",
-    "question": "Vrai ou faux ? Deux vecteurs colinéaires ont nécessairement le même sens.",
+    "question": "Vrai ou faux\u00a0? Deux vecteurs colinéaires ont nécessairement le même sens.",
     "right": "Faux",
     "wrong": [
       "Vrai"
     ],
-    "comment": "Ils peuvent être de sens contraires (par exemple u et -2u)."
+    "comment": "Ils peuvent être de sens contraires (par exemple <math><mover><mi>u</mi><mo>→</mo></mover></math> et <math><mo>−</mo><mn>2</mn><mover><mi>u</mi><mo>→</mo></mover></math>)."
   },
   {
     "id": "math-2de-automatismes-0042",
-    "question": "Quel est un vecteur directeur de la droite d'équation réduite <math><mi>y</mi><mo>=</mo><mn>3</mn><mi>x</mi><mo>-</mo><mn>5</mn></math> ?",
+    "question": "Quel est un vecteur directeur de la droite d'équation réduite <math><mi>y</mi><mo>=</mo><mn>3</mn><mi>x</mi><mo>-</mo><mn>5</mn></math>\u00a0?",
     "right": "<math><mover><mi>u</mi><mo>→</mo></mover><mrow><mo>(</mo><mn>1</mn><mo>;</mo><mn>3</mn><mo>)</mo></mrow></math>",
     "wrong": [
       "<math><mover><mi>u</mi><mo>→</mo></mover><mrow><mo>(</mo><mn>3</mn><mo>;</mo><mn>1</mn><mo>)</mo></mrow></math>",
       "<math><mover><mi>u</mi><mo>→</mo></mover><mrow><mo>(</mo><mn>1</mn><mo>;</mo><mo>-</mo><mn>5</mn><mo>)</mo></mrow></math>",
       "<math><mover><mi>u</mi><mo>→</mo></mover><mrow><mo>(</mo><mo>-</mo><mn>3</mn><mo>;</mo><mn>1</mn><mo>)</mo></mrow></math>"
     ],
-    "comment": "Pour une droite y = mx + p, le vecteur (1 ; m) est directeur."
+    "comment": "Pour une droite <math><mi>y</mi><mo>=</mo><mi>m</mi><mi>x</mi><mo>+</mo><mi>p</mi></math>, le vecteur <math><mrow><mo>(</mo><mn>1</mn><mo>;</mo><mi>m</mi><mo>)</mo></mrow></math> est directeur."
   },
   {
     "id": "math-2de-automatismes-0043",
-    "question": "Quel est le coefficient directeur de la droite passant par <math><mi>A</mi><mrow><mo>(</mo><mn>1</mn><mo>;</mo><mn>5</mn><mo>)</mo></mrow></math> et <math><mi>B</mi><mrow><mo>(</mo><mn>3</mn><mo>;</mo><mn>1</mn><mo>)</mo></mrow></math> ?",
+    "question": "Quel est le coefficient directeur de la droite passant par <math><mi>A</mi><mrow><mo>(</mo><mn>1</mn><mo>;</mo><mn>5</mn><mo>)</mo></mrow></math> et <math><mi>B</mi><mrow><mo>(</mo><mn>3</mn><mo>;</mo><mn>1</mn><mo>)</mo></mrow></math>\u00a0?",
     "right": "<math><mo>-</mo><mn>2</mn></math>",
     "wrong": [
       "<math><mn>2</mn></math>",
       "<math><mo>-</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mn>2</mn></mrow></mfrac></math>",
       "<math><mfrac><mrow><mn>2</mn></mrow><mrow><mn>3</mn></mrow></mfrac></math>"
     ],
-    "comment": "m = (yB - yA) / (xB - xA) = (1 - 5) / (3 - 1) = -4 / 2 = -2."
+    "comment": "<math><mi>m</mi><mo>=</mo><mfrac><mrow><msub><mi>y</mi><mi>B</mi></msub><mo>−</mo><msub><mi>y</mi><mi>A</mi></msub></mrow><mrow><msub><mi>x</mi><mi>B</mi></msub><mo>−</mo><msub><mi>x</mi><mi>A</mi></msub></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>1</mn><mo>−</mo><mn>5</mn></mrow><mrow><mn>3</mn><mo>−</mo><mn>1</mn></mrow></mfrac><mo>=</mo><mfrac><mrow><mo>−</mo><mn>4</mn></mrow><mn>2</mn></mfrac><mo>=</mo><mo>−</mo><mn>2</mn></math>."
   },
   {
     "id": "math-2de-automatismes-0044",
-    "question": "Quelle est la position relative des droites d'équations <math><mi>y</mi><mo>=</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>1</mn></math> et <math><mi>y</mi><mo>=</mo><mn>2</mn><mi>x</mi><mo>-</mo><mn>4</mn></math> ?",
+    "question": "Quelle est la position relative des droites d'équations <math><mi>y</mi><mo>=</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>1</mn></math> et <math><mi>y</mi><mo>=</mo><mn>2</mn><mi>x</mi><mo>-</mo><mn>4</mn></math>\u00a0?",
     "right": "Elles sont strictement parallèles.",
     "wrong": [
       "Elles sont confondues.",
       "Elles sont perpendiculaires.",
       "Elles sont sécantes en un point."
     ],
-    "comment": "Elles ont le même coefficient directeur 2 et des ordonnées à l'origine distinctes."
+    "comment": "Elles ont le même coefficient directeur <math><mn>2</mn></math> et des ordonnées à l'origine distinctes."
   },
   {
     "id": "math-2de-automatismes-0045",
-    "question": "Dans un repère, quel est un vecteur directeur de la droite d'équation <math><mn>2</mn><mi>x</mi><mo>-</mo><mn>3</mn><mi>y</mi><mo>+</mo><mn>1</mn><mo>=</mo><mn>0</mn></math> ?",
+    "question": "Dans un repère, quel est un vecteur directeur de la droite d'équation <math><mn>2</mn><mi>x</mi><mo>-</mo><mn>3</mn><mi>y</mi><mo>+</mo><mn>1</mn><mo>=</mo><mn>0</mn></math>\u00a0?",
     "right": "<math><mover><mi>u</mi><mo>→</mo></mover><mrow><mo>(</mo><mn>3</mn><mo>;</mo><mn>2</mn><mo>)</mo></mrow></math>",
     "wrong": [
       "<math><mover><mi>u</mi><mo>→</mo></mover><mrow><mo>(</mo><mn>2</mn><mo>;</mo><mo>-</mo><mn>3</mn><mo>)</mo></mrow></math>",
       "<math><mover><mi>u</mi><mo>→</mo></mover><mrow><mo>(</mo><mo>-</mo><mn>3</mn><mo>;</mo><mn>2</mn><mo>)</mo></mrow></math>",
       "<math><mover><mi>u</mi><mo>→</mo></mover><mrow><mo>(</mo><mn>2</mn><mo>;</mo><mn>3</mn><mo>)</mo></mrow></math>"
     ],
-    "comment": "Pour ax + by + c = 0, un vecteur directeur est (-b ; a), soit (3 ; 2)."
+    "comment": "Pour <math><mi>a</mi><mi>x</mi><mo>+</mo><mi>b</mi><mi>y</mi><mo>+</mo><mi>c</mi><mo>=</mo><mn>0</mn></math>, un vecteur directeur est <math><mrow><mo>(</mo><mo>−</mo><mi>b</mi><mo>;</mo><mi>a</mi><mo>)</mo></mrow></math>, soit <math><mrow><mo>(</mo><mn>3</mn><mo>;</mo><mn>2</mn><mo>)</mo></mrow></math>."
   },
   {
     "id": "math-2de-automatismes-0046",
-    "question": "Soit la série statistique : <math><mn>8</mn></math>, <math><mn>12</mn></math>, <math><mn>14</mn></math>, <math><mn>16</mn></math>, <math><mn>20</mn></math>. Quelle est la médiane ?",
+    "question": "Soit la série statistique : <math><mn>8</mn></math>, <math><mn>12</mn></math>, <math><mn>14</mn></math>, <math><mn>16</mn></math>, <math><mn>20</mn></math>. Quelle est la médiane\u00a0?",
     "right": "<math><mn>14</mn></math>",
     "wrong": [
       "<math><mn>15</mn></math>",
       "<math><mn>12</mn></math>",
       "<math><mn>13</mn></math>"
     ],
-    "comment": "La série est ordonnée de 5 valeurs : la 3e valeur est 14."
+    "comment": "La série est ordonnée de <math><mn>5</mn></math> valeurs : la <math><mn>3</mn></math>e valeur est <math><mn>14</mn></math>."
   },
   {
     "id": "math-2de-automatismes-0047",
-    "question": "Quelle est l'étendue de la série de valeurs : <math><mn>7</mn></math>, <math><mn>19</mn></math>, <math><mn>11</mn></math>, <math><mn>4</mn></math>, <math><mn>15</mn></math> ?",
+    "question": "Quelle est l'étendue de la série de valeurs : <math><mn>7</mn></math>, <math><mn>19</mn></math>, <math><mn>11</mn></math>, <math><mn>4</mn></math>, <math><mn>15</mn></math>\u00a0?",
     "right": "<math><mn>15</mn></math>",
     "wrong": [
       "<math><mn>11</mn></math>",
       "<math><mn>23</mn></math>",
       "<math><mn>12</mn></math>"
     ],
-    "comment": "Étendue = maximum - minimum = 19 - 4 = 15."
+    "comment": "Étendue = maximum − minimum = <math><mn>19</mn><mo>−</mo><mn>4</mn><mo>=</mo><mn>15</mn></math>."
   },
   {
     "id": "math-2de-automatismes-0048",
-    "question": "Si une série statistique a pour moyenne <math><mn>12</mn></math> et que l'on ajoute <math><mn>3</mn></math> à chaque valeur, quelle est la nouvelle moyenne ?",
+    "question": "Si une série statistique a pour moyenne <math><mn>12</mn></math> et que l'on ajoute <math><mn>3</mn></math> à chaque valeur, quelle est la nouvelle moyenne\u00a0?",
     "right": "<math><mn>15</mn></math>",
     "wrong": [
       "<math><mn>36</mn></math>",
@@ -517,34 +517,34 @@
   },
   {
     "id": "math-2de-automatismes-0049",
-    "question": "Vrai ou faux ? Dans une expérience aléatoire, la somme des probabilités des issues élémentaires est égale à <math><mn>1</mn></math>.",
+    "question": "Vrai ou faux\u00a0? Dans une expérience aléatoire, la somme des probabilités des issues élémentaires est égale à <math><mn>1</mn></math>.",
     "right": "Vrai",
     "wrong": [
       "Faux"
     ],
-    "comment": "La probabilité de l'univers vaut toujours 1."
+    "comment": "La probabilité de l'univers vaut toujours <math><mn>1</mn></math>."
   },
   {
     "id": "math-2de-automatismes-0050",
-    "question": "On lance un dé équilibré à <math><mn>6</mn></math> faces. Quelle est la probabilité d'obtenir un nombre strictement supérieur à <math><mn>4</mn></math> ?",
+    "question": "On lance un dé équilibré à <math><mn>6</mn></math> faces. Quelle est la probabilité d'obtenir un nombre strictement supérieur à <math><mn>4</mn></math>\u00a0?",
     "right": "<math><mfrac><mrow><mn>1</mn></mrow><mrow><mn>3</mn></mrow></mfrac></math>",
     "wrong": [
       "<math><mfrac><mrow><mn>1</mn></mrow><mrow><mn>2</mn></mrow></mfrac></math>",
       "<math><mfrac><mrow><mn>2</mn></mrow><mrow><mn>3</mn></mrow></mfrac></math>",
       "<math><mfrac><mrow><mn>1</mn></mrow><mrow><mn>6</mn></mrow></mfrac></math>"
     ],
-    "comment": "Issues favorables : 5 et 6 (2 issues sur 6), soit 2/6 = 1/3."
+    "comment": "Issues favorables : <math><mn>5</mn></math> et <math><mn>6</mn></math> (<math><mn>2</mn></math> issues sur <math><mn>6</mn></math>), soit <math><mfrac><mn>2</mn><mn>6</mn></mfrac><mo>=</mo><mfrac><mn>1</mn><mn>3</mn></mfrac></math>."
   },
   {
     "id": "math-2de-automatismes-0051",
-    "question": "Dans un sac contenant des boules rouges et bleues, la probabilité de tirer une boule rouge vaut <math><mn>0,35</mn></math>. Quelle est la probabilité de tirer une boule qui n'est pas rouge ?",
+    "question": "Dans un sac contenant des boules rouges et bleues, la probabilité de tirer une boule rouge vaut <math><mn>0,35</mn></math>. Quelle est la probabilité de tirer une boule qui n'est pas rouge\u00a0?",
     "right": "<math><mn>0,65</mn></math>",
     "wrong": [
       "<math><mo>-</mo><mn>0,35</mn></math>",
       "<math><mn>0,70</mn></math>",
       "<math><mn>0,15</mn></math>"
     ],
-    "comment": "Événement contraire : 1 - 0,35 = 0,65."
+    "comment": "Événement contraire : <math><mn>1</mn><mo>−</mo><mn>0,35</mn><mo>=</mo><mn>0,65</mn></math>."
   },
   {
     "id": "math-2de-automatismes-0052",
@@ -555,38 +555,38 @@
       "<math><mn>1,1</mn></math>",
       "<math><mn>0,2</mn></math>"
     ],
-    "comment": "P(A ∪ B) = P(A) + P(B) - P(A ∩ B) = 0,4 + 0,5 - 0,2 = 0,7."
+    "comment": "<math><mi>P</mi><mrow><mo>(</mo><mi>A</mi><mo>∪</mo><mi>B</mi><mo>)</mo></mrow><mo>=</mo><mi>P</mi><mrow><mo>(</mo><mi>A</mi><mo>)</mo></mrow><mo>+</mo><mi>P</mi><mrow><mo>(</mo><mi>B</mi><mo>)</mo></mrow><mo>−</mo><mi>P</mi><mrow><mo>(</mo><mi>A</mi><mo>∩</mo><mi>B</mi><mo>)</mo></mrow><mo>=</mo><mn>0,4</mn><mo>+</mo><mn>0,5</mn><mo>−</mo><mn>0,2</mn><mo>=</mo><mn>0,7</mn></math>."
   },
   {
     "id": "math-2de-automatismes-0053",
-    "question": "À quel ensemble de nombres appartient <math><mo>-</mo><mfrac><mrow><mn>12</mn></mrow><mrow><mn>4</mn></mrow></mfrac></math> ?",
+    "question": "À quel ensemble de nombres appartient <math><mo>-</mo><mfrac><mrow><mn>12</mn></mrow><mrow><mn>4</mn></mrow></mfrac></math>\u00a0?",
     "right": "<math><mi mathvariant='double-struck'>Z</mi></math>",
     "wrong": [
       "<math><mi mathvariant='double-struck'>N</mi></math>",
       "<math><mi mathvariant='double-struck'>R</mi><mo>&#x2216</mo><mi mathvariant='double-struck'>Q</mi></math>",
       "Aucun ensemble usuel"
     ],
-    "comment": "-12 / 4 = -3, qui est un entier relatif."
+    "comment": "<math><mfrac><mrow><mo>−</mo><mn>12</mn></mrow><mn>4</mn></mfrac><mo>=</mo><mo>−</mo><mn>3</mn></math>, qui est un entier relatif."
   },
   {
     "id": "math-2de-automatismes-0054",
-    "question": "Vrai ou faux ? Le nombre <math><mfrac><mrow><mn>1</mn></mrow><mrow><mn>3</mn></mrow></mfrac></math> est un nombre décimal.",
+    "question": "Vrai ou faux\u00a0? Le nombre <math><mfrac><mrow><mn>1</mn></mrow><mrow><mn>3</mn></mrow></mfrac></math> est un nombre décimal.",
     "right": "Faux",
     "wrong": [
       "Vrai"
     ],
-    "comment": "Son écriture décimale est infinie périodique (0,333...) et le dénominateur n'est pas de la forme 2^n × 5^p."
+    "comment": "Son écriture décimale est infinie périodique (<math><mn>0,33</mn><mo>…</mo></math> ; le dénominateur n'est pas de la forme <math><msup><mn>2</mn><mi>n</mi></msup><mo>×</mo><msup><mn>5</mn><mi>p</mi></msup></math>)."
   },
   {
     "id": "math-2de-automatismes-0055",
-    "question": "Quel est le plus petit ensemble parmi <math><mi mathvariant='double-struck'>N</mi></math>, <math><mi mathvariant='double-struck'>Z</mi></math>, <math><mi mathvariant='double-struck'>D</mi></math>, <math><mi mathvariant='double-struck'>Q</mi></math> et <math><mi mathvariant='double-struck'>R</mi></math> contenant <math><mi>π</mi></math> ?",
+    "question": "Quel est le plus petit ensemble parmi <math><mi mathvariant='double-struck'>N</mi></math>, <math><mi mathvariant='double-struck'>Z</mi></math>, <math><mi mathvariant='double-struck'>D</mi></math>, <math><mi mathvariant='double-struck'>Q</mi></math> et <math><mi mathvariant='double-struck'>R</mi></math> contenant <math><mi>π</mi></math>\u00a0?",
     "right": "<math><mi mathvariant='double-struck'>R</mi></math>",
     "wrong": [
       "<math><mi mathvariant='double-struck'>Q</mi></math>",
       "<math><mi mathvariant='double-struck'>D</mi></math>",
       "<math><mi mathvariant='double-struck'>Z</mi></math>"
     ],
-    "comment": "π est irrationnel : il appartient à ℝ mais pas à ℚ."
+    "comment": "<math><mi>π</mi></math> est irrationnel : il appartient à <math><mi>ℝ</mi></math> mais pas à <math><mi>ℚ</mi></math>."
   },
   {
     "id": "math-2de-automatismes-0056",
@@ -597,29 +597,29 @@
       "<math><mn>0,45</mn><mo>×</mo><msup><mn>10</mn><mn>5</mn></msup></math>",
       "<math><mn>4,5</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>4</mn></mrow></msup></math>"
     ],
-    "comment": "Un seul chiffre non nul avant la virgule : 4,5 × 10^4."
+    "comment": "Un seul chiffre non nul avant la virgule : <math><mn>4,5</mn><mo>×</mo><msup><mn>10</mn><mn>4</mn></msup></math>."
   },
   {
     "id": "math-2de-automatismes-0057",
-    "question": "Quel est l'encadrement de <math><msup><mi>x</mi><mn>2</mn></msup></math> si <math><mo>-</mo><mn>3</mn><mo>≤</mo><mi>x</mi><mo>≤</mo><mn>2</mn></math> ?",
+    "question": "Quel est l'encadrement de <math><msup><mi>x</mi><mn>2</mn></msup></math> si <math><mo>-</mo><mn>3</mn><mo>≤</mo><mi>x</mi><mo>≤</mo><mn>2</mn></math>\u00a0?",
     "right": "<math><mn>0</mn><mo>≤</mo><msup><mi>x</mi><mn>2</mn></msup><mo>≤</mo><mn>9</mn></math>",
     "wrong": [
       "<math><mn>4</mn><mo>≤</mo><msup><mi>x</mi><mn>2</mn></msup><mo>≤</mo><mn>9</mn></math>",
       "<math><mo>-</mo><mn>9</mn><mo>≤</mo><msup><mi>x</mi><mn>2</mn></msup><mo>≤</mo><mn>4</mn></math>",
       "<math><mn>0</mn><mo>≤</mo><msup><mi>x</mi><mn>2</mn></msup><mo>≤</mo><mn>4</mn></math>"
     ],
-    "comment": "L'intervalle [-3 ; 2] contient 0, où x² atteint son minimum 0 ; le maximum est (-3)² = 9."
+    "comment": "L'intervalle <math><mrow><mo>[</mo><mo>−</mo><mn>3</mn><mo>;</mo><mn>2</mn><mo>]</mo></mrow></math> contient <math><mn>0</mn></math>, où <math><msup><mi>x</mi><mn>2</mn></msup></math> atteint son minimum <math><mn>0</mn></math> ; le maximum est <math><msup><mrow><mo>(</mo><mo>−</mo><mn>3</mn><mo>)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>9</mn></math>."
   },
   {
     "id": "math-2de-automatismes-0058",
-    "question": "Si <math><mi>x</mi><mo>∈</mo><mrow><mo>[</mo><mn>2</mn><mo>;</mo><mn>5</mn><mo>]</mo></mrow></math>, quel est l'encadrement de <math><mfrac><mrow><mn>1</mn></mrow><mrow><mi>x</mi></mrow></mfrac></math> ?",
+    "question": "Si <math><mi>x</mi><mo>∈</mo><mrow><mo>[</mo><mn>2</mn><mo>;</mo><mn>5</mn><mo>]</mo></mrow></math>, quel est l'encadrement de <math><mfrac><mrow><mn>1</mn></mrow><mrow><mi>x</mi></mrow></mfrac></math>\u00a0?",
     "right": "<math><mfrac><mrow><mn>1</mn></mrow><mrow><mn>5</mn></mrow></mfrac><mo>≤</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mi>x</mi></mrow></mfrac><mo>≤</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mn>2</mn></mrow></mfrac></math>",
     "wrong": [
       "<math><mfrac><mrow><mn>1</mn></mrow><mrow><mn>2</mn></mrow></mfrac><mo>≤</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mi>x</mi></mrow></mfrac><mo>≤</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mn>5</mn></mrow></mfrac></math>",
       "<math><mn>2</mn><mo>≤</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mi>x</mi></mrow></mfrac><mo>≤</mo><mn>5</mn></math>",
       "<math><mo>-</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mn>2</mn></mrow></mfrac><mo>≤</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mi>x</mi></mrow></mfrac><mo>≤</mo><mo>-</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mn>5</mn></mrow></mfrac></math>"
     ],
-    "comment": "La fonction inverse est décroissante sur [2 ; 5], donc l'ordre des bornes est inversé."
+    "comment": "La fonction inverse est décroissante sur <math><mrow><mo>[</mo><mn>2</mn><mo>;</mo><mn>5</mn><mo>]</mo></mrow></math>, donc l'ordre des bornes est inversé."
   },
   {
     "id": "math-2de-automatismes-0059",
@@ -630,17 +630,17 @@
       "<math><mi>x</mi><mo>=</mo><mn>8</mn></math> ou <math><mi>x</mi><mo>=</mo><mo>-</mo><mn>8</mn></math>",
       "<math><mi>x</mi><mo>=</mo><mn>256</mn></math>"
     ],
-    "comment": "x² - 16 = 0 se factorise en (x - 4)(x + 4) = 0."
+    "comment": "<math><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>16</mn><mo>=</mo><mn>0</mn></math> se factorise en <math><mrow><mo>(</mo><mi>x</mi><mo>−</mo><mn>4</mn><mo>)</mo></mrow><mrow><mo>(</mo><mi>x</mi><mo>+</mo><mn>4</mn><mo>)</mo></mrow><mo>=</mo><mn>0</mn></math>."
   },
   {
     "id": "math-2de-automatismes-0060",
-    "question": "Un réservoir contient <math><mn>1 250</mn><mtext> L</mtext></math> d'eau. Quelle est cette contenance en <math><mtext>m</mtext><mn>3</mn></math> ?",
+    "question": "Un réservoir contient <math><mn>1 250</mn><mtext> L</mtext></math> d'eau. Quelle est cette contenance en <math><mtext>m</mtext><mn>3</mn></math>\u00a0?",
     "right": "<math><mn>1,25</mn><mtext> m</mtext><mn>3</mn></math>",
     "wrong": [
       "<math><mn>125</mn><mtext> m</mtext><mn>3</mn></math>",
       "<math><mn>12,5</mn><mtext> m</mtext><mn>3</mn></math>",
       "<math><mn>0,125</mn><mtext> m</mtext><mn>3</mn></math>"
     ],
-    "comment": "1 m³ = 1 000 L, donc 1 250 L = 1,25 m³."
+    "comment": "<math><mn>1</mn><msup><mtext> m</mtext><mn>3</mn></msup><mo>=</mo><mn>1&#x202F;000</mn><mtext> L</mtext></math>, donc <math><mn>1&#x202F;250</mn><mtext> L</mtext><mo>=</mo><mn>1,25</mn><msup><mtext> m</mtext><mn>3</mn></msup></math>."
   }
 ]

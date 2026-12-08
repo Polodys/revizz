@@ -1,29 +1,29 @@
 [
   {
     "id": "pc-2de-matiere-macro-micro-0001",
-    "question": "Comment définit-on une espèce chimique au niveau microscopique ?",
+    "question": "Comment définit-on une espèce chimique au niveau microscopique\u00a0?",
     "right": "Comme une collection d'un nombre très élevé d'entités chimiques identiques",
     "wrong": [
       "Comme un mélange de plusieurs espèces chimiques différentes présentes dans un même échantillon",
       "Comme une seule entité chimique isolée (atome, ion ou molécule) prise individuellement",
       "Comme un ensemble d'entités qui doivent toutes être à l'état solide"
     ],
-    "comment": "La réponse s'appuie sur le modèle microscopique de la matière : espèces chimiques, entités, charges et organisation de la matière."
+    "comment": "Au niveau microscopique, une espèce chimique est un ensemble constitué d'un très grand nombre d'entités chimiques identiques (atomes, molécules ou ions), et non une entité isolée."
   },
   {
     "id": "pc-2de-matiere-macro-micro-0002",
-    "question": "Qu'est-ce qu'un corps pur à l'échelle macroscopique ?",
+    "question": "Qu'est-ce qu'un corps pur à l'échelle macroscopique\u00a0?",
     "right": "Un échantillon de matière constitué d'une seule espèce chimique",
     "wrong": [
       "Un échantillon constitué de plusieurs espèces chimiques en proportions fixes",
       "Un liquide transparent et incolore, quelle que soit sa composition",
       "Un échantillon dont les constituants ne sont pas visibles à l'œil nu"
     ],
-    "comment": "La réponse s'appuie sur le modèle microscopique de la matière : espèces chimiques, entités, charges et organisation de la matière."
+    "comment": "À l'échelle macroscopique, un corps pur n'est constitué que d'une seule espèce chimique (contrairement à un mélange qui en contient plusieurs)."
   },
   {
     "id": "pc-2de-matiere-macro-micro-0003",
-    "question": "Quelle différence distingue un mélange homogène d'un mélange hétérogène ?",
+    "question": "Quelle différence distingue un mélange homogène d'un mélange hétérogène\u00a0?",
     "right": "Dans un mélange homogène, on ne distingue pas les constituants à l'œil nu (une seule phase apparente), contrairement à un mélange hétérogène",
     "wrong": [
       "Un mélange homogène contient nécessairement une seule espèce chimique",
@@ -34,7 +34,7 @@
   },
   {
     "id": "pc-2de-matiere-macro-micro-0004",
-    "question": "Parmi les propositions suivantes, laquelle est un corps pur ?",
+    "question": "Parmi les propositions suivantes, laquelle est un corps pur\u00a0?",
     "right": "L'eau distillée.",
     "wrong": [
       "L'eau du robinet",
@@ -45,7 +45,7 @@
   },
   {
     "id": "pc-2de-matiere-macro-micro-0005",
-    "question": "Quel test chimique caractérise la présence d'eau ?",
+    "question": "Quel test chimique caractérise la présence d'eau\u00a0?",
     "right": "Le sulfate de cuivre anhydre (blanc) devient bleu au contact de l'eau",
     "wrong": [
       "L'eau de chaux se trouble",
@@ -56,7 +56,7 @@
   },
   {
     "id": "pc-2de-matiere-macro-micro-0006",
-    "question": "Quel test chimique permet de caractériser la présence de dioxyde de carbone (<math><msub><mtext>CO</mtext><mn>2</mn></msub></math>) ?",
+    "question": "Quel test chimique permet de caractériser la présence de dioxyde de carbone (<math><msub><mtext>CO</mtext><mn>2</mn></msub></math>)\u00a0?",
     "right": "Il trouble l'eau de chaux",
     "wrong": [
       "Il fait virer le sulfate de cuivre anhydre au bleu",
@@ -67,7 +67,7 @@
   },
   {
     "id": "pc-2de-matiere-macro-micro-0007",
-    "question": "Quel test chimique caractérise le dioxygène (<math><msub><mtext>O</mtext><mn>2</mn></msub></math>) ?",
+    "question": "Quel test chimique caractérise le dioxygène (<math><msub><mtext>O</mtext><mn>2</mn></msub></math>)\u00a0?",
     "right": "Il ravive une bûchette incandescente.",
     "wrong": [
       "Il trouble l'eau de chaux",
@@ -78,7 +78,7 @@
   },
   {
     "id": "pc-2de-matiere-macro-micro-0008",
-    "question": "Quel test chimique caractérise le dihydrogène (<math><msub><mtext>H</mtext><mn>2</mn></msub></math>) ?",
+    "question": "Quel test chimique caractérise le dihydrogène (<math><msub><mtext>H</mtext><mn>2</mn></msub></math>)\u00a0?",
     "right": "Il produit une légère détonation (« aboiement » / « pop ») à l'approche d'une flamme",
     "wrong": [
       "Il trouble l'eau de chaux",
@@ -89,29 +89,29 @@
   },
   {
     "id": "pc-2de-matiere-macro-micro-0009",
-    "question": "Quelle est la valeur approchée de la masse volumique de l'eau liquide à température ambiante ?",
+    "question": "Quelle est la valeur approchée de la masse volumique de l'eau liquide à température ambiante\u00a0?",
     "right": "<math><mi>ρ</mi><mo>≈</mo><mn>1,0</mn><mtext> g/mL</mtext></math>.",
     "wrong": [
       "<math><mi>ρ</mi><mo>≈</mo><mn>1,0</mn><mtext> g/L</mtext></math>",
       "<math><mi>ρ</mi><mo>≈</mo><mn>0,10</mn><mtext> g/mL</mtext></math>",
       "<math><mi>ρ</mi><mo>≈</mo><mn>10</mn><mtext> g/mL</mtext></math>"
     ],
-    "comment": "La masse de 1 mL d'eau à température ambiante est proche de 1 g."
+    "comment": "La masse de <math><mn>1</mn><mspace width=\"0.25em\"/><mi mathvariant=\"normal\">mL</mi></math> d'eau à température ambiante est proche de <math><mn>1</mn><mspace width=\"0.25em\"/><mi mathvariant=\"normal\">g</mi></math>."
   },
   {
     "id": "pc-2de-matiere-macro-micro-0010",
-    "question": "Quelle relation définit la masse volumique <math><mi>ρ</mi></math> d'un échantillon de masse <math><mi>m</mi></math> et de volume <math><mi>V</mi></math> ?",
+    "question": "Quelle relation définit la masse volumique <math><mi>ρ</mi></math> d'un échantillon de masse <math><mi>m</mi></math> et de volume <math><mi>V</mi></math>\u00a0?",
     "right": "<math><mi>ρ</mi><mo>=</mo><mfrac><mi>m</mi><mi>V</mi></mfrac></math>",
     "wrong": [
       "<math><mi>ρ</mi><mo>=</mo><mfrac><mi>V</mi><mi>m</mi></mfrac></math>",
       "<math><mi>ρ</mi><mo>=</mo><mi>m</mi><mo>×</mo><mi>V</mi></math>",
       "<math><mi>ρ</mi><mo>=</mo><mfrac><mi>m</mi><msup><mi>V</mi><mn>2</mn></msup></mfrac></math>"
     ],
-    "comment": "La masse volumique est la masse divisée par le volume : ρ=m/V."
+    "comment": "La masse volumique est la masse divisée par le volume : <math><mi>ρ</mi><mo>=</mo><mfrac><mi>m</mi><mi>V</mi></mfrac></math>."
   },
   {
     "id": "pc-2de-matiere-macro-micro-0011",
-    "question": "Comment reconnaît-on expérimentalement un corps pur d'un mélange lors d'un changement d'état sous pression constante ?",
+    "question": "Comment reconnaît-on expérimentalement un corps pur d'un mélange lors d'un changement d'état sous pression constante\u00a0?",
     "right": "La température reste constante pendant le changement d'état (palier de température) pour un corps pur, alors qu'elle varie généralement pour un mélange",
     "wrong": [
       "La température varie pendant le changement d'état d'un corps pur et reste constante pour un mélange",
@@ -122,7 +122,7 @@
   },
   {
     "id": "pc-2de-matiere-macro-micro-0012",
-    "question": "Quelle est la composition volumique approchée de l'air sec ?",
+    "question": "Quelle est la composition volumique approchée de l'air sec\u00a0?",
     "right": "Environ 78 % de diazote (N₂) et 21 % de dioxygène (O₂).",
     "wrong": [
       "Environ <math><mn>50</mn><mtext> %</mtext></math> de dioxygène et <math><mn>50</mn><mtext> %</mtext></math> de diazote",
@@ -133,18 +133,18 @@
   },
   {
     "id": "pc-2de-matiere-macro-micro-0013",
-    "question": "Quel est l'ordre de grandeur de la masse volumique de l'air dans les conditions usuelles ?",
+    "question": "Quel est l'ordre de grandeur de la masse volumique de l'air dans les conditions usuelles\u00a0?",
     "right": "Environ 1,2 g/L.",
     "wrong": [
       "Environ <math><mn>1,0</mn><mtext> kg/L</mtext></math>",
       "Environ <math><mn>100</mn><mtext> g/L</mtext></math>",
       "Environ <math><mn>0,001</mn><mtext> g/L</mtext></math>"
     ],
-    "comment": "La masse volumique de l'air est proche de 1,2 kg par mètre cube."
+    "comment": "La masse volumique de l'air est proche de <math><mn>1,2</mn><mspace width=\"0.25em\"/><mi mathvariant=\"normal\">kg</mi><mo>·</mo><msup><mi mathvariant=\"normal\">m</mi><mrow><mo>-</mo><mn>3</mn></mrow></msup></math> (par mètre cube)."
   },
   {
     "id": "pc-2de-matiere-macro-micro-0014",
-    "question": "Dans une solution aqueuse, qu'est-ce que le solvant ?",
+    "question": "Dans une solution aqueuse, qu'est-ce que le solvant\u00a0?",
     "right": "L'espèce majoritaire dans la solution, qui est l'eau dans le cas d'une solution aqueuse",
     "wrong": [
       "L'espèce chimique dissoute dans la solution, même lorsqu'elle est minoritaire",
@@ -155,7 +155,7 @@
   },
   {
     "id": "pc-2de-matiere-macro-micro-0015",
-    "question": "Qu'est-ce que le soluté dans une solution aqueuse ?",
+    "question": "Qu'est-ce que le soluté dans une solution aqueuse\u00a0?",
     "right": "L'espèce chimique dissoute dans le solvant.",
     "wrong": [
       "Toujours l'eau elle-même, car toute solution étudiée est nécessairement de l'eau pure",
@@ -166,7 +166,7 @@
   },
   {
     "id": "pc-2de-matiere-macro-micro-0016",
-    "question": "Quelle relation définit la concentration en masse <math><msub><mi>C</mi><mi>m</mi></msub></math> (ou <math><mi>t</mi></math>) d'un soluté de masse <math><mi>m</mi></math> dissous dans un volume <math><mi>V</mi></math> de solution ?",
+    "question": "Quelle relation définit la concentration en masse <math><msub><mi>C</mi><mi>m</mi></msub></math> (ou <math><mi>t</mi></math>) d'un soluté de masse <math><mi>m</mi></math> dissous dans un volume <math><mi>V</mi></math> de solution\u00a0?",
     "right": "<math><msub><mi>C</mi><mi>m</mi></msub><mo>=</mo><mfrac><mi>m</mi><mi>V</mi></mfrac></math>.",
     "wrong": [
       "<math><msub><mi>C</mi><mi>m</mi></msub><mo>=</mo><mi>m</mi><mo>×</mo><mi>V</mi></math>",
@@ -177,7 +177,7 @@
   },
   {
     "id": "pc-2de-matiere-macro-micro-0017",
-    "question": "Quelle différence essentielle existe-t-il entre la masse volumique d'une solution et la concentration en masse d'un soluté dans cette solution ?",
+    "question": "Quelle différence essentielle existe-t-il entre la masse volumique d'une solution et la concentration en masse d'un soluté dans cette solution\u00a0?",
     "right": "ρ concerne toute la solution ; Cm concerne seulement le soluté.",
     "wrong": [
       "Elles ont toujours la même valeur numérique",
@@ -188,18 +188,18 @@
   },
   {
     "id": "pc-2de-matiere-macro-micro-0018",
-    "question": "Lors d'une dilution d'une solution mère de concentration en masse <math><msub><mi>C</mi><mi>i</mi></msub></math> (volume prélevé <math><msub><mi>V</mi><mi>i</mi></msub></math>) pour obtenir une solution fille de concentration <math><msub><mi>C</mi><mi>f</mi></msub></math> et de volume <math><msub><mi>V</mi><mi>f</mi></msub></math>, quelle relation est vérifiée ?",
+    "question": "Lors d'une dilution d'une solution mère de concentration en masse <math><msub><mi>C</mi><mi>i</mi></msub></math> (volume prélevé <math><msub><mi>V</mi><mi>i</mi></msub></math>) pour obtenir une solution fille de concentration <math><msub><mi>C</mi><mi>f</mi></msub></math> et de volume <math><msub><mi>V</mi><mi>f</mi></msub></math>, quelle relation est vérifiée\u00a0?",
     "right": "<math><msub><mi>C</mi><mi>i</mi></msub><mo>×</mo><msub><mi>V</mi><mi>i</mi></msub><mo>=</mo><msub><mi>C</mi><mi>f</mi></msub><mo>×</mo><msub><mi>V</mi><mi>f</mi></msub></math>.",
     "wrong": [
       "<math><msub><mi>C</mi><mi>i</mi></msub><mo>+</mo><msub><mi>V</mi><mi>i</mi></msub><mo>=</mo><msub><mi>C</mi><mi>f</mi></msub><mo>+</mo><msub><mi>V</mi><mi>f</mi></msub></math>",
       "<math><msub><mi>C</mi><mi>i</mi></msub><mo>×</mo><msub><mi>V</mi><mi>f</mi></msub><mo>=</mo><msub><mi>C</mi><mi>f</mi></msub><mo>×</mo><msub><mi>V</mi><mi>i</mi></msub></math>",
       "<math><msub><mi>C</mi><mi>f</mi></msub><mo>&gt;</mo><msub><mi>C</mi><mi>i</mi></msub></math>"
     ],
-    "comment": "Lors d'une dilution, la masse de soluté prélevée reste constante : CiVi=CfVf."
+    "comment": "Lors d'une dilution, la masse de soluté prélevée reste constante : <math><msub><mi>C</mi><mi mathvariant=\"normal\">i</mi></msub><msub><mi>V</mi><mi mathvariant=\"normal\">i</mi></msub><mo>=</mo><msub><mi>C</mi><mi mathvariant=\"normal\">f</mi></msub><msub><mi>V</mi><mi mathvariant=\"normal\">f</mi></msub></math>."
   },
   {
     "id": "pc-2de-matiere-macro-micro-0019",
-    "question": "Quelle verrerie est la plus adaptée pour préparer précisément un volume exact de solution (par dissolution ou dilution) ?",
+    "question": "Quelle verrerie est la plus adaptée pour préparer précisément un volume exact de solution (par dissolution ou dilution)\u00a0?",
     "right": "Une fiole jaugée.",
     "wrong": [
       "Un bécher gradué",
@@ -210,7 +210,7 @@
   },
   {
     "id": "pc-2de-matiere-macro-micro-0020",
-    "question": "Qu'appelle-t-on concentration maximale (ou solubilité massique) d'un soluté dans un solvant donné ?",
+    "question": "Qu'appelle-t-on concentration maximale (ou solubilité massique) d'un soluté dans un solvant donné\u00a0?",
     "right": "La concentration en masse maximale avant saturation.",
     "wrong": [
       "La masse de solvant pur",
@@ -221,7 +221,7 @@
   },
   {
     "id": "pc-2de-matiere-macro-micro-0021",
-    "question": "À quoi sert une gamme d'étalonnage lors d'un dosage par étalonnage ?",
+    "question": "À quoi sert une gamme d'étalonnage lors d'un dosage par étalonnage\u00a0?",
     "right": "À déterminer la concentration d'une solution inconnue par comparaison avec des solutions étalons.",
     "wrong": [
       "À mesurer la masse d'une entité chimique isolée par pesée directe",
@@ -232,7 +232,7 @@
   },
   {
     "id": "pc-2de-matiere-macro-micro-0022",
-    "question": "Que signifie l'électroneutralité d'une solution ionique ou d'un composé ionique à l'échelle macroscopique ?",
+    "question": "Que signifie l'électroneutralité d'une solution ionique ou d'un composé ionique à l'échelle macroscopique\u00a0?",
     "right": "La somme des charges des cations et des anions est nulle.",
     "wrong": [
       "La solution ne contient aucun ion",
@@ -243,29 +243,29 @@
   },
   {
     "id": "pc-2de-matiere-macro-micro-0023",
-    "question": "Quelle formule statistique correspond à un solide ionique formé d'ions sodium <math><msup><mtext>Na</mtext><mo>+</mo></msup></math> et d'ions chlorure <math><msup><mtext>Cl</mtext><mo>-</mo></msup></math> ?",
+    "question": "Quelle formule statistique correspond à un solide ionique formé d'ions sodium <math><msup><mtext>Na</mtext><mo>+</mo></msup></math> et d'ions chlorure <math><msup><mtext>Cl</mtext><mo>-</mo></msup></math>\u00a0?",
     "right": "<math><mtext>NaCl</mtext></math>",
     "wrong": [
       "<math><msub><mtext>Na</mtext><mn>2</mn></msub><mtext>Cl</mtext></math>",
       "<math><msub><mtext>NaCl</mtext><mn>2</mn></msub></math>",
       "<math><msub><mtext>Na</mtext><mn>2</mn></msub><msub><mtext>Cl</mtext><mn>2</mn></msub></math>"
     ],
-    "comment": "Na⁺ et Cl⁻ se compensent dans un rapport 1:1 : la formule neutre est NaCl."
+    "comment": "<math><msup><mi mathvariant=\"normal\">Na</mi><mo>+</mo></msup></math> et <math><msup><mi mathvariant=\"normal\">Cl</mi><mo>-</mo></msup></math> se compensent dans un rapport <math><mn>1</mn><mo>:</mo><mn>1</mn></math> : la formule neutre est <math><mi mathvariant=\"normal\">NaCl</mi></math>."
   },
   {
     "id": "pc-2de-matiere-macro-micro-0024",
-    "question": "Quelle formule statistique correspond à un composé ionique neutre associant des ions calcium <math><msup><mtext>Ca</mtext><mrow><mn>2</mn><mo>+</mo></mrow></msup></math> et des ions chlorure <math><msup><mtext>Cl</mtext><mo>-</mo></msup></math> ?",
+    "question": "Quelle formule statistique correspond à un composé ionique neutre associant des ions calcium <math><msup><mtext>Ca</mtext><mrow><mn>2</mn><mo>+</mo></mrow></msup></math> et des ions chlorure <math><msup><mtext>Cl</mtext><mo>-</mo></msup></math>\u00a0?",
     "right": "<math><msub><mtext>CaCl</mtext><mn>2</mn></msub></math>",
     "wrong": [
       "<math><mtext>CaCl</mtext></math>",
       "<math><msub><mtext>Ca</mtext><mn>2</mn></msub><mtext>Cl</mtext></math>",
       "<math><msub><mtext>Ca</mtext><mn>2</mn></msub><msub><mtext>Cl</mtext><mn>3</mn></msub></math>"
     ],
-    "comment": "Un ion Ca²⁺ nécessite deux ions Cl⁻ pour obtenir une charge totale nulle : CaCl₂."
+    "comment": "Un ion <math><msup><mi mathvariant=\"normal\">Ca</mi><mrow><mn>2</mn><mo>+</mo></mrow></msup></math> nécessite deux ions <math><msup><mi mathvariant=\"normal\">Cl</mi><mo>-</mo></msup></math> pour obtenir une charge totale nulle : <math><msub><mi mathvariant=\"normal\">CaCl</mi><mn>2</mn></msub></math>."
   },
   {
     "id": "pc-2de-matiere-macro-micro-0025",
-    "question": "Comment qualifie-t-on un ion portant une charge électrique positive, comme <math><msup><mtext>Mg</mtext><mrow><mn>2</mn><mo>+</mo></mrow></msup></math> ?",
+    "question": "Comment qualifie-t-on un ion portant une charge électrique positive, comme <math><msup><mtext>Mg</mtext><mrow><mn>2</mn><mo>+</mo></mrow></msup></math>\u00a0?",
     "right": "Un cation",
     "wrong": [
       "Un anion",
@@ -276,7 +276,7 @@
   },
   {
     "id": "pc-2de-matiere-macro-micro-0026",
-    "question": "Comment qualifie-t-on un ion portant une charge électrique négative, comme <math><msup><mtext>F</mtext><mo>-</mo></msup></math> ?",
+    "question": "Comment qualifie-t-on un ion portant une charge électrique négative, comme <math><msup><mtext>F</mtext><mo>-</mo></msup></math>\u00a0?",
     "right": "Un anion",
     "wrong": [
       "Un cation",
@@ -287,29 +287,29 @@
   },
   {
     "id": "pc-2de-matiere-macro-micro-0027",
-    "question": "Quel est l'ordre de grandeur de la taille d'un atome ?",
+    "question": "Quel est l'ordre de grandeur de la taille d'un atome\u00a0?",
     "right": "Environ 10⁻¹⁰ m.",
     "wrong": [
       "<math><msup><mn>10</mn><mrow><mo>-</mo><mn>15</mn></mrow></msup><mtext> m</mtext></math>",
       "<math><msup><mn>10</mn><mrow><mo>-</mo><mn>5</mn></mrow></msup><mtext> m</mtext></math>",
       "<math><msup><mn>10</mn><mrow><mo>-</mo><mn>2</mn></mrow></msup><mtext> m</mtext></math>"
     ],
-    "comment": "La taille caractéristique d'un atome est de l'ordre de 10⁻¹⁰ m."
+    "comment": "La taille caractéristique d'un atome est de l'ordre de <math><msup><mn>10</mn><mrow><mo>-</mo><mn>10</mn></mrow></msup><mspace width=\"0.25em\"/><mi mathvariant=\"normal\">m</mi></math>."
   },
   {
     "id": "pc-2de-matiere-macro-micro-0028",
-    "question": "Quel est l'ordre de grandeur de la taille d'un noyau atomique ?",
+    "question": "Quel est l'ordre de grandeur de la taille d'un noyau atomique\u00a0?",
     "right": "Environ 10⁻¹⁵ m.",
     "wrong": [
       "<math><msup><mn>10</mn><mrow><mo>-</mo><mn>10</mn></mrow></msup><mtext> m</mtext></math>",
       "<math><msup><mn>10</mn><mrow><mo>-</mo><mn>7</mn></mrow></msup><mtext> m</mtext></math>",
       "<math><msup><mn>10</mn><mrow><mo>-</mo><mn>12</mn></mrow></msup><mtext> m</mtext></math>"
     ],
-    "comment": "Le noyau est environ 100 000 fois plus petit que l'atome : son diamètre est de l'ordre de 10⁻¹⁵ m."
+    "comment": "Le noyau est environ <math><mn>100</mn><mspace width=\"0.25em\"/><mn>000</mn></math> fois plus petit que l'atome : son diamètre est de l'ordre de <math><msup><mn>10</mn><mrow><mo>-</mo><mn>15</mn></mrow></msup><mspace width=\"0.25em\"/><mi mathvariant=\"normal\">m</mi></math>."
   },
   {
     "id": "pc-2de-matiere-macro-micro-0029",
-    "question": "Quelle partie de l'atome concentre pratiquement toute sa masse et détermine son identité chimique (élément) ?",
+    "question": "Quelle partie de l'atome concentre pratiquement toute sa masse et détermine son identité chimique (élément)\u00a0?",
     "right": "Le noyau.",
     "wrong": [
       "Le cortège électronique uniquement",
@@ -320,40 +320,40 @@
   },
   {
     "id": "pc-2de-matiere-macro-micro-0030",
-    "question": "Dans la notation conventionnelle d'un noyau <math><mmultiscripts><mtext>X</mtext><mprescripts></mprescripts><mi>Z</mi><mi>A</mi></mmultiscripts></math>, que représentent <math><mi>Z</mi></math> et <math><mi>A</mi></math> ?",
+    "question": "Dans la notation conventionnelle d'un noyau <math><mmultiscripts><mtext>X</mtext><mprescripts></mprescripts><mi>Z</mi><mi>A</mi></mmultiscripts></math>, que représentent <math><mi>Z</mi></math> et <math><mi>A</mi></math>\u00a0?",
     "right": "Z est le nombre de protons ; A est le nombre de nucléons.",
     "wrong": [
       "<math><mi>Z</mi></math> est le nombre de neutrons et <math><mi>A</mi></math> le nombre d'électrons",
       "<math><mi>Z</mi></math> est la masse en grammes et <math><mi>A</mi></math> la charge électrique",
       "<math><mi>Z</mi></math> est le nombre de couches électroniques et <math><mi>A</mi></math> le numéro de colonne"
     ],
-    "comment": "Z compte uniquement les protons ; A compte protons et neutrons."
+    "comment": "<math><mi>Z</mi></math> compte uniquement les protons ; <math><mi>A</mi></math> compte protons et neutrons."
   },
   {
     "id": "pc-2de-matiere-macro-micro-0031",
-    "question": "Combien un noyau de carbone <math><mmultiscripts><mtext>C</mtext><mprescripts></mprescripts><mn>6</mn><mn>12</mn></mmultiscripts></math> contient-il de protons et de neutrons ?",
+    "question": "Combien un noyau de carbone <math><mmultiscripts><mtext>C</mtext><mprescripts></mprescripts><mn>6</mn><mn>12</mn></mmultiscripts></math> contient-il de protons et de neutrons\u00a0?",
     "right": "<math><mn>6</mn></math> protons et <math><mn>6</mn></math> neutrons",
     "wrong": [
       "<math><mn>12</mn></math> protons et <math><mn>6</mn></math> neutrons",
       "<math><mn>6</mn></math> protons et <math><mn>12</mn></math> neutrons",
       "<math><mn>18</mn></math> protons et <math><mn>6</mn></math> neutrons"
     ],
-    "comment": "Pour le carbone 12, Z=6 donne 6 protons et A−Z=6 neutrons."
+    "comment": "Pour le carbone 12, <math><mi>Z</mi><mo>=</mo><mn>6</mn></math> donne <math><mn>6</mn></math> protons et <math><mi>A</mi><mo>-</mo><mi>Z</mi><mo>=</mo><mn>6</mn></math> neutrons."
   },
   {
     "id": "pc-2de-matiere-macro-micro-0032",
-    "question": "Quelle est la valeur de la charge élémentaire <math><mi>e</mi></math> ?",
+    "question": "Quelle est la valeur de la charge élémentaire <math><mi>e</mi></math>\u00a0?",
     "right": "<math><mi>e</mi><mo>≈</mo><mn>1,60</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>19</mn></mrow></msup><mtext> C</mtext></math>",
     "wrong": [
       "<math><mi>e</mi><mo>≈</mo><mn>1,60</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>27</mn></mrow></msup><mtext> C</mtext></math>",
       "<math><mi>e</mi><mo>≈</mo><mn>9,11</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>31</mn></mrow></msup><mtext> C</mtext></math>",
       "<math><mi>e</mi><mo>≈</mo><mn>6,02</mn><mo>×</mo><msup><mn>10</mn><mn>23</mn></msup><mtext> C</mtext></math>"
     ],
-    "comment": "La charge élémentaire est la valeur absolue de la charge du proton ou de l'électron : 1,60×10⁻¹⁹ C."
+    "comment": "La charge élémentaire est la valeur absolue de la charge du proton ou de l'électron : <math><mn>1,60</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>19</mn></mrow></msup><mspace width=\"0.25em\"/><mi mathvariant=\"normal\">C</mi></math>."
   },
   {
     "id": "pc-2de-matiere-macro-micro-0033",
-    "question": "Quelle est la charge électrique d'un proton et celle d'un électron ?",
+    "question": "Quelle est la charge électrique d'un proton et celle d'un électron\u00a0?",
     "right": "Le proton porte +e et l'électron −e.",
     "wrong": [
       "Le proton porte la charge <math><mo>-</mo><mi>e</mi></math> et l'électron <math><mo>+</mo><mi>e</mi></math>",
@@ -364,51 +364,51 @@
   },
   {
     "id": "pc-2de-matiere-macro-micro-0034",
-    "question": "Comment se comparent les masses d'un proton (<math><msub><mi>m</mi><mi>p</mi></msub><mo>≈</mo><mn>1,67</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>27</mn></mrow></msup><mtext> kg</mtext></math>) et d'un électron (<math><msub><mi>m</mi><mi>e</mi></msub><mo>≈</mo><mn>9,11</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>31</mn></mrow></msup><mtext> kg</mtext></math>) ?",
+    "question": "Comment se comparent les masses d'un proton (<math><msub><mi>m</mi><mi>p</mi></msub><mo>≈</mo><mn>1,67</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>27</mn></mrow></msup><mtext> kg</mtext></math>) et d'un électron (<math><msub><mi>m</mi><mi>e</mi></msub><mo>≈</mo><mn>9,11</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>31</mn></mrow></msup><mtext> kg</mtext></math>)\u00a0?",
     "right": "Un proton est environ <math><mn>1 800</mn></math> fois plus lourd qu'un électron",
     "wrong": [
       "Un électron est environ <math><mn>1 800</mn></math> fois plus lourd qu'un proton",
       "Ils ont exactement la même masse",
       "Un proton est un million de fois plus léger qu'un électron"
     ],
-    "comment": "La masse du proton est environ 1 800 fois celle de l'électron ; la masse des électrons est donc négligeable à cette échelle."
+    "comment": "La masse du proton est environ <math><mn>1</mn><mspace width=\"0.25em\"/><mn>800</mn></math> fois celle de l'électron ; la masse des électrons est donc négligeable à cette échelle."
   },
   {
     "id": "pc-2de-matiere-macro-micro-0035",
-    "question": "Quelle est la configuration électronique à l'état fondamental d'un atome d'oxygène (<math><mi>Z</mi><mo>=</mo><mn>8</mn></math>) ?",
+    "question": "Quelle est la configuration électronique à l'état fondamental d'un atome d'oxygène (<math><mi>Z</mi><mo>=</mo><mn>8</mn></math>)\u00a0?",
     "right": "<math><mn>1</mn><msup><mtext>s</mtext><mn>2</mn></msup><mtext> </mtext><mn>2</mn><msup><mtext>s</mtext><mn>2</mn></msup><mtext> </mtext><mn>2</mn><msup><mtext>p</mtext><mn>4</mn></msup></math>",
     "wrong": [
       "<math><mn>1</mn><msup><mtext>s</mtext><mn>2</mn></msup><mtext> </mtext><mn>2</mn><msup><mtext>s</mtext><mn>6</mn></msup></math>",
       "<math><mn>1</mn><msup><mtext>s</mtext><mn>4</mn></msup><mtext> </mtext><mn>2</mn><msup><mtext>s</mtext><mn>4</mn></msup></math>",
       "<math><mn>1</mn><msup><mtext>s</mtext><mn>2</mn></msup><mtext> </mtext><mn>2</mn><msup><mtext>s</mtext><mn>2</mn></msup><mtext> </mtext><mn>2</mn><msup><mtext>p</mtext><mn>2</mn></msup><mtext> </mtext><mn>3</mn><msup><mtext>s</mtext><mn>2</mn></msup></math>"
     ],
-    "comment": "On répartit les 8 électrons selon l'ordre de remplissage : 1s², puis 2s², puis 2p⁴."
+    "comment": "On répartit les <math><mn>8</mn></math> électrons selon l'ordre de remplissage : <math><mn>1</mn><msup><mi mathvariant=\"normal\">s</mi><mn>2</mn></msup></math>, puis <math><mn>2</mn><msup><mi mathvariant=\"normal\">s</mi><mn>2</mn></msup></math>, puis <math><mn>2</mn><msup><mi mathvariant=\"normal\">p</mi><mn>4</mn></msup></math>."
   },
   {
     "id": "pc-2de-matiere-macro-micro-0036",
-    "question": "Combien d'électrons de valence possède l'atome d'oxygène (<math><mi>Z</mi><mo>=</mo><mn>8</mn></math>, configuration <math><mn>1</mn><msup><mtext>s</mtext><mn>2</mn></msup><mtext> </mtext><mn>2</mn><msup><mtext>s</mtext><mn>2</mn></msup><mtext> </mtext><mn>2</mn><msup><mtext>p</mtext><mn>4</mn></msup></math>) ?",
+    "question": "Combien d'électrons de valence possède l'atome d'oxygène (<math><mi>Z</mi><mo>=</mo><mn>8</mn></math>, configuration <math><mn>1</mn><msup><mtext>s</mtext><mn>2</mn></msup><mtext> </mtext><mn>2</mn><msup><mtext>s</mtext><mn>2</mn></msup><mtext> </mtext><mn>2</mn><msup><mtext>p</mtext><mn>4</mn></msup></math>)\u00a0?",
     "right": "6 électrons de valence.",
     "wrong": [
       "<math><mn>4</mn></math> électrons de valence",
       "<math><mn>2</mn></math> électrons de valence",
       "<math><mn>8</mn></math> électrons de valence"
     ],
-    "comment": "Pour l'oxygène, la couche externe n=2 contient 2 électrons dans 2s et 4 dans 2p."
+    "comment": "Pour l'oxygène, la couche externe <math><mi>n</mi><mo>=</mo><mn>2</mn></math> contient <math><mn>2</mn></math> électrons dans <math><mn>2</mn><mi mathvariant=\"normal\">s</mi></math> et <math><mn>4</mn></math> dans <math><mn>2</mn><mi mathvariant=\"normal\">p</mi></math>."
   },
   {
     "id": "pc-2de-matiere-macro-micro-0037",
-    "question": "Dans le tableau périodique, à quelle période et à quelle colonne appartient l'élément oxygène (<math><mi>Z</mi><mo>=</mo><mn>8</mn></math>, configuration <math><mn>1</mn><msup><mtext>s</mtext><mn>2</mn></msup><mtext> </mtext><mn>2</mn><msup><mtext>s</mtext><mn>2</mn></msup><mtext> </mtext><mn>2</mn><msup><mtext>p</mtext><mn>4</mn></msup></math>) ?",
+    "question": "Dans le tableau périodique, à quelle période et à quelle colonne appartient l'élément oxygène (<math><mi>Z</mi><mo>=</mo><mn>8</mn></math>, configuration <math><mn>1</mn><msup><mtext>s</mtext><mn>2</mn></msup><mtext> </mtext><mn>2</mn><msup><mtext>s</mtext><mn>2</mn></msup><mtext> </mtext><mn>2</mn><msup><mtext>p</mtext><mn>4</mn></msup></math>)\u00a0?",
     "right": "<math><mn>2</mn><mtext>e</mtext></math> période (couche externe <math><mi>n</mi><mo>=</mo><mn>2</mn></math>) et <math><mn>16</mn><mtext>e</mtext></math> colonne",
     "wrong": [
       "<math><mn>1</mn><mtext>re</mtext></math> période et <math><mn>8</mn><mtext>e</mtext></math> colonne",
       "<math><mn>4</mn><mtext>e</mtext></math> période et <math><mn>2</mn><mtext>e</mtext></math> colonne",
       "<math><mn>3</mn><mtext>e</mtext></math> période et <math><mn>18</mn><mtext>e</mtext></math> colonne"
     ],
-    "comment": "La couche externe n=2 place l'oxygène en 2e période ; ses 6 électrons de valence le placent en colonne 16."
+    "comment": "La couche externe <math><mi>n</mi><mo>=</mo><mn>2</mn></math> place l'oxygène en <math><msup><mn>2</mn><mi mathvariant=\"normal\">e</mi></msup></math> période ; ses <math><mn>6</mn></math> électrons de valence le placent en colonne <math><mn>16</mn></math>."
   },
   {
     "id": "pc-2de-matiere-macro-micro-0038",
-    "question": "Qu'est-ce qui caractérise des éléments appartenant à une même colonne du tableau périodique (famille chimique) ?",
+    "question": "Qu'est-ce qui caractérise des éléments appartenant à une même colonne du tableau périodique (famille chimique)\u00a0?",
     "right": "En général, le même nombre d'électrons de valence.",
     "wrong": [
       "Le même nombre de neutrons",
@@ -419,7 +419,7 @@
   },
   {
     "id": "pc-2de-matiere-macro-micro-0039",
-    "question": "Pourquoi les gaz nobles (hélium, néon, argon) sont-ils chimiquement très stables ?",
+    "question": "Pourquoi les gaz nobles (hélium, néon, argon) sont-ils chimiquement très stables\u00a0?",
     "right": "Parce que leur couche électronique externe est saturée.",
     "wrong": [
       "Parce que leur couche externe contient un nombre impair d'électrons",
@@ -430,18 +430,18 @@
   },
   {
     "id": "pc-2de-matiere-macro-micro-0040",
-    "question": "Quel ion monoatomique l'atome de sodium (<math><mi>Z</mi><mo>=</mo><mn>11</mn></math>, configuration <math><mn>1</mn><msup><mtext>s</mtext><mn>2</mn></msup><mtext> </mtext><mn>2</mn><msup><mtext>s</mtext><mn>2</mn></msup><mtext> </mtext><mn>2</mn><msup><mtext>p</mtext><mn>6</mn></msup><mtext> </mtext><mn>3</mn><msup><mtext>s</mtext><mn>1</mn></msup></math>) tend-il à former pour acquérir une structure électronique stable ?",
+    "question": "Quel ion monoatomique l'atome de sodium (<math><mi>Z</mi><mo>=</mo><mn>11</mn></math>, configuration <math><mn>1</mn><msup><mtext>s</mtext><mn>2</mn></msup><mtext> </mtext><mn>2</mn><msup><mtext>s</mtext><mn>2</mn></msup><mtext> </mtext><mn>2</mn><msup><mtext>p</mtext><mn>6</mn></msup><mtext> </mtext><mn>3</mn><msup><mtext>s</mtext><mn>1</mn></msup></math>) tend-il à former pour acquérir une structure électronique stable\u00a0?",
     "right": "L'ion Na⁺.",
     "wrong": [
       "L'ion <math><msup><mtext>Na</mtext><mo>-</mo></msup></math>",
       "L'ion <math><msup><mtext>Na</mtext><mrow><mn>2</mn><mo>+</mo></mrow></msup></math>",
       "L'ion <math><msup><mtext>Na</mtext><mrow><mn>7</mn><mo>-</mo></mrow></msup></math>"
     ],
-    "comment": "Un atome de sodium perd son électron 3s pour atteindre une configuration stable."
+    "comment": "Un atome de sodium perd son électron <math><mn>3</mn><mi mathvariant=\"normal\">s</mi></math> pour atteindre une configuration stable."
   },
   {
     "id": "pc-2de-matiere-macro-micro-0041",
-    "question": "Quel ion monoatomique l'atome de chlore (<math><mi>Z</mi><mo>=</mo><mn>17</mn></math>) tend-il à former pour acquérir la configuration électronique de l'argon ?",
+    "question": "Quel ion monoatomique l'atome de chlore (<math><mi>Z</mi><mo>=</mo><mn>17</mn></math>) tend-il à former pour acquérir la configuration électronique de l'argon\u00a0?",
     "right": "L'ion chlorure Cl⁻.",
     "wrong": [
       "L'ion <math><msup><mtext>Cl</mtext><mo>+</mo></msup></math>",
@@ -452,18 +452,18 @@
   },
   {
     "id": "pc-2de-matiere-macro-micro-0042",
-    "question": "Quel ion monoatomique forme l'élément magnésium (<math><mi>Z</mi><mo>=</mo><mn>12</mn></math>) ?",
+    "question": "Quel ion monoatomique forme l'élément magnésium (<math><mi>Z</mi><mo>=</mo><mn>12</mn></math>)\u00a0?",
     "right": "L'ion magnésium <math><msup><mtext>Mg</mtext><mrow><mn>2</mn><mo>+</mo></mrow></msup></math>",
     "wrong": [
       "L'ion <math><msup><mtext>Mg</mtext><mo>+</mo></msup></math>",
       "L'ion <math><msup><mtext>Mg</mtext><mrow><mn>2</mn><mo>-</mo></mrow></msup></math>",
       "L'ion <math><msup><mtext>Mg</mtext><mrow><mn>3</mn><mo>+</mo></mrow></msup></math>"
     ],
-    "comment": "Le magnésium perd ses deux électrons de valence : il forme l'ion Mg²⁺."
+    "comment": "Le magnésium perd ses deux électrons de valence : il forme l'ion <math><msup><mi mathvariant=\"normal\">Mg</mi><mrow><mn>2</mn><mo>+</mo></mrow></msup></math>."
   },
   {
     "id": "pc-2de-matiere-macro-micro-0043",
-    "question": "Dans le modèle de Lewis, que représente un doublet liant entre deux atomes ?",
+    "question": "Dans le modèle de Lewis, que représente un doublet liant entre deux atomes\u00a0?",
     "right": "Une liaison covalente formée par deux électrons mis en commun.",
     "wrong": [
       "Un transfert complet d'un proton d'un atome à l'autre",
@@ -474,18 +474,18 @@
   },
   {
     "id": "pc-2de-matiere-macro-micro-0044",
-    "question": "Dans le schéma de Lewis de la molécule d'eau (<math><msub><mtext>H</mtext><mn>2</mn></msub><mtext>O</mtext></math>), combien l'atome d'oxygène possède-t-il de doublets non liants ?",
+    "question": "Dans le schéma de Lewis de la molécule d'eau (<math><msub><mtext>H</mtext><mn>2</mn></msub><mtext>O</mtext></math>), combien l'atome d'oxygène possède-t-il de doublets non liants\u00a0?",
     "right": "2 doublets non liants.",
     "wrong": [
       "<math><mn>0</mn></math> doublet non liant",
       "<math><mn>1</mn></math> doublet non liant",
       "<math><mn>4</mn></math> doublets non liants"
     ],
-    "comment": "Dans H₂O, l'oxygène forme deux liaisons O−H et conserve deux doublets non liants."
+    "comment": "Dans <math><msub><mi mathvariant=\"normal\">H</mi><mn>2</mn></msub><mi mathvariant=\"normal\">O</mi></math>, l'oxygène forme deux liaisons <math><mi mathvariant=\"normal\">O</mi><mo>-</mo><mi mathvariant=\"normal\">H</mi></math> et conserve deux doublets non liants."
   },
   {
     "id": "pc-2de-matiere-macro-micro-0045",
-    "question": "Pourquoi une molécule est-elle plus stable que les atomes isolés qui la composent ?",
+    "question": "Pourquoi une molécule est-elle plus stable que les atomes isolés qui la composent\u00a0?",
     "right": "Parce que la formation des liaisons covalentes permet aux atomes d'atteindre une configuration électronique plus stable (duet ou octet) et abaisse l'énergie du système",
     "wrong": [
       "Parce que les atomes perdent leur charge nucléaire lors de la formation de la molécule",
@@ -496,7 +496,7 @@
   },
   {
     "id": "pc-2de-matiere-macro-micro-0046",
-    "question": "À quoi correspond qualitativement l'énergie d'une liaison covalente entre deux atomes ?",
+    "question": "À quoi correspond qualitativement l'énergie d'une liaison covalente entre deux atomes\u00a0?",
     "right": "L'énergie qu'il faut fournir pour rompre la liaison.",
     "wrong": [
       "À l'énergie libérée par le système lorsqu'une liaison covalente se forme",
@@ -507,7 +507,7 @@
   },
   {
     "id": "pc-2de-matiere-macro-micro-0047",
-    "question": "Combien d'entités élémentaires contient exactement une mole (<math><mn>1</mn><mtext> mol</mtext></math>) ?",
+    "question": "Combien d'entités élémentaires contient exactement une mole (<math><mn>1</mn><mtext> mol</mtext></math>)\u00a0?",
     "right": "NA=6,022 140 76×10²³ entités.",
     "wrong": [
       "<math><mn>6,022</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>23</mn></mrow></msup><mtext> entités</mtext></math>",
@@ -518,29 +518,29 @@
   },
   {
     "id": "pc-2de-matiere-macro-micro-0048",
-    "question": "Quelle relation relie la quantité de matière <math><mi>n</mi></math> (en <math><mtext>mol</mtext></math>), le nombre d'entités <math><mi>N</mi></math> et la constante d'Avogadro <math><msub><mi>N</mi><mtext>A</mtext></msub></math> ?",
+    "question": "Quelle relation relie la quantité de matière <math><mi>n</mi></math> (en <math><mtext>mol</mtext></math>), le nombre d'entités <math><mi>N</mi></math> et la constante d'Avogadro <math><msub><mi>N</mi><mtext>A</mtext></msub></math>\u00a0?",
     "right": "<math><mi>n</mi><mo>=</mo><mfrac><mi>N</mi><msub><mi>N</mi><mi>A</mi></msub></mfrac></math>.",
     "wrong": [
       "<math><mi>n</mi><mo>=</mo><mi>N</mi><mo>×</mo><msub><mi>N</mi><mtext>A</mtext></msub></math>",
       "<math><mi>n</mi><mo>=</mo><mfrac><msub><mi>N</mi><mtext>A</mtext></msub><mi>N</mi></mfrac></math>",
       "<math><mi>n</mi><mo>=</mo><mi>N</mi><mo>+</mo><msub><mi>N</mi><mtext>A</mtext></msub></math>"
     ],
-    "comment": "Une mole correspond à NA entités : on calcule n en divisant N par NA."
+    "comment": "Une mole correspond à <math><msub><mi>N</mi><mi mathvariant=\"normal\">A</mi></msub></math> entités : on calcule <math><mi>n</mi></math> en divisant <math><mi>N</mi></math> par <math><msub><mi>N</mi><mi mathvariant=\"normal\">A</mi></msub></math>."
   },
   {
     "id": "pc-2de-matiere-macro-micro-0049",
-    "question": "Si un échantillon contient <math><mi>N</mi><mo>=</mo><mn>1,20</mn><mo>×</mo><msup><mn>10</mn><mn>24</mn></msup></math> molécules d'eau (<math><msub><mi>N</mi><mtext>A</mtext></msub><mo>≈</mo><mn>6,02</mn><mo>×</mo><msup><mn>10</mn><mn>23</mn></msup><mtext> mol</mtext><mrow><mo>-</mo><mn>1</mn></mrow></math>), quelle est la quantité de matière <math><mi>n</mi></math> correspondante ?",
+    "question": "Si un échantillon contient <math><mi>N</mi><mo>=</mo><mn>1,20</mn><mo>×</mo><msup><mn>10</mn><mn>24</mn></msup></math> molécules d'eau (<math><msub><mi>N</mi><mtext>A</mtext></msub><mo>≈</mo><mn>6,02</mn><mo>×</mo><msup><mn>10</mn><mn>23</mn></msup><mtext> mol</mtext><mrow><mo>-</mo><mn>1</mn></mrow></math>), quelle est la quantité de matière <math><mi>n</mi></math> correspondante\u00a0?",
     "right": "Environ <math><mn>2,0</mn><mtext> mol</mtext></math>",
     "wrong": [
       "Environ <math><mn>0,50</mn><mtext> mol</mtext></math>",
       "Environ <math><mn>6,0</mn><mtext> mol</mtext></math>",
       "Environ <math><mn>7,2</mn><mo>×</mo><msup><mn>10</mn><mn>47</mn></msup><mtext> mol</mtext></math>"
     ],
-    "comment": "On calcule n=N/NA : 1,20×10²⁴ / 6,02×10²³ ≈ 2,0 mol."
+    "comment": "On calcule <math><mi>n</mi><mo>=</mo><mfrac><mi>N</mi><msub><mi>N</mi><mi mathvariant=\"normal\">A</mi></msub></mfrac></math> : <math><mfrac><mrow><mn>1,20</mn><mo>×</mo><msup><mn>10</mn><mn>24</mn></msup></mrow><mrow><mn>6,02</mn><mo>×</mo><msup><mn>10</mn><mn>23</mn></msup></mrow></mfrac><mo>≈</mo><mn>2,0</mn><mspace width=\"0.25em\"/><mi mathvariant=\"normal\">mol</mi></math>."
   },
   {
     "id": "pc-2de-matiere-macro-micro-0050",
-    "question": "Comment détermine-t-on la masse d'une molécule à partir de sa formule brute et des masses des atomes qui la composent ?",
+    "question": "Comment détermine-t-on la masse d'une molécule à partir de sa formule brute et des masses des atomes qui la composent\u00a0?",
     "right": "En additionnant les masses de tous les atomes présents dans la molécule selon les indices de la formule brute",
     "wrong": [
       "En multipliant la masse d'un seul atome par la constante d'Avogadro",
@@ -551,84 +551,84 @@
   },
   {
     "id": "pc-2de-matiere-macro-micro-0051",
-    "question": "Quelle est la masse d'une molécule d'eau (<math><msub><mtext>H</mtext><mn>2</mn></msub><mtext>O</mtext></math>) sachant que la masse d'un atome d'hydrogène vaut environ <math><mn>1,67</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>27</mn></mrow></msup><mtext> kg</mtext></math> et celle d'un atome d'oxygène environ <math><mn>2,67</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>26</mn></mrow></msup><mtext> kg</mtext></math> ?",
+    "question": "Quelle est la masse d'une molécule d'eau (<math><msub><mtext>H</mtext><mn>2</mn></msub><mtext>O</mtext></math>) sachant que la masse d'un atome d'hydrogène vaut environ <math><mn>1,67</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>27</mn></mrow></msup><mtext> kg</mtext></math> et celle d'un atome d'oxygène environ <math><mn>2,67</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>26</mn></mrow></msup><mtext> kg</mtext></math>\u00a0?",
     "right": "<math><mn>3,00</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>26</mn></mrow></msup><mtext> kg</mtext></math>",
     "wrong": [
       "<math><mn>2,84</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>26</mn></mrow></msup><mtext> kg</mtext></math>",
       "<math><mn>4,34</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>27</mn></mrow></msup><mtext> kg</mtext></math>",
       "<math><mn>1,80</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>25</mn></mrow></msup><mtext> kg</mtext></math>"
     ],
-    "comment": "Une molécule d'eau contient deux H et un O : 2×1,67×10⁻²⁷+2,67×10⁻²⁶=3,00×10⁻²⁶ kg."
+    "comment": "Une molécule d'eau contient deux <math><mi mathvariant=\"normal\">H</mi></math> et un <math><mi mathvariant=\"normal\">O</mi></math> : <math><mn>2</mn><mo>×</mo><mn>1,67</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>27</mn></mrow></msup><mo>+</mo><mn>2,67</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>26</mn></mrow></msup><mo>=</mo><mn>3,00</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>26</mn></mrow></msup><mspace width=\"0.25em\"/><mi mathvariant=\"normal\">kg</mi></math>."
   },
   {
     "id": "pc-2de-matiere-macro-micro-0052",
-    "question": "Si la masse d'une entité chimique vaut <math><msub><mi>m</mi><mtext>entité</mtext></msub></math> et qu'un échantillon de masse <math><mi>m</mi></math> est composé uniquement de cette entité, quel est le nombre <math><mi>N</mi></math> d'entités dans l'échantillon ?",
+    "question": "Si la masse d'une entité chimique vaut <math><msub><mi>m</mi><mtext>entité</mtext></msub></math> et qu'un échantillon de masse <math><mi>m</mi></math> est composé uniquement de cette entité, quel est le nombre <math><mi>N</mi></math> d'entités dans l'échantillon\u00a0?",
     "right": "<math><mi>N</mi><mo>=</mo><mfrac><mi>m</mi><msub><mi>m</mi><mtext>entité</mtext></msub></mfrac></math>",
     "wrong": [
       "<math><mi>N</mi><mo>=</mo><mi>m</mi><mo>×</mo><msub><mi>m</mi><mtext>entité</mtext></msub></math>",
       "<math><mi>N</mi><mo>=</mo><mfrac><msub><mi>m</mi><mtext>entité</mtext></msub><mi>m</mi></mfrac></math>",
       "<math><mi>N</mi><mo>=</mo><mi>m</mi><mo>+</mo><msub><mi>m</mi><mtext>entité</mtext></msub></math>"
     ],
-    "comment": "Le nombre d'entités est la masse totale divisée par la masse d'une entité : N=m/m_entité."
+    "comment": "Le nombre d'entités est la masse totale divisée par la masse d'une entité : <math><mi>N</mi><mo>=</mo><mfrac><mi>m</mi><msub><mi>m</mi><mtext>entité</mtext></msub></mfrac></math>."
   },
   {
     "id": "pc-2de-matiere-macro-micro-0053",
-    "question": "Quelle est la configuration électronique à l'état fondamental d'un atome de carbone (<math><mi>Z</mi><mo>=</mo><mn>6</mn></math>) ?",
+    "question": "Quelle est la configuration électronique à l'état fondamental d'un atome de carbone (<math><mi>Z</mi><mo>=</mo><mn>6</mn></math>)\u00a0?",
     "right": "<math><mn>1</mn><msup><mtext>s</mtext><mn>2</mn></msup><mtext> </mtext><mn>2</mn><msup><mtext>s</mtext><mn>2</mn></msup><mtext> </mtext><mn>2</mn><msup><mtext>p</mtext><mn>2</mn></msup></math>",
     "wrong": [
       "<math><mn>1</mn><msup><mtext>s</mtext><mn>2</mn></msup><mtext> </mtext><mn>2</mn><msup><mtext>s</mtext><mn>4</mn></msup></math>",
       "<math><mn>1</mn><msup><mtext>s</mtext><mn>2</mn></msup><mtext> </mtext><mn>2</mn><msup><mtext>s</mtext><mn>2</mn></msup><mtext> </mtext><mn>2</mn><msup><mtext>p</mtext><mn>4</mn></msup></math>",
       "<math><mn>1</mn><msup><mtext>s</mtext><mn>2</mn></msup><mtext> </mtext><mn>2</mn><msup><mtext>s</mtext><mn>1</mn></msup><mtext> </mtext><mn>2</mn><msup><mtext>p</mtext><mn>3</mn></msup></math>"
     ],
-    "comment": "Les 6 électrons du carbone occupent 1s², 2s² et 2p² à l'état fondamental."
+    "comment": "Les <math><mn>6</mn></math> électrons du carbone occupent <math><mn>1</mn><msup><mi mathvariant=\"normal\">s</mi><mn>2</mn></msup></math>, <math><mn>2</mn><msup><mi mathvariant=\"normal\">s</mi><mn>2</mn></msup></math> et <math><mn>2</mn><msup><mi mathvariant=\"normal\">p</mi><mn>2</mn></msup></math> à l'état fondamental."
   },
   {
     "id": "pc-2de-matiere-macro-micro-0054",
-    "question": "Combien d'électrons de valence possède l'atome de carbone (<math><mi>Z</mi><mo>=</mo><mn>6</mn></math>) ?",
+    "question": "Combien d'électrons de valence possède l'atome de carbone (<math><mi>Z</mi><mo>=</mo><mn>6</mn></math>)\u00a0?",
     "right": "<math><mn>4</mn></math> électrons de valence",
     "wrong": [
       "<math><mn>2</mn></math> électrons de valence",
       "<math><mn>6</mn></math> électrons de valence",
       "<math><mn>8</mn></math> électrons de valence"
     ],
-    "comment": "La couche externe du carbone est n=2 et contient 2s²2p², soit 4 électrons de valence."
+    "comment": "La couche externe du carbone est <math><mi>n</mi><mo>=</mo><mn>2</mn></math> et contient <math><mn>2</mn><msup><mi mathvariant=\"normal\">s</mi><mn>2</mn></msup><mn>2</mn><msup><mi mathvariant=\"normal\">p</mi><mn>2</mn></msup></math>, soit <math><mn>4</mn></math> électrons de valence."
   },
   {
     "id": "pc-2de-matiere-macro-micro-0055",
-    "question": "Combien de liaisons covalentes (doublets liants) forme généralement un atome de carbone (<math><mi>Z</mi><mo>=</mo><mn>6</mn></math>) dans une molécule neutre stable comme le méthane <math><msub><mtext>CH</mtext><mn>4</mn></msub></math> ?",
+    "question": "Combien de liaisons covalentes (doublets liants) forme généralement un atome de carbone (<math><mi>Z</mi><mo>=</mo><mn>6</mn></math>) dans une molécule neutre stable comme le méthane <math><msub><mtext>CH</mtext><mn>4</mn></msub></math>\u00a0?",
     "right": "4 doublets liants.",
     "wrong": [
       "<math><mn>2</mn></math> doublets liants et <math><mn>2</mn></math> doublets non liants",
       "<math><mn>1</mn></math> doublet liant",
       "<math><mn>6</mn></math> doublets liants"
     ],
-    "comment": "Le carbone a quatre électrons de valence et forme généralement quatre liaisons dans CH₄."
+    "comment": "Le carbone a quatre électrons de valence et forme généralement quatre liaisons dans <math><msub><mi mathvariant=\"normal\">CH</mi><mn>4</mn></msub></math>."
   },
   {
     "id": "pc-2de-matiere-macro-micro-0056",
-    "question": "Dans la molécule de diazote <math><msub><mtext>N</mtext><mn>2</mn></msub></math>, quelle liaison relie les deux atomes d'azote selon le modèle de Lewis ?",
+    "question": "Dans la molécule de diazote <math><msub><mtext>N</mtext><mn>2</mn></msub></math>, quelle liaison relie les deux atomes d'azote selon le modèle de Lewis\u00a0?",
     "right": "Une triple liaison covalente et un doublet non liant sur chaque atome d'azote.",
     "wrong": [
       "Une simple liaison covalente, avec deux doublets non liants sur chaque azote",
       "Une double liaison covalente, sans doublet non liant sur les atomes d'azote",
       "Une liaison ionique, créée par le transfert d'électrons entre les deux atomes"
     ],
-    "comment": "Dans N₂, les deux atomes partagent trois doublets liants et chacun conserve un doublet non liant."
+    "comment": "Dans <math><msub><mi mathvariant=\"normal\">N</mi><mn>2</mn></msub></math>, les deux atomes partagent trois doublets liants et chacun conserve un doublet non liant."
   },
   {
     "id": "pc-2de-matiere-macro-micro-0057",
-    "question": "Quelle est la configuration électronique à l'état fondamental d'un atome d'azote (<math><mi>Z</mi><mo>=</mo><mn>7</mn></math>) ?",
+    "question": "Quelle est la configuration électronique à l'état fondamental d'un atome d'azote (<math><mi>Z</mi><mo>=</mo><mn>7</mn></math>)\u00a0?",
     "right": "<math><mn>1</mn><msup><mtext>s</mtext><mn>2</mn></msup><mtext> </mtext><mn>2</mn><msup><mtext>s</mtext><mn>2</mn></msup><mtext> </mtext><mn>2</mn><msup><mtext>p</mtext><mn>3</mn></msup></math>",
     "wrong": [
       "<math><mn>1</mn><msup><mtext>s</mtext><mn>2</mn></msup><mtext> </mtext><mn>2</mn><msup><mtext>s</mtext><mn>5</mn></msup></math>",
       "<math><mn>1</mn><msup><mtext>s</mtext><mn>2</mn></msup><mtext> </mtext><mn>2</mn><msup><mtext>s</mtext><mn>2</mn></msup><mtext> </mtext><mn>2</mn><msup><mtext>p</mtext><mn>4</mn></msup></math>",
       "<math><mn>1</mn><msup><mtext>s</mtext><mn>2</mn></msup><mtext> </mtext><mn>2</mn><msup><mtext>s</mtext><mn>2</mn></msup><mtext> </mtext><mn>2</mn><msup><mtext>p</mtext><mn>2</mn></msup><mtext> </mtext><mn>3</mn><msup><mtext>s</mtext><mn>1</mn></msup></math>"
     ],
-    "comment": "Les 7 électrons de l'azote se répartissent en 1s²2s²2p³."
+    "comment": "Les <math><mn>7</mn></math> électrons de l'azote se répartissent en <math><mn>1</mn><msup><mi mathvariant=\"normal\">s</mi><mn>2</mn></msup><mn>2</mn><msup><mi mathvariant=\"normal\">s</mi><mn>2</mn></msup><mn>2</mn><msup><mi mathvariant=\"normal\">p</mi><mn>3</mn></msup></math>."
   },
   {
     "id": "pc-2de-matiere-macro-micro-0058",
-    "question": "Quel ion monoatomique forme un atome de fluor (<math><mi>Z</mi><mo>=</mo><mn>9</mn></math>, configuration <math><mn>1</mn><msup><mtext>s</mtext><mn>2</mn></msup><mtext> </mtext><mn>2</mn><msup><mtext>s</mtext><mn>2</mn></msup><mtext> </mtext><mn>2</mn><msup><mtext>p</mtext><mn>5</mn></msup></math>) ?",
+    "question": "Quel ion monoatomique forme un atome de fluor (<math><mi>Z</mi><mo>=</mo><mn>9</mn></math>, configuration <math><mn>1</mn><msup><mtext>s</mtext><mn>2</mn></msup><mtext> </mtext><mn>2</mn><msup><mtext>s</mtext><mn>2</mn></msup><mtext> </mtext><mn>2</mn><msup><mtext>p</mtext><mn>5</mn></msup></math>)\u00a0?",
     "right": "L'ion fluorure F⁻.",
     "wrong": [
       "L'ion <math><msup><mtext>F</mtext><mo>+</mo></msup></math>",
@@ -639,29 +639,29 @@
   },
   {
     "id": "pc-2de-matiere-macro-micro-0059",
-    "question": "Quel ion monoatomique forme l'élément potassium (<math><mi>Z</mi><mo>=</mo><mn>19</mn></math>, <math><mn>4</mn><mtext>e</mtext></math> période, <math><mn>1</mn><mtext>re</mtext></math> colonne) ?",
+    "question": "Quel ion monoatomique forme l'élément potassium (<math><mi>Z</mi><mo>=</mo><mn>19</mn></math>, <math><mn>4</mn><mtext>e</mtext></math> période, <math><mn>1</mn><mtext>re</mtext></math> colonne)\u00a0?",
     "right": "L'ion potassium <math><msup><mtext>K</mtext><mo>+</mo></msup></math>",
     "wrong": [
       "L'ion <math><msup><mtext>K</mtext><mo>-</mo></msup></math>",
       "L'ion <math><msup><mtext>K</mtext><mrow><mn>2</mn><mo>+</mo></mrow></msup></math>",
       "L'ion <math><msup><mtext>K</mtext><mrow><mn>2</mn><mo>-</mo></mrow></msup></math>"
     ],
-    "comment": "Le potassium possède un électron externe qu'il perd facilement pour former K⁺."
+    "comment": "Le potassium possède un électron externe qu'il perd facilement pour former <math><msup><mi mathvariant=\"normal\">K</mi><mo>+</mo></msup></math>."
   },
   {
     "id": "pc-2de-matiere-macro-micro-0060",
-    "question": "Quel ion monoatomique forme l'élément calcium (<math><mi>Z</mi><mo>=</mo><mn>20</mn></math>, <math><mn>4</mn><mtext>e</mtext></math> période, <math><mn>2</mn><mtext>e</mtext></math> colonne) ?",
+    "question": "Quel ion monoatomique forme l'élément calcium (<math><mi>Z</mi><mo>=</mo><mn>20</mn></math>, <math><mn>4</mn><mtext>e</mtext></math> période, <math><mn>2</mn><mtext>e</mtext></math> colonne)\u00a0?",
     "right": "L'ion calcium <math><msup><mtext>Ca</mtext><mrow><mn>2</mn><mo>+</mo></mrow></msup></math>",
     "wrong": [
       "L'ion <math><msup><mtext>Ca</mtext><mo>+</mo></msup></math>",
       "L'ion <math><msup><mtext>Ca</mtext><mrow><mn>2</mn><mo>-</mo></mrow></msup></math>",
       "L'ion <math><msup><mtext>Ca</mtext><mrow><mn>3</mn><mo>+</mo></mrow></msup></math>"
     ],
-    "comment": "Le calcium perd ses deux électrons de valence et forme l'ion Ca²⁺."
+    "comment": "Le calcium perd ses deux électrons de valence et forme l'ion <math><msup><mi mathvariant=\"normal\">Ca</mi><mrow><mn>2</mn><mo>+</mo></mrow></msup></math>."
   },
   {
     "id": "pc-2de-matiere-macro-micro-0061",
-    "question": "Vrai ou faux ? Lorsqu'un atome neutre se transforme en cation monoatomique, le nombre de protons de son noyau change.",
+    "question": "Vrai ou faux\u00a0? Lorsqu'un atome neutre se transforme en cation monoatomique, le nombre de protons de son noyau change.",
     "right": "Faux",
     "wrong": [
       "Vrai"
@@ -670,106 +670,106 @@
   },
   {
     "id": "pc-2de-matiere-macro-micro-0062",
-    "question": "Un atome d'aluminium a pour numéro atomique <math><mi>Z</mi><mo>=</mo><mn>13</mn></math> et pour nombre de masse <math><mi>A</mi><mo>=</mo><mn>27</mn></math>. Quelle est la charge électrique de son noyau ?",
+    "question": "Un atome d'aluminium a pour numéro atomique <math><mi>Z</mi><mo>=</mo><mn>13</mn></math> et pour nombre de masse <math><mi>A</mi><mo>=</mo><mn>27</mn></math>. Quelle est la charge électrique de son noyau\u00a0?",
     "right": "+13e.",
     "wrong": [
       "<math><mo>+</mo><mn>27</mn><mi>e</mi></math>",
       "<math><mo>-</mo><mn>13</mn><mi>e</mi></math>",
       "<math><mn>0</mn><mtext> C</mtext></math>"
     ],
-    "comment": "Le noyau d'aluminium contient 13 protons ; sa charge vaut donc +13e."
+    "comment": "Le noyau d'aluminium contient <math><mn>13</mn></math> protons ; sa charge vaut donc <math><mo>+</mo><mn>13</mn><mi>e</mi></math>."
   },
   {
     "id": "pc-2de-matiere-macro-micro-0063",
-    "question": "Quelle est la charge électrique globale d'un atome neutre de numéro atomique <math><mi>Z</mi><mo>=</mo><mn>13</mn></math> ?",
+    "question": "Quelle est la charge électrique globale d'un atome neutre de numéro atomique <math><mi>Z</mi><mo>=</mo><mn>13</mn></math>\u00a0?",
     "right": "Nulle (0 C).",
     "wrong": [
       "+13e (charge totale positive de l'atome)",
       "−13e (charge totale négative de l'atome)",
       "+14e (un proton de plus que le numéro atomique)"
     ],
-    "comment": "Un atome neutre possède autant de protons que d'électrons : les charges +13e et −13e se compensent."
+    "comment": "Un atome neutre possède autant de protons que d'électrons : les charges <math><mo>+</mo><mn>13</mn><mi>e</mi></math> et <math><mo>-</mo><mn>13</mn><mi>e</mi></math> se compensent."
   },
   {
     "id": "pc-2de-matiere-macro-micro-0064",
-    "question": "Quel est le rapport <math><mfrac><msub><mi>d</mi><mtext>atome</mtext></msub><msub><mi>d</mi><mtext>noyau</mtext></msub></mfrac></math> d'ordre de grandeur entre le diamètre d'un atome (<math><mo>∼</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>10</mn></mrow></msup><mtext> m</mtext></math>) et celui de son noyau (<math><mo>∼</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>15</mn></mrow></msup><mtext> m</mtext></math>) ?",
+    "question": "Quel est le rapport <math><mfrac><msub><mi>d</mi><mtext>atome</mtext></msub><msub><mi>d</mi><mtext>noyau</mtext></msub></mfrac></math> d'ordre de grandeur entre le diamètre d'un atome (<math><mo>∼</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>10</mn></mrow></msup><mtext> m</mtext></math>) et celui de son noyau (<math><mo>∼</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>15</mn></mrow></msup><mtext> m</mtext></math>)\u00a0?",
     "right": "Environ 10⁵.",
     "wrong": [
       "Environ <math><msup><mn>10</mn><mrow><mo>-</mo><mn>5</mn></mrow></msup></math>",
       "Environ <math><msup><mn>10</mn><mn>2</mn></msup></math>",
       "Environ <math><msup><mn>10</mn><mn>12</mn></msup></math>"
     ],
-    "comment": "10⁻¹⁰/10⁻¹⁵=10⁵ : le diamètre de l'atome est environ 100 000 fois celui du noyau."
+    "comment": "<math><mfrac><msup><mn>10</mn><mrow><mo>-</mo><mn>10</mn></mrow></msup><msup><mn>10</mn><mrow><mo>-</mo><mn>15</mn></mrow></msup></mfrac><mo>=</mo><msup><mn>10</mn><mn>5</mn></msup></math> : le diamètre de l'atome est environ <math><mn>100</mn><mspace width=\"0.25em\"/><mn>000</mn></math> fois celui du noyau."
   },
   {
     "id": "pc-2de-matiere-macro-micro-0065",
-    "question": "Si l'on prépare <math><mn>250</mn><mtext> mL</mtext></math> de solution aqueuse en dissolvant <math><mn>4,5</mn><mtext> g</mtext></math> de chlorure de sodium, quelle est la concentration en masse <math><msub><mi>C</mi><mi>m</mi></msub></math> de soluté ?",
+    "question": "Si l'on prépare <math><mn>250</mn><mtext> mL</mtext></math> de solution aqueuse en dissolvant <math><mn>4,5</mn><mtext> g</mtext></math> de chlorure de sodium, quelle est la concentration en masse <math><msub><mi>C</mi><mi>m</mi></msub></math> de soluté\u00a0?",
     "right": "<math><mn>18</mn><mtext> g/L</mtext></math>",
     "wrong": [
       "<math><mn>1,125</mn><mtext> g/L</mtext></math>",
       "<math><mn>18 000</mn><mtext> g/L</mtext></math>",
       "<math><mn>0,056</mn><mtext> g/L</mtext></math>"
     ],
-    "comment": "Cm=m/V : 4,5 g répartis dans 0,250 L donnent 18 g/L."
+    "comment": "<math><msub><mi>C</mi><mi mathvariant=\"normal\">m</mi></msub><mo>=</mo><mfrac><mi>m</mi><mi>V</mi></mfrac></math> : <math><mn>4,5</mn><mspace width=\"0.25em\"/><mi mathvariant=\"normal\">g</mi></math> répartis dans <math><mn>0,250</mn><mspace width=\"0.25em\"/><mi mathvariant=\"normal\">L</mi></math> donnent <math><mn>18</mn><mspace width=\"0.25em\"/><mi mathvariant=\"normal\">g</mi><mo>/</mo><mi mathvariant=\"normal\">L</mi></math>."
   },
   {
     "id": "pc-2de-matiere-macro-micro-0066",
-    "question": "Quelle masse <math><mi>m</mi></math> de soluté faut-il dissoudre pour préparer <math><mn>500</mn><mtext> mL</mtext></math> d'une solution de concentration en masse <math><msub><mi>C</mi><mi>m</mi></msub><mo>=</mo><mn>12</mn><mtext> g/L</mtext></math> ?",
+    "question": "Quelle masse <math><mi>m</mi></math> de soluté faut-il dissoudre pour préparer <math><mn>500</mn><mtext> mL</mtext></math> d'une solution de concentration en masse <math><msub><mi>C</mi><mi>m</mi></msub><mo>=</mo><mn>12</mn><mtext> g/L</mtext></math>\u00a0?",
     "right": "<math><mn>6,0</mn><mtext> g</mtext></math>",
     "wrong": [
       "<math><mn>24</mn><mtext> g</mtext></math>",
       "<math><mn>6 000</mn><mtext> g</mtext></math>",
       "<math><mn>0,024</mn><mtext> g</mtext></math>"
     ],
-    "comment": "m=Cm×V : 12 g/L×0,500 L=6,0 g."
+    "comment": "<math><mi>m</mi><mo>=</mo><msub><mi>C</mi><mi mathvariant=\"normal\">m</mi></msub><mo>×</mo><mi>V</mi></math> : <math><mn>12</mn><mspace width=\"0.25em\"/><mi mathvariant=\"normal\">g</mi><mo>/</mo><mi mathvariant=\"normal\">L</mi><mo>×</mo><mn>0,500</mn><mspace width=\"0.25em\"/><mi mathvariant=\"normal\">L</mi><mo>=</mo><mn>6,0</mn><mspace width=\"0.25em\"/><mi mathvariant=\"normal\">g</mi></math>."
   },
   {
     "id": "pc-2de-matiere-macro-micro-0067",
-    "question": "On dilue <math><mn>10</mn></math> fois une solution mère de concentration en masse <math><msub><mi>C</mi><mi>i</mi></msub><mo>=</mo><mn>50</mn><mtext> g/L</mtext></math> pour obtenir <math><mn>100</mn><mtext> mL</mtext></math> de solution fille. Quelle est la concentration en masse <math><msub><mi>C</mi><mi>f</mi></msub></math> de la solution fille ?",
+    "question": "On dilue <math><mn>10</mn></math> fois une solution mère de concentration en masse <math><msub><mi>C</mi><mi>i</mi></msub><mo>=</mo><mn>50</mn><mtext> g/L</mtext></math> pour obtenir <math><mn>100</mn><mtext> mL</mtext></math> de solution fille. Quelle est la concentration en masse <math><msub><mi>C</mi><mi>f</mi></msub></math> de la solution fille\u00a0?",
     "right": "<math><mn>5,0</mn><mtext> g/L</mtext></math>",
     "wrong": [
       "<math><mn>500</mn><mtext> g/L</mtext></math>",
       "<math><mn>50</mn><mtext> g/L</mtext></math>",
       "<math><mn>0,50</mn><mtext> g/L</mtext></math>"
     ],
-    "comment": "Une dilution au dixième divise la concentration par 10 : 50/10=5,0 g/L."
+    "comment": "Une dilution au dixième divise la concentration par <math><mn>10</mn></math> : <math><mfrac><mn>50</mn><mn>10</mn></mfrac><mo>=</mo><mn>5,0</mn><mspace width=\"0.25em\"/><mi mathvariant=\"normal\">g</mi><mo>/</mo><mi mathvariant=\"normal\">L</mi></math>."
   },
   {
     "id": "pc-2de-matiere-macro-micro-0068",
-    "question": "Dans la situation précédente (préparation de <math><mn>100</mn><mtext> mL</mtext></math> de solution fille à <math><mn>5,0</mn><mtext> g/L</mtext></math> à partir d'une solution mère à <math><mn>50</mn><mtext> g/L</mtext></math>), quel volume <math><msub><mi>V</mi><mi>i</mi></msub></math> de solution mère doit-on prélever ?",
+    "question": "Dans la situation précédente (préparation de <math><mn>100</mn><mtext> mL</mtext></math> de solution fille à <math><mn>5,0</mn><mtext> g/L</mtext></math> à partir d'une solution mère à <math><mn>50</mn><mtext> g/L</mtext></math>), quel volume <math><msub><mi>V</mi><mi>i</mi></msub></math> de solution mère doit-on prélever\u00a0?",
     "right": "<math><mn>10</mn><mtext> mL</mtext></math>",
     "wrong": [
       "<math><mn>100</mn><mtext> mL</mtext></math>",
       "<math><mn>1,0</mn><mtext> mL</mtext></math>",
       "<math><mn>50</mn><mtext> mL</mtext></math>"
     ],
-    "comment": "Avec CiVi=CfVf, Vi=(5,0×100)/50=10 mL."
+    "comment": "Avec <math><msub><mi>C</mi><mi mathvariant=\"normal\">i</mi></msub><msub><mi>V</mi><mi mathvariant=\"normal\">i</mi></msub><mo>=</mo><msub><mi>C</mi><mi mathvariant=\"normal\">f</mi></msub><msub><mi>V</mi><mi mathvariant=\"normal\">f</mi></msub></math>, <math><msub><mi>V</mi><mi mathvariant=\"normal\">i</mi></msub><mo>=</mo><mfrac><mrow><mn>5,0</mn><mo>×</mo><mn>100</mn></mrow><mn>50</mn></mfrac><mo>=</mo><mn>10</mn><mspace width=\"0.25em\"/><mi mathvariant=\"normal\">mL</mi></math>."
   },
   {
     "id": "pc-2de-matiere-macro-micro-0069",
-    "question": "Dans un mélange de <math><mn>18</mn><mtext> g</mtext></math> de sucre et de <math><mn>182</mn><mtext> g</mtext></math> d'eau (masse totale <math><mn>200</mn><mtext> g</mtext></math>), quelle est la composition massique (pourcentage massique) en sucre du mélange ?",
+    "question": "Dans un mélange de <math><mn>18</mn><mtext> g</mtext></math> de sucre et de <math><mn>182</mn><mtext> g</mtext></math> d'eau (masse totale <math><mn>200</mn><mtext> g</mtext></math>), quelle est la composition massique (pourcentage massique) en sucre du mélange\u00a0?",
     "right": "<math><mn>9,0</mn><mtext> %</mtext></math>",
     "wrong": [
       "<math><mn>18</mn><mtext> %</mtext></math>",
       "<math><mn>91</mn><mtext> %</mtext></math>",
       "<math><mn>0,90</mn><mtext> %</mtext></math>"
     ],
-    "comment": "Le pourcentage massique vaut 18/200×100=9,0 %."
+    "comment": "Le pourcentage massique vaut <math><mfrac><mn>18</mn><mn>200</mn></mfrac><mo>×</mo><mn>100</mn><mo>=</mo><mn>9,0</mn><mspace width=\"0.25em\"/><mo>%</mo></math>."
   },
   {
     "id": "pc-2de-matiere-macro-micro-0070",
-    "question": "Quel volume d'eau pure a une masse de <math><mn>250</mn><mtext> g</mtext></math> sachant que la masse volumique de l'eau vaut environ <math><mn>1,0</mn><mtext> g/mL</mtext></math> ?",
+    "question": "Quel volume d'eau pure a une masse de <math><mn>250</mn><mtext> g</mtext></math> sachant que la masse volumique de l'eau vaut environ <math><mn>1,0</mn><mtext> g/mL</mtext></math>\u00a0?",
     "right": "<math><mn>250</mn><mtext> mL</mtext></math>",
     "wrong": [
       "<math><mn>25</mn><mtext> mL</mtext></math>",
       "<math><mn>2,5</mn><mtext> mL</mtext></math>",
       "<math><mn>250 000</mn><mtext> mL</mtext></math>"
     ],
-    "comment": "Avec ρ=m/V, V=m/ρ=250/1,0=250 mL."
+    "comment": "Avec <math><mi>ρ</mi><mo>=</mo><mfrac><mi>m</mi><mi>V</mi></mfrac></math>, <math><mi>V</mi><mo>=</mo><mfrac><mi>m</mi><mi>ρ</mi></mfrac><mo>=</mo><mfrac><mn>250</mn><mn>1,0</mn></mfrac><mo>=</mo><mn>250</mn><mspace width=\"0.25em\"/><mi mathvariant=\"normal\">mL</mi></math>."
   },
   {
     "id": "pc-2de-matiere-macro-micro-0071",
-    "question": "À quoi sert la chromatographie sur couche mince (CCM) pour identifier une espèce chimique ou vérifier qu'un échantillon est un mélange ?",
+    "question": "À quoi sert la chromatographie sur couche mince (CCM) pour identifier une espèce chimique ou vérifier qu'un échantillon est un mélange\u00a0?",
     "right": "À séparer les espèces chimiques d'un échantillon grâce à leur migration différentielle sur une plaque sous l'action d'un éluant",
     "wrong": [
       "À séparer les constituants d'un mélange selon leurs températures d'ébullition",
@@ -780,7 +780,7 @@
   },
   {
     "id": "pc-2de-matiere-macro-micro-0072",
-    "question": "Sur un chromatogramme (CCM), si le dépôt d'un échantillon donne deux taches distinctes alignées verticalement, que peut-on en conclure ?",
+    "question": "Sur un chromatogramme (CCM), si le dépôt d'un échantillon donne deux taches distinctes alignées verticalement, que peut-on en conclure\u00a0?",
     "right": "L'échantillon est un mélange contenant au moins deux espèces chimiques différentes",
     "wrong": [
       "L'échantillon est un corps pur dont les particules se sont réparties en deux zones",
@@ -791,7 +791,7 @@
   },
   {
     "id": "pc-2de-matiere-macro-micro-0073",
-    "question": "Que représentent les chiffres significatifs dans l'écriture d'un résultat de mesure (par exemple <math><mn>12,4</mn><mtext> g</mtext></math>) ?",
+    "question": "Que représentent les chiffres significatifs dans l'écriture d'un résultat de mesure (par exemple <math><mn>12,4</mn><mtext> g</mtext></math>)\u00a0?",
     "right": "Ils indiquent les chiffres retenus pour exprimer le résultat d'une mesure.",
     "wrong": [
       "Ils indiquent automatiquement et exactement l'incertitude associée à la mesure",
@@ -802,7 +802,7 @@
   },
   {
     "id": "pc-2de-matiere-macro-micro-0074",
-    "question": "Si une série de mesures indépendantes d'une grandeur présente un écart-type faible par rapport à une autre série, qu'est-ce que cela traduit qualitativement ?",
+    "question": "Si une série de mesures indépendantes d'une grandeur présente un écart-type faible par rapport à une autre série, qu'est-ce que cela traduit qualitativement\u00a0?",
     "right": "Les valeurs sont plus resserrées autour de la moyenne.",
     "wrong": [
       "Les valeurs mesurées sont beaucoup plus dispersées autour de la moyenne",
@@ -813,7 +813,7 @@
   },
   {
     "id": "pc-2de-matiere-macro-micro-0075",
-    "question": "Dans une comparaison qualitative, quand dit-on qu'une valeur mesurée <math><mi>m</mi></math> est compatible avec une valeur de référence <math><msub><mi>m</mi><mtext>ref</mtext></msub></math>, supposée connue avec une incertitude négligeable ?",
+    "question": "Dans une comparaison qualitative, quand dit-on qu'une valeur mesurée <math><mi>m</mi></math> est compatible avec une valeur de référence <math><msub><mi>m</mi><mtext>ref</mtext></msub></math>, supposée connue avec une incertitude négligeable\u00a0?",
     "right": "Lorsque l'écart à la référence est inférieur ou comparable à l'incertitude de mesure.",
     "wrong": [
       "Lorsque les derniers chiffres écrits sont identiques, quelle que soit l'incertitude",
@@ -824,18 +824,18 @@
   },
   {
     "id": "pc-2de-matiere-macro-micro-0076",
-    "question": "Quelle est la formule statistique d'un composé ionique électriquement neutre formé d'ions aluminium <math><msup><mtext>Al</mtext><mrow><mn>3</mn><mo>+</mo></mrow></msup></math> et d'ions chlorure <math><msup><mtext>Cl</mtext><mo>-</mo></msup></math> ?",
+    "question": "Quelle est la formule statistique d'un composé ionique électriquement neutre formé d'ions aluminium <math><msup><mtext>Al</mtext><mrow><mn>3</mn><mo>+</mo></mrow></msup></math> et d'ions chlorure <math><msup><mtext>Cl</mtext><mo>-</mo></msup></math>\u00a0?",
     "right": "<math><msub><mtext>AlCl</mtext><mn>3</mn></msub></math>",
     "wrong": [
       "<math><mtext>AlCl</mtext></math>",
       "<math><msub><mtext>Al</mtext><mn>3</mn></msub><mtext>Cl</mtext></math>",
       "<math><msub><mtext>Al</mtext><mn>2</mn></msub><msub><mtext>Cl</mtext><mn>3</mn></msub></math>"
     ],
-    "comment": "Al³⁺ doit être compensé par trois ions Cl⁻ : la formule neutre est AlCl₃."
+    "comment": "<math><msup><mi mathvariant=\"normal\">Al</mi><mrow><mn>3</mn><mo>+</mo></mrow></msup></math> doit être compensé par trois ions <math><msup><mi mathvariant=\"normal\">Cl</mi><mo>-</mo></msup></math> : la formule neutre est <math><msub><mi mathvariant=\"normal\">AlCl</mi><mn>3</mn></msub></math>."
   },
   {
     "id": "pc-2de-matiere-macro-micro-0077",
-    "question": "Quel est le nom de l'ion de formule <math><msup><mtext>H</mtext><mo>+</mo></msup></math> ?",
+    "question": "Quel est le nom de l'ion de formule <math><msup><mtext>H</mtext><mo>+</mo></msup></math>\u00a0?",
     "right": "L'ion hydrogène",
     "wrong": [
       "L'ion hydrure",
@@ -846,7 +846,7 @@
   },
   {
     "id": "pc-2de-matiere-macro-micro-0078",
-    "question": "Quel est le nom de l'ion de formule <math><msup><mtext>Na</mtext><mo>+</mo></msup></math> ?",
+    "question": "Quel est le nom de l'ion de formule <math><msup><mtext>Na</mtext><mo>+</mo></msup></math>\u00a0?",
     "right": "L'ion sodium",
     "wrong": [
       "L'ion azoture",
@@ -857,18 +857,18 @@
   },
   {
     "id": "pc-2de-matiere-macro-micro-0079",
-    "question": "Combien y a-t-il d'entités élémentaires dans <math><mn>0,25</mn><mtext> mol</mtext></math> d'une espèce chimique (avec <math><msub><mi>N</mi><mtext>A</mtext></msub><mo>≈</mo><mn>6,02</mn><mo>×</mo><msup><mn>10</mn><mn>23</mn></msup><mtext> mol</mtext><mrow><mo>-</mo><mn>1</mn></mrow></math>) ?",
+    "question": "Combien y a-t-il d'entités élémentaires dans <math><mn>0,25</mn><mtext> mol</mtext></math> d'une espèce chimique (avec <math><msub><mi>N</mi><mtext>A</mtext></msub><mo>≈</mo><mn>6,02</mn><mo>×</mo><msup><mn>10</mn><mn>23</mn></msup><mtext> mol</mtext><mrow><mo>-</mo><mn>1</mn></mrow></math>)\u00a0?",
     "right": "Environ <math><mn>1,51</mn><mo>×</mo><msup><mn>10</mn><mn>23</mn></msup></math> entités",
     "wrong": [
       "Environ <math><mn>2,41</mn><mo>×</mo><msup><mn>10</mn><mn>24</mn></msup></math> entités",
       "Environ <math><mn>0,25</mn></math> entité",
       "Environ <math><mn>6,02</mn><mo>×</mo><msup><mn>10</mn><mn>23</mn></msup></math> entités"
     ],
-    "comment": "N=n×NA : 0,25×6,02×10²³≈1,51×10²³ entités."
+    "comment": "<math><mi>N</mi><mo>=</mo><mi>n</mi><mo>×</mo><msub><mi>N</mi><mi mathvariant=\"normal\">A</mi></msub></math> : <math><mn>0,25</mn><mo>×</mo><mn>6,02</mn><mo>×</mo><msup><mn>10</mn><mn>23</mn></msup><mo>≈</mo><mn>1,51</mn><mo>×</mo><msup><mn>10</mn><mn>23</mn></msup></math> entités."
   },
   {
     "id": "pc-2de-matiere-macro-micro-0080",
-    "question": "Vrai ou faux ? Une mole de molécules d'eau (<math><msub><mtext>H</mtext><mn>2</mn></msub><mtext>O</mtext></math>) et une mole d'atomes de carbone (<math><mtext>C</mtext></math>) contiennent le même nombre d'entités élémentaires (molécules d'eau d'un côté, atomes de carbone de l'autre).",
+    "question": "Vrai ou faux\u00a0? Une mole de molécules d'eau (<math><msub><mtext>H</mtext><mn>2</mn></msub><mtext>O</mtext></math>) et une mole d'atomes de carbone (<math><mtext>C</mtext></math>) contiennent le même nombre d'entités élémentaires (molécules d'eau d'un côté, atomes de carbone de l'autre).",
     "right": "Vrai",
     "wrong": [
       "Faux"
