@@ -39,7 +39,7 @@
     "wrong": [
       "C'est une frontière biologique figée qui ne change jamais au cours du temps",
       "C'est une unité définie uniquement par la couleur et la forme des individus",
-      "C'est un niveau d'organisation cellulaire identique à celui d'un tissu"
+      "C'est un groupe d'individus vivant obligatoirement dans le même milieu"
     ],
     "comment": "La notion d'espèce est un outil construit par l'humain pour décrire une réalité vivante dynamique. Le vivant évolue en permanence, ce qui rend parfois les limites entre espèces graduelles."
   },
@@ -48,9 +48,9 @@
     "question": "Qu'observe-t-on généralement à l'échelle des temps géologiques lors d'une crise biologique\u00a0?",
     "right": "Une extinction massive d'espèces suivie d'une phase de diversification",
     "wrong": [
-      "Une stabilisation complète de la biodiversité sans apparition de nouvelles formes",
-      "La disparition définitive de toute forme de vie sur l'ensemble de la planète",
-      "Un remplacement instantané de toutes les espèces sans extinction préalable"
+      "Une stabilisation durable de la biodiversité sans apparition de nouvelles formes",
+      "Un remplacement progressif des espèces anciennes sans extinction importante",
+      "Une diversification rapide des espèces précédant une diminution du nombre d'individus"
     ],
     "comment": "Une crise biologique se caractérise par une extinction massive touchant de nombreux groupes, suivie d'une diversification des lignées survivantes. La biodiversité actuelle n'est qu'une étape de cette histoire."
   },
@@ -70,8 +70,8 @@
     "question": "Pourquoi dit-on que la biodiversité actuelle ne représente qu'une infime partie des êtres vivants ayant existé\u00a0?",
     "right": "Parce que de nombreuses espèces anciennes se sont éteintes au cours de l'histoire de la Terre",
     "wrong": [
-      "Parce que la majorité des espèces passées se sont transformées en un seul organisme",
-      "Parce que les fossiles ne conservent que les espèces vivant dans les milieux extrêmes",
+      "Parce que la plupart des espèces passées se sont réunies en un petit nombre d'espèces actuelles",
+      "Parce que seuls les êtres vivants de grande taille laissent des traces observables",
       "Parce que le nombre d'espèces a diminué de façon continue depuis l'origine de la vie"
     ],
     "comment": "L'étude des fossiles montre que l'immense majorité des espèces apparues au fil du temps a disparu. La biodiversité actuelle correspond à un instant donné d'une histoire longue et changeante."
@@ -82,8 +82,8 @@
     "right": "À l'échelle des populations d'êtres vivants au fil des générations",
     "wrong": [
       "À l'échelle d'un seul individu durant sa propre croissance",
-      "Uniquement à l'échelle d'un organite à l'intérieur d'une cellule",
-      "Uniquement à l'échelle de la biosphère entière sans lien local"
+      "À l'échelle des cellules d'un organisme au cours de sa vie",
+      "À l'échelle de l'ensemble de la biosphère sans effet local"
     ],
     "comment": "L'évolution des fréquences alléliques et des caractères s'observe à l'échelle des populations au cours des générations. Un individu ne « s'adapte » pas génétiquement au cours de sa vie."
   },
@@ -104,8 +104,8 @@
     "right": "Lorsque l'effectif de la population est faible",
     "wrong": [
       "Lorsque la population compte un effectif très élevé et stable",
-      "Lorsque toutes les ressources du milieu sont illimitées",
-      "Lorsque les mutations génétiques sont totalement absentes"
+      "Lorsque toutes les ressources du milieu sont abondantes et durables",
+      "Lorsque les mutations génétiques sont rares dans la population"
     ],
     "comment": "Quand une population a un faible effectif, les fluctuations aléatoires d'échantillonnage d'une génération à l'autre ont un impact proportionnellement plus fort sur les fréquences alléliques."
   },
@@ -114,9 +114,9 @@
     "question": "Comment agit la sélection naturelle au sein d'une population soumise aux contraintes du milieu\u00a0?",
     "right": "Elle favorise les individus laissant une descendance plus nombreuse dans ces conditions",
     "wrong": [
-      "Elle supprime automatiquement tous les individus présentant une variation rare",
+      "Elle élimine rapidement tous les individus présentant un caractère rare",
       "Elle garantit qu'un caractère avantageux le restera dans tous les milieux possibles",
-      "Elle empêche toute variation génétique d'apparaître entre deux générations"
+      "Elle limite l'apparition de nouvelles variations entre deux générations"
     ],
     "comment": "Sous la pression du milieu et des interactions, certains individus survivent mieux ou se reproduisent davantage, laissant plus de descendants. L'avantage dépend toujours des conditions du milieu."
   },
@@ -126,7 +126,7 @@
     "right": "L'insecticide sélectionne des individus porteurs d'un allèle de résistance déjà présent ou apparu par mutation",
     "wrong": [
       "Le contact avec l'insecticide modifie directement l'ADN des moustiques sensibles pour les protéger",
-      "Les moustiques décident de ne plus se reproduire tant que l'insecticide est présent",
+      "Les moustiques résistants transmettent l'effet de l'insecticide à leur descendance",
       "L'insecticide détruit l'allèle de sensibilité à l'intérieur des cellules somatiques"
     ],
     "comment": "L'insecticide agit comme une pression de sélection : les individus résistants survivent et se reproduisent davantage que les sensibles. Le produit ne crée pas volontairement la mutation protectrice."
@@ -137,8 +137,8 @@
     "right": "La séparation en sous-populations suivie d'évolutions divergentes empêchant la reproduction entre elles",
     "wrong": [
       "Le croisement permanent et homogène de tous les individus sans isolement",
-      "La disparition de toute variabilité génétique dans l'ensemble de la population",
-      "Le simple changement de saison au cours d'une même année"
+      "La diminution de la variabilité génétique dans l'ensemble de la population",
+      "Le changement de comportement saisonnier des individus d'une même population"
     ],
     "comment": "La spéciation repose sur la séparation de sous-populations (par isolement géographique ou divergences génétiques/comportementales) aboutissant à un isolement reproducteur."
   },
@@ -159,8 +159,8 @@
     "right": "La transmission d'un message entre un émetteur et un récepteur pouvant modifier le comportement de ce dernier",
     "wrong": [
       "L'échange obligatoire de matière organique entre deux espèces symbiotiques",
-      "La simple présence d'un signal physique sans qu'aucun organisme ne réagisse",
-      "Un mécanisme réservé aux animaux vivant exclusivement en société"
+      "L'émission d'un signal physique dans le milieu, même sans récepteur",
+      "Un comportement observé uniquement chez les animaux vivant en groupe"
     ],
     "comment": "La communication suppose un émetteur et un récepteur dont le comportement peut être modifié en réponse au message. Elle existe aussi bien chez des organismes solitaires qu'en société."
   },
@@ -180,8 +180,8 @@
     "question": "Comment la sélection sexuelle contribue-t-elle à l'évolution au sein d'une espèce animale\u00a0?",
     "right": "En favorisant la reproduction des individus présentant certains caractères attractifs ou compétitifs",
     "wrong": [
-      "En garantissant que tous les mâles et toutes les femelles aient exactement le même nombre de petits",
-      "En éliminant systématiquement tout dimorphisme sexuel entre mâles et femelles",
+      "En équilibrant le nombre de descendants produits par chaque individu de la population",
+      "En réduisant progressivement les différences morphologiques entre mâles et femelles",
       "En empêchant tout lien entre le choix du partenaire et la sélection naturelle"
     ],
     "comment": "La sélection sexuelle est un aspect de la sélection naturelle lié à la reproduction, souvent via le choix des partenaires (majoritairement les femelles) ou la compétition entre individus."
@@ -191,9 +191,9 @@
     "question": "Comment expliquer qu'un caractère sexuel masculin très voyant, comme la queue du paon, puisse être maintenu par l'évolution\u00a0?",
     "right": "L'avantage reproducteur lié au choix des partenaires compense le coût éventuel face aux prédateurs",
     "wrong": [
-      "Ce caractère rend l'individu totalement invisible aux yeux des prédateurs",
+      "Ce caractère permet aux mâles d'échapper plus facilement à leurs prédateurs",
       "La queue du paon n'a aucun effet sur le succès reproducteur des mâles",
-      "Ce caractère apparaît identiquement chez tous les individus sans variation"
+      "Ce caractère apparaît identiquement chez tous les mâles de la population"
     ],
     "comment": "Un attribut spectaculaire peut représenter un coût (visibilité, énergie), mais favoriser fortement l'accès à la reproduction, ce qui explique son maintien sous l'effet de la sélection sexuelle."
   },
@@ -202,7 +202,7 @@
     "question": "Quel lien peut exister entre des difficultés de réception d'un signal de communication et l'apparition d'une nouvelle espèce\u00a0?",
     "right": "Elles peuvent entraîner à long terme un isolement reproducteur entre populations d'une même espèce",
     "wrong": [
-      "Elles provoquent immédiatement une mutation identique dans tous les gènes des individus",
+      "Elles provoquent directement l'apparition de nouveaux allèles chez les individus",
       "Elles obligent les individus à changer d'écosystème dès la génération suivante",
       "Elles suppriment la sélection naturelle au sein de la population concernée"
     ],
@@ -224,7 +224,7 @@
     "question": "Lors d'une sortie de terrain, quel intérêt présente la mise en œuvre d'un protocole d'échantillonnage statistique pour étudier la biodiversité\u00a0?",
     "right": "Permettre une description rigoureuse et représentative sans devoir observer exhaustivement tout le milieu",
     "wrong": [
-      "Garantir que toutes les espèces rares du globe soient présentes dans chaque prélèvement",
+      "Permettre de recenser toutes les espèces présentes dans un milieu à partir d'un seul relevé",
       "Remplacer l'observation des organismes par une estimation purement théorique sans mesures",
       "Éliminer toute différence de répartition entre les zones étudiées d'un même paysage"
     ],
@@ -236,7 +236,7 @@
     "right": "La diversité des écosystèmes, la diversité des espèces et la diversité génétique au sein des espèces",
     "wrong": [
       "La diversité cellulaire, la diversité tissulaire et la diversité des organes d'un même individu",
-      "La diversité des roches sédimentaires, des sols agricoles et des climats terrestres",
+      "La diversité des milieux, la diversité des régimes alimentaires et la diversité des âges",
       "La diversité des microbes pathogènes, des virus et des cellules du système immunitaire"
     ],
     "comment": "La biodiversité s'appréhende à trois échelles : écosystémique, spécifique (entre espèces) et génétique (variabilité de l'ADN entre individus d'une même espèce). Les niveaux d'organisation d'un individu relèvent d'un autre thème."
@@ -246,9 +246,9 @@
     "question": "Que permet de mettre en évidence la comparaison de séquences d'ADN d'un même gène chez deux espèces apparentées\u00a0?",
     "right": "Les ressemblances et différences nucléotidiques reflétant leur variabilité allélique et leur parenté",
     "wrong": [
-      "La vitesse exacte à laquelle un individu modifie son propre génome au cours de sa vie",
-      "La totalité des réactions métaboliques qui se déroulent dans chaque cellule spécialisée",
-      "La date précise de disparition de toutes les espèces fossiles d'une époque géologique"
+      "La vitesse à laquelle un individu modifie son propre génome au cours de sa vie",
+      "Les fonctions physiologiques assurées par l'ensemble des gènes de ces deux espèces",
+      "L'âge exact auquel ces deux espèces se sont séparées d'un ancêtre commun"
     ],
     "comment": "Comparer des séquences d'ADN permet d'identifier et de quantifier les variations entre individus ou espèces apparentées. Cela ne donne pas directement la datation absolue des extinctions passées."
   },
@@ -290,7 +290,7 @@
     "question": "Comment les pratiques humaines contemporaines influencent-elles l'évolution de la biodiversité actuelle\u00a0?",
     "right": "Elles modifient les milieux et les interactions entre espèces, ce qui peut modifier les pressions de sélection et accélérer les changements de biodiversité.",
     "wrong": [
-      "Elles constituent toujours une interaction bénéfique entre toutes les espèces d'un écosystème.",
+      "Elles favorisent le maintien de toutes les espèces d'un écosystème en limitant la compétition.",
       "Elles empêchent toute modification des fréquences alléliques au sein des populations.",
       "Elles n'agissent que sur la diversité des écosystèmes et jamais sur la diversité des espèces ou des individus."
     ],
@@ -298,10 +298,10 @@
   },
   {
     "id": "svt-2de-biodiv-evol-0028",
-    "question": "Quel rôle joue l'arbre du vivant lorsqu'on y positionne des organismes actuels et fossiles en Seconde\u00a0?",
+    "question": "Quel rôle joue l'arbre du vivant lorsqu'on y positionne des organismes actuels et fossiles\u00a0?",
     "right": "Il permet de situer les êtres vivants dans l'histoire évolutive en montrant leurs liens de parenté",
     "wrong": [
-      "Il classe les organismes uniquement selon leur ordre d'apparition en laboratoire",
+      "Il classe les organismes uniquement selon leur ordre d'apparition dans les archives fossiles",
       "Il indique la taille exacte de chaque espèce à l'échelle microscopique",
       "Il sépare définitivement les fossiles de toute parenté avec les espèces actuelles"
     ],
@@ -313,8 +313,8 @@
     "right": "Elle crée une nouvelle variation qui pourra ensuite être transmise et voir sa fréquence évoluer",
     "wrong": [
       "Elle modifie immédiatement la fréquence de tous les allèles de la population en une génération",
-      "Elle rend automatiquement l'individu porteur incapable de se reproduire avec son espèce",
-      "Elle fait disparaître tous les autres allèles du même gène dès son apparition"
+      "Elle empêche l'individu qui la porte de se reproduire avec les autres membres de son espèce",
+      "Elle fait disparaître les autres allèles du même gène dès qu'elle est transmise"
     ],
     "comment": "Une mutation introduit une nouveauté génétique chez un individu ; son devenir dans la population dépend ensuite du hasard (dérive) et/ou de la sélection naturelle au fil des générations."
   },
@@ -345,9 +345,9 @@
     "question": "En quoi l'étude de l'évolution illustre-t-elle ce qu'est une théorie scientifique en Seconde\u00a0?",
     "right": "Elle repose sur des faits observables, des modèles et des tests confrontés aux données du vivant",
     "wrong": [
-      "Elle correspond à une opinion personnelle qui ne peut être mise à l'épreuve des faits",
-      "Elle repose sur une vérité définitive qui n'évolue jamais malgré de nouvelles découvertes",
-      "Elle se limite à des spéculations sans lien avec les observations de terrain ou de laboratoire"
+      "Elle correspond à une interprétation construite à partir d'observations sans vérification expérimentale",
+      "Elle repose sur un modèle explicatif définitif qui ne change pas au fil des découvertes",
+      "Elle se limite à des hypothèses générales sur l'histoire des êtres vivants"
     ],
     "comment": "Une théorie scientifique s'appuie sur des observations, des expériences ou modélisations rigoureuses et reste réfutable et enrichie par de nouvelles données. Elle ne relève ni du dogme ni de la simple opinion."
   },
@@ -379,8 +379,8 @@
     "right": "Non, elle s'observe aussi chez des organismes à vie solitaire",
     "wrong": [
       "Oui, seuls les animaux vivant en société émettent et reçoivent des messages",
-      "Oui, la vie solitaire exclut toute interaction ou communication entre individus",
-      "Non, mais uniquement lors de la migration saisonnière des oiseaux"
+      "Oui, les animaux solitaires n'interagissent pas entre eux en dehors de la reproduction",
+      "Non, mais uniquement lors des déplacements groupés ou des migrations"
     ],
     "comment": "La communication interindividuelle concerne aussi bien des animaux menant une vie solitaire que des espèces vivant en société (par exemple pour se retrouver ou se reproduire)."
   },
@@ -400,9 +400,9 @@
     "question": "Comment interpréter la présence de cornes développées chez certains mâles de bovidés ou de scarabées\u00a0?",
     "right": "Comme un caractère lié à la reproduction pouvant être favorisé par la sélection sexuelle",
     "wrong": [
-      "Comme un organe destiné uniquement à la digestion de la matière organique",
-      "Comme une preuve que les femelles sont dépourvues de tout matériel génétique",
-      "Comme un défaut de développement sans aucun lien avec le succès reproducteur"
+      "Comme un caractère lié uniquement à la recherche et à la capture de nourriture",
+      "Comme un caractère présent chez tous les individus adultes de l'espèce",
+      "Comme une variation sans lien avec la survie ni le succès reproducteur"
     ],
     "comment": "Les cornes chez les bovidés ou les scarabées illustrent des attributs liés à la reproduction (compétition ou attraction) étudiés dans le cadre de la sélection sexuelle."
   },
@@ -412,8 +412,8 @@
     "right": "Différencier le succès reproducteur des individus selon le choix des partenaires ou la compétition sexuelle",
     "wrong": [
       "Assurer que tous les individus d'une population se reproduisent avec la même fréquence",
-      "Empêcher toute transmission d'allèles d'une génération à la génération suivante",
-      "Supprimer le rôle des comportements dans l'accès à la reproduction"
+      "Limiter la transmission des allèles défavorables d'une génération à la suivante",
+      "Réduire l'importance des comportements dans le choix du partenaire"
     ],
     "comment": "La sélection sexuelle agit à travers la reproduction (souvent par le choix exercé majoritairement par les femelles ou la compétition), modifiant la fréquence des caractères avantageux à ce niveau."
   },

@@ -4,9 +4,9 @@
     "question": "Qu'est-ce qui caractérise un agent pathogène vis-à-vis de son hôte\u00a0?",
     "right": "Il vit aux dépens de son hôte en lui portant préjudice, provoquant des symptômes.",
     "wrong": [
-      "Il s'installe sur l'hôte en lui apportant uniquement des bénéfices digestifs et immunitaires.",
-      "Il ne peut se multiplier que dans l'eau ou l'air sans jamais pénétrer dans un organisme.",
-      "Il est exclusivement constitué de cellules eucaryotes incapables de se propager entre individus."
+      "Il cohabite avec l'hôte en tirant profit de ses ressources sans lui causer de trouble ni de symptôme.",
+      "Il se développe dans le milieu extérieur et agit à distance sur l'hôte sans pénétrer dans son organisme.",
+      "Il désigne tout microorganisme présent sur ou dans l'organisme, y compris ceux du microbiote."
     ],
     "comment": "Un agent pathogène (virus, certaines bactéries ou certains eucaryotes) vit aux dépens d'un hôte et lui nuit. Les microorganismes bénéfiques relèvent au contraire d'une relation symbiotique."
   },
@@ -15,9 +15,9 @@
     "question": "Quel rôle joue un vecteur biologique dans la transmission d'une maladie vectorielle comme le paludisme\u00a0?",
     "right": "Il est un agent transmetteur indispensable qui assure la maturation et/ou la multiplication du pathogène.",
     "wrong": [
-      "Il constitue uniquement le milieu ambiant inerte permettant au pathogène de survivre dans l'air ou l'eau.",
-      "Il détruit systématiquement le pathogène lors de la piqûre tout en transmettant ses toxines à l'hôte.",
-      "Il représente l'unique réservoir naturel du pathogène sans jamais intervenir dans son changement d'hôte."
+      "Il constitue un simple support passif permettant au pathogène de survivre dans le milieu ambiant.",
+      "Il transporte passivement le pathogène d'un individu à l'autre sans que celui-ci ne s'y multiplie.",
+      "Il joue le rôle d'hôte définitif qui développe les symptômes graves de la maladie à la place de l'humain."
     ],
     "comment": "Un vecteur biologique (souvent un insecte) est nécessaire à la propagation du pathogène et participe à sa maturation et/ou à sa multiplication. Il ne faut pas le confondre avec un simple réservoir ou un milieu ambiant."
   },
@@ -26,9 +26,9 @@
     "question": "Qu'appelle-t-on un porteur sain dans le cadre de la propagation d'un agent pathogène\u00a0?",
     "right": "Un individu hébergeant le pathogène et pouvant le transmettre sans présenter de symptômes.",
     "wrong": [
-      "Un individu totalement dépourvu de microorganismes sur et dans son organisme.",
-      "Un individu immunisé qui élimine immédiatement le pathogène sans jamais le propager.",
-      "Un animal vecteur qui transporte le pathogène sans qu'il y ait de multiplication ni de maturation."
+      "Un individu exposé au pathogène mais chez qui le microorganisme n'a pas réussi à pénétrer.",
+      "Un individu guéri qui ne porte plus le pathogène mais reste protégé par ses anticorps.",
+      "Un vecteur biologique qui héberge le pathogène sans développer la maladie avant de le transmettre."
     ],
     "comment": "Un réservoir de pathogènes (humain ou animal) peut être malade ou non : un porteur sain abrite le pathogène sans symptôme apparent tout en participant potentiellement à sa diffusion."
   },
@@ -37,9 +37,9 @@
     "question": "Comment la propagation d'un agent pathogène s'effectue-t-elle par changement d'hôte\u00a0?",
     "right": "Par contact entre hôtes, par le milieu ambiant (air, eau) ou par l'intermédiaire d'un vecteur biologique.",
     "wrong": [
-      "Uniquement par contact sexuel direct, aucun pathogène ne pouvant emprunter l'air, l'eau ou un vecteur.",
-      "Uniquement par mutation spontanée des cellules de l'hôte sans transfert d'un organisme à un autre.",
-      "Exclusivement par transmission héréditaire dans les gamètes avant même la fécondation."
+      "Par contact direct entre deux individus infectés, les pathogènes ne survivant pas dans l'air ou l'eau.",
+      "Par transformation spontanée des bactéries du microbiote sous l'effet de la fièvre de l'hôte.",
+      "Par transmission héréditaire via les cellules reproductrices lors de la fécondation."
     ],
     "comment": "Le changement d'hôte exige soit un contact entre hôtes, soit un passage par le milieu ambiant (air, eau), soit un vecteur biologique. Connaître ces modalités permet d'adapter les mesures de prévention."
   },
@@ -48,9 +48,9 @@
     "question": "Quel lien existe entre le changement climatique et la répartition de certaines maladies infectieuses\u00a0?",
     "right": "Il peut étendre la transmission de certains pathogènes au-delà de leurs zones historiques.",
     "wrong": [
-      "Il supprime durablement les vecteurs biologiques en rendant les milieux tempérés impropres à leur survie.",
-      "Il transforme automatiquement toute bactérie du microbiote intestinal en agent pathogène viral.",
-      "Il rend les campagnes de vaccination et d'hygiène inefficaces contre les maladies vectorielles."
+      "Il limite la propagation des maladies vectorielles en accélérant la disparition des insectes piqueurs.",
+      "Il augmente directement le taux de mutation des virus, les rendant résistants aux traitements antibiotiques.",
+      "Il favorise la transmission directe entre humains de maladies jusqu'alors strictement vectorielles."
     ],
     "comment": "L'évolution des conditions climatiques peut modifier l'aire de répartition d'espèces, notamment des vecteurs, et étendre la transmission de certains pathogènes en dehors de leurs zones historiques."
   },
@@ -59,9 +59,9 @@
     "question": "Quelle mesure de prévention est particulièrement adaptée pour limiter la transmission directe du VIH\u00a0?",
     "right": "L'utilisation du préservatif lors des rapports sexuels.",
     "wrong": [
-      "La prise systématique d'antibiotiques après chaque contact avec le milieu ambiant.",
-      "La lutte anti-vectorielle ciblant les moustiques piqueurs dans l'habitat.",
-      "Le seul lavage des mains à l'eau et au savon avant les repas."
+      "La prise préventive d'antibiotiques après un rapport à risque.",
+      "La vaccination obligatoire dès l'enfance contre le virus du SIDA.",
+      "L'application régulière de gel hydro-alcoolique et le lavage des mains."
     ],
     "comment": "Le VIH est un virus à transmission directe ; le préservatif constitue un moyen de protection efficace contre sa transmission. Les antibiotiques agissent sur des bactéries, et le VIH n'est pas transmis par un moustique vecteur."
   },
@@ -70,9 +70,9 @@
     "question": "Pourquoi les virus sont-ils fréquemment associés à l'apparition rapide d'épidémies\u00a0?",
     "right": "Parce que leur propagation d'un hôte à l'autre peut être très rapide au sein d'une population.",
     "wrong": [
-      "Parce qu'ils ne nécessitent jamais de changement d'hôte pour se diffuser dans une population.",
-      "Parce qu'ils sont des cellules eucaryotes qui se divisent plus vite que les bactéries dans l'air.",
-      "Parce qu'ils n'entraînent jamais de symptômes chez les hôtes infectés."
+      "Parce qu'ils se multiplient activement dans l'air et l'eau avant même d'infecter un hôte.",
+      "Parce que les traitements antibiotiques favorisent leur multiplication rapide chez les personnes malades.",
+      "Parce que leur transmission repose sur des insectes vecteurs capables de parcourir de longues distances."
     ],
     "comment": "La propagation d'un pathogène peut être plus ou moins rapide et provoquer une épidémie, principalement avec des virus. Les gestes de protection, l'hygiène et la vaccination aident à la limiter."
   },
@@ -81,9 +81,9 @@
     "question": "En quoi consiste le microbiote humain\u00a0?",
     "right": "À l'ensemble des microorganismes qui vivent sur et dans le corps humain.",
     "wrong": [
-      "À l'ensemble des cellules immunitaires circulant dans le sang et la lymphe de l'individu.",
-      "Uniquement aux bactéries pathogènes responsables d'infections nosocomiales à l'hôpital.",
-      "À l'ensemble des molécules d'ADN produites par les cellules épithéliales de l'intestin."
+      "À l'ensemble des cellules épithéliales qui tapissent la paroi de l'intestin et de la peau.",
+      "Aux bactéries bénéfiques présentes dans l'intestin, à l'exclusion des autres microorganismes.",
+      "Aux microorganismes pathogènes qui colonisent temporairement l'organisme lors d'une infection."
     ],
     "comment": "Le microbiote humain regroupe l'ensemble des microorganismes (notamment des bactéries) hébergés sur et dans notre corps, en interaction avec l'hôte."
   },
@@ -92,9 +92,9 @@
     "question": "Quelles sont deux fonctions essentielles assurées par le microbiote intestinal chez l'être humain\u00a0?",
     "right": "Il joue un rôle indispensable dans la digestion et dans l'immunité.",
     "wrong": [
-      "Il assure la photosynthèse et la production de dioxygène dans le tube digestif.",
-      "Il sécrète les hormones sexuelles hypophysaires et régule le cycle ovarien.",
-      "Il remplace totalement le système nerveux central dans la coordination des mouvements."
+      "Il assure la synthèse des enzymes digestives humaines et l'absorption directe du dioxygène.",
+      "Il produit les anticorps spécifiques et détruit l'ensemble des cellules infectées par des virus.",
+      "Il assure le transport des nutriments dans le sang et la régulation de la glycémie."
     ],
     "comment": "Le microbiote intestinal participe de façon indispensable à la digestion et à l'immunité de l'hôte, contribuant au maintien de la santé."
   },
@@ -103,9 +103,9 @@
     "question": "À quel moment débute la mise en place du microbiote humain\u00a0?",
     "right": "Dès la naissance, puis il évolue au cours de la vie sous l'effet de divers facteurs.",
     "wrong": [
-      "Uniquement à l'âge adulte, après l'arrêt de la croissance osseuse.",
-      "Seulement lors de la première prise d'antibiotiques au cours de l'enfance.",
-      "À la puberté, sous l'action exclusive des hormones sexuelles."
+      "À la fin de l'adolescence, une fois que le système immunitaire a achevé sa maturation.",
+      "Lors de la diversification alimentaire, lorsque l'enfant commence à consommer des aliments solides.",
+      "Dès la vie fœtale dans l'utérus, puis sa composition reste stable tout au long de la vie."
     ],
     "comment": "Le microbiote se met en place dès la naissance (avec notamment le rôle du microbiote maternel) et évolue ensuite selon des facteurs comme l'alimentation ou les antibiotiques."
   },
@@ -114,9 +114,9 @@
     "question": "Comment l'alimentation, notamment la présence de fibres, agit-elle sur le microbiote\u00a0?",
     "right": "Elle fait évoluer la composition et la diversité du microbiote au fil du temps.",
     "wrong": [
-      "Elle rend le microbiote strictement identique d'un individu à l'autre dès l'adolescence.",
-      "Elle stérilise durablement le tube digestif en éliminant toutes les bactéries commensales.",
-      "Elle empêche toute compétition entre microorganismes au sein de l'intestin."
+      "Elle uniformise progressivement le microbiote des membres d'une même famille jusqu'à le rendre identique.",
+      "Elle favorise le développement d'une seule espèce bactérienne dominante au détriment des autres.",
+      "Elle modifie uniquement la quantité de bactéries présentes sans changer la diversité des espèces."
     ],
     "comment": "Les habitudes alimentaires, comme la consommation de fibres, influencent l'évolution de la composition du microbiote, qui présente une unicité et une diversité propres à chaque individu."
   },
@@ -125,9 +125,9 @@
     "question": "Quel est l'effet possible d'un traitement antibiotique sur le microbiote humain\u00a0?",
     "right": "Il modifie la composition et la diversité du microbiote en agissant sur des bactéries.",
     "wrong": [
-      "Il cible uniquement les virus responsables des infections respiratoires sans toucher aux bactéries.",
-      "Il augmente systématiquement la diversité bactérienne de l'intestin dès la première prise.",
-      "Il transforme définitivement les cellules humaines en microorganismes symbiotiques."
+      "Il élimine aussi bien les virus que les bactéries pathogènes tout en préservant le microbiote.",
+      "Il stimule la multiplication des bactéries bénéfiques du microbiote pour renforcer l'immunité.",
+      "Il élimine la totalité des bactéries du tube digestif, empêchant toute recolonisation ultérieure."
     ],
     "comment": "Les traitements antibiotiques font évoluer le microbiote en perturbant certaines populations bactériennes, ce qui peut altérer l'équilibre de la communauté microbienne."
   },
@@ -136,9 +136,9 @@
     "question": "Dans quelle situation un microorganisme habituellement bénin du microbiote peut-il devenir pathogène\u00a0?",
     "right": "Notamment lorsque le système immunitaire de l'hôte est affaibli.",
     "wrong": [
-      "Uniquement lorsque l'hôte consomme des fibres alimentaires en quantité modérée.",
-      "Dès que la diversité du microbiote est élevée et équilibrée.",
-      "Lorsqu'il quitte l'organisme pour vivre uniquement dans l'eau douce."
+      "Lorsque l'alimentation devient trop pauvre en sucres rapides, poussant les bactéries à attaquer les cellules.",
+      "Lorsqu'un traitement antibiotique stimule la multiplication de toutes les espèces bénéfiques.",
+      "Lorsqu'il se transforme spontanément en virus sous l'effet d'une hausse de la température corporelle."
     ],
     "comment": "Certains microorganismes normalement bénins du microbiote peuvent devenir pathogènes pour l'organisme, en particulier en cas d'affaiblissement du système immunitaire."
   },
@@ -147,9 +147,9 @@
     "question": "Que peut-on dire de la composition et de la diversité du microbiote chez un individu en bonne santé\u00a0?",
     "right": "La diversité et la composition du microbiote constituent des indicateurs de santé.",
     "wrong": [
-      "Tous les humains possèdent exactement la même composition microbienne à l'identique.",
-      "Un microbiote totalement dépourvu de diversité est le signe d'une immunité renforcée.",
-      "La composition du microbiote n'a aucun lien avec l'état de santé de l'hôte."
+      "Tous les individus en bonne santé présentent exactement la même composition bactérienne intestinale.",
+      "Un microbiote composé d'une seule espèce bactérienne dominante garantit une meilleure protection.",
+      "La composition du microbiote reste figée dès l'enfance et ne reflète pas l'état de santé actuel."
     ],
     "comment": "Chaque individu a un microbiote unique et diversifié ; sa composition et sa diversité sont des indicateurs de santé, et des corrélations sont établies avec certaines pathologies."
   },
@@ -158,9 +158,9 @@
     "question": "Qu'observe-t-on généralement sur un frottis sanguin d'un individu atteint de paludisme\u00a0?",
     "right": "Des globules rouges parasités par Plasmodium, l'agent eucaryote responsable du paludisme.",
     "wrong": [
-      "Des globules blancs parasités par une bactérie du microbiote intestinal.",
-      "Des globules rouges contenant des virus responsables d'infections respiratoires.",
-      "Des larves microscopiques d'anophèle (le moustique vecteur) circulant entre les cellules du sang."
+      "Des globules blancs infectés par une bactérie pathogène transmise par l'eau.",
+      "Des globules rouges infectés par le virus responsable de la fièvre paludéenne.",
+      "Des bactéries en forme de bâtonnet qui se divisent librement dans le plasma entre les globules rouges."
     ],
     "comment": "Le paludisme est causé par un parasite eucaryote du genre Plasmodium. Sur un frottis sanguin, on peut notamment observer des formes du parasite à l'intérieur des globules rouges."
   },
@@ -169,9 +169,9 @@
     "question": "Quelle est la bonne attitude concernant l'hygiène des mains (lavage ou gel hydro-alcoolique)\u00a0?",
     "right": "Adapter la fréquence et l'usage des lavages ou du gel hydro-alcoolique selon les situations et la pertinence.",
     "wrong": [
-      "Appliquer du gel hydro-alcoolique toutes les cinq minutes en continu, quelles que soient les activités.",
-      "Ne jamais se laver les mains ni utiliser de gel, même après un contact à risque.",
-      "Remplacer systématiquement toute vaccination par un lavage de mains occasionnel."
+      "Utiliser systématiquement du gel hydro-alcoolique après chaque contact afin d'éliminer tout microbiote cutané.",
+      "Privilégier exclusivement le gel hydro-alcoolique, car le lavage à l'eau et au savon est inefficace.",
+      "Se laver les mains uniquement lorsque celles-ci présentent des salissures visibles à l'œil nu."
     ],
     "comment": "La capacité attendue en Seconde est d'évaluer les précautions hygiéniques nécessaires au plus juste, en raisonnant sur la fréquence et la pertinence du lavage des mains et du gel hydro-alcoolique."
   },
@@ -180,9 +180,9 @@
     "question": "Un élève mesure <math><mn>3,2</mn><mo>×</mo><msup><mn>10</mn><mn>13</mn></msup></math> cellules humaines et <math><mn>3,8</mn><mo>×</mo><msup><mn>10</mn><mn>13</mn></msup></math> bactéries chez un individu. Quelle proportion représente le nombre de bactéries par rapport au nombre de cellules humaines\u00a0?",
     "right": "Environ <math><mn>1,2</mn></math> (soit environ <math><mn>120</mn><mo>%</mo></math>, un ordre de grandeur proche de 1).",
     "wrong": [
-      "Environ <math><mn>0,01</mn></math> (soit environ <math><mn>1</mn><mo>%</mo></math> du nombre de cellules humaines).",
-      "Environ <math><mn>1</mn><mo>×</mo><msup><mn>10</mn><mn>6</mn></msup></math> fois plus de bactéries que de cellules humaines.",
-      "Exactement <math><mn>0,5</mn></math>, car il y a toujours deux fois moins de bactéries que de cellules."
+      "Environ <math><mn>0,84</mn></math> (soit environ <math><mn>84</mn><mo>%</mo></math>, car il y a moins de bactéries que de cellules humaines).",
+      "Environ <math><mn>0,6</mn></math> (soit environ <math><mn>60</mn><mo>%</mo></math> du nombre de cellules humaines).",
+      "Environ <math><mn>0,12</mn></math> (soit environ <math><mn>12</mn><mo>%</mo></math> du nombre de cellules humaines)."
     ],
     "comment": "Le rapport <math><mfrac><mrow><mn>3,8</mn><mo>×</mo><msup><mn>10</mn><mn>13</mn></msup></mrow><mrow><mn>3,2</mn><mo>×</mo><msup><mn>10</mn><mn>13</mn></msup></mrow></mfrac><mo>≈</mo><mn>1,19</mn></math> montre que le nombre de microbes est du même ordre de grandeur que le nombre de cellules humaines."
   },
@@ -191,9 +191,9 @@
     "question": "Comment qualifier la relation entre l'hôte et les microorganismes bénéfiques de son microbiote\u00a0?",
     "right": "C'est une relation de type symbiotique où les microorganismes remplissent des fonctions favorables à la santé.",
     "wrong": [
-      "C'est une relation purement parasitaire où le microbiote nuit en permanence à l'hôte sain.",
-      "C'est une absence totale d'interaction, l'hôte et le microbiote ignorant mutuellement leur présence.",
-      "C'est une relation de prédation où les cellules humaines dévorent le microbiote sans échange."
+      "C'est une relation parasitaire contrôlée où le microbiote prélève des nutriments au détriment de l'hôte.",
+      "C'est une simple cohabitation neutre où les microorganismes occupent l'espace sans effet sur l'hôte.",
+      "C'est une compétition permanente où le système immunitaire cherche à éliminer la totalité du microbiote."
     ],
     "comment": "On distingue les relations pathogènes (nuisibles pour l'hôte) des relations bénéfiques de type symbiotique : les micro-organismes du microbiote trouvent un milieu de vie favorable chez l'hôte et contribuent en retour au bon fonctionnement et à la santé de l'organisme (aide à la digestion, protection contre les pathogènes, stimulation de l'immunité)."
   },
@@ -202,9 +202,9 @@
     "question": "Quel intérêt présentent les recherches actuelles sur la modulation du microbiote\u00a0?",
     "right": "Elles ouvrent des pistes de traitement dans certains cas de maladies.",
     "wrong": [
-      "Elles permettent de supprimer définitivement toutes les maladies virales et vectorielles.",
-      "Elles prouvent que l'environnement et l'alimentation n'ont plus d'effet sur la santé humaine.",
-      "Elles remplacent l'étude de l'épidémiologie et des comportements individuels."
+      "Elles permettent de remplacer les vaccins et les antibiotiques dans le traitement des infections aiguës.",
+      "Elles démontrent que toute modification du microbiote est la cause directe des maladies chroniques.",
+      "Elles permettent de standardiser le microbiote humain afin que tous les patients aient la même flore."
     ],
     "comment": "Les travaux établissant des corrélations entre composition du microbiote et pathologies ouvrent des pistes thérapeutiques ciblées dans certains cas, tout en nécessitant une analyse critique des preuves scientifiques."
   },
@@ -213,9 +213,9 @@
     "question": "Dans un écosystème où coexistent plusieurs espèces de microorganismes du microbiote, quel phénomène contribue à réguler leurs populations\u00a0?",
     "right": "La compétition entre microbes.",
     "wrong": [
-      "La photosynthèse réalisée par les bactéries intestinales à l'obscurité.",
-      "La disparition systématique de toute diversité microbienne dès l'enfance.",
-      "L'absence de toute interaction entre les différents microorganismes présents."
+      "La sécrétion d'antibiotiques par les cellules intestinales.",
+      "La destruction directe par les globules rouges.",
+      "La transformation des bactéries en virus inactifs."
     ],
     "comment": "La compétition entre microbes fait partie des notions clés de l'équilibre du microbiote : les microorganismes interagissent entre eux et avec l'hôte au sein de leur milieu."
   },
@@ -224,9 +224,9 @@
     "question": "Qu'est-ce qu'un réservoir de pathogènes dans le cadre de la propagation d'une maladie infectieuse\u00a0?",
     "right": "Un être humain ou un animal (malade ou non) qui héberge l'agent pathogène et à partir duquel il peut se propager.",
     "wrong": [
-      "Uniquement une réserve d'eau stagnante artificielle construite pour l'irrigation des cultures agricoles.",
-      "L'ensemble des globules blancs d'un individu sain qui détruisent systématiquement les virus dès leur entrée.",
-      "Un médicament antiviral stocké dans les hôpitaux pour bloquer la multiplication des bactéries pathogènes."
+      "Un milieu ambiant inerte, comme l'eau ou l'air, dans lequel le pathogène accomplit l'ensemble de son cycle.",
+      "Un insecte vecteur indispensable qui assure la maturation du pathogène lors de son passage entre deux hôtes.",
+      "Un individu guéri et immunisé qui ne porte plus le pathogène mais conserve des anticorps dans son sang."
     ],
     "comment": "Le réservoir de pathogènes peut être humain ou animal, que l'individu présente des symptômes ou soit porteur sain."
   },
@@ -236,8 +236,8 @@
     "right": "Par la piqûre d'un insecte vecteur biologique indispensable à la maturation et à la multiplication du pathogène.",
     "wrong": [
       "Par simple inhalation de gouttelettes d'air expirées lors d'une discussion avec une personne malade.",
-      "Par consommation d'aliments riches en fibres favorisant la prolifération de bactéries intestinales.",
-      "Par contact cutané direct avec la sueur d'un individu ayant reçu un traitement antibiotique récent."
+      "Par consommation d'eau stagnante contenant directement les formes adultes du parasite sans intervention d'un insecte.",
+      "Par contact direct entre individus, notamment par voie sanguine ou lors de rapports sexuels non protégés."
     ],
     "comment": "Le paludisme est un exemple de maladie à transmission vectorielle, par opposition au VIH qui est à transmission directe."
   },
@@ -246,9 +246,9 @@
     "question": "Quelle différence distingue une épidémie d'une endémie\u00a0?",
     "right": "Une épidémie correspond à une augmentation rapide du nombre de cas dans une région, alors qu'une endémie désigne une présence habituelle et durable de la maladie dans une zone.",
     "wrong": [
-      "Une épidémie touche uniquement les animaux vecteurs, tandis qu'une endémie affecte exclusivement les plantes cultivées.",
-      "Une épidémie est toujours due à une bactérie du microbiote, alors qu'une endémie est toujours causée par un virus.",
-      "Une épidémie correspond à l'éradication définitive d'un pathogène, tandis qu'une endémie désigne sa première apparition."
+      "Une épidémie désigne une maladie présente en permanence dans une région, tandis qu'une endémie correspond à une propagation brutale.",
+      "Une épidémie correspond à une maladie à transmission directe, alors qu'une endémie désigne uniquement une maladie vectorielle.",
+      "Une épidémie se limite à quelques cas isolés non contagieux, alors qu'une endémie touche simultanément tous les continents."
     ],
     "comment": "La distinction entre épidémie et endémie permet d'analyser les données épidémiologiques (répartition et prévalence) d'une maladie infectieuse en santé publique."
   },
@@ -257,9 +257,9 @@
     "question": "Qu'est-ce que la prophylaxie face aux maladies infectieuses\u00a0?",
     "right": "L'ensemble des mesures individuelles et collectives visant à prévenir l'apparition ou la propagation d'une maladie.",
     "wrong": [
-      "La phase finale du cycle évolutif d'un virus lorsqu'il quitte l'organisme de son hôte par le milieu ambiant.",
-      "La destruction totale de l'ensemble des microorganismes symbiotiques présents sur la peau et dans l'intestin.",
-      "L'observation microscopique d'un frottis sanguin permettant d'identifier la forme d'un insecte vecteur."
+      "L'ensemble des traitements médicaux curatifs administrés après l'apparition des symptômes pour éliminer un pathogène.",
+      "La réaction naturelle de défense du système immunitaire permettant de neutraliser un agent infectieux dès son entrée.",
+      "L'étude statistique de la répartition et de la fréquence des maladies infectieuses au sein d'une population."
     ],
     "comment": "La prophylaxie regroupe les moyens de prévention (gestes de protection, hygiène, lutte contre les vecteurs, vaccination) fondés sur la connaissance des modes de transmission."
   },
@@ -268,9 +268,9 @@
     "question": "Pourquoi l'observation de l'appareil buccal de certains insectes (comme le moustique) est-elle utile pour comprendre les maladies vectorielles\u00a0?",
     "right": "Elle montre une structure piqueuse-suceuse adaptée au prélèvement de sang, permettant le passage du pathogène entre l'insecte et l'hôte.",
     "wrong": [
-      "Elle révèle que l'insecte dépose uniquement ses œufs dans les globules rouges afin d'y réaliser la photosynthèse.",
-      "Elle prouve que l'insecte détruit mécaniquement tous les virus présents dans le sang avant chaque piqûre.",
-      "Elle montre que ces insectes se nourrissent exclusivement de feuilles mortes sans jamais contacter d'animal."
+      "Elle montre que l'insecte dépose ses œufs directement sous la peau de l'hôte, où ils se transforment en agents pathogènes.",
+      "Elle indique que le pathogène reste fixé à l'extérieur de l'appareil buccal sans jamais pénétrer dans l'organisme de l'insecte.",
+      "Elle montre une structure broyeuse permettant à l'insecte d'ingérer les cellules mortes de l'épiderme sans atteindre les vaisseaux sanguins."
     ],
     "comment": "L'appareil buccal de la femelle moustique (le rostre) est formé de stylets très fins capables de percer la peau et d'atteindre un capillaire sanguin. Lorsqu'elle prélève du sang, elle injecte d'abord un peu de salive anticoagulante : c'est par ce biais que les agents pathogènes présents dans ses glandes salivaires sont transmis à l'hôte."
   },
@@ -280,8 +280,8 @@
     "right": "Le paludisme, la dengue, le chikungunya et la maladie de Lyme.",
     "wrong": [
       "Le paludisme, le VIH, la grippe saisonnière et la tuberculose pulmonaire.",
-      "La dengue, le SIDA, l'intolérance au lactose et l'angine virale.",
-      "Le chikungunya, le paludisme, la myopie et le diabète de type 1."
+      "La dengue, la rougeole, la varicelle et la gastro-entérite virale.",
+      "Le chikungunya, le paludisme, le tétanos et l'hépatite B."
     ],
     "comment": "Une maladie vectorielle nécessite un organisme intermédiaire (le vecteur) pour passer d'un hôte à un autre : le paludisme (transmis par le moustique anophèle), la dengue et le chikungunya (transmis par le moustique tigre Aedes) ou encore la maladie de Lyme (transmise par un acarien, la tique). À l'inverse, le VIH ou la grippe se transmettent directement d'un humain à un autre sans vecteur."
   },
@@ -290,9 +290,9 @@
     "question": "Sur quoi repose la mise en place de mesures de lutte collective efficaces contre une maladie vectorielle\u00a0?",
     "right": "Sur la connaissance du cycle évolutif du pathogène, de son réservoir et de son vecteur biologique.",
     "wrong": [
-      "Sur la prescription systématique d'antibiotiques à l'ensemble de la population saine chaque hiver.",
-      "Sur l'élimination complète de toutes les bactéries du microbiote intestinal chez les nourrissons.",
-      "Sur l'isolement strict des personnes ayant déjà reçu une vaccination préventive complète."
+      "Sur l'administration préventive d'antibiotiques à large spectre aux personnes résidant dans les zones humides.",
+      "Sur l'éradication totale de l'ensemble des espèces d'insectes présents dans les écosystèmes concernés.",
+      "Sur le confinement prolongé des personnes malades afin d'empêcher toute transmission directe par voie aérienne."
     ],
     "comment": "Comprendre comment le pathogène change d'hôte et se multiplie dans son vecteur permet de cibler les actions collectives (moustiquaires, gestion des eaux stagnantes, etc.)."
   },
@@ -301,9 +301,9 @@
     "question": "Quelles sont les trois grandes catégories d'agents pathogènes capables de provoquer une maladie infectieuse chez un hôte\u00a0?",
     "right": "Les virus, certaines bactéries et certains eucaryotes.",
     "wrong": [
-      "Les virus, les insectes vecteurs et les anticorps de l'hôte.",
-      "Les globules blancs, les plaquettes sanguines et les cellules du microbiote.",
-      "Les virus, les protéines prions et uniquement les bactéries symbiotiques."
+      "Les virus, les bactéries et les insectes vecteurs.",
+      "Les virus et les bactéries, les organismes eucaryotes ne pouvant pas être pathogènes.",
+      "Les virus, certaines bactéries et les globules rouges infectés."
     ],
     "comment": "Les agents pathogènes regroupent trois grands types d'entités : des virus (comme le VIH ou celui de la grippe), certaines bactéries (comme celle de la tuberculose ou de la maladie de Lyme) et certains eucaryotes (comme Plasmodium, l'agent du paludisme), qui vivent tous aux dépens d'un hôte."
   },
@@ -312,9 +312,9 @@
     "question": "En quoi consiste le cycle évolutif d'un agent pathogène responsable d'une maladie vectorielle\u00a0?",
     "right": "En la succession des étapes de son développement, de sa maturation et de sa multiplication entre l'hôte et le vecteur.",
     "wrong": [
-      "En la transformation progressive d'un virus en cellule humaine spécialisée au cours de la puberté.",
-      "En l'évolution aléatoire des fréquences alléliques d'une population sous l'effet de la dérive génétique.",
-      "En l'altération physique et chimique des roches sous l'action de l'eau de ruissellement."
+      "En l'évolution génétique du pathogène lui permettant de passer d'une espèce bactérienne à une espèce virale.",
+      "En la succession des symptômes observés chez l'être humain entre la contamination et la guérison.",
+      "En la multiplication autonome du pathogène dans les eaux stagnantes avant sa rencontre avec un vecteur."
     ],
     "comment": "Le cycle évolutif d'un pathogène vectoriel implique au moins deux organismes (hôte vertébré et vecteur biologique) indispensables à son maintien et sa transmission."
   },
@@ -323,9 +323,9 @@
     "question": "Quel est le rôle du microbiote maternel lors de la naissance d'un enfant\u00a0?",
     "right": "Il contribue à la mise en place initiale du microbiote du nouveau-né et à la construction de la symbiose hôte-microbiote.",
     "wrong": [
-      "Il empêche définitivement toute bactérie extérieure de coloniser la peau et l'intestin de l'enfant.",
-      "Il transmet automatiquement l'ensemble des maladies vectorielles présentes dans l'environnement.",
-      "Il remplace l'information génétique contenue dans l'ADN des cellules de l'enfant."
+      "Il forme une barrière stérile qui empêche les microorganismes de l'environnement de coloniser le nourrisson.",
+      "Il remplace le système immunitaire du nouveau-né jusqu'à ce que celui-ci produise ses propres globules blancs.",
+      "Il digère directement les nutriments dans le sang du nouveau-né avant l'apparition des enzymes digestives."
     ],
     "comment": "Le microbiote se met en place dès la naissance, notamment à partir du microbiote maternel, amorçant une relation symbiotique durable avec l'hôte."
   },
@@ -334,9 +334,9 @@
     "question": "Quelle propriété particulière possèdent certaines bactéries du microbiote intestinal vis-à-vis de l'organisme\u00a0?",
     "right": "Elles ont des propriétés anti-inflammatoires qui contribuent au maintien de la santé de l'hôte.",
     "wrong": [
-      "Elles déclenchent systématiquement une destruction des globules rouges à chaque repas riche en fibres.",
-      "Elles produisent des hormones hypophysaires qui contrôlent directement le déclenchement de l'ovulation.",
-      "Elles transforment l'énergie lumineuse en matière organique dans la paroi de l'intestin grêle."
+      "Elles produisent directement des anticorps spécifiques capables de neutraliser les virus respiratoires.",
+      "Elles assurent le transport du dioxygène des poumons vers les cellules de la paroi intestinale.",
+      "Elles dégradent les cellules immunitaires de l'intestin afin d'éviter toute réaction allergique."
     ],
     "comment": "Au-delà de la digestion et de l'immunité, certaines bactéries du microbiote présentent des propriétés anti-inflammatoires."
   },
@@ -346,8 +346,8 @@
     "right": "Chaque individu possède une composition microbienne qui lui est propre, influencée par son histoire et son environnement.",
     "wrong": [
       "Le microbiote humain n'est composé que d'une seule espèce de bactérie présente sur tout le corps.",
-      "Tous les membres d'une même famille ont rigoureusement le même microbiote à la bactérie près.",
-      "Un être humain ne peut héberger des microorganismes que dans un seul organe, l'estomac."
+      "Les membres d'une même famille possèdent exactement le même microbiote en raison de leur patrimoine génétique.",
+      "Un être humain héberge des microorganismes dans un seul organe spécialisé, le gros intestin."
     ],
     "comment": "La notion d'unicité et de diversité du microbiote souligne que si tous les humains ont un microbiote, sa composition précise varie d'une personne à l'autre."
   },
@@ -356,9 +356,9 @@
     "question": "Comment la compétition entre microbes au sein du microbiote protège-t-elle l'hôte\u00a0?",
     "right": "En occupant le milieu et en utilisant les ressources disponibles, les bactéries du microbiote limitent l'installation d'agents pathogènes.",
     "wrong": [
-      "En éliminant toutes les cellules immunitaires de l'intestin pour éviter toute réaction de défense.",
-      "En transformant les virus inhalés en bactéries bénéfiques capables de digérer les lipides.",
-      "En empêchant l'absorption d'eau et de nutriments à travers la paroi du tube digestif."
+      "En sécrétant des antibiotiques à large spectre qui stérilisent durablement l'ensemble du tube digestif.",
+      "En fusionnant avec les cellules de la paroi intestinale pour former une barrière imperméable aux nutriments.",
+      "En accélérant le transit intestinal afin d'expulser l'ensemble des microorganismes présents dans l'intestin."
     ],
     "comment": "La compétition entre microorganismes (pour l'espace ou les nutriments) participe à l'équilibre du microbiote et constitue une barrière naturelle contre certains pathogènes."
   },
@@ -367,9 +367,9 @@
     "question": "Quelle précaution méthodologique s'impose lorsqu'on analyse des informations scientifiques sur le microbiote et la santé\u00a0?",
     "right": "Distinguer les corrélations établies entre composition du microbiote et pathologies des effets thérapeutiques réellement prouvés.",
     "wrong": [
-      "Considérer que toute modification alimentaire guérit instantanément l'ensemble des maladies génétiques et virales.",
-      "Rejeter toute étude scientifique sur le microbiote tant que tous les humains n'ont pas la même flore.",
-      "Admettre qu'un produit commercial présenté comme bénéfique pour le microbiote a forcément été validé cliniquement."
+      "Considérer qu'une corrélation entre un déséquilibre du microbiote et une maladie prouve que ce déséquilibre en est la cause.",
+      "Généraliser à l'ensemble de la population humaine les résultats obtenus lors d'une expérience isolée chez la souris.",
+      "Considérer que la présence de bactéries vivantes dans un aliment suffit à garantir un effet thérapeutique prouvé."
     ],
     "comment": "Observer qu'une maladie est souvent associée à une modification du microbiote (une corrélation) ne prouve pas à lui seul que ce déséquilibre est la cause de la maladie, ni qu'un produit (comme un probiotique) suffit à la guérir. Il faut toujours s'appuyer sur des études cliniques rigoureuses pour distinguer les effets thérapeutiques réellement démontrés des simples arguments commerciaux."
   },
@@ -378,9 +378,9 @@
     "question": "Pourquoi est-il recommandé d'adapter la fréquence du lavage des mains et l'usage de gel hydro-alcoolique au contexte plutôt que d'en faire un usage excessif\u00a0?",
     "right": "Parce qu'un usage excessif peut irriter la peau et perturber le microbiote cutané bénéfique, qui participe à la défense contre les pathogènes.",
     "wrong": [
-      "Parce que le gel hydro-alcoolique nourrit les bactéries pathogènes de la peau et favorise leur multiplication.",
-      "Parce qu'un lavage trop fréquent renforce inutilement la diversité du microbiote cutané au détriment de l'épiderme.",
-      "Parce que les gestes d'hygiène ne sont utiles qu'en l'absence de tout contact avec des micro-organismes."
+      "Parce que le gel hydro-alcoolique sélectionne rapidement des virus résistants aux traitements antibiotiques.",
+      "Parce qu'un lavage trop fréquent stimule une multiplication excessive des bactéries symbiotiques de l'épiderme.",
+      "Parce que le lavage des mains élimine les anticorps présents à la surface de la peau pour neutraliser les virus."
     ],
     "comment": "Les précautions d'hygiène doivent être évaluées au plus juste : indispensables dans les situations à risque pour limiter la transmission des agents pathogènes, mais contre-productives si elles deviennent excessives, car elles altèrent la barrière cutanée et le microbiote protecteur."
   },
@@ -389,9 +389,9 @@
     "question": "Chez un individu de masse corporelle <math><mn>70</mn><mo>&#xA0;</mo><mtext>kg</mtext></math>, on estime le nombre de cellules humaines à <math><mn>3,0</mn><mo>&#xD7;</mo><msup><mn>10</mn><mn>13</mn></msup></math> et celui des bactéries du microbiote à <math><mn>3,9</mn><mo>&#xD7;</mo><msup><mn>10</mn><mn>13</mn></msup></math>. Quelle est la proportion de cellules humaines par rapport au total des cellules (humaines + bactériennes)\u00a0?",
     "right": "Environ <math><mn>43</mn><mo>&#xA0;</mo><mo>%</mo></math> (soit près d'une cellule sur deux).",
     "wrong": [
-      "Environ <math><mn>99</mn><mo>&#xA0;</mo><mo>%</mo></math>, les bactéries étant négligeables numériquement.",
-      "Environ <math><mn>1</mn><mo>&#xA0;</mo><mo>%</mo></math>, car il y a cent fois plus de bactéries que de cellules humaines.",
-      "Exactement <math><mn>77</mn><mo>&#xA0;</mo><mo>%</mo></math>, soit plus des trois quarts du total."
+      "Environ <math><mn>57</mn><mo>&#xA0;</mo><mo>%</mo></math> (soit un peu plus d'une cellule sur deux).",
+      "Environ <math><mn>10</mn><mo>&#xA0;</mo><mo>%</mo></math> (car les bactéries sont dix fois plus nombreuses que les cellules humaines).",
+      "Environ <math><mn>77</mn><mo>&#xA0;</mo><mo>%</mo></math> (soit plus des trois quarts du total)."
     ],
     "comment": "Le total vaut <math><mn>3,0</mn><mo>&#xD7;</mo><msup><mn>10</mn><mn>13</mn></msup><mo>+</mo><mn>3,9</mn><mo>&#xD7;</mo><msup><mn>10</mn><mn>13</mn></msup><mo>=</mo><mn>6,9</mn><mo>&#xD7;</mo><msup><mn>10</mn><mn>13</mn></msup></math>, d'où <math><mfrac><mn>3,0</mn><mn>6,9</mn></mfrac><mo>&#x2248;</mo><mn>0,435</mn></math> soit environ <math><mn>43</mn><mo>&#xA0;</mo><mo>%</mo></math>."
   },
@@ -400,9 +400,9 @@
     "question": "Des souris élevées en milieu totalement stérile (sans microbiote) présentent un système immunitaire intestinal moins développé que des souris témoins possédant un microbiote normal. Quelle conclusion peut-on en tirer\u00a0?",
     "right": "La présence du microbiote est nécessaire au développement et au bon fonctionnement de l'immunité de l'hôte.",
     "wrong": [
-      "Le microbiote détruit les cellules immunitaires de l'intestin dès les premiers jours après la naissance.",
-      "L'absence totale de microorganismes permet d'obtenir une immunité plus performante face aux infections.",
-      "Le système immunitaire de la souris se développe uniquement sous l'action des insectes vecteurs."
+      "Le microbiote remplace totalement les cellules immunitaires de l'intestin chez les souris témoins.",
+      "L'absence de microorganismes permet d'obtenir un système immunitaire plus performant face aux infections.",
+      "Le développement du système immunitaire intestinal dépend de la stérilité du milieu d'élevage."
     ],
     "comment": "La comparaison entre animaux axéniques (sans microbiote) et témoins illustre le rôle indispensable du microbiote dans la maturation et l'efficacité de l'immunité."
   },
@@ -411,9 +411,9 @@
     "question": "Pourquoi les campagnes de lutte contre les maladies vectorielles comme le paludisme nécessitent-elles d'adapter les stratégies selon les pays\u00a0?",
     "right": "Parce que les conditions climatiques, les vecteurs présents et les moyens économiques et sanitaires diffèrent selon les régions du monde.",
     "wrong": [
-      "Parce que le paludisme est une maladie génétique héréditaire qui ne dépend jamais de l'environnement.",
-      "Parce que les agents pathogènes ne changent jamais d'hôte dans les pays tempérés.",
-      "Parce que les antibiotiques éliminent instantanément tous les moustiques vecteurs dans les pays favorisés."
+      "Parce que l'agent responsable du paludisme est un virus dans les pays tropicaux et une bactérie en zone tempérée.",
+      "Parce que la transmission du paludisme s'effectue par voie aérienne dans les pays tempérés et par piqûre en zone tropicale.",
+      "Parce que la vaccination obligatoire contre le paludisme n'est efficace que chez les populations des pays tempérés."
     ],
     "comment": "La lutte contre une maladie vectorielle dépend de l'environnement et des moyens disponibles : dans les zones intertropicales endémiques, on privilégie par exemple les moustiquaires imprégnées, la gestion des eaux stagnantes et l'accès aux antipaludiques. Dans les pays tempérés plus favorisés, la stratégie repose surtout sur la surveillance de l'aire de répartition des moustiques vecteurs (qui s'étend avec le réchauffement climatique) et le traitement rapide des cas importés."
   },
@@ -422,9 +422,9 @@
     "question": "Quelle action collective et individuelle permet de limiter efficacement la transmission d'une maladie à transmission directe par voie aérienne ou par contact\u00a0?",
     "right": "L'adoption de gestes barrières (hygiène des mains, protection respiratoire), l'isolement des malades et la vaccination lorsqu'elle existe.",
     "wrong": [
-      "L'épandage d'insecticides dans les habitations pour éliminer les moustiques vecteurs de l'agent viral.",
-      "La consommation exclusive d'aliments pauvres en fibres pour réduire la diversité du microbiote intestinal.",
-      "La prise préventive d'antibiotiques à large spectre par toute la population avant l'apparition des symptômes."
+      "La lutte anti-vectorielle dans les habitations afin d'éliminer les insectes responsables de la transmission.",
+      "La prise régulière de probiotiques afin de stimuler le microbiote intestinal et bloquer l'entrée des virus respiratoires.",
+      "La prescription systématique d'antibiotiques à l'entourage des malades pour bloquer la propagation du virus."
     ],
     "comment": "Dans le cas d'une transmission directe entre hôtes ou via le milieu ambiant, les mesures d'hygiène, les gestes de protection et la vaccination limitent le changement d'hôte."
   },
@@ -433,9 +433,9 @@
     "question": "Comment résumer la double nature des relations entre l'être humain et les microorganismes de son environnement\u00a0?",
     "right": "L'être humain entretient des relations symbiotiques bénéfiques avec son microbiote, mais peut aussi être infecté par des agents pathogènes qui lui nuisent.",
     "wrong": [
-      "Tous les microorganismes présents dans l'environnement sont des agents pathogènes que l'organisme doit éradiquer.",
-      "Seuls les virus vivent en symbiose dans l'intestin humain, tandis que toutes les bactéries sont mortelles.",
-      "Les microorganismes n'interagissent jamais avec l'organisme humain sauf lors d'un traitement chirurgical."
+      "La quasi-totalité des microorganismes présents dans l'environnement sont des agents pathogènes que l'organisme doit éliminer.",
+      "Le microbiote est composé de microorganismes inertes sans interaction avec l'hôte, contrairement aux agents pathogènes.",
+      "Les microorganismes bénéfiques et pathogènes appartiennent aux mêmes espèces, seul leur nombre détermine l'apparition d'une maladie."
     ],
     "comment": "Cette synthèse reflète l'architecture du thème en Seconde : comprendre à la fois la symbiose hôte-microbiote favorable à la santé et les mécanismes des maladies infectieuses."
   }

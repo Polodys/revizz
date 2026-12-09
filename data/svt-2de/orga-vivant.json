@@ -4,9 +4,9 @@
     "question": "Chez un organisme pluricellulaire, qu'est-ce qui caractérise principalement un tissu\u00a0?",
     "right": "Un ensemble de cellules spécialisées assurant une fonction particulière",
     "wrong": [
-      "Un ensemble de molécules d'ADN identiques présentes dans un organite",
-      "Une association de plusieurs organismes unicellulaires vivant ensemble",
-      "Un groupement d'organes différents coopérant pour une même fonction"
+      "Un groupement d'organes différents coopérant pour une même fonction",
+      "Une réunion de cellules identiques ne remplissant aucune fonction spécialisée",
+      "Un ensemble de molécules organiques assemblées autour d'un même organite"
     ],
     "comment": "Dans un organisme pluricellulaire, des cellules spécialisées s'organisent en tissus qui assurent des fonctions particulières, eux-mêmes assemblés en organes. Il ne faut pas confondre tissu (ensemble de cellules) et organe."
   },
@@ -15,9 +15,9 @@
     "question": "Quel est le rôle principal de la matrice extracellulaire au sein d'un tissu animal\u00a0?",
     "right": "Assurer majoritairement l'adhérence entre les cellules qui composent le tissu",
     "wrong": [
-      "Synthétiser l'information génétique transmise lors de la fécondation",
-      "Convertir directement l'énergie lumineuse en matière organique glucidique",
-      "Remplacer le cytoplasme à l'intérieur de chaque cellule spécialisée"
+      "Assurer principalement la circulation des nutriments à l'intérieur des cellules",
+      "Transmettre l'information génétique d'une cellule mère aux cellules filles",
+      "Permettre la synthèse des protéines au sein de chaque cellule spécialisée"
     ],
     "comment": "La matrice extracellulaire est constituée de diverses molécules qui, dans leur grande majorité, assurent l'adhérence cellulaire. Elle se situe à l'extérieur des cellules, contrairement au cytoplasme."
   },
@@ -28,7 +28,7 @@
     "wrong": [
       "Chaque cellule élimine les gènes inutiles dès qu'elle acquiert sa fonction",
       "Chaque cellule fabrique une séquence d'ADN différente selon son organe",
-      "Seules les cellules spécialisées reçoivent de l'ADN provenant des parents"
+      "Chaque cellule ne conserve que les gènes nécessaires à son propre tissu"
     ],
     "comment": "Issue d'une cellule unique initiale, chaque cellule conserve initialement l'ensemble de l'information génétique, mais n'en exprime qu'une partie. La spécialisation repose donc sur une expression génétique sélective et non sur une perte d'ADN."
   },
@@ -37,8 +37,8 @@
     "question": "Parmi les propositions suivantes, laquelle décrit correctement la structure de la molécule d'ADN\u00a0?",
     "right": "Une double hélice formée de nucléotides associés par complémentarité",
     "wrong": [
-      "Un brin unique de protéines replié en forme d'organite cytoplasmique",
-      "Une chaîne de glucides simples reliés uniquement par des liaisons métalliques",
+      "Un brin unique de nucléotides replié sur lui-même sans complémentarité",
+      "Une double hélice formée de deux chaînes de protéines enroulées ensemble",
       "Une double hélice dont les bases s'associent au hasard à chaque génération"
     ],
     "comment": "L'ADN est organisé en double hélice constituée de nucléotides (adénine, thymine, cytosine, guanine) unis selon la règle de complémentarité. Cette structure ordonnée permet de porter l'information génétique."
@@ -49,8 +49,8 @@
     "right": "L'adénine, la thymine, la cytosine et la guanine",
     "wrong": [
       "L'adénine, l'uracile, la cytosine et la guanine",
-      "Le glucose, la thymine, le saccharose et la guanine",
-      "L'adénine, la thymine, le pyruvate et l'amidon"
+      "L'adénine, la thymine, l'uracile et la guanine",
+      "La thymine, la cytosine, la guanine et l'asparagine"
     ],
     "comment": "Les quatre nucléotides de l'ADN sont caractérisés par leurs bases azotées : l'adénine (A), la thymine (T), la cytosine (C) et la guanine (G). Ils s'associent toujours par paires complémentaires entre les deux brins (A avec T, et C avec G). L'uracile (U) est propre à l'ARN, tandis que le glucose ou le pyruvate interviennent dans le métabolisme."
   },
@@ -59,9 +59,9 @@
     "question": "Quelle est la différence fondamentale entre un organisme unicellulaire et un organisme pluricellulaire du point de vue de ses fonctions\u00a0?",
     "right": "Une seule cellule assure toutes les fonctions chez l'unicellulaire, contre des cellules spécialisées chez le pluricellulaire",
     "wrong": [
-      "L'organisme unicellulaire ne possède pas de molécules organiques ni de métabolisme",
-      "L'organisme pluricellulaire ne contient qu'un seul type de cellule identique dans tous ses organes",
-      "L'organisme unicellulaire est dépourvu de matériel génétique contrairement au pluricellulaire"
+      "L'organisme unicellulaire ne réalise que la nutrition, tandis que le pluricellulaire assure toutes les fonctions",
+      "L'organisme pluricellulaire répartit ses fonctions entre des organites identiques dans chaque cellule",
+      "L'organisme unicellulaire possède des tissus simples, contrairement au pluricellulaire qui a des organes"
     ],
     "comment": "Chez un être unicellulaire, une cellule unique remplit l'ensemble des fonctions vitales, tandis que chez un pluricellulaire, les fonctions sont réparties entre des cellules spécialisées. Les deux possèdent un métabolisme et une information génétique."
   },
@@ -70,9 +70,9 @@
     "question": "Comment se définit le métabolisme d'une cellule\u00a0?",
     "right": "L'ensemble des transformations biochimiques qui s'y déroulent pour assurer ses besoins fonctionnels",
     "wrong": [
-      "Le déplacement de la cellule entière vers une source de lumière ou de matière",
-      "L'enveloppe rigide qui entoure la cellule végétale et la protège des chocs",
-      "La séparation physique d'un tissu en plusieurs organes distincts"
+      "L'ensemble des échanges de matière à travers la membrane sans transformation chimique",
+      "La division cellulaire permettant de former de nouvelles cellules spécialisées",
+      "L'organisation interne des organites assurant la forme de la cellule"
     ],
     "comment": "Le métabolisme correspond à l'ensemble des réactions biochimiques permettant à la cellule de fonctionner. Il ne désigne ni une structure anatomique ni un déplacement de la cellule."
   },
@@ -81,9 +81,9 @@
     "question": "Qu'appelle-t-on une voie métabolique à l'échelle cellulaire\u00a0?",
     "right": "Une succession de réactions biochimiques transformant une molécule en une autre",
     "wrong": [
-      "Le trajet parcouru par le sang entre deux organes d'un même animal",
-      "L'empilement de plusieurs cellules spécialisées au sein d'un même tissu",
-      "La diffusion passive de l'eau à travers une paroi végétale inerte"
+      "Le transport d'une molécule d'un organite à un autre sans réaction chimique",
+      "La suite des divisions cellulaires conduisant à la formation d'un tissu",
+      "L'ensemble des échanges gazeux réalisés par une cellule avec son milieu"
     ],
     "comment": "Une voie métabolique est une chaîne de transformations biochimiques où une molécule initiale est convertie étape par étape en une autre molécule. Elle s'inscrit dans le fonctionnement biochimique de la cellule."
   },
@@ -92,9 +92,9 @@
     "question": "De quoi dépend principalement le métabolisme d'une cellule spécialisée\u00a0?",
     "right": "De son équipement spécialisé, notamment ses organites et ses macromolécules dont les enzymes",
     "wrong": [
-      "Uniquement de la température extérieure sans intervention de molécules cellulaires",
-      "De l'absence totale d'échanges de matière avec le milieu environnant",
-      "De la disparition complète de son ADN au cours de sa différenciation"
+      "Uniquement de la quantité de matière organique disponible autour de la cellule",
+      "De la taille de la cellule et de son appartenance à un tissu animal ou végétal",
+      "De la vitesse à laquelle la cellule se divise pour renouveler le tissu"
     ],
     "comment": "Le métabolisme repose sur l'équipement propre à chaque cellule, incluant organites et macromolécules comme les enzymes, tout en impliquant des échanges avec l'environnement. Une cellule vivante échange en permanence de la matière et de l'énergie."
   },
@@ -103,9 +103,9 @@
     "question": "Quel énoncé caractérise correctement un organisme autotrophe\u00a0?",
     "right": "Il produit sa matière organique à partir d'éléments minéraux, par exemple grâce à la photosynthèse",
     "wrong": [
-      "Il ne peut survivre qu'en consommant exclusivement d'autres êtres vivants déjà formés",
-      "Il n'effectue aucune réaction chimique et n'échange ni matière ni énergie",
-      "Il tire son énergie uniquement de la destruction de son propre ADN"
+      "Il prélève de la matière organique déjà formée pour produire sa propre matière minérale",
+      "Il utilise la lumière uniquement pour absorber des molécules organiques du milieu",
+      "Il produit sa matière organique exclusivement à partir d'autres molécules organiques"
     ],
     "comment": "Un organisme autotrophe élabore sa matière organique à partir d'éléments minéraux (notamment via la photosynthèse), tandis qu'un hétérotrophe dépend de matière organique préexistante. L'erreur fréquente consiste à inverser autotrophe et hétérotrophe."
   },
@@ -114,9 +114,9 @@
     "question": "Quel énoncé caractérise correctement un organisme hétérotrophe\u00a0?",
     "right": "Il a besoin de matière organique provenant d'autres êtres vivants pour son fonctionnement",
     "wrong": [
-      "Il fabrique toute sa matière organique uniquement à partir de sels minéraux et de lumière",
-      "Il est dépourvu de réactions métaboliques car il ne consomme pas d'énergie",
-      "Il ne peut exister que sous forme unicellulaire dans les milieux aquatiques"
+      "Il fabrique sa matière organique à partir de matière minérale sans utiliser de lumière",
+      "Il transforme les déchets minéraux du milieu en réserves énergétiques organiques",
+      "Il ne peut synthétiser de matière organique qu'en présence d'autres organismes"
     ],
     "comment": "Un organisme hétérotrophe doit prélever de la matière organique produite par d'autres êtres vivants. Les organismes hétérotrophes existent aussi bien chez les unicellulaires que chez les pluricellulaires."
   },
@@ -126,7 +126,7 @@
     "right": "Oui, certaines cellules réalisent la photosynthèse tandis que d'autres dépendent de molécules apportées",
     "wrong": [
       "Non, toutes les cellules d'une plante sont strictement autotrophes y compris les racines",
-      "Non, une plante est un organisme entièrement hétérotrophe qui puise sa matière organique dans le sol",
+      "Non, seules les cellules des feuilles ont un métabolisme, les autres étant hétérotrophes",
       "Oui, uniquement lorsque la plante perd toutes ses feuilles en hiver"
     ],
     "comment": "Au sein d'un même organisme végétal, les cellules ne sont pas toutes identiques : les cellules chlorophylliennes réalisent la photosynthèse, alors que d'autres cellules (comme celles des racines) ne la réalisent pas et reçoivent des produits métaboliques."
@@ -136,8 +136,8 @@
     "question": "Comment les différentes voies métaboliques d'une cellule sont-elles reliées entre elles\u00a0?",
     "right": "Elles sont interconnectées par des molécules intermédiaires issues des métabolismes",
     "wrong": [
-      "Elles fonctionnent de manière totalement isolée sans aucun échange moléculaire",
-      "Elles sont reliées uniquement par des fibres de cellulose extracellulaire",
+      "Elles sont reliées uniquement par la séquence d'ADN présente dans le noyau",
+      "Elles fonctionnent chacune dans un organite séparé sans échange de molécules",
       "Elles ne peuvent jamais fonctionner simultanément dans la même cellule"
     ],
     "comment": "Les voies métaboliques ne sont pas cloisonnées : elles communiquent grâce à des molécules intermédiaires qui passent d'une voie à l'autre. Cela permet d'intégrer les différents besoins de la cellule."
@@ -147,8 +147,8 @@
     "question": "Qu'apporte l'étude de réactions métaboliques comme la photosynthèse sur les relations entre un être vivant et son milieu\u00a0?",
     "right": "Elle montre que l'être vivant échange en permanence de la matière et de l'énergie avec son milieu",
     "wrong": [
-      "Elle montre qu'une cellule est un système fermé indépendant de son environnement",
-      "Elle montre que la matière minérale n'intervient jamais dans le fonctionnement du vivant",
+      "Elle montre que l'être vivant échange de l'énergie mais conserve toujours la même matière",
+      "Elle montre que l'être vivant prélève de la matière sans modifier son environnement",
       "Elle montre que l'énergie lumineuse est stockée sans aucune transformation chimique"
     ],
     "comment": "La photosynthèse illustre concrètement les échanges de matière et d'énergie entre un organisme et son environnement (milieu ou autres organismes). Un être vivant n'est jamais isolé de son milieu."
@@ -158,9 +158,9 @@
     "question": "Quel est l'intérêt d'utiliser un témoin lors d'une expérience visant à identifier un substrat ou un produit du métabolisme\u00a0?",
     "right": "Vérifier que la variation observée est bien due au facteur testé et non à d'autres paramètres",
     "wrong": [
-      "Modifier plusieurs paramètres à la fois pour accélérer l'apparition du résultat",
-      "Remplacer la mesure expérimentale par une valeur théorique tirée d'un manuel",
-      "Éliminer toute variation de concentration afin d'obtenir un résultat constant"
+      "Observer l'évolution spontanée du milieu sans ajouter de molécules à transformer",
+      "Comparer la mesure expérimentale à une valeur théorique tirée d'un manuel",
+      "Maintenir tous les paramètres constants afin d'empêcher toute variation mesurable"
     ],
     "comment": "Un témoin permet de comparer les résultats avec et sans le facteur étudié pour conclure rigoureusement sur l'origine d'une variation. Faire varier plusieurs paramètres empêcherait d'attribuer l'effet à une cause précise."
   },
@@ -170,8 +170,8 @@
     "right": "La cellule est une échelle d'organisation supérieure aux molécules et inférieure au tissu",
     "wrong": [
       "Le tissu est une échelle d'organisation plus petite que la molécule d'ADN",
-      "L'organe constitue l'échelle la plus petite permettant d'observer une structure biologique",
-      "La molécule d'ADN a un ordre de grandeur supérieur à celui d'un organe entier"
+      "La cellule est une échelle d'organisation supérieure au tissu et inférieure à l'organe",
+      "La molécule d'ADN a un ordre de grandeur comparable à celui d'une cellule entière"
     ],
     "comment": "Les échelles du vivant s'emboîtent de la molécule vers la cellule, le tissu, l'organe puis l'organisme. Confondre l'ordre de grandeur de ces niveaux est une erreur classique."
   },
@@ -180,9 +180,9 @@
     "question": "Pourquoi observe-t-on souvent des images de microscopie électronique pour étudier l'organisation interne d'une cellule spécialisée\u00a0?",
     "right": "Pour distinguer des structures et organites plus fins que ceux accessibles au microscope optique",
     "wrong": [
-      "Pour observer directement des organismes entiers à l'échelle de l'écosystème",
-      "Pour mesurer la masse d'un organe complet sans réaliser de prélèvement",
-      "Pour remplacer l'observation des tissus par une analyse climatique du milieu"
+      "Pour observer des cellules vivantes en mouvement dans leur milieu naturel",
+      "Pour visualiser directement l'enchaînement des réactions métaboliques en temps réel",
+      "Pour comparer l'organisation des tissus au sein d'un même organe"
     ],
     "comment": "La microscopie électronique offre un pouvoir de résolution supérieur à celui du microscope optique, permettant d'analyser l'organisation fine de la cellule et de ses organites. Elle ne sert pas à observer des écosystèmes ou des organes entiers."
   },
@@ -191,9 +191,9 @@
     "question": "Lorsqu'on schématise des flux de matière et d'énergie au sein d'un organisme, que représentent les flèches entre les compartiments\u00a0?",
     "right": "Les transferts de matière ou d'énergie qui s'effectuent d'un élément vers un autre",
     "wrong": [
-      "La transformation définitive de la matière en un espace vide sans conservation",
-      "Uniquement l'ordre alphabétique des termes inscrits sur le schéma",
-      "L'absence totale de relation fonctionnelle entre les compartiments représentés"
+      "La transformation d'une molécule en une autre au cours d'une réaction chimique",
+      "La chronologie des étapes de spécialisation d'une cellule au cours du temps",
+      "La séparation physique entre les différents tissus d'un même organisme"
     ],
     "comment": "Sur un schéma fonctionnel des flux, les flèches matérialisent les échanges et transferts de matière ou d'énergie entre compartiments, organismes ou milieux. Elles traduisent des interactions dynamiques."
   },
@@ -202,9 +202,9 @@
     "question": "Pourquoi dit-on que la structure moléculaire de l'ADN permet de porter une information\u00a0?",
     "right": "Parce que l'enchaînement ordonné de ses nucléotides constitue une séquence spécifique",
     "wrong": [
-      "Parce que l'ADN est une molécule inerte qui ne comporte qu'un seul nucléotide répété à l'identique",
-      "Parce que l'ADN flotte librement en dehors de toute cellule sous forme de tissu",
-      "Parce que la taille d'un organe détermine à elle seule la séquence de l'ADN"
+      "Parce que la complémentarité des deux brins fixe la quantité totale d'ADN cellulaire",
+      "Parce que la longueur de la double hélice varie selon la fonction de la cellule",
+      "Parce que chaque nucléotide correspond à un type cellulaire particulier"
     ],
     "comment": "L'information génétique portée par l'ADN repose sur l'ordre d'enchaînement des nucléotides, c'est-à-dire sa séquence, organisée en gènes. Une suite uniforme ne permettrait pas de coder une information variée."
   },
@@ -213,9 +213,9 @@
     "question": "Comment relie-t-on la spécialisation d'une cellule et son fonctionnement métabolique au niveau de Seconde\u00a0?",
     "right": "Une cellule spécialisée possède une organisation et un métabolisme adaptés à la fonction qu'elle assure",
     "wrong": [
-      "Toutes les cellules spécialisées d'un organisme ont exactement le même métabolisme et la même forme",
-      "Le métabolisme d'une cellule n'a aucun lien avec sa spécialisation au sein d'un tissu",
-      "Seules les cellules non spécialisées possèdent des réactions biochimiques"
+      "Une cellule spécialisée possède un métabolisme identique à celui de la cellule initiale",
+      "Le métabolisme d'une cellule détermine la séquence d'ADN qu'elle va exprimer",
+      "Seules les cellules spécialisées possèdent des réactions biochimiques"
     ],
     "comment": "La spécialisation cellulaire associe une organisation structurale propre, l'expression d'une partie de l'ADN et un métabolisme adapté à la fonction exercée. Toutes les cellules vivantes ont un métabolisme, mais il varie selon leur spécialisation."
   },
@@ -224,9 +224,9 @@
     "question": "Qu'est-ce qu'un gène\u00a0?",
     "right": "Un fragment d'ADN correspondant à une séquence particulière de nucléotides",
     "wrong": [
-      "Un organite entouré d'une membrane qui produit toute l'énergie de la cellule",
-      "Un ensemble de cellules spécialisées reliées par une matrice extracellulaire",
-      "Une molécule d'eau associée à des sels minéraux dans le milieu extracellulaire"
+      "L'ensemble des molécules d'ADN présentes dans le noyau d'une cellule",
+      "Une molécule produite lors d'une réaction métabolique à partir d'un substrat",
+      "Une structure cellulaire assurant le transport des molécules dans le cytoplasme"
     ],
     "comment": "L'information génétique est organisée en gènes constitués d'ADN, caractérisés par une séquence de nucléotides. Les gènes ne sont ni des organites ni des ensembles de cellules."
   },
@@ -246,9 +246,9 @@
     "question": "En quoi consiste la paroi chez une cellule végétale par rapport à la notion de matrice extracellulaire\u00a0?",
     "right": "Elle entoure la cellule végétale à l'extérieur et participe à l'organisation des tissus",
     "wrong": [
-      "Elle remplace le noyau et contient l'intégralité de l'information génétique",
-      "Elle n'existe que chez les animaux pour empêcher toute adhérence cellulaire",
-      "Elle correspond à la réaction chimique de transformation du dioxyde de carbone"
+      "Elle forme une couche interne autour du noyau pour protéger l'information génétique",
+      "Elle remplace la membrane plasmique uniquement dans les cellules spécialisées",
+      "Elle assure l'échange des molécules organiques entre deux cellules voisines"
     ],
     "comment": "La paroi végétale et la matrice extracellulaire sont associées à l'organisation des cellules en tissus. Elles se situent à l'extérieur de la cellule proprement dite."
   },
@@ -257,9 +257,9 @@
     "question": "Quel est l'ordre de grandeur typique d'une cellule eucaryote observée en microscopie optique au lycée\u00a0?",
     "right": "De l'ordre de quelques dizaines de micromètres",
     "wrong": [
-      "De l'ordre de plusieurs mètres comme un organe complet",
-      "De l'ordre de quelques picomètres comme un atome isolé",
-      "De l'ordre de plusieurs centaines de kilomètres"
+      "De l'ordre de quelques nanomètres comme une macromolécule",
+      "De l'ordre de quelques millimètres comme un petit organe",
+      "De l'ordre de quelques dizaines de nanomètres comme un organite"
     ],
     "comment": "Une cellule mesure généralement quelques dizaines de micromètres, soit une échelle intermédiaire entre la molécule et le tissu ou l'organe. Savoir situer cet ordre de grandeur est attendu en Seconde."
   },
@@ -279,9 +279,9 @@
     "question": "Quelle est l'origine de toutes les cellules d'un organisme pluricellulaire donné\u00a0?",
     "right": "Elles proviennent toutes d'une cellule unique initiale à l'origine de l'organisme",
     "wrong": [
-      "Elles apparaissent spontanément à partir de sels minéraux libres dans le milieu",
-      "Elles proviennent chacune d'un organisme unicellulaire différent fusionné au hasard",
-      "Elles sont produites uniquement par la matrice extracellulaire à l'âge adulte"
+      "Elles proviennent de plusieurs cellules initiales déjà spécialisées selon les organes",
+      "Elles se forment à partir de cellules souches prélevées dans le milieu extérieur",
+      "Elles sont produites à partir des tissus déjà différenciés au cours du développement"
     ],
     "comment": "Toutes les cellules d'un organisme pluricellulaire sont issues d'une cellule unique initiale et partagent donc initialement la même information génétique. Elles se spécialisent ensuite au cours du développement."
   },
@@ -290,9 +290,9 @@
     "question": "Lorsqu'une cellule végétale chlorophyllienne réalise la photosynthèse, quel rôle joue la lumière\u00a0?",
     "right": "Elle fournit l'énergie nécessaire à la production de matière organique à partir de matière minérale",
     "wrong": [
-      "Elle est transformée directement en molécules d'ADN dans le noyau cellulaire",
-      "Elle agit comme un déchet rejeté par la cellule après digestion d'autres cellules",
-      "Elle supprime tout besoin d'échange de matière avec le milieu environnant"
+      "Elle constitue la source de carbone utilisée pour fabriquer les molécules organiques",
+      "Elle active la dégradation de la matière organique pour libérer de l'énergie",
+      "Elle permet de transformer directement l'eau en molécules organiques"
     ],
     "comment": "La photosynthèse est une voie métabolique autotrophe qui utilise l'énergie lumineuse pour produire de la matière organique à partir d'éléments minéraux. Elle illustre les flux d'énergie et de matière."
   },
@@ -301,9 +301,9 @@
     "question": "Dans une expérience portant sur le métabolisme d'une cellule, que désigne le terme substrat\u00a0?",
     "right": "Une molécule initiale transformée au cours d'une réaction biochimique",
     "wrong": [
-      "Le support en verre d'une lame observée au microscope optique",
-      "La totalité des organes d'un animal réunis en un même système",
-      "Le résultat final de l'évolution d'une espèce au cours du temps"
+      "Une molécule nouvelle formée à l'issue d'une réaction biochimique",
+      "Le milieu liquide dans lequel sont placées les cellules étudiées",
+      "La molécule qui accélère la transformation sans être consommée"
     ],
     "comment": "En biochimie et en métabolisme cellulaire, un substrat est une molécule de départ transformée en un ou plusieurs produits au cours d'une réaction. L'expérimentation en Seconde vise notamment à identifier substrats et produits."
   },
@@ -312,9 +312,9 @@
     "question": "Si l'on constate expérimentalement la disparition d'une molécule et l'apparition d'une autre dans une suspension cellulaire, quelle conclusion peut-on envisager\u00a0?",
     "right": "Une transformation biochimique du métabolisme a converti la première molécule en la seconde",
     "wrong": [
-      "La cellule a perdu la totalité de ses gènes et de sa double hélice d'ADN",
-      "Le tissu s'est transformé en un organisme unicellulaire autotrophe",
-      "L'expérience prouve qu'aucune réaction chimique ne se produit dans la cellule"
+      "La première molécule s'est simplement accumulée dans un autre compartiment cellulaire",
+      "Les cellules ont modifié leur séquence d'ADN pour produire une nouvelle molécule",
+      "La seconde molécule a été synthétisée sans consommer la première"
     ],
     "comment": "Le métabolisme repose sur des réactions biochimiques transformant une molécule en une autre. Identifier l'évolution des quantités de substrats et de produits aide à caractériser ces transformations."
   },
@@ -323,9 +323,9 @@
     "question": "Pourquoi un organisme animal comme l'être humain est-il qualifié d'hétérotrophe\u00a0?",
     "right": "Parce qu'il ne produit pas sa matière organique à partir d'éléments minéraux et doit en prélever",
     "wrong": [
-      "Parce que toutes ses cellules réalisent la photosynthèse en présence de lumière",
-      "Parce qu'il ne possède qu'une seule cellule assurant toutes ses fonctions",
-      "Parce que ses cellules n'effectuent aucune réaction biochimique interne"
+      "Parce qu'il produit sa matière organique uniquement à partir d'éléments minéraux",
+      "Parce qu'il utilise l'énergie de ses organes pour synthétiser sa propre matière minérale",
+      "Parce que ses cellules ne peuvent réaliser qu'une seule voie métabolique"
     ],
     "comment": "Les organismes hétérotrophes dépendent de matière organique élaborée par d'autres êtres vivants pour couvrir leurs besoins. Cela ne les empêche pas d'avoir un métabolisme intense et des échanges constants."
   },
@@ -334,9 +334,9 @@
     "question": "Comment une cellule racinaire d'une plante, dépourvue de chlorophylle, satisfait-elle ses besoins en matière organique\u00a0?",
     "right": "En recevant des molécules organiques issues d'autres cellules de la plante, notamment photosynthétiques",
     "wrong": [
-      "En captant directement la lumière à travers le sol pour réaliser la photosynthèse",
-      "En fabriquant sa matière organique uniquement à partir de gaz atmosphériques sans échange",
-      "En cessant tout métabolisme tant qu'elle reste enfouie sous la surface"
+      "En fabriquant sa matière organique à partir des sels minéraux prélevés dans le sol",
+      "En utilisant une autre forme de chlorophylle adaptée à l'obscurité du sol",
+      "En puisant directement la matière organique décomposée dans l'humus du sol"
     ],
     "comment": "Chez une plante, les cellules non chlorophylliennes (comme celles des racines) n'effectuent pas la photosynthèse et reçoivent des produits organiques élaborés ailleurs dans l'organisme. Cela montre l'interdépendance des cellules et des voies métaboliques."
   },
@@ -345,9 +345,9 @@
     "question": "Quel rôle jouent les molécules intermédiaires dans le fonctionnement métabolique d'une cellule\u00a0?",
     "right": "Elles relient différentes voies métaboliques entre elles au sein du réseau de réactions",
     "wrong": [
-      "Elles empêchent toute communication entre les réactions biochimiques de la cellule",
-      "Elles constituent la matrice extracellulaire entourant l'organisme entier",
-      "Elles remplacent définitivement les nucléotides dans la double hélice d'ADN"
+      "Elles bloquent les réactions secondaires afin de ne laisser qu'une voie active",
+      "Elles servent uniquement de réserve énergétique stockée hors de la cellule",
+      "Elles assurent la liaison entre les deux brins complémentaires de l'ADN"
     ],
     "comment": "Les voies métaboliques d'une cellule sont interconnectées par des molécules intermédiaires. Ce maillage permet d'orienter et de coordonner les transformations biochimiques selon les besoins cellulaires."
   },
@@ -356,9 +356,9 @@
     "question": "Quel est le lien entre l'équipement d'une cellule en organites et en enzymes et son métabolisme\u00a0?",
     "right": "Cet équipement conditionne les réactions biochimiques que la cellule peut réaliser",
     "wrong": [
-      "Cet équipement n'a aucun rapport avec les transformations biochimiques cellulaires",
-      "Les enzymes empêchent toute transformation d'une molécule en une autre",
-      "Les organites n'existent que chez les organismes dépourvus de métabolisme"
+      "Cet équipement dépend uniquement des réactions biochimiques déjà réalisées par la cellule",
+      "Les enzymes déterminent l'organisation des tissus mais pas les réactions cellulaires",
+      "Les organites limitent les échanges sans modifier les réactions biochimiques"
     ],
     "comment": "Le métabolisme dépend de l'équipement spécialisé de la cellule, comprenant notamment organites et enzymes. En revanche, le mécanisme détaillé d'action des enzymes relève de la spécialité de Première."
   },
@@ -368,8 +368,8 @@
     "right": "On confond la possession initiale des mêmes gènes avec l'expression d'une partie seulement de l'ADN",
     "wrong": [
       "On suppose à tort que toutes les cellules d'un organisme ont la même origine",
-      "On oublie qu'un organisme pluricellulaire possède des organes spécialisés",
-      "On affirme à tort que l'ADN est composé de nucléotides"
+      "On confond la spécialisation d'un tissu avec la spécialisation d'un organe",
+      "On oublie que la séquence d'ADN varie selon l'environnement de la cellule"
     ],
     "comment": "Toutes les cellules d'un organisme possèdent initialement la même information génétique, mais chaque cellule spécialisée n'en exprime qu'une partie. La différence fonctionnelle tient à cette expression différentielle."
   },
@@ -378,9 +378,9 @@
     "question": "En quoi l'observation d'un tissu au microscope permet-elle de comprendre l'organisation fonctionnelle d'un organe\u00a0?",
     "right": "Elle montre l'assemblage de cellules spécialisées associées à une fonction particulière de l'organe",
     "wrong": [
-      "Elle permet de compter directement le nombre d'années d'évolution d'une espèce",
-      "Elle montre qu'un organe est formé d'une seule molécule géante sans cellules",
-      "Elle dispense de toute relation entre la structure et la fonction biologique"
+      "Elle permet d'identifier tous les gènes exprimés dans chacune des cellules du tissu",
+      "Elle montre comment les molécules organiques sont synthétisées à partir de matière minérale",
+      "Elle permet de mesurer directement les échanges d'énergie entre organes"
     ],
     "comment": "Les organes sont constitués de cellules spécialisées organisées en tissus assurant des fonctions particulières. L'observation microscopique aide à relier cette organisation cellulaire aux fonctions de l'organe."
   },
@@ -389,9 +389,9 @@
     "question": "Lorsqu'un élève représente les échanges d'un organisme autotrophe avec son milieu, quels types de flux doit-il faire apparaître\u00a0?",
     "right": "Des flux de matière et d'énergie entrants et sortants en relation avec le milieu",
     "wrong": [
-      "Uniquement la forme géométrique des cellules sans aucun échange",
-      "Uniquement les noms des espèces voisines sans lien avec le métabolisme",
-      "Uniquement la disparition d'énergie sans aucun apport extérieur"
+      "Uniquement des flux de matière entrants, l'énergie étant produite sur place",
+      "Uniquement des flux d'énergie entrants et sortants, la matière restant inchangée",
+      "Uniquement les flux de molécules organiques échangées entre cellules voisines"
     ],
     "comment": "L'étude du métabolisme conduit à schématiser les flux de matière et d'énergie au sein d'un organisme, entre organismes et avec le milieu. Ces échanges traduisent l'ouverture fonctionnelle du vivant."
   },
@@ -400,9 +400,9 @@
     "question": "Pourquoi les organismes unicellulaires ne présentent-ils pas d'organisation en tissus et en organes\u00a0?",
     "right": "Parce que leur organisme se limite à une cellule unique assurant toutes les fonctions",
     "wrong": [
-      "Parce que leurs cellules sont dépourvues de toute molécule organique",
-      "Parce qu'ils ne peuvent pas effectuer de réactions métaboliques",
-      "Parce que leur ADN n'est jamais organisé en séquences"
+      "Parce que leur cellule unique ne peut pas se spécialiser dans une fonction précise",
+      "Parce que leurs échanges avec le milieu sont trop limités pour former des tissus",
+      "Parce que leur information génétique est moins complexe que celle des pluricellulaires"
     ],
     "comment": "Chez les unicellulaires, toutes les fonctions sont assurées par une seule cellule, contrairement aux pluricellulaires où les cellules spécialisées s'organisent en tissus puis en organes. Ils restent néanmoins des êtres vivants complets."
   },
@@ -411,9 +411,9 @@
     "question": "Comment peut-on caractériser la relation entre la séquence d'un gène et l'information génétique\u00a0?",
     "right": "La séquence ordonnée des nucléotides d'un gène porte une information génétique spécifique",
     "wrong": [
-      "La séquence d'un gène correspond à l'épaisseur de la paroi d'un tissu",
-      "La séquence d'un gène change à chaque réaction métabolique de la cellule",
-      "La séquence d'un gène n'a aucun lien avec la molécule d'ADN"
+      "La séquence d'un gène correspond au nombre total de nucléotides de la molécule d'ADN",
+      "La séquence d'un gène change selon l'expression génétique de la cellule",
+      "La séquence d'un gène détermine uniquement la complémentarité des deux brins"
     ],
     "comment": "Un gène est un segment d'ADN dont la séquence de nucléotides porte une information génétique. C'est l'organisation de cette séquence qui permet de coder l'information."
   },
@@ -422,9 +422,9 @@
     "question": "Quelle situation illustre le mieux la coexistence de cellules aux métabolismes complémentaires dans un même organisme\u00a0?",
     "right": "Des cellules produisant de la matière organique par photosynthèse et d'autres la consommant sans photosynthèse",
     "wrong": [
-      "Des cellules dépourvues de tout échange qui fonctionnent en vase clos absolu",
-      "Des cellules qui perdent toute activité métabolique dès qu'elles sont vivantes",
-      "Des cellules qui ne partagent jamais le même organisme"
+      "Des cellules réalisant toutes la photosynthèse mais à des vitesses différentes selon l'organe",
+      "Des cellules qui échangent uniquement de l'eau et des sels minéraux sans transformation",
+      "Des cellules qui produisent et consomment la même quantité de matière organique"
     ],
     "comment": "Au sein d'un même organisme (comme une plante), des cellules autotrophes et des cellules hétérotrophes peuvent coexister et échanger des molécules. Cela illustre la complémentarité des métabolismes cellulaires."
   },
@@ -433,9 +433,9 @@
     "question": "Dans une démarche expérimentale sur le métabolisme, pourquoi est-il important d'identifier à la fois substrats et produits\u00a0?",
     "right": "Pour savoir quelles molécules sont consommées et quelles nouvelles molécules sont formées lors de la transformation",
     "wrong": [
-      "Pour démontrer que la matière disparaît totalement lors d'une réaction biochimique",
-      "Pour éviter d'avoir à formuler une hypothèse ou à interpréter des résultats",
-      "Pour remplacer l'observation microscopique par une mesure de température ambiante"
+      "Pour vérifier que la quantité de substrats reste égale à celle des produits",
+      "Pour déterminer quelle cellule est à l'origine de l'échantillon étudié",
+      "Pour éviter d'avoir à réaliser une expérience témoin lors de la mesure"
     ],
     "comment": "Repérer les substrats consommés et les produits formés permet de caractériser concrètement une réaction métabolique. C'est une capacité expérimentale clé du thème en Seconde."
   }
