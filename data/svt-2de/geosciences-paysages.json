@@ -1,0 +1,442 @@
+[
+  {
+    "id": "svt-2de-geosciences-paysages-0001",
+    "question": "Quel est le rôle principal de l'eau dans l'évolution des paysages terrestres\u00a0?",
+    "right": "Elle provoque l'altération des roches, puis participe à l'érosion et au transport des produits issus de cette altération.",
+    "wrong": [
+      "Elle empêche l'altération chimique des reliefs en formant un écran protecteur sur les roches.",
+      "Elle crée de nouveaux reliefs montagneux uniquement par accumulation de glace en altitude.",
+      "Elle transforme directement les roches magmatiques en roches sédimentaires sans passer par plusieurs étapes."
+    ],
+    "comment": "L'eau est un agent majeur de transformation des paysages. Elle provoque l'altération des roches sur place, par fragmentation physique et transformation chimique des minéraux. Elle contribue ensuite à l'érosion, qui correspond à l'enlèvement des matériaux, et à leur transport sous forme de particules ou d'ions dissous vers des zones de dépôt."
+  },
+  {
+    "id": "svt-2de-geosciences-paysages-0002",
+    "question": "Comment distingue-t-on l'altération de l'érosion\u00a0?",
+    "right": "L'altération modifie physiquement et chimiquement la roche, tandis que l'érosion inclut l'ablation et le transport.",
+    "wrong": [
+      "L'altération correspond uniquement au transport des sédiments, tandis que l'érosion désigne leur dépôt.",
+      "L'altération ne concerne que les roches calcaires, tandis que l'érosion n'affecte que les roches volcaniques.",
+      "L'altération est un phénomène uniquement biologique, tandis que l'érosion est purement climatique."
+    ],
+    "comment": "L'altération est la modification physique et chimique des roches sur place, alors que l'érosion comprend l'ablation (arrachement) et le transport des produits formés. Ne confonds pas altération et transport ou sédimentation."
+  },
+  {
+    "id": "svt-2de-geosciences-paysages-0003",
+    "question": "Parmi les facteurs suivants, lequel influence l'altération des roches dans un paysage\u00a0?",
+    "right": "La nature de la roche, notamment sa cohérence et sa composition.",
+    "wrong": [
+      "La rotation de la Terre sur elle-même au cours d'une journée solaire.",
+      "La distance moyenne entre la Terre et la Lune au fil des saisons.",
+      "La composition de l'atmosphère en gaz rares à très haute altitude."
+    ],
+    "comment": "L'altération des roches dépend notamment de leur nature (cohérence, composition), du climat et de la présence de végétation. Les paramètres astronomiques cités n'ont pas d'effet direct sur ce processus."
+  },
+  {
+    "id": "svt-2de-geosciences-paysages-0004",
+    "question": "Quelle relation existe entre la puissance d'un cours d'eau et sa capacité de transport des éléments solides\u00a0?",
+    "right": "Plus la puissance d'un cours d'eau est importante, plus il peut transporter des éléments solides volumineux ou lourds.",
+    "wrong": [
+      "Plus le débit et la pente d'un cours d'eau diminuent, plus il transporte de gros blocs rocheux.",
+      "La capacité de transport d'une rivière dépend uniquement de la température de l'eau et non de sa dynamique.",
+      "Un cours d'eau ne peut transporter que des éléments solubles, jamais de particules solides."
+    ],
+    "comment": "La puissance d'un cours d'eau conditionne sa capacité à mobiliser et transporter une charge solide plus ou moins grossière. Une diminution d'énergie favorise au contraire le dépôt des particules."
+  },
+  {
+    "id": "svt-2de-geosciences-paysages-0005",
+    "question": "Quelles sont les deux grandes catégories de produits d'altération pouvant être transportées par l'eau\u00a0?",
+    "right": "La fraction solide (particules, débris) et les éléments solubles (ions dissous).",
+    "wrong": [
+      "Les gaz dissous uniquement et les roches intactes non fragmentées.",
+      "Les fossiles calcaires uniquement et les cendres volcaniques refroidies.",
+      "Les minéraux ferreux uniquement et la matière organique non décomposée."
+    ],
+    "comment": "Les produits issus de l'altération des roches sont évacués sous forme solide (particules détritiques) et/ou sous forme dissoute (éléments solubles). Les roches entières ne sont pas des produits d'altération."
+  },
+  {
+    "id": "svt-2de-geosciences-paysages-0006",
+    "question": "Comment un élève peut-il mettre en évidence la présence d'éléments solubles issus de l'altération dans l'eau d'une rivière\u00a0?",
+    "right": "En réalisant des tests chimiques adaptés sur l'eau prélevée.",
+    "wrong": [
+      "En observant l'eau à l'œil nu pour repérer les grains de sable en suspension.",
+      "En mesurant uniquement l'épaisseur de la couche de neige sur les sommets voisins.",
+      "En chauffant une roche sèche au briquet pour observer sa fusion."
+    ],
+    "comment": "Par définition, les éléments solubles sont dissous dans l'eau et invisibles à l'œil nu : des tests chimiques permettent de les identifier. Les grains visibles relèvent de la fraction solide."
+  },
+  {
+    "id": "svt-2de-geosciences-paysages-0007",
+    "question": "Quel lien existe entre la présence de végétation, les sols et l'intensité de l'érosion sur un versant\u00a0?",
+    "right": "La végétation et le sol interagissent avec l'érosion et peuvent limiter l'arrachement direct des particules par le ruissellement.",
+    "wrong": [
+      "La présence d'un couvert végétal dense accélère toujours l'arrachement brutal des sols par la pluie.",
+      "La végétation supprime totalement l'altération chimique des roches sous-jacentes.",
+      "Les racines des plantes fragmentent le sol en surface, ce qui facilite son entraînement immédiat par les eaux de pluie."
+    ],
+    "comment": "La végétation joue un rôle protecteur majeur contre l'érosion mécanique : le feuillage amortit l'impact des gouttes de pluie et le réseau racinaire maintient les particules du sol, freinant ainsi le ruissellement. En revanche, la végétation n'empêche pas l'évolution du paysage : en profondeur, les racines et les micro-organismes du sol favorisent même l'altération de la roche mère."
+  },
+  {
+    "id": "svt-2de-geosciences-paysages-0008",
+    "question": "Pourquoi dit-on que l'érosion affecte la totalité des reliefs terrestres de manière inéluctable\u00a0?",
+    "right": "Parce que les agents d'érosion, en premier lieu l'eau, agissent en permanence sur les reliefs émergés.",
+    "wrong": [
+      "Parce que les roches de surface perdent spontanément leur cohésion tous les dix ans sans agent externe.",
+      "Parce que l'érosion ne se produit que dans les zones désertiques dépourvues d'eau et de vent.",
+      "Parce que les reliefs terrestres sont immobiles et ne subissent aucune modification au cours du temps."
+    ],
+    "comment": "Tout relief terrestre est soumis à l'action continue des agents d'érosion, ce qui entraîne une modification inéluctable des paysages au fil du temps. L'érosion ne se limite pas à un type de milieu."
+  },
+  {
+    "id": "svt-2de-geosciences-paysages-0009",
+    "question": "Qu'est-ce qu'une roche sédimentaire détritique\u00a0?",
+    "right": "Une roche formée à partir de débris (sédiments) issus de l'érosion et du transport d'autres roches.",
+    "wrong": [
+      "Une roche formée exclusivement par le refroidissement lent du magma en profondeur.",
+      "Une roche composée uniquement de cristaux formés par évaporation d'eau de mer sans débris.",
+      "Une roche issue uniquement de la transformation d'un organisme vivant sans phase sédimentaire."
+    ],
+    "comment": "Une roche sédimentaire détritique provient de l'accumulation puis de la transformation de particules détritiques issues de l'érosion. Il ne faut pas la confondre avec les roches magmatiques."
+  },
+  {
+    "id": "svt-2de-geosciences-paysages-0010",
+    "question": "Parmi les ensembles suivants, lesquels correspondent à des roches sédimentaires détritiques\u00a0?",
+    "right": "Les conglomérats, les grès et les pélites.",
+    "wrong": [
+      "Le basalte, le granite et le gabbro.",
+      "Le marbre, le gneiss et le micaschiste.",
+      "Le sel gemme, le gypse et la houille."
+    ],
+    "comment": "Les conglomérats, les grès et les pélites sont des exemples classiques de roches sédimentaires détritiques distinguées selon la taille de leurs éléments. Les autres listes correspondent à d'autres familles de roches."
+  },
+  {
+    "id": "svt-2de-geosciences-paysages-0011",
+    "question": "Quels sont les deux processus clés mis en avant en Seconde pour passer du sédiment à la roche sédimentaire détritique lors de l'enfouissement\u00a0?",
+    "right": "La compaction (avec perte d'eau) et la cimentation.",
+    "wrong": [
+      "La fusion complète et la cristallisation magmatique.",
+      "La sublimation directe et la vaporisation de l'eau.",
+      "La dissolution totale des grains et l'évaporation à l'air libre."
+    ],
+    "comment": "Lors de l'enfouissement en profondeur, les dépôts sédimentaires subissent une compaction (accompagnée d'une perte d'eau) et une cimentation qui lient les particules. Le détail des mécanismes diagénétiques n'est pas exigible en Seconde."
+  },
+  {
+    "id": "svt-2de-geosciences-paysages-0012",
+    "question": "Que permet l'observation microscopique d'une roche sédimentaire détritique\u00a0?",
+    "right": "D'identifier la nature des particules, leur morphologie et la nature du liant.",
+    "wrong": [
+      "De déterminer avec certitude l'âge absolu de la Terre en millions d'années.",
+      "De mesurer la vitesse actuelle d'écoulement de la rivière qui l'a déposée.",
+      "De compter le nombre de chromosomes présents dans les minéraux."
+    ],
+    "comment": "L'étude d'une roche détritique, notamment au microscope, renseigne sur la nature des grains, leur forme (morphologie) et le liant qui les unit. Elle ne donne pas directement une mesure de vitesse actuelle."
+  },
+  {
+    "id": "svt-2de-geosciences-paysages-0013",
+    "question": "En quoi consiste l'application du principe d'actualisme lors de l'étude d'une roche sédimentaire\u00a0?",
+    "right": "À reconstituer un milieu de sédimentation passé en s'appuyant sur les mécanismes actuels observables.",
+    "wrong": [
+      "À supposer que les paysages actuels n'ont jamais changé depuis l'origine de la Terre.",
+      "À dater une roche uniquement en fonction de sa couleur sur une photographie satellite.",
+      "À ignorer les conditions de dépôt pour ne s'intéresser qu'aux séismes récents."
+    ],
+    "comment": "Le principe d'actualisme consiste à utiliser la compréhension des processus sédimentaires actuels pour interpréter les paléo-environnements enregistrés dans les roches. Il ne signifie pas l'absence d'évolution des paysages."
+  },
+  {
+    "id": "svt-2de-geosciences-paysages-0014",
+    "question": "De quoi dépendent principalement les caractéristiques des roches sédimentaires détritiques formées dans un bassin\u00a0?",
+    "right": "Des apports sédimentaires et du milieu de sédimentation.",
+    "wrong": [
+      "Uniquement de la latitude géographique actuelle sans lien avec le milieu de dépôt.",
+      "Uniquement de la présence de forêts denses au sommet des montagnes voisines.",
+      "Uniquement de la teneur en dioxygène de l'eau douce de surface."
+    ],
+    "comment": "La nature des roches sédimentaires formées dépend des apports (origine et nature des sédiments) et des caractéristiques du milieu de sédimentation. Un même apport peut donner des dépôts différents selon le milieu."
+  },
+  {
+    "id": "svt-2de-geosciences-paysages-0015",
+    "question": "Comment l'être humain utilise-t-il les produits de l'érosion et de la sédimentation dans la vie quotidienne\u00a0?",
+    "right": "Comme matériaux utiles pour ses constructions et activités, tels que sables, argiles ou granulats.",
+    "wrong": [
+      "Uniquement comme combustibles fossiles liquides extraits directement des rivières.",
+      "Uniquement comme engrais chimiques synthétiques produits en usine.",
+      "L'être humain n'exploite aucun produit issu de l'érosion ou de la sédimentation."
+    ],
+    "comment": "Les sédiments et roches sédimentaires fournissent de nombreux matériaux du quotidien (granulats, sables, argiles pour la construction ou la céramique). Leur exploitation doit être raisonnée face aux impacts et risques."
+  },
+  {
+    "id": "svt-2de-geosciences-paysages-0016",
+    "question": "Quel peut être l'effet de certaines activités humaines sur l'érosion d'un paysage\u00a0?",
+    "right": "Elles peuvent favoriser ou limiter l'érosion selon les aménagements et l'usage des terres.",
+    "wrong": [
+      "Elles ont systématiquement pour effet d'annuler l'érosion sur l'ensemble du globe.",
+      "Elles ne peuvent jamais aggraver les risques d'éboulement ou d'érosion des sols.",
+      "Elles modifient uniquement la composition chimique de l'eau de mer sans toucher aux côtes."
+    ],
+    "comment": "L'activité humaine peut accentuer l'érosion (par exemple par déstabilisation de pentes ou modification du couvert végétal) ou au contraire la limiter par des aménagements adaptés. Tout dépend des pratiques et du contexte local."
+  },
+  {
+    "id": "svt-2de-geosciences-paysages-0017",
+    "question": "Parmi les situations suivantes, laquelle illustre un risque lié à l'érosion\u00a0?",
+    "right": "Le recul d'un littoral ou un éboulement menaçant des infrastructures et des habitants.",
+    "wrong": [
+      "Une éclipse totale de Lune observable depuis un observatoire astronomique.",
+      "La variation saisonnière de la durée du jour entre l'hiver et l'été.",
+      "La formation d'un arc-en-ciel après une averse estivale."
+    ],
+    "comment": "Les littoraux, les sols ou les versants sujets aux éboulements sont des zones où l'érosion peut engendrer des risques pour les sociétés humaines. Les autres exemples n'ont aucun lien avec la dynamique érosive."
+  },
+  {
+    "id": "svt-2de-geosciences-paysages-0018",
+    "question": "Quel est l'intérêt de mettre en place des mesures d'aménagement dans une zone soumise à l'érosion\u00a0?",
+    "right": "Réduire l'exposition et les risques encourus par les populations humaines et leurs biens.",
+    "wrong": [
+      "Faire disparaître définitivement la gravité terrestre sur la zone aménagée.",
+      "Empêcher toute circulation d'eau atmosphérique au-dessus du territoire concerné.",
+      "Transformer automatiquement les sédiments meubles en roche dure en quelques jours."
+    ],
+    "comment": "Des aménagements et mesures de prévention permettent de limiter ou gérer les risques liés à l'érosion pour les populations. Ils ne suppriment pas les lois physiques ni le temps géologique de formation des roches."
+  },
+  {
+    "id": "svt-2de-geosciences-paysages-0019",
+    "question": "Lors de l'étude d'un paysage local, comment une rupture de pente peut-elle être interprétée en géosciences\u00a0?",
+    "right": "Comme un indice permettant de formuler des hypothèses sur la nature des roches et la circulation de l'eau.",
+    "wrong": [
+      "Comme la preuve absolue qu'aucune altération n'a eu lieu depuis la formation du paysage.",
+      "Comme un défaut d'affichage de la carte topographique sans signification géologique.",
+      "Comme le signe que l'érosion n'agit que sous forme de transport éolien."
+    ],
+    "comment": "L'observation des reliefs, pentes et ruptures de pente d'un paysage local aide à relier la morphologie à la résistance des roches et à la circulation de l'eau. C'est une étape d'hypothèse à confronter aux observations."
+  },
+  {
+    "id": "svt-2de-geosciences-paysages-0020",
+    "question": "Quel devenir ont les produits d'altération transportés par les cours d'eau lorsqu'ils atteignent une zone de moindre énergie\u00a0?",
+    "right": "Ils peuvent s'accumuler et se déposer, participant à la sédimentation et à l'évolution du paysage.",
+    "wrong": [
+      "Ils disparaissent totalement de la surface de la Terre par évaporation instantanée.",
+      "Ils remontent automatiquement vers les sommets montagneux sous l'effet de la pesanteur.",
+      "Ils cessent d'exister dès qu'ils quittent le lit mineur de la rivière."
+    ],
+    "comment": "Les produits transportés finissent par se déposer lorsque les conditions le permettent, alimentant la sédimentation et modifiant les paysages. La matière minérale n'est pas détruite lors de son transport."
+  },
+  {
+    "id": "svt-2de-geosciences-paysages-0021",
+    "question": "Comment la variation du climat d'une région peut-elle modifier l'altération des roches au fil du temps\u00a0?",
+    "right": "En faisant varier l'intensité des réactions chimiques et mécaniques, notamment via la disponibilité en eau et les températures.",
+    "wrong": [
+      "En modifiant la masse atomique des éléments chimiques contenus dans les minéraux des roches.",
+      "En empêchant totalement toute circulation d'eau souterraine ou superficielle dans le sous-sol.",
+      "En transformant instantanément toutes les roches sédimentaires en roches magmatiques profondes."
+    ],
+    "comment": "Le climat est l'un des facteurs influençant l'altération des roches, en lien avec l'eau et les conditions de milieu. Il ne modifie ni la nature atomique des éléments ni la masse des minéraux."
+  },
+  {
+    "id": "svt-2de-geosciences-paysages-0022",
+    "question": "Quelle différence existe-t-il entre un conglomérat et une pélite parmi les roches sédimentaires détritiques\u00a0?",
+    "right": "Le conglomérat présente des éléments détritiques grossiers, alors que la pélite est formée de particules très fines.",
+    "wrong": [
+      "Le conglomérat est une roche volcanique refroidie en surface, alors que la pélite est un calcaire coquillier.",
+      "Le conglomérat se forme sans aucun transport préalable, alors que la pélite nécessite une fusion partielle.",
+      "Le conglomérat est toujours dépourvu de ciment, alors que la pélite ne contient jamais d'eau lors de son dépôt."
+    ],
+    "comment": "Conglomérats, grès et pélites sont des roches détritiques dont la granulométrie des débris varie, des éléments grossiers aux particules fines. Les autres propositions confondent les familles de roches ou les mécanismes."
+  },
+  {
+    "id": "svt-2de-geosciences-paysages-0023",
+    "question": "Pourquoi l'enfouissement en profondeur favorise-t-il la compaction des dépôts sédimentaires\u00a0?",
+    "right": "Parce que le poids des couches sus-jacentes exerce une pression qui rapproche les particules et expulse de l'eau.",
+    "wrong": [
+      "Parce que la pression en profondeur fait disparaître les espaces vides en créant de nouveaux grains de sable.",
+      "Parce que l'enfouissement provoque une baisse de densité qui fait flotter les grains les uns sur les autres.",
+      "Parce que l'eau ajoutée en profondeur dilate les particules jusqu'à les souder sans pression."
+    ],
+    "comment": "Lors de l'enfouissement, la compaction réduit le volume des dépôts avec perte d'eau, préparant la cimentation en roche sédimentaire. Elle n'ajoute pas d'eau ni de nouvelles particules."
+  },
+  {
+    "id": "svt-2de-geosciences-paysages-0024",
+    "question": "Quel est le rôle du liant (ou ciment) dans une roche sédimentaire détritique comme un grès\u00a0?",
+    "right": "Maintenir solidaires les grains et particules détritiques issues de l'érosion et du transport.",
+    "wrong": [
+      "Dissoudre progressivement les grains de quartz jusqu'à faire disparaître toute trace de sédimentation.",
+      "Empêcher toute compaction des sédiments avant même que le transport n'ait commencé.",
+      "Transformer les débris minéraux en êtres vivants unicellulaires capables de photosynthèse."
+    ],
+    "comment": "La cimentation assure la cohésion des sédiments en liant les particules entre elles lors du passage du sédiment à la roche. Les autres propositions décrivent des effets contraires ou hors sujet."
+  },
+  {
+    "id": "svt-2de-geosciences-paysages-0025",
+    "question": "Dans une expérience de modélisation de l'érosion sur un bac à sable, comment simuler l'effet d'une augmentation de la pente\u00a0?",
+    "right": "En inclinant davantage le bac tout en maintenant un écoulement d'eau comparable pour observer l'entraînement des particules.",
+    "wrong": [
+      "En remplaçant le sable par un bloc de métal poli et en supprimant toute arrivée d'eau.",
+      "En éclairant le bac avec une lampe infrarouge sans verser d'eau ni modifier l'inclinaison.",
+      "En pesant le bac sec une seule fois sans observer le transport des matériaux mobilisés."
+    ],
+    "comment": "Pour tester l'influence de la pente dans un modèle d'érosion, on fait varier l'inclinaison en gardant les autres paramètres contrôlés. Observer le déplacement des sédiments permet de relier relief et circulation de l'eau."
+  },
+  {
+    "id": "svt-2de-geosciences-paysages-0026",
+    "question": "Comment l'imagerie satellitaire peut-elle être utilisée lors de l'étude d'un paysage et de sa dynamique érosive\u00a0?",
+    "right": "Pour repérer à grande échelle les formes du relief, l'occupation des sols et l'évolution visible de zones sensibles.",
+    "wrong": [
+      "Pour analyser directement la composition chimique atomique d'un échantillon de roche à l'échelle du millimètre.",
+      "Pour mesurer en temps réel la température interne du noyau terrestre sous un versant.",
+      "Pour remplacer totalement toute observation de terrain par des mesures de pression sanguine."
+    ],
+    "comment": "L'imagerie satellitaire constitue une source indirecte d'information permettant d'observer la structure d'un paysage et d'éventuelles modifications de surface. Elle ne remplace pas l'analyse fine d'échantillons au laboratoire."
+  },
+  {
+    "id": "svt-2de-geosciences-paysages-0027",
+    "question": "Quel rôle joue la végétation dans la stabilisation d'un versant ou d'un sol soumis au ruissellement\u00a0?",
+    "right": "Son système racinaire et son couvert limitent l'arrachement direct des particules et ralentissent l'eau de surface.",
+    "wrong": [
+      "Elle attire les pluies torrentielles en augmentant artificiellement la pente du terrain.",
+      "Elle dissout immédiatement toutes les roches dures pour les transformer en argile liquide.",
+      "Elle empêche toute infiltration d'eau dans le sol en créant une carapace imperméable de roche."
+    ],
+    "comment": "La dynamique du vivant et des sols interagit fortement avec l'érosion : la végétation freine l'arrachement mécanique des particules et modère l'écoulement. Elle ne modifie pas la pente du relief."
+  },
+  {
+    "id": "svt-2de-geosciences-paysages-0028",
+    "question": "Pourquoi l'étude d'un paysage local permet-elle de formuler des hypothèses sur l'origine de ses reliefs\u00a0?",
+    "right": "Parce que pentes, ruptures de pente et nature des roches reflètent l'action différentielle de l'altération et de l'érosion.",
+    "wrong": [
+      "Parce que la forme d'un paysage local est fixée une fois pour toutes et ne dépend jamais des roches présentes.",
+      "Parce qu'une rupture de pente indique toujours qu'il n'y a jamais eu d'eau dans la région.",
+      "Parce que tous les paysages locaux ont exactement la même histoire géologique et les mêmes roches."
+    ],
+    "comment": "Un paysage local résulte de l'interaction entre la nature des roches, le relief et l'action des agents d'érosion comme l'eau. L'observation de ces éléments guide la formulation d'hypothèses."
+  },
+  {
+    "id": "svt-2de-geosciences-paysages-0029",
+    "question": "Quel lien peut-on établir entre la résistance d'une roche à l'altération et l'observation d'un relief\u00a0?",
+    "right": "Des roches plus résistantes peuvent former des reliefs plus marqués ou des ruptures de pente face à des roches plus altérables.",
+    "wrong": [
+      "Les roches les plus friables forment systématiquement les sommets les plus élevés et les plus escarpés.",
+      "La résistance d'une roche n'a aucun effet sur la façon dont un paysage évolue sous l'action de l'eau.",
+      "Toutes les roches s'altèrent exactement à la même vitesse quelle que soit leur cohérence ou composition."
+    ],
+    "comment": "La nature de la roche (cohérence, composition) conditionne sa sensibilité à l'altération et influence la morphologie du paysage. Des différences de résistance se traduisent souvent par des contrastes de relief."
+  },
+  {
+    "id": "svt-2de-geosciences-paysages-0030",
+    "question": "Lorsqu'un cours d'eau transporte à la fois des galets, des sables et des ions dissous, comment distingue-t-on ces éléments\u00a0?",
+    "right": "Galets et sables forment la fraction solide transportée, tandis que les ions correspondent aux éléments solubles.",
+    "wrong": [
+      "Les ions forment la fraction solide visible, tandis que les galets sont des éléments solubles dans l'eau.",
+      "Seuls les galets proviennent de l'altération des roches, les sables et les ions étant uniquement d'origine artificielle.",
+      "Les éléments solubles se déposent toujours en premier au pied de la source avant les gros galets."
+    ],
+    "comment": "Les produits de l'altération circulent sous forme de fraction solide (particules, débris) et d'éléments solubles dissous. Les ions restent en solution tant que les conditions de précipitation ne sont pas réunies."
+  },
+  {
+    "id": "svt-2de-geosciences-paysages-0031",
+    "question": "Comment l'étude d'une roche sédimentaire permet-elle de reconstituer un paléo-environnement de sédimentation\u00a0?",
+    "right": "En analysant les caractéristiques des dépôts et en les comparant aux milieux actuels où se forment des dépôts analogues.",
+    "wrong": [
+      "En mesurant uniquement la hauteur des marées actuelles sur un littoral éloigné de plusieurs centaines de kilomètres.",
+      "En supposant que la taille des grains déposés ne dépend jamais de l'énergie du milieu de transport.",
+      "En observant uniquement la couleur externe de la roche sans tenir compte de sa composition ou de sa structure."
+    ],
+    "comment": "Reconstituer un milieu ancien de sédimentation repose sur l'étude des roches sédimentaires et l'application du principe d'actualisme. Les propriétés des sédiments renseignent sur les conditions passées du dépôt."
+  },
+  {
+    "id": "svt-2de-geosciences-paysages-0032",
+    "question": "En quoi la morphologie des particules observées dans une roche détritique est-elle informative\u00a0?",
+    "right": "Elle donne des indices sur l'usure et les conditions de transport ou de dépôt des sédiments.",
+    "wrong": [
+      "Elle indique directement la quantité de pluie qui tombera l'année prochaine sur le bassin versant.",
+      "Elle permet de savoir si une roche est d'origine magmatique sans observer aucun minéral.",
+      "Elle prouve que les sédiments n'ont subi aucun déplacement avant leur enfouissement."
+    ],
+    "comment": "L'étude microscopique d'une roche détritique inclut la nature des particules, leur morphologie et le liant, autant d'indices sur leur histoire sédimentaire. Elle ne permet pas de prévoir la météorologie future."
+  },
+  {
+    "id": "svt-2de-geosciences-paysages-0033",
+    "question": "Quel est l'intérêt des géosciences pour la société humaine\u00a0?",
+    "right": "Comprendre l'évolution des paysages, repérer des ressources utiles et aider à prévenir certains risques.",
+    "wrong": [
+      "Supprimer définitivement l'érosion naturelle afin de figer les littoraux et les montagnes pour toujours.",
+      "Remplacer l'ensemble des matériaux de construction par des substances synthétiques sans lien avec les roches.",
+      "Éviter toute étude de terrain en se limitant à des affirmations générales sans données."
+    ],
+    "comment": "Les géosciences permettent à la fois de comprendre la dynamique des paysages, d'identifier des ressources exploitées par l'humanité et de prévenir des risques. Elles ne suppriment pas les processus naturels."
+  },
+  {
+    "id": "svt-2de-geosciences-paysages-0034",
+    "question": "Dans quel contexte les sociétés humaines doivent-elles prendre en compte le risque d'érosion littorale\u00a0?",
+    "right": "Lorsque le recul du trait de côte menace des habitations, des voies de communication ou des aménagements côtiers.",
+    "wrong": [
+      "Uniquement lorsque le niveau de la mer reste strictement constant et qu'aucune vague ne déferle sur le rivage.",
+      "Seulement dans les zones désertiques intérieures situées loin de tout littoral et de tout cours d'eau.",
+      "Uniquement pour favoriser l'accumulation rapide de sable sur des plages privées sans enjeu humain."
+    ],
+    "comment": "Le recul des littoraux sous l'effet de l'érosion constitue un risque majeur lorsque des enjeux humains sont exposés. Des mesures de prévention et d'aménagement sont alors envisagées."
+  },
+  {
+    "id": "svt-2de-geosciences-paysages-0035",
+    "question": "Comment une activité humaine comme le déboisement d'une pente peut-elle influencer l'érosion locale\u00a0?",
+    "right": "En réduisant la protection végétale et la cohésion du sol, elle peut favoriser l'érosion et le risque de glissement ou d'éboulement.",
+    "wrong": [
+      "En augmentant automatiquement la dureté des roches sous-jacentes au point d'empêcher tout ruissellement.",
+      "En transformant instantanément les argiles du sol en grès compacté résistant à l'eau.",
+      "En supprimant totalement l'action de la gravité sur les matériaux meubles du versant."
+    ],
+    "comment": "L'activité humaine peut favoriser l'érosion en modifiant le couvert végétal et les sols, augmentant ainsi certains risques comme les éboulements. Les autres propositions contredisent les mécanismes géologiques."
+  },
+  {
+    "id": "svt-2de-geosciences-paysages-0036",
+    "question": "Pourquoi utilise-t-on des bases de données ou des mesures de terrain pour étudier l'érosion actuelle\u00a0?",
+    "right": "Pour quantifier l'importance des mécanismes d'érosion et évaluer l'influence éventuelle des activités humaines.",
+    "wrong": [
+      "Pour prouver que l'érosion actuelle est nulle dès lors qu'une zone est observée pendant plusieurs années.",
+      "Pour éviter d'avoir à relier les observations de terrain à des explications scientifiques.",
+      "Pour mesurer la vitesse de rotation de la Terre autour du Soleil à partir de la taille des galets."
+    ],
+    "comment": "Les données et mesures permettent de quantifier les phénomènes d'érosion et d'apprécier la part liée aux activités humaines. C'est une démarche essentielle pour comprendre et prévenir les risques."
+  },
+  {
+    "id": "svt-2de-geosciences-paysages-0037",
+    "question": "Quel lien existe entre le transport des sédiments et la modification d'un paysage à l'aval\u00a0?",
+    "right": "Le dépôt des sédiments transportés crée de nouvelles accumulations qui transforment progressivement la morphologie du milieu.",
+    "wrong": [
+      "Le transport des sédiments ne modifie jamais le paysage d'arrivée car les particules s'évaporent au contact de l'air.",
+      "Les sédiments déposés empêchent toute nouvelle sédimentation et annulent toute évolution ultérieure du paysage.",
+      "Le dépôt de sédiments se produit uniquement au sommet des crêtes montagneuses les plus élevées."
+    ],
+    "comment": "Les produits d'altération transportés participent à la modification du paysage lorsqu'ils se déposent dans un milieu de sédimentation. L'accumulation de sédiments façonne de nouveaux reliefs ou plaines."
+  },
+  {
+    "id": "svt-2de-geosciences-paysages-0038",
+    "question": "Quelle erreur de raisonnement consiste à confondre l'altération des roches et leur sédimentation\u00a0?",
+    "right": "Croire que la modification physique ou chimique d'une roche équivaut à l'accumulation de dépôts dans un bassin.",
+    "wrong": [
+      "Admettre que l'eau participe à la fois à l'altération des roches et au transport de leurs produits.",
+      "Considérer que la nature d'une roche influence sa résistance à l'altération dans un paysage.",
+      "Identifier des roches détritiques à partir de l'observation de leurs grains et de leur liant."
+    ],
+    "comment": "L'altération modifie la roche (physiquement ou chimiquement), alors que la sédimentation correspond au dépôt des produits transportés. Confondre ces étapes brouille la compréhension de la dynamique des paysages."
+  },
+  {
+    "id": "svt-2de-geosciences-paysages-0039",
+    "question": "Dans quel cas l'action de l'eau sur un relief conduit-elle à une ablation de matière\u00a0?",
+    "right": "Lorsque l'écoulement arrache et emporte des éléments issus d'une roche altérée ou d'un sol.",
+    "wrong": [
+      "Lorsque l'eau stagne sans mouvement et ne produit ni dissolution ni entraînement de particules.",
+      "Lorsque la température descend sous zéro sans aucun déplacement de glace ou d'eau liquide.",
+      "Lorsque de nouvelles couches de sédiments se déposent en silence au fond d'un lac calme."
+    ],
+    "comment": "L'ablation correspond au prélèvement ou à l'arrachement de matière dans le cadre de l'érosion, souvent favorisé par l'eau en mouvement. Le dépôt calme correspond au contraire à la sédimentation."
+  },
+  {
+    "id": "svt-2de-geosciences-paysages-0040",
+    "question": "Pourquoi peut-on affirmer que la dynamique des paysages résulte d'une interaction entre agents externes et caractéristiques géologiques\u00a0?",
+    "right": "Parce que les agents d'érosion et de transport agissent différemment selon la nature des roches, le relief, le climat et le vivant.",
+    "wrong": [
+      "Parce que les paysages évoluent uniquement sous l'effet de la composition chimique de la roche, sans intervention de l'eau ni du climat.",
+      "Parce que la géologie d'un lieu n'a aucune influence sur l'action de l'eau ou la formation des dépôts.",
+      "Parce que les paysages restent figés tant qu'aucune intervention humaine n'est réalisée sur le terrain."
+    ],
+    "comment": "L'évolution des paysages combine l'action des agents d'érosion (notamment l'eau) et les caractéristiques du milieu (roches, relief, climat, végétation et sols). C'est cette interaction qui façonne reliefs et dépôts."
+  }
+]

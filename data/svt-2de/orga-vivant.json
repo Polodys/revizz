@@ -1,0 +1,442 @@
+[
+  {
+    "id": "svt-2de-orga-vivant-0001",
+    "question": "Chez un organisme pluricellulaire, qu'est-ce qui caractérise principalement un tissu\u00a0?",
+    "right": "Un ensemble de cellules spécialisées assurant une fonction particulière",
+    "wrong": [
+      "Un ensemble de molécules d'ADN identiques présentes dans un organite",
+      "Une association de plusieurs organismes unicellulaires vivant ensemble",
+      "Un groupement d'organes différents coopérant pour une même fonction"
+    ],
+    "comment": "Dans un organisme pluricellulaire, des cellules spécialisées s'organisent en tissus qui assurent des fonctions particulières, eux-mêmes assemblés en organes. Il ne faut pas confondre tissu (ensemble de cellules) et organe."
+  },
+  {
+    "id": "svt-2de-orga-vivant-0002",
+    "question": "Quel est le rôle principal de la matrice extracellulaire au sein d'un tissu animal\u00a0?",
+    "right": "Assurer majoritairement l'adhérence entre les cellules qui composent le tissu",
+    "wrong": [
+      "Synthétiser l'information génétique transmise lors de la fécondation",
+      "Convertir directement l'énergie lumineuse en matière organique glucidique",
+      "Remplacer le cytoplasme à l'intérieur de chaque cellule spécialisée"
+    ],
+    "comment": "La matrice extracellulaire est constituée de diverses molécules qui, dans leur grande majorité, assurent l'adhérence cellulaire. Elle se situe à l'extérieur des cellules, contrairement au cytoplasme."
+  },
+  {
+    "id": "svt-2de-orga-vivant-0003",
+    "question": "Toutes les cellules d'un organisme pluricellulaire possèdent initialement la même information génétique. Comment s'explique leur spécialisation\u00a0?",
+    "right": "Chaque cellule spécialisée n'exprime qu'une partie de l'ADN qu'elle possède",
+    "wrong": [
+      "Chaque cellule élimine les gènes inutiles dès qu'elle acquiert sa fonction",
+      "Chaque cellule fabrique une séquence d'ADN différente selon son organe",
+      "Seules les cellules spécialisées reçoivent de l'ADN provenant des parents"
+    ],
+    "comment": "Issue d'une cellule unique initiale, chaque cellule conserve initialement l'ensemble de l'information génétique, mais n'en exprime qu'une partie. La spécialisation repose donc sur une expression génétique sélective et non sur une perte d'ADN."
+  },
+  {
+    "id": "svt-2de-orga-vivant-0004",
+    "question": "Parmi les propositions suivantes, laquelle décrit correctement la structure de la molécule d'ADN\u00a0?",
+    "right": "Une double hélice formée de nucléotides associés par complémentarité",
+    "wrong": [
+      "Un brin unique de protéines replié en forme d'organite cytoplasmique",
+      "Une chaîne de glucides simples reliés uniquement par des liaisons métalliques",
+      "Une double hélice dont les bases s'associent au hasard à chaque génération"
+    ],
+    "comment": "L'ADN est organisé en double hélice constituée de nucléotides (adénine, thymine, cytosine, guanine) unis selon la règle de complémentarité. Cette structure ordonnée permet de porter l'information génétique."
+  },
+  {
+    "id": "svt-2de-orga-vivant-0005",
+    "question": "Dans la structure de la molécule d'ADN, quels sont les quatre types de nucléotides constitutifs\u00a0?",
+    "right": "L'adénine, la thymine, la cytosine et la guanine",
+    "wrong": [
+      "L'adénine, l'uracile, la cytosine et la guanine",
+      "Le glucose, la thymine, le saccharose et la guanine",
+      "L'adénine, la thymine, le pyruvate et l'amidon"
+    ],
+    "comment": "Les quatre nucléotides de l'ADN sont caractérisés par leurs bases azotées : l'adénine (A), la thymine (T), la cytosine (C) et la guanine (G). Ils s'associent toujours par paires complémentaires entre les deux brins (A avec T, et C avec G). L'uracile (U) est propre à l'ARN, tandis que le glucose ou le pyruvate interviennent dans le métabolisme."
+  },
+  {
+    "id": "svt-2de-orga-vivant-0006",
+    "question": "Quelle est la différence fondamentale entre un organisme unicellulaire et un organisme pluricellulaire du point de vue de ses fonctions\u00a0?",
+    "right": "Une seule cellule assure toutes les fonctions chez l'unicellulaire, contre des cellules spécialisées chez le pluricellulaire",
+    "wrong": [
+      "L'organisme unicellulaire ne possède pas de molécules organiques ni de métabolisme",
+      "L'organisme pluricellulaire ne contient qu'un seul type de cellule identique dans tous ses organes",
+      "L'organisme unicellulaire est dépourvu de matériel génétique contrairement au pluricellulaire"
+    ],
+    "comment": "Chez un être unicellulaire, une cellule unique remplit l'ensemble des fonctions vitales, tandis que chez un pluricellulaire, les fonctions sont réparties entre des cellules spécialisées. Les deux possèdent un métabolisme et une information génétique."
+  },
+  {
+    "id": "svt-2de-orga-vivant-0007",
+    "question": "Comment se définit le métabolisme d'une cellule\u00a0?",
+    "right": "L'ensemble des transformations biochimiques qui s'y déroulent pour assurer ses besoins fonctionnels",
+    "wrong": [
+      "Le déplacement de la cellule entière vers une source de lumière ou de matière",
+      "L'enveloppe rigide qui entoure la cellule végétale et la protège des chocs",
+      "La séparation physique d'un tissu en plusieurs organes distincts"
+    ],
+    "comment": "Le métabolisme correspond à l'ensemble des réactions biochimiques permettant à la cellule de fonctionner. Il ne désigne ni une structure anatomique ni un déplacement de la cellule."
+  },
+  {
+    "id": "svt-2de-orga-vivant-0008",
+    "question": "Qu'appelle-t-on une voie métabolique à l'échelle cellulaire\u00a0?",
+    "right": "Une succession de réactions biochimiques transformant une molécule en une autre",
+    "wrong": [
+      "Le trajet parcouru par le sang entre deux organes d'un même animal",
+      "L'empilement de plusieurs cellules spécialisées au sein d'un même tissu",
+      "La diffusion passive de l'eau à travers une paroi végétale inerte"
+    ],
+    "comment": "Une voie métabolique est une chaîne de transformations biochimiques où une molécule initiale est convertie étape par étape en une autre molécule. Elle s'inscrit dans le fonctionnement biochimique de la cellule."
+  },
+  {
+    "id": "svt-2de-orga-vivant-0009",
+    "question": "De quoi dépend principalement le métabolisme d'une cellule spécialisée\u00a0?",
+    "right": "De son équipement spécialisé, notamment ses organites et ses macromolécules dont les enzymes",
+    "wrong": [
+      "Uniquement de la température extérieure sans intervention de molécules cellulaires",
+      "De l'absence totale d'échanges de matière avec le milieu environnant",
+      "De la disparition complète de son ADN au cours de sa différenciation"
+    ],
+    "comment": "Le métabolisme repose sur l'équipement propre à chaque cellule, incluant organites et macromolécules comme les enzymes, tout en impliquant des échanges avec l'environnement. Une cellule vivante échange en permanence de la matière et de l'énergie."
+  },
+  {
+    "id": "svt-2de-orga-vivant-0010",
+    "question": "Quel énoncé caractérise correctement un organisme autotrophe\u00a0?",
+    "right": "Il produit sa matière organique à partir d'éléments minéraux, par exemple grâce à la photosynthèse",
+    "wrong": [
+      "Il ne peut survivre qu'en consommant exclusivement d'autres êtres vivants déjà formés",
+      "Il n'effectue aucune réaction chimique et n'échange ni matière ni énergie",
+      "Il tire son énergie uniquement de la destruction de son propre ADN"
+    ],
+    "comment": "Un organisme autotrophe élabore sa matière organique à partir d'éléments minéraux (notamment via la photosynthèse), tandis qu'un hétérotrophe dépend de matière organique préexistante. L'erreur fréquente consiste à inverser autotrophe et hétérotrophe."
+  },
+  {
+    "id": "svt-2de-orga-vivant-0011",
+    "question": "Quel énoncé caractérise correctement un organisme hétérotrophe\u00a0?",
+    "right": "Il a besoin de matière organique provenant d'autres êtres vivants pour son fonctionnement",
+    "wrong": [
+      "Il fabrique toute sa matière organique uniquement à partir de sels minéraux et de lumière",
+      "Il est dépourvu de réactions métaboliques car il ne consomme pas d'énergie",
+      "Il ne peut exister que sous forme unicellulaire dans les milieux aquatiques"
+    ],
+    "comment": "Un organisme hétérotrophe doit prélever de la matière organique produite par d'autres êtres vivants. Les organismes hétérotrophes existent aussi bien chez les unicellulaires que chez les pluricellulaires."
+  },
+  {
+    "id": "svt-2de-orga-vivant-0012",
+    "question": "Chez une plante à fleurs, peut-on observer à la fois des cellules autotrophes et des cellules hétérotrophes\u00a0?",
+    "right": "Oui, certaines cellules réalisent la photosynthèse tandis que d'autres dépendent de molécules apportées",
+    "wrong": [
+      "Non, toutes les cellules d'une plante sont strictement autotrophes y compris les racines",
+      "Non, une plante est un organisme entièrement hétérotrophe qui puise sa matière organique dans le sol",
+      "Oui, uniquement lorsque la plante perd toutes ses feuilles en hiver"
+    ],
+    "comment": "Au sein d'un même organisme végétal, les cellules ne sont pas toutes identiques : les cellules chlorophylliennes réalisent la photosynthèse, alors que d'autres cellules (comme celles des racines) ne la réalisent pas et reçoivent des produits métaboliques."
+  },
+  {
+    "id": "svt-2de-orga-vivant-0013",
+    "question": "Comment les différentes voies métaboliques d'une cellule sont-elles reliées entre elles\u00a0?",
+    "right": "Elles sont interconnectées par des molécules intermédiaires issues des métabolismes",
+    "wrong": [
+      "Elles fonctionnent de manière totalement isolée sans aucun échange moléculaire",
+      "Elles sont reliées uniquement par des fibres de cellulose extracellulaire",
+      "Elles ne peuvent jamais fonctionner simultanément dans la même cellule"
+    ],
+    "comment": "Les voies métaboliques ne sont pas cloisonnées : elles communiquent grâce à des molécules intermédiaires qui passent d'une voie à l'autre. Cela permet d'intégrer les différents besoins de la cellule."
+  },
+  {
+    "id": "svt-2de-orga-vivant-0014",
+    "question": "Qu'apporte l'étude de réactions métaboliques comme la photosynthèse sur les relations entre un être vivant et son milieu\u00a0?",
+    "right": "Elle montre que l'être vivant échange en permanence de la matière et de l'énergie avec son milieu",
+    "wrong": [
+      "Elle montre qu'une cellule est un système fermé indépendant de son environnement",
+      "Elle montre que la matière minérale n'intervient jamais dans le fonctionnement du vivant",
+      "Elle montre que l'énergie lumineuse est stockée sans aucune transformation chimique"
+    ],
+    "comment": "La photosynthèse illustre concrètement les échanges de matière et d'énergie entre un organisme et son environnement (milieu ou autres organismes). Un être vivant n'est jamais isolé de son milieu."
+  },
+  {
+    "id": "svt-2de-orga-vivant-0015",
+    "question": "Quel est l'intérêt d'utiliser un témoin lors d'une expérience visant à identifier un substrat ou un produit du métabolisme\u00a0?",
+    "right": "Vérifier que la variation observée est bien due au facteur testé et non à d'autres paramètres",
+    "wrong": [
+      "Modifier plusieurs paramètres à la fois pour accélérer l'apparition du résultat",
+      "Remplacer la mesure expérimentale par une valeur théorique tirée d'un manuel",
+      "Éliminer toute variation de concentration afin d'obtenir un résultat constant"
+    ],
+    "comment": "Un témoin permet de comparer les résultats avec et sans le facteur étudié pour conclure rigoureusement sur l'origine d'une variation. Faire varier plusieurs paramètres empêcherait d'attribuer l'effet à une cause précise."
+  },
+  {
+    "id": "svt-2de-orga-vivant-0016",
+    "question": "En observant au microscope une préparation de cellule végétale puis une préparation de cellule animale, quelle distinction d'échelle est pertinente en Seconde\u00a0?",
+    "right": "La cellule est une échelle d'organisation supérieure aux molécules et inférieure au tissu",
+    "wrong": [
+      "Le tissu est une échelle d'organisation plus petite que la molécule d'ADN",
+      "L'organe constitue l'échelle la plus petite permettant d'observer une structure biologique",
+      "La molécule d'ADN a un ordre de grandeur supérieur à celui d'un organe entier"
+    ],
+    "comment": "Les échelles du vivant s'emboîtent de la molécule vers la cellule, le tissu, l'organe puis l'organisme. Confondre l'ordre de grandeur de ces niveaux est une erreur classique."
+  },
+  {
+    "id": "svt-2de-orga-vivant-0017",
+    "question": "Pourquoi observe-t-on souvent des images de microscopie électronique pour étudier l'organisation interne d'une cellule spécialisée\u00a0?",
+    "right": "Pour distinguer des structures et organites plus fins que ceux accessibles au microscope optique",
+    "wrong": [
+      "Pour observer directement des organismes entiers à l'échelle de l'écosystème",
+      "Pour mesurer la masse d'un organe complet sans réaliser de prélèvement",
+      "Pour remplacer l'observation des tissus par une analyse climatique du milieu"
+    ],
+    "comment": "La microscopie électronique offre un pouvoir de résolution supérieur à celui du microscope optique, permettant d'analyser l'organisation fine de la cellule et de ses organites. Elle ne sert pas à observer des écosystèmes ou des organes entiers."
+  },
+  {
+    "id": "svt-2de-orga-vivant-0018",
+    "question": "Lorsqu'on schématise des flux de matière et d'énergie au sein d'un organisme, que représentent les flèches entre les compartiments\u00a0?",
+    "right": "Les transferts de matière ou d'énergie qui s'effectuent d'un élément vers un autre",
+    "wrong": [
+      "La transformation définitive de la matière en un espace vide sans conservation",
+      "Uniquement l'ordre alphabétique des termes inscrits sur le schéma",
+      "L'absence totale de relation fonctionnelle entre les compartiments représentés"
+    ],
+    "comment": "Sur un schéma fonctionnel des flux, les flèches matérialisent les échanges et transferts de matière ou d'énergie entre compartiments, organismes ou milieux. Elles traduisent des interactions dynamiques."
+  },
+  {
+    "id": "svt-2de-orga-vivant-0019",
+    "question": "Pourquoi dit-on que la structure moléculaire de l'ADN permet de porter une information\u00a0?",
+    "right": "Parce que l'enchaînement ordonné de ses nucléotides constitue une séquence spécifique",
+    "wrong": [
+      "Parce que l'ADN est une molécule inerte qui ne comporte qu'un seul nucléotide répété à l'identique",
+      "Parce que l'ADN flotte librement en dehors de toute cellule sous forme de tissu",
+      "Parce que la taille d'un organe détermine à elle seule la séquence de l'ADN"
+    ],
+    "comment": "L'information génétique portée par l'ADN repose sur l'ordre d'enchaînement des nucléotides, c'est-à-dire sa séquence, organisée en gènes. Une suite uniforme ne permettrait pas de coder une information variée."
+  },
+  {
+    "id": "svt-2de-orga-vivant-0020",
+    "question": "Comment relie-t-on la spécialisation d'une cellule et son fonctionnement métabolique au niveau de Seconde\u00a0?",
+    "right": "Une cellule spécialisée possède une organisation et un métabolisme adaptés à la fonction qu'elle assure",
+    "wrong": [
+      "Toutes les cellules spécialisées d'un organisme ont exactement le même métabolisme et la même forme",
+      "Le métabolisme d'une cellule n'a aucun lien avec sa spécialisation au sein d'un tissu",
+      "Seules les cellules non spécialisées possèdent des réactions biochimiques"
+    ],
+    "comment": "La spécialisation cellulaire associe une organisation structurale propre, l'expression d'une partie de l'ADN et un métabolisme adapté à la fonction exercée. Toutes les cellules vivantes ont un métabolisme, mais il varie selon leur spécialisation."
+  },
+  {
+    "id": "svt-2de-orga-vivant-0021",
+    "question": "Qu'est-ce qu'un gène\u00a0?",
+    "right": "Un fragment d'ADN correspondant à une séquence particulière de nucléotides",
+    "wrong": [
+      "Un organite entouré d'une membrane qui produit toute l'énergie de la cellule",
+      "Un ensemble de cellules spécialisées reliées par une matrice extracellulaire",
+      "Une molécule d'eau associée à des sels minéraux dans le milieu extracellulaire"
+    ],
+    "comment": "L'information génétique est organisée en gènes constitués d'ADN, caractérisés par une séquence de nucléotides. Les gènes ne sont ni des organites ni des ensembles de cellules."
+  },
+  {
+    "id": "svt-2de-orga-vivant-0022",
+    "question": "Comment se répartissent les nucléotides complémentaires sur les deux brins d'une molécule d'ADN\u00a0?",
+    "right": "L'adénine fait face à la thymine et la cytosine fait face à la guanine",
+    "wrong": [
+      "L'adénine fait face à la guanine et la cytosine fait face à la thymine",
+      "L'adénine fait face à l'adénine et la guanine fait face à la guanine",
+      "La thymine fait face à la guanine et l'adénine fait face à la cytosine"
+    ],
+    "comment": "Dans la double hélice d'ADN, les nucléotides s'associent par complémentarité selon les paires adénine-thymine et cytosine-guanine. Cette complémentarité structure la double hélice."
+  },
+  {
+    "id": "svt-2de-orga-vivant-0023",
+    "question": "En quoi consiste la paroi chez une cellule végétale par rapport à la notion de matrice extracellulaire\u00a0?",
+    "right": "Elle entoure la cellule végétale à l'extérieur et participe à l'organisation des tissus",
+    "wrong": [
+      "Elle remplace le noyau et contient l'intégralité de l'information génétique",
+      "Elle n'existe que chez les animaux pour empêcher toute adhérence cellulaire",
+      "Elle correspond à la réaction chimique de transformation du dioxyde de carbone"
+    ],
+    "comment": "La paroi végétale et la matrice extracellulaire sont associées à l'organisation des cellules en tissus. Elles se situent à l'extérieur de la cellule proprement dite."
+  },
+  {
+    "id": "svt-2de-orga-vivant-0024",
+    "question": "Quel est l'ordre de grandeur typique d'une cellule eucaryote observée en microscopie optique au lycée\u00a0?",
+    "right": "De l'ordre de quelques dizaines de micromètres",
+    "wrong": [
+      "De l'ordre de plusieurs mètres comme un organe complet",
+      "De l'ordre de quelques picomètres comme un atome isolé",
+      "De l'ordre de plusieurs centaines de kilomètres"
+    ],
+    "comment": "Une cellule mesure généralement quelques dizaines de micromètres, soit une échelle intermédiaire entre la molécule et le tissu ou l'organe. Savoir situer cet ordre de grandeur est attendu en Seconde."
+  },
+  {
+    "id": "svt-2de-orga-vivant-0025",
+    "question": "Quelle hiérarchie classe correctement les niveaux d'organisation du vivant du plus petit au plus grand\u00a0?",
+    "right": "Molécule d'ADN, cellule, tissu, organe, organisme",
+    "wrong": [
+      "Molécule d'ADN, tissu, cellule, organe, organisme",
+      "Molécule d'ADN, cellule, organe, tissu, organisme",
+      "Cellule, molécule d'ADN, tissu, organisme, organe"
+    ],
+    "comment": "Les niveaux d'organisation du vivant s'emboîtent du plus petit (échelle moléculaire) vers le plus global (échelle de l'individu) : les molécules (comme l'ADN) constituent les cellules, qui s'assemblent en tissus, lesquels forment des organes assurant les fonctions de l'organisme entier."
+  },
+  {
+    "id": "svt-2de-orga-vivant-0026",
+    "question": "Quelle est l'origine de toutes les cellules d'un organisme pluricellulaire donné\u00a0?",
+    "right": "Elles proviennent toutes d'une cellule unique initiale à l'origine de l'organisme",
+    "wrong": [
+      "Elles apparaissent spontanément à partir de sels minéraux libres dans le milieu",
+      "Elles proviennent chacune d'un organisme unicellulaire différent fusionné au hasard",
+      "Elles sont produites uniquement par la matrice extracellulaire à l'âge adulte"
+    ],
+    "comment": "Toutes les cellules d'un organisme pluricellulaire sont issues d'une cellule unique initiale et partagent donc initialement la même information génétique. Elles se spécialisent ensuite au cours du développement."
+  },
+  {
+    "id": "svt-2de-orga-vivant-0027",
+    "question": "Lorsqu'une cellule végétale chlorophyllienne réalise la photosynthèse, quel rôle joue la lumière\u00a0?",
+    "right": "Elle fournit l'énergie nécessaire à la production de matière organique à partir de matière minérale",
+    "wrong": [
+      "Elle est transformée directement en molécules d'ADN dans le noyau cellulaire",
+      "Elle agit comme un déchet rejeté par la cellule après digestion d'autres cellules",
+      "Elle supprime tout besoin d'échange de matière avec le milieu environnant"
+    ],
+    "comment": "La photosynthèse est une voie métabolique autotrophe qui utilise l'énergie lumineuse pour produire de la matière organique à partir d'éléments minéraux. Elle illustre les flux d'énergie et de matière."
+  },
+  {
+    "id": "svt-2de-orga-vivant-0028",
+    "question": "Dans une expérience portant sur le métabolisme d'une cellule, que désigne le terme substrat\u00a0?",
+    "right": "Une molécule initiale transformée au cours d'une réaction biochimique",
+    "wrong": [
+      "Le support en verre d'une lame observée au microscope optique",
+      "La totalité des organes d'un animal réunis en un même système",
+      "Le résultat final de l'évolution d'une espèce au cours du temps"
+    ],
+    "comment": "En biochimie et en métabolisme cellulaire, un substrat est une molécule de départ transformée en un ou plusieurs produits au cours d'une réaction. L'expérimentation en Seconde vise notamment à identifier substrats et produits."
+  },
+  {
+    "id": "svt-2de-orga-vivant-0029",
+    "question": "Si l'on constate expérimentalement la disparition d'une molécule et l'apparition d'une autre dans une suspension cellulaire, quelle conclusion peut-on envisager\u00a0?",
+    "right": "Une transformation biochimique du métabolisme a converti la première molécule en la seconde",
+    "wrong": [
+      "La cellule a perdu la totalité de ses gènes et de sa double hélice d'ADN",
+      "Le tissu s'est transformé en un organisme unicellulaire autotrophe",
+      "L'expérience prouve qu'aucune réaction chimique ne se produit dans la cellule"
+    ],
+    "comment": "Le métabolisme repose sur des réactions biochimiques transformant une molécule en une autre. Identifier l'évolution des quantités de substrats et de produits aide à caractériser ces transformations."
+  },
+  {
+    "id": "svt-2de-orga-vivant-0030",
+    "question": "Pourquoi un organisme animal comme l'être humain est-il qualifié d'hétérotrophe\u00a0?",
+    "right": "Parce qu'il ne produit pas sa matière organique à partir d'éléments minéraux et doit en prélever",
+    "wrong": [
+      "Parce que toutes ses cellules réalisent la photosynthèse en présence de lumière",
+      "Parce qu'il ne possède qu'une seule cellule assurant toutes ses fonctions",
+      "Parce que ses cellules n'effectuent aucune réaction biochimique interne"
+    ],
+    "comment": "Les organismes hétérotrophes dépendent de matière organique élaborée par d'autres êtres vivants pour couvrir leurs besoins. Cela ne les empêche pas d'avoir un métabolisme intense et des échanges constants."
+  },
+  {
+    "id": "svt-2de-orga-vivant-0031",
+    "question": "Comment une cellule racinaire d'une plante, dépourvue de chlorophylle, satisfait-elle ses besoins en matière organique\u00a0?",
+    "right": "En recevant des molécules organiques issues d'autres cellules de la plante, notamment photosynthétiques",
+    "wrong": [
+      "En captant directement la lumière à travers le sol pour réaliser la photosynthèse",
+      "En fabriquant sa matière organique uniquement à partir de gaz atmosphériques sans échange",
+      "En cessant tout métabolisme tant qu'elle reste enfouie sous la surface"
+    ],
+    "comment": "Chez une plante, les cellules non chlorophylliennes (comme celles des racines) n'effectuent pas la photosynthèse et reçoivent des produits organiques élaborés ailleurs dans l'organisme. Cela montre l'interdépendance des cellules et des voies métaboliques."
+  },
+  {
+    "id": "svt-2de-orga-vivant-0032",
+    "question": "Quel rôle jouent les molécules intermédiaires dans le fonctionnement métabolique d'une cellule\u00a0?",
+    "right": "Elles relient différentes voies métaboliques entre elles au sein du réseau de réactions",
+    "wrong": [
+      "Elles empêchent toute communication entre les réactions biochimiques de la cellule",
+      "Elles constituent la matrice extracellulaire entourant l'organisme entier",
+      "Elles remplacent définitivement les nucléotides dans la double hélice d'ADN"
+    ],
+    "comment": "Les voies métaboliques d'une cellule sont interconnectées par des molécules intermédiaires. Ce maillage permet d'orienter et de coordonner les transformations biochimiques selon les besoins cellulaires."
+  },
+  {
+    "id": "svt-2de-orga-vivant-0033",
+    "question": "Quel est le lien entre l'équipement d'une cellule en organites et en enzymes et son métabolisme\u00a0?",
+    "right": "Cet équipement conditionne les réactions biochimiques que la cellule peut réaliser",
+    "wrong": [
+      "Cet équipement n'a aucun rapport avec les transformations biochimiques cellulaires",
+      "Les enzymes empêchent toute transformation d'une molécule en une autre",
+      "Les organites n'existent que chez les organismes dépourvus de métabolisme"
+    ],
+    "comment": "Le métabolisme dépend de l'équipement spécialisé de la cellule, comprenant notamment organites et enzymes. En revanche, le mécanisme détaillé d'action des enzymes relève de la spécialité de Première."
+  },
+  {
+    "id": "svt-2de-orga-vivant-0034",
+    "question": "Quelle erreur de raisonnement commet-on en affirmant que deux cellules d'un même animal n'ont pas les mêmes gènes parce qu'elles ont des fonctions différentes\u00a0?",
+    "right": "On confond la possession initiale des mêmes gènes avec l'expression d'une partie seulement de l'ADN",
+    "wrong": [
+      "On suppose à tort que toutes les cellules d'un organisme ont la même origine",
+      "On oublie qu'un organisme pluricellulaire possède des organes spécialisés",
+      "On affirme à tort que l'ADN est composé de nucléotides"
+    ],
+    "comment": "Toutes les cellules d'un organisme possèdent initialement la même information génétique, mais chaque cellule spécialisée n'en exprime qu'une partie. La différence fonctionnelle tient à cette expression différentielle."
+  },
+  {
+    "id": "svt-2de-orga-vivant-0035",
+    "question": "En quoi l'observation d'un tissu au microscope permet-elle de comprendre l'organisation fonctionnelle d'un organe\u00a0?",
+    "right": "Elle montre l'assemblage de cellules spécialisées associées à une fonction particulière de l'organe",
+    "wrong": [
+      "Elle permet de compter directement le nombre d'années d'évolution d'une espèce",
+      "Elle montre qu'un organe est formé d'une seule molécule géante sans cellules",
+      "Elle dispense de toute relation entre la structure et la fonction biologique"
+    ],
+    "comment": "Les organes sont constitués de cellules spécialisées organisées en tissus assurant des fonctions particulières. L'observation microscopique aide à relier cette organisation cellulaire aux fonctions de l'organe."
+  },
+  {
+    "id": "svt-2de-orga-vivant-0036",
+    "question": "Lorsqu'un élève représente les échanges d'un organisme autotrophe avec son milieu, quels types de flux doit-il faire apparaître\u00a0?",
+    "right": "Des flux de matière et d'énergie entrants et sortants en relation avec le milieu",
+    "wrong": [
+      "Uniquement la forme géométrique des cellules sans aucun échange",
+      "Uniquement les noms des espèces voisines sans lien avec le métabolisme",
+      "Uniquement la disparition d'énergie sans aucun apport extérieur"
+    ],
+    "comment": "L'étude du métabolisme conduit à schématiser les flux de matière et d'énergie au sein d'un organisme, entre organismes et avec le milieu. Ces échanges traduisent l'ouverture fonctionnelle du vivant."
+  },
+  {
+    "id": "svt-2de-orga-vivant-0037",
+    "question": "Pourquoi les organismes unicellulaires ne présentent-ils pas d'organisation en tissus et en organes\u00a0?",
+    "right": "Parce que leur organisme se limite à une cellule unique assurant toutes les fonctions",
+    "wrong": [
+      "Parce que leurs cellules sont dépourvues de toute molécule organique",
+      "Parce qu'ils ne peuvent pas effectuer de réactions métaboliques",
+      "Parce que leur ADN n'est jamais organisé en séquences"
+    ],
+    "comment": "Chez les unicellulaires, toutes les fonctions sont assurées par une seule cellule, contrairement aux pluricellulaires où les cellules spécialisées s'organisent en tissus puis en organes. Ils restent néanmoins des êtres vivants complets."
+  },
+  {
+    "id": "svt-2de-orga-vivant-0038",
+    "question": "Comment peut-on caractériser la relation entre la séquence d'un gène et l'information génétique\u00a0?",
+    "right": "La séquence ordonnée des nucléotides d'un gène porte une information génétique spécifique",
+    "wrong": [
+      "La séquence d'un gène correspond à l'épaisseur de la paroi d'un tissu",
+      "La séquence d'un gène change à chaque réaction métabolique de la cellule",
+      "La séquence d'un gène n'a aucun lien avec la molécule d'ADN"
+    ],
+    "comment": "Un gène est un segment d'ADN dont la séquence de nucléotides porte une information génétique. C'est l'organisation de cette séquence qui permet de coder l'information."
+  },
+  {
+    "id": "svt-2de-orga-vivant-0039",
+    "question": "Quelle situation illustre le mieux la coexistence de cellules aux métabolismes complémentaires dans un même organisme\u00a0?",
+    "right": "Des cellules produisant de la matière organique par photosynthèse et d'autres la consommant sans photosynthèse",
+    "wrong": [
+      "Des cellules dépourvues de tout échange qui fonctionnent en vase clos absolu",
+      "Des cellules qui perdent toute activité métabolique dès qu'elles sont vivantes",
+      "Des cellules qui ne partagent jamais le même organisme"
+    ],
+    "comment": "Au sein d'un même organisme (comme une plante), des cellules autotrophes et des cellules hétérotrophes peuvent coexister et échanger des molécules. Cela illustre la complémentarité des métabolismes cellulaires."
+  },
+  {
+    "id": "svt-2de-orga-vivant-0040",
+    "question": "Dans une démarche expérimentale sur le métabolisme, pourquoi est-il important d'identifier à la fois substrats et produits\u00a0?",
+    "right": "Pour savoir quelles molécules sont consommées et quelles nouvelles molécules sont formées lors de la transformation",
+    "wrong": [
+      "Pour démontrer que la matière disparaît totalement lors d'une réaction biochimique",
+      "Pour éviter d'avoir à formuler une hypothèse ou à interpréter des résultats",
+      "Pour remplacer l'observation microscopique par une mesure de température ambiante"
+    ],
+    "comment": "Repérer les substrats consommés et les produits formés permet de caractériser concrètement une réaction métabolique. C'est une capacité expérimentale clé du thème en Seconde."
+  }
+]

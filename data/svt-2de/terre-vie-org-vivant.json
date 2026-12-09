@@ -70,25 +70,25 @@
   },
   {
     "id": "svt-2de-terre-vie-org-vivant-0008",
-    "question": "Quelle est la principale caractéristique génétique de toutes les cellules somatiques d'un organisme pluricellulaire\u00a0?",
-    "right": "Elles possèdent toutes exactement la même information génétique (le même génome)",
+    "question": "Quelle caractéristique génétique les cellules d'un organisme pluricellulaire possèdent-elles initialement en commun ?",
+    "right": "Elles possèdent initialement la même information génétique, même si les cellules spécialisées n'en expriment ensuite qu'une partie.",
     "wrong": [
-      "Chaque type cellulaire possède des gènes uniques absents des autres cellules",
-      "Seules les cellules nerveuses possèdent l'intégralité de l'ADN",
-      "L'ADN est modifié à chaque fois qu'une cellule se spécialise"
+      "Chaque organe possède un ADN entièrement différent de celui des autres organes.",
+      "Chaque cellule spécialisée perd les gènes qui ne correspondent pas à sa fonction.",
+      "Seules les cellules reproductrices possèdent l'information génétique de l'organisme."
     ],
-    "comment": "Issues d'une même cellule-œuf par divisions conformes, les cellules somatiques partagent le même programme génétique complet."
+    "comment": "Les cellules d'un organisme pluricellulaire proviennent d'une cellule initiale et possèdent initialement la même information génétique. Leur spécialisation est liée au fait qu'elles n'expriment qu'une partie de l'ADN."
   },
   {
     "id": "svt-2de-terre-vie-org-vivant-0009",
-    "question": "Comment s'explique la spécialisation d'une cellule si toutes possèdent le même ADN\u00a0?",
-    "right": "Par l'expression sélective de certains gènes et l'extinction des autres",
+    "question": "Comment s'explique la spécialisation d'une cellule si toutes possèdent initialement la même information génétique\u00a0?",
+    "right": "Par l'expression d'une partie seulement de l'ADN, différente selon la spécialisation de la cellule.",
     "wrong": [
-      "Par la suppression physique des gènes inutiles",
-      "Par le dédoublement aléatoire des chromosomes",
-      "Par la création de nouveaux gènes après la naissance"
+      "Par la disparition définitive de tous les gènes qui ne correspondent pas à sa fonction.",
+      "Par l'acquisition d'un génome entièrement nouveau dans chaque type de cellule.",
+      "Par l'expression permanente de la totalité des gènes dans toutes les cellules."
     ],
-    "comment": "Chaque cellule spécialisée n'active que les gènes utiles à son rôle et laisse les autres inactifs."
+    "comment": "Les cellules spécialisées possèdent initialement la même information génétique, mais elles n'expriment qu'une partie de l'ADN. Cette expression spécifique est liée à leurs caractéristiques et à leurs fonctions."
   },
   {
     "id": "svt-2de-terre-vie-org-vivant-0010",
@@ -255,14 +255,14 @@
   },
   {
     "id": "svt-2de-terre-vie-org-vivant-0027",
-    "question": "Qu'est-ce qu'un atome\u00a0?",
-    "right": "Un ensemble de protons, électrons et neutrons",
+    "question": "Qu'est-ce qu'un atome ?",
+    "right": "Une entité électriquement neutre formée d'un noyau (protons et éventuellement neutrons) autour duquel gravitent des électrons.",
     "wrong": [
-      "La plus petite structure vivante",
-      "Un compartiment délimité dans le cytoplasme",
-      "Un assemblage de cellules spécialisées"
+      "Un assemblage de plusieurs molécules liées entre elles par des liaisons chimiques.",
+      "Une particule chargée électriquement ayant gagné ou perdu un ou plusieurs électrons.",
+      "Un ensemble d'électrons et de neutrons regroupés au centre d'une molécule."
     ],
-    "comment": "L'atome est l'unité de base de la matière chimique, constitué d'un noyau (protons et neutrons) entouré d'électrons."
+    "comment": "Un atome est constitué d'un noyau central (contenant des protons chargés positivement et, le plus souvent, des neutrons électriquement neutres) entouré d'un nuage d'électrons chargés négativement. Comme il possède autant de protons que d'électrons, un atome est électriquement neutre (contrairement à un ion). L'atome d'hydrogène le plus courant (hydrogène-1) est la seule exception qui ne possède pas de neutron."
   },
   {
     "id": "svt-2de-terre-vie-org-vivant-0028",
@@ -273,14 +273,14 @@
   },
   {
     "id": "svt-2de-terre-vie-org-vivant-0029",
-    "question": "Parmi les éléments suivants, lequel est invisible au microscope optique ordinaire\u00a0?",
-    "right": "La chlorophylle",
+    "question": "Parmi les éléments suivants, lequel ne peut pas être distingué individuellement au microscope optique ordinaire\u00a0?",
+    "right": "Une molécule de chlorophylle.",
     "wrong": [
-      "Le chloroplaste",
-      "La cellule végétale",
-      "Le tissu chlorophyllien"
+      "Un chloroplaste de taille suffisante.",
+      "Une cellule végétale de taille suffisante.",
+      "Un tissu végétal constitué de plusieurs cellules."
     ],
-    "comment": "La chlorophylle est une molécule trop petite (quelques nanomètres) pour être distinguée au microscope optique."
+    "comment": "Une molécule individuelle est trop petite pour être résolue au microscope optique. En revanche, des structures plus grandes, comme certaines cellules, certains tissus et les chloroplastes, peuvent être observées. La couleur verte d'un tissu chlorophyllien ne signifie pas que les molécules de chlorophylle sont individuellement visibles."
   },
   {
     "id": "svt-2de-terre-vie-org-vivant-0030",
@@ -309,21 +309,25 @@
   },
   {
     "id": "svt-2de-terre-vie-org-vivant-0033",
-    "question": "Quels niveaux d'organisation sont visibles directement à l'œil nu\u00a0?",
-    "right": "Organisme et Organe",
+    "question": "Quels niveaux d'organisation peuvent être observés directement à l'œil nu dans des exemples adaptés\u00a0?",
+    "right": "Un organisme suffisamment grand et certains de ses organes.",
     "wrong": [
-      "Tissu et Cellule",
-      "Cellule et Organite",
-      "Organite et Molécule"
+      "Un tissu et une cellule.",
+      "Une cellule et un organite.",
+      "Un organite et une molécule."
     ],
-    "comment": "À l'œil nu, on distingue un organisme entier ou un organe (comme une feuille ou un cerveau), mais pas les cellules."
+    "comment": "L'observation à l'œil nu permet de distinguer des organismes suffisamment grands et certains organes, comme une feuille. Les tissus, cellules et organites nécessitent des moyens d'observation adaptés."
   },
   {
     "id": "svt-2de-terre-vie-org-vivant-0034",
-    "question": "Quels niveaux d'organisation s'observent au microscope\u00a0?",
-    "right": "Tissu, Cellule et Organite",
-    "wrong": ["Organisme et Organe", "Molécule et Atome", "Organe et Tissu"],
-    "comment": "Le microscope permet d'observer l'organisation en tissus, les cellules et les plus gros organites (comme les chloroplastes)."
+    "question": "Quels niveaux d'organisation peuvent être observés au microscope optique\u00a0?",
+    "right": "Des tissus, des cellules et certains organites de grande taille, comme les chloroplastes.",
+    "wrong": [
+      "Des organismes et des organes uniquement.",
+      "Des molécules et des atomes.",
+      "Tous les organites, quelle que soit leur taille, ainsi que les molécules."
+    ],
+    "comment": "Le microscope optique permet d'observer des tissus, des cellules et certains organites suffisamment volumineux, comme les chloroplastes. Il ne permet pas de distinguer les molécules ou les atomes."
   },
   {
     "id": "svt-2de-terre-vie-org-vivant-0035",
@@ -393,14 +397,14 @@
   },
   {
     "id": "svt-2de-terre-vie-org-vivant-0041",
-    "question": "Quelle est la taille approximative d'un neurone\u00a0?",
-    "right": "20 µm (<math><mo>≈</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>6</mn></mrow></msup><mtext> m</mtext></math>)",
+    "question": "Quel est l'ordre de grandeur du diamètre du corps cellulaire d'un neurone\u00a0?",
+    "right": "20 µm (<math><mo>≈</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>5</mn></mrow></msup><mtext> m</mtext></math>)",
     "wrong": [
-      "500 µm (<math><mo>≈</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>6</mn></mrow></msup><mtext> m</mtext></math>)",
+      "200 µm (<math><mo>≈</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>4</mn></mrow></msup><mtext> m</mtext></math>)",
       "1,5 mm (<math><mo>≈</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>3</mn></mrow></msup><mtext> m</mtext></math>)",
-      "8 nm (<math><mo>≈</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>9</mn></mrow></msup><mtext> m</mtext></math>)"
+      "8 nm (<math><mo>≈</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>8</mn></mrow></msup><mtext> m</mtext></math>)"
     ],
-    "comment": "Le corps cellulaire d'un neurone est de l'ordre de quelques dizaines de micromètres (ici <math><mo>≈</mo><mn>20</mn><mspace width=\"0.2em\"/><mi mathvariant=\"normal\">µm</mi></math>, soit <math><mo>≈</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>6</mn></mrow></msup><mspace width=\"0.2em\"/><mi mathvariant=\"normal\">m</mi></math>)."
+    "comment": "Le corps cellulaire d'un neurone mesure généralement quelques dizaines de micromètres de diamètre (ici <math><mn>20</mn><mspace width=\"0.2em\"/><mi mathvariant=\"normal\">µm</mi><mo>=</mo><mn>2</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>5</mn></mrow></msup><mspace width=\"0.2em\"/><mi mathvariant=\"normal\">m</mi></math>, soit un ordre de grandeur de <math><msup><mn>10</mn><mrow><mo>-</mo><mn>5</mn></mrow></msup><mspace width=\"0.2em\"/><mi mathvariant=\"normal\">m</mi></math>), ce qui est comparable à la taille de la plupart des cellules eucaryotes animales. Attention toutefois : si l'on inclut son axone, un neurone entier peut atteindre près d'un mètre de long chez l'être humain !"
   },
   {
     "id": "svt-2de-terre-vie-org-vivant-0042",
