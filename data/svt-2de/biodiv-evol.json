@@ -1,0 +1,442 @@
+[
+  {
+    "id": "svt-2de-biodiv-evol-0001",
+    "question": "Comment définit-on principalement l'appartenance d'individus à une même espèce en classe de Seconde\u00a0?",
+    "right": "Ils peuvent se reproduire entre eux et engendrer une descendance viable et fertile",
+    "wrong": [
+      "Ils partagent exactement la même séquence d'ADN et vivent dans le même écosystème",
+      "Ils présentent un aspect physique identique et se nourrissent des mêmes ressources",
+      "Ils appartiennent au même écosystème et occupent la même place dans la chaîne alimentaire"
+    ],
+    "comment": "Le critère principal retenu en Seconde est l'interfécondité donnant une descendance viable et fertile. Au sein d'une espèce, l'ADN varie d'un individu à l'autre et l'aspect peut différer."
+  },
+  {
+    "id": "svt-2de-biodiv-evol-0002",
+    "question": "À quelle échelle correspond la diversité génétique étudiée au sein de la biodiversité\u00a0?",
+    "right": "Aux variations de l'ADN entre les individus d'une même espèce",
+    "wrong": [
+      "À la variété des écosystèmes présents à la surface d'un même continent",
+      "Au nombre total d'espèces différentes recensées dans un milieu donné",
+      "Aux différences de taille entre un organe, un tissu et un organisme entier"
+    ],
+    "comment": "La diversité génétique désigne la variabilité de l'ADN au sein d'une espèce, traduite par la coexistence de différents allèles. La richesse spécifique et la diversité des écosystèmes sont d'autres échelles."
+  },
+  {
+    "id": "svt-2de-biodiv-evol-0003",
+    "question": "Quelle est l'origine des différents allèles d'un même gène observables dans une population\u00a0?",
+    "right": "Des mutations survenues dans l'ADN au cours des générations",
+    "wrong": [
+      "Une adaptation volontaire de l'ADN aux changements du milieu de vie",
+      "La disparition progressive des gènes inutilisés chez les adultes",
+      "L'influence directe de la nourriture consommée sur la séquence des gènes"
+    ],
+    "comment": "Les nouveaux allèles apparaissent par mutations aléatoires de l'ADN au fil des générations. L'environnement ne « fabrique » pas de mutation orientée pour s'adapter."
+  },
+  {
+    "id": "svt-2de-biodiv-evol-0004",
+    "question": "Quel statut accorde-t-on à la notion d'espèce dans l'étude de la biodiversité\u00a0?",
+    "right": "C'est un concept créé par l'être humain pour décrire et organiser le vivant",
+    "wrong": [
+      "C'est une frontière biologique figée qui ne change jamais au cours du temps",
+      "C'est une unité définie uniquement par la couleur et la forme des individus",
+      "C'est un groupe d'individus vivant obligatoirement dans le même milieu"
+    ],
+    "comment": "La notion d'espèce est un outil construit par l'humain pour décrire une réalité vivante dynamique. Le vivant évolue en permanence, ce qui rend parfois les limites entre espèces graduelles."
+  },
+  {
+    "id": "svt-2de-biodiv-evol-0005",
+    "question": "Qu'observe-t-on généralement à l'échelle des temps géologiques lors d'une crise biologique\u00a0?",
+    "right": "Une extinction massive d'espèces suivie d'une phase de diversification",
+    "wrong": [
+      "Une stabilisation durable de la biodiversité sans apparition de nouvelles formes",
+      "Un remplacement progressif des espèces anciennes sans extinction importante",
+      "Une diversification rapide des espèces précédant une diminution du nombre d'individus"
+    ],
+    "comment": "Une crise biologique se caractérise par une extinction massive touchant de nombreux groupes, suivie d'une diversification des lignées survivantes. La biodiversité actuelle n'est qu'une étape de cette histoire."
+  },
+  {
+    "id": "svt-2de-biodiv-evol-0006",
+    "question": "Quelles sont les deux causes principales évoquées en Seconde pour expliquer la crise Crétacé-Paléocène\u00a0?",
+    "right": "Un impact météoritique et une crise volcanique intense",
+    "wrong": [
+      "Une glaciation généralisée et la surexploitation des ressources par l'humain",
+      "L'apparition des premières plantes terrestres et l'épuisement du dioxygène",
+      "La dérive des continents isolée et la disparition des micro-organismes marins"
+    ],
+    "comment": "À la limite Crétacé-Paléocène, un impact météoritique et un volcanisme majeur sont les origines les plus probables retenues. Ils ont profondément perturbé les milieux et la biodiversité."
+  },
+  {
+    "id": "svt-2de-biodiv-evol-0007",
+    "question": "Pourquoi dit-on que la biodiversité actuelle ne représente qu'une infime partie des êtres vivants ayant existé\u00a0?",
+    "right": "Parce que de nombreuses espèces anciennes se sont éteintes au cours de l'histoire de la Terre",
+    "wrong": [
+      "Parce que la plupart des espèces passées se sont réunies en un petit nombre d'espèces actuelles",
+      "Parce que seuls les êtres vivants de grande taille laissent des traces observables",
+      "Parce que le nombre d'espèces a diminué de façon continue depuis l'origine de la vie"
+    ],
+    "comment": "L'étude des fossiles montre que l'immense majorité des espèces apparues au fil du temps a disparu. La biodiversité actuelle correspond à un instant donné d'une histoire longue et changeante."
+  },
+  {
+    "id": "svt-2de-biodiv-evol-0008",
+    "question": "À quelle échelle s'exercent principalement les mécanismes évolutifs comme la sélection naturelle et la dérive génétique\u00a0?",
+    "right": "À l'échelle des populations d'êtres vivants au fil des générations",
+    "wrong": [
+      "À l'échelle d'un seul individu durant sa propre croissance",
+      "À l'échelle des cellules d'un organisme au cours de sa vie",
+      "À l'échelle de l'ensemble de la biosphère sans effet local"
+    ],
+    "comment": "L'évolution des fréquences alléliques et des caractères s'observe à l'échelle des populations au cours des générations. Un individu ne « s'adapte » pas génétiquement au cours de sa vie."
+  },
+  {
+    "id": "svt-2de-biodiv-evol-0009",
+    "question": "En quoi consiste la dérive génétique au sein d'une population\u00a0?",
+    "right": "Une modification aléatoire de la fréquence des allèles au fil des générations",
+    "wrong": [
+      "Une augmentation systématique des allèles les plus avantageux face aux prédateurs",
+      "La migration régulière d'individus qui remplace tous les allèles locaux",
+      "La transformation progressive d'un allèle en un autre sous l'effet de la chaleur"
+    ],
+    "comment": "La dérive génétique est liée au hasard lors de la transmission des allèles d'une génération à l'autre. Contrairement à la sélection naturelle, elle ne repose pas sur un avantage sélectif."
+  },
+  {
+    "id": "svt-2de-biodiv-evol-0010",
+    "question": "Dans quelle situation la dérive génétique se produit-elle de façon plus rapide\u00a0?",
+    "right": "Lorsque l'effectif de la population est faible",
+    "wrong": [
+      "Lorsque la population compte un effectif très élevé et stable",
+      "Lorsque toutes les ressources du milieu sont abondantes et durables",
+      "Lorsque les mutations génétiques sont rares dans la population"
+    ],
+    "comment": "Quand une population a un faible effectif, les fluctuations aléatoires d'échantillonnage d'une génération à l'autre ont un impact proportionnellement plus fort sur les fréquences alléliques."
+  },
+  {
+    "id": "svt-2de-biodiv-evol-0011",
+    "question": "Comment agit la sélection naturelle au sein d'une population soumise aux contraintes du milieu\u00a0?",
+    "right": "Elle favorise les individus laissant une descendance plus nombreuse dans ces conditions",
+    "wrong": [
+      "Elle élimine rapidement tous les individus présentant un caractère rare",
+      "Elle garantit qu'un caractère avantageux le restera dans tous les milieux possibles",
+      "Elle limite l'apparition de nouvelles variations entre deux générations"
+    ],
+    "comment": "Sous la pression du milieu et des interactions, certains individus survivent mieux ou se reproduisent davantage, laissant plus de descendants. L'avantage dépend toujours des conditions du milieu."
+  },
+  {
+    "id": "svt-2de-biodiv-evol-0012",
+    "question": "Dans une population de moustiques exposée à un insecticide, comment interprète-t-on l'apparition d'une résistance\u00a0?",
+    "right": "L'insecticide sélectionne des individus porteurs d'un allèle de résistance déjà présent ou apparu par mutation",
+    "wrong": [
+      "Le contact avec l'insecticide modifie directement l'ADN des moustiques sensibles pour les protéger",
+      "Les moustiques résistants transmettent l'effet de l'insecticide à leur descendance",
+      "L'insecticide détruit l'allèle de sensibilité à l'intérieur des cellules somatiques"
+    ],
+    "comment": "L'insecticide agit comme une pression de sélection : les individus résistants survivent et se reproduisent davantage que les sensibles. Le produit ne crée pas volontairement la mutation protectrice."
+  },
+  {
+    "id": "svt-2de-biodiv-evol-0013",
+    "question": "Quel processus peut conduire à la formation de nouvelles espèces à partir d'une population initiale\u00a0?",
+    "right": "La séparation en sous-populations suivie d'évolutions divergentes empêchant la reproduction entre elles",
+    "wrong": [
+      "Le croisement permanent et homogène de tous les individus sans isolement",
+      "La diminution de la variabilité génétique dans l'ensemble de la population",
+      "Le changement de comportement saisonnier des individus d'une même population"
+    ],
+    "comment": "La spéciation repose sur la séparation de sous-populations (par isolement géographique ou divergences génétiques/comportementales) aboutissant à un isolement reproducteur."
+  },
+  {
+    "id": "svt-2de-biodiv-evol-0014",
+    "question": "L'évolution de la biodiversité est-elle observable uniquement à l'échelle de millions d'années\u00a0?",
+    "right": "Non, elle est aussi observable sur des échelles de temps courtes, génétiques ou spécifiques",
+    "wrong": [
+      "Oui, aucun changement évolutif ne peut être mesuré à l'échelle de quelques générations",
+      "Oui, la sélection naturelle n'agit qu'au cours des crises géologiques majeures",
+      "Non, mais seules les plantes peuvent évoluer rapidement contrairement aux animaux"
+    ],
+    "comment": "L'évolution est continue et peut être rapide, comme le montrent des exemples actuels (résistance aux insecticides, pinsons des Galapagos)."
+  },
+  {
+    "id": "svt-2de-biodiv-evol-0015",
+    "question": "Qu'est-ce que la communication dans le monde vivant\u00a0?",
+    "right": "La transmission d'un message entre un émetteur et un récepteur pouvant modifier le comportement de ce dernier",
+    "wrong": [
+      "L'échange obligatoire de matière organique entre deux espèces symbiotiques",
+      "L'émission d'un signal physique dans le milieu, même sans récepteur",
+      "Un comportement observé uniquement chez les animaux vivant en groupe"
+    ],
+    "comment": "La communication suppose un émetteur et un récepteur dont le comportement peut être modifié en réponse au message. Elle existe aussi bien chez des organismes solitaires qu'en société."
+  },
+  {
+    "id": "svt-2de-biodiv-evol-0016",
+    "question": "Parmi les propositions suivantes, laquelle regroupe uniquement des modalités de communication entre individus dans le monde animal\u00a0?",
+    "right": "Les communications chimique (phéromones), sonore et visuelle",
+    "wrong": [
+      "Les communications hormonale interne, nerveuse et génétique",
+      "Uniquement la communication sonore et la communication radioactive",
+      "La communication par photosynthèse et par échange direct de chromosomes"
+    ],
+    "comment": "Pour attirer un partenaire, défendre un territoire ou signaler un danger, les animaux utilisent différentes modalités de communication : chimique (émission de phéromones), sonore (chants d'oiseaux, brame) ou visuelle (parades nuptiales, couleurs vives). Attention à ne pas confondre les phéromones (communication externe entre individus) avec les hormones (communication interne à l'organisme)."
+  },
+  {
+    "id": "svt-2de-biodiv-evol-0017",
+    "question": "Comment la sélection sexuelle contribue-t-elle à l'évolution au sein d'une espèce animale\u00a0?",
+    "right": "En favorisant la reproduction des individus présentant certains caractères attractifs ou compétitifs",
+    "wrong": [
+      "En équilibrant le nombre de descendants produits par chaque individu de la population",
+      "En réduisant progressivement les différences morphologiques entre mâles et femelles",
+      "En empêchant tout lien entre le choix du partenaire et la sélection naturelle"
+    ],
+    "comment": "La sélection sexuelle est un aspect de la sélection naturelle lié à la reproduction, souvent via le choix des partenaires (majoritairement les femelles) ou la compétition entre individus."
+  },
+  {
+    "id": "svt-2de-biodiv-evol-0018",
+    "question": "Comment expliquer qu'un caractère sexuel masculin très voyant, comme la queue du paon, puisse être maintenu par l'évolution\u00a0?",
+    "right": "L'avantage reproducteur lié au choix des partenaires compense le coût éventuel face aux prédateurs",
+    "wrong": [
+      "Ce caractère permet aux mâles d'échapper plus facilement à leurs prédateurs",
+      "La queue du paon n'a aucun effet sur le succès reproducteur des mâles",
+      "Ce caractère apparaît identiquement chez tous les mâles de la population"
+    ],
+    "comment": "Un attribut spectaculaire peut représenter un coût (visibilité, énergie), mais favoriser fortement l'accès à la reproduction, ce qui explique son maintien sous l'effet de la sélection sexuelle."
+  },
+  {
+    "id": "svt-2de-biodiv-evol-0019",
+    "question": "Quel lien peut exister entre des difficultés de réception d'un signal de communication et l'apparition d'une nouvelle espèce\u00a0?",
+    "right": "Elles peuvent entraîner à long terme un isolement reproducteur entre populations d'une même espèce",
+    "wrong": [
+      "Elles provoquent directement l'apparition de nouveaux allèles chez les individus",
+      "Elles obligent les individus à changer d'écosystème dès la génération suivante",
+      "Elles suppriment la sélection naturelle au sein de la population concernée"
+    ],
+    "comment": "Si des individus ne reconnaissent plus ou ne répondent plus aux signaux d'autres groupes, les échanges génétiques se réduisent, favorisant un isolement reproducteur propice à la spéciation."
+  },
+  {
+    "id": "svt-2de-biodiv-evol-0020",
+    "question": "Comment les activités humaines contemporaines s'intègrent-elles dans l'étude de l'évolution de la biodiversité\u00a0?",
+    "right": "Elles modifient fortement les milieux et les interactions, contribuant à une évolution rapide et à la 6e crise biologique",
+    "wrong": [
+      "Elles figent définitivement la biodiversité actuelle et arrêtent toute sélection naturelle",
+      "Elles n'ont d'effet que sur les espèces domestiques sans modifier les populations sauvages",
+      "Elles agissent uniquement à l'échelle de dizaines de millions d'années"
+    ],
+    "comment": "Les activités humaines transforment les habitats et les pressions de sélection à court terme, provoquant des pertes rapides de biodiversité parfois qualifiées de « 6e crise biologique »."
+  },
+  {
+    "id": "svt-2de-biodiv-evol-0021",
+    "question": "Lors d'une sortie de terrain, quel intérêt présente la mise en œuvre d'un protocole d'échantillonnage statistique pour étudier la biodiversité\u00a0?",
+    "right": "Permettre une description rigoureuse et représentative sans devoir observer exhaustivement tout le milieu",
+    "wrong": [
+      "Permettre de recenser toutes les espèces présentes dans un milieu à partir d'un seul relevé",
+      "Remplacer l'observation des organismes par une estimation purement théorique sans mesures",
+      "Éliminer toute différence de répartition entre les zones étudiées d'un même paysage"
+    ],
+    "comment": "L'échantillonnage statistique permet de recueillir des données rigoureuses et comparables à partir de relevés ciblés. Il ne modifie pas la répartition réelle des organismes dans le milieu."
+  },
+  {
+    "id": "svt-2de-biodiv-evol-0022",
+    "question": "Quelles sont les trois échelles complémentaires qui permettent de décrire la biodiversité\u00a0?",
+    "right": "La diversité des écosystèmes, la diversité des espèces et la diversité génétique au sein des espèces",
+    "wrong": [
+      "La diversité cellulaire, la diversité tissulaire et la diversité des organes d'un même individu",
+      "La diversité des milieux, la diversité des régimes alimentaires et la diversité des âges",
+      "La diversité des microbes pathogènes, des virus et des cellules du système immunitaire"
+    ],
+    "comment": "La biodiversité s'appréhende à trois échelles : écosystémique, spécifique (entre espèces) et génétique (variabilité de l'ADN entre individus d'une même espèce). Les niveaux d'organisation d'un individu relèvent d'un autre thème."
+  },
+  {
+    "id": "svt-2de-biodiv-evol-0023",
+    "question": "Que permet de mettre en évidence la comparaison de séquences d'ADN d'un même gène chez deux espèces apparentées\u00a0?",
+    "right": "Les ressemblances et différences nucléotidiques reflétant leur variabilité allélique et leur parenté",
+    "wrong": [
+      "La vitesse à laquelle un individu modifie son propre génome au cours de sa vie",
+      "Les fonctions physiologiques assurées par l'ensemble des gènes de ces deux espèces",
+      "L'âge exact auquel ces deux espèces se sont séparées d'un ancêtre commun"
+    ],
+    "comment": "Comparer des séquences d'ADN permet d'identifier et de quantifier les variations entre individus ou espèces apparentées. Cela ne donne pas directement la datation absolue des extinctions passées."
+  },
+  {
+    "id": "svt-2de-biodiv-evol-0024",
+    "question": "Chez une espèce commune, comment peut-on expliquer la variabilité phénotypique observée entre différents individus\u00a0?",
+    "right": "Par la variabilité génétique des individus en interaction avec les conditions du milieu",
+    "wrong": [
+      "Uniquement par des différences d'âge entre des individus génétiquement identiques",
+      "Par le fait que chaque individu possède des gènes totalement différents de ses parents",
+      "Par l'absence d'expression de l'ADN dans les cellules des organismes adultes"
+    ],
+    "comment": "La diversité des phénotypes au sein d'une espèce repose sur la variabilité de l'ADN (allèles différents) et l'influence du milieu. Les individus d'une même espèce partagent l'essentiel de leur organisation génétique."
+  },
+  {
+    "id": "svt-2de-biodiv-evol-0025",
+    "question": "Quel exemple illustre la diversification d'espèces à partir d'un ancêtre commun, dans le contexte de la spéciation\u00a0?",
+    "right": "Les pinsons des Galápagos présentant des caractéristiques adaptées à différentes ressources alimentaires",
+    "wrong": [
+      "La différence de plumage entre le paon mâle et la paonne femelle au sein d'une même espèce",
+      "Le bronzage de la peau d'un individu humain exposé au soleil durant l'été",
+      "L'association entre les bactéries du microbiote intestinal et l'être humain"
+    ],
+    "comment": "Les pinsons des Galápagos illustrent une diversification évolutive à partir d'ancêtres communs. La différenciation de populations, notamment sous l'effet de la sélection naturelle et de l'isolement, a contribué à la formation de plusieurs espèces."
+  },
+  {
+    "id": "svt-2de-biodiv-evol-0026",
+    "question": "L'étude des fossiles de quels groupes biologiques permet notamment de mettre en évidence la crise biologique Crétacé-Paléocène (il y a 66 millions d'années)\u00a0?",
+    "right": "Les archosauriens et les foraminifères marins",
+    "wrong": [
+      "Les trilobites marins et les premiers amphibiens du Dévonien",
+      "Les australopithèques et les premiers représentants du genre Homo",
+      "Les pinsons des Galápagos et les moustiques anophèles actuels"
+    ],
+    "comment": "La crise Crétacé-Paléocène (il y a 66 Ma) est marquée par des extinctions massives suivies d'une diversification rapide des survivants. Les fossiles le montrent à différentes échelles : disparition de nombreux archosauriens (dont tous les dinosaures non aviens) en milieu continental, et disparition brutale d'une grande partie des espèces de foraminifères (micro-organismes à test calcaire) dans les roches sédimentaires marines."
+  },
+  {
+    "id": "svt-2de-biodiv-evol-0027",
+    "question": "Comment les pratiques humaines contemporaines influencent-elles l'évolution de la biodiversité actuelle\u00a0?",
+    "right": "Elles modifient les milieux et les interactions entre espèces, ce qui peut modifier les pressions de sélection et accélérer les changements de biodiversité.",
+    "wrong": [
+      "Elles favorisent le maintien de toutes les espèces d'un écosystème en limitant la compétition.",
+      "Elles empêchent toute modification des fréquences alléliques au sein des populations.",
+      "Elles n'agissent que sur la diversité des écosystèmes et jamais sur la diversité des espèces ou des individus."
+    ],
+    "comment": "Les activités humaines modifient les habitats, les ressources et les interactions entre espèces. Elles peuvent ainsi provoquer des pertes de biodiversité et exercer de nouvelles pressions de sélection sur les populations."
+  },
+  {
+    "id": "svt-2de-biodiv-evol-0028",
+    "question": "Quel rôle joue l'arbre du vivant lorsqu'on y positionne des organismes actuels et fossiles\u00a0?",
+    "right": "Il permet de situer les êtres vivants dans l'histoire évolutive en montrant leurs liens de parenté",
+    "wrong": [
+      "Il classe les organismes uniquement selon leur ordre d'apparition dans les archives fossiles",
+      "Il indique la taille exacte de chaque espèce à l'échelle microscopique",
+      "Il sépare définitivement les fossiles de toute parenté avec les espèces actuelles"
+    ],
+    "comment": "Positionner des espèces actuelles et fossiles sur l'arbre du vivant (dans la continuité du collège) aide à comprendre les parentés et l'histoire évolutive. Les fossiles s'intègrent à cette histoire."
+  },
+  {
+    "id": "svt-2de-biodiv-evol-0029",
+    "question": "Quelle conséquence peut avoir l'apparition aléatoire d'un nouvel allèle mutant sur la dynamique d'une population\u00a0?",
+    "right": "Elle crée une nouvelle variation qui pourra ensuite être transmise et voir sa fréquence évoluer",
+    "wrong": [
+      "Elle modifie immédiatement la fréquence de tous les allèles de la population en une génération",
+      "Elle empêche l'individu qui la porte de se reproduire avec les autres membres de son espèce",
+      "Elle fait disparaître les autres allèles du même gène dès qu'elle est transmise"
+    ],
+    "comment": "Une mutation introduit une nouveauté génétique chez un individu ; son devenir dans la population dépend ensuite du hasard (dérive) et/ou de la sélection naturelle au fil des générations."
+  },
+  {
+    "id": "svt-2de-biodiv-evol-0030",
+    "question": "Pourquoi la limitation des ressources dans un milieu est-elle pertinente pour comprendre la sélection naturelle\u00a0?",
+    "right": "Elle accentue la compétition entre individus et favorise ceux qui se maintiennent et se reproduisent le mieux",
+    "wrong": [
+      "Elle force tous les individus à adopter le même régime alimentaire sans variation",
+      "Elle empêche la dérive génétique de se produire quelle que soit la taille de la population",
+      "Elle supprime toute différence de survie entre les individus d'une même population"
+    ],
+    "comment": "Face à des ressources limitées et aux contraintes du milieu, les individus ne sont pas tous équivalents pour survivre et se reproduire, ce qui alimente la sélection naturelle."
+  },
+  {
+    "id": "svt-2de-biodiv-evol-0031",
+    "question": "Quelle différence essentielle distingue la dérive génétique de la sélection naturelle au sein d'une population\u00a0?",
+    "right": "La dérive est aléatoire alors que la sélection repose sur l'avantage reproducteur lié au milieu",
+    "wrong": [
+      "La sélection est aléatoire alors que la dérive est toujours dirigée vers l'adaptation optimale",
+      "La dérive ne concerne que les plantes alors que la sélection ne concerne que les animaux",
+      "La sélection modifie l'ADN des individus alors que la dérive ne modifie que leur taille"
+    ],
+    "comment": "La dérive génétique correspond à des variations aléatoires de fréquences alléliques, tandis que la sélection naturelle résulte de pressions du milieu et d'interactions favorisant certains succès reproducteurs."
+  },
+  {
+    "id": "svt-2de-biodiv-evol-0032",
+    "question": "En quoi l'étude de l'évolution illustre-t-elle ce qu'est une théorie scientifique en Seconde\u00a0?",
+    "right": "Elle repose sur des faits observables, des modèles et des tests confrontés aux données du vivant",
+    "wrong": [
+      "Elle correspond à une interprétation construite à partir d'observations sans vérification expérimentale",
+      "Elle repose sur un modèle explicatif définitif qui ne change pas au fil des découvertes",
+      "Elle se limite à des hypothèses générales sur l'histoire des êtres vivants"
+    ],
+    "comment": "Une théorie scientifique s'appuie sur des observations, des expériences ou modélisations rigoureuses et reste réfutable et enrichie par de nouvelles données. Elle ne relève ni du dogme ni de la simple opinion."
+  },
+  {
+    "id": "svt-2de-biodiv-evol-0033",
+    "question": "Dans une situation de communication biologique, quel est le rôle de l'organisme récepteur\u00a0?",
+    "right": "Recevoir le message émis et éventuellement modifier son comportement en réponse",
+    "wrong": [
+      "Produire le signal chimique ou sonore sans jamais percevoir l'environnement",
+      "Imposer obligatoirement une mutation génétique à l'organisme émetteur",
+      "Assurer la photosynthèse à partir de l'énergie lumineuse du signal"
+    ],
+    "comment": "La communication repose sur l'émission d'un message par un émetteur et sa réception par un récepteur, susceptible d'entraîner une modification comportementale."
+  },
+  {
+    "id": "svt-2de-biodiv-evol-0034",
+    "question": "Dans quelles fonctions biologiques la communication entre individus peut-elle s'inscrire chez les êtres vivants\u00a0?",
+    "right": "La reproduction, la nutrition et la défense contre les prédateurs",
+    "wrong": [
+      "La photosynthèse, la respiration cellulaire et la digestion enzymatique",
+      "La réplication de l'ADN, la mitose et le brassage génétique",
+      "La sédimentation, l'érosion des roches et le cycle de l'eau"
+    ],
+    "comment": "La communication entre êtres vivants intervient dans de nombreuses fonctions essentielles à la survie et au maintien de l'espèce : la reproduction (parades nuptiales, émission de phéromones sexuelles), la nutrition (danse des abeilles pour indiquer une source de nectar, cris de chasse en meute) ou encore la défense (cris d'alarme face à un prédateur, substances chimiques d'alerte chez certains végétaux)."
+  },
+  {
+    "id": "svt-2de-biodiv-evol-0035",
+    "question": "La communication animale existe-t-elle uniquement chez les espèces vivant en société\u00a0?",
+    "right": "Non, elle s'observe aussi chez des organismes à vie solitaire",
+    "wrong": [
+      "Oui, seuls les animaux vivant en société émettent et reçoivent des messages",
+      "Oui, les animaux solitaires n'interagissent pas entre eux en dehors de la reproduction",
+      "Non, mais uniquement lors des déplacements groupés ou des migrations"
+    ],
+    "comment": "La communication interindividuelle concerne aussi bien des animaux menant une vie solitaire que des espèces vivant en société (par exemple pour se retrouver ou se reproduire)."
+  },
+  {
+    "id": "svt-2de-biodiv-evol-0036",
+    "question": "À quoi correspond le dimorphisme sexuel dans le cadre de l'étude de la sélection sexuelle\u00a0?",
+    "right": "À des différences morphologiques marquées entre mâles et femelles d'une même espèce",
+    "wrong": [
+      "À l'existence de deux espèces différentes vivant dans le même habitat",
+      "À la présence de deux types de cellules dans un même tissu animal",
+      "À l'alternance de deux saisons climatiques au cours de l'année"
+    ],
+    "comment": "Le dimorphisme sexuel désigne des différences de forme, de taille ou d'ornementation entre mâles et femelles d'une même espèce, souvent liées à la sélection sexuelle."
+  },
+  {
+    "id": "svt-2de-biodiv-evol-0037",
+    "question": "Comment interpréter la présence de cornes développées chez certains mâles de bovidés ou de scarabées\u00a0?",
+    "right": "Comme un caractère lié à la reproduction pouvant être favorisé par la sélection sexuelle",
+    "wrong": [
+      "Comme un caractère lié uniquement à la recherche et à la capture de nourriture",
+      "Comme un caractère présent chez tous les individus adultes de l'espèce",
+      "Comme une variation sans lien avec la survie ni le succès reproducteur"
+    ],
+    "comment": "Les cornes chez les bovidés ou les scarabées illustrent des attributs liés à la reproduction (compétition ou attraction) étudiés dans le cadre de la sélection sexuelle."
+  },
+  {
+    "id": "svt-2de-biodiv-evol-0038",
+    "question": "Quel est le rôle principal de la sélection sexuelle dans la reproduction d'une espèce animale\u00a0?",
+    "right": "Différencier le succès reproducteur des individus selon le choix des partenaires ou la compétition sexuelle",
+    "wrong": [
+      "Assurer que tous les individus d'une population se reproduisent avec la même fréquence",
+      "Limiter la transmission des allèles défavorables d'une génération à la suivante",
+      "Réduire l'importance des comportements dans le choix du partenaire"
+    ],
+    "comment": "La sélection sexuelle agit à travers la reproduction (souvent par le choix exercé majoritairement par les femelles ou la compétition), modifiant la fréquence des caractères avantageux à ce niveau."
+  },
+  {
+    "id": "svt-2de-biodiv-evol-0039",
+    "question": "Que peut-on conclure du fait que la biodiversité actuelle soit le résultat et une étape de l'évolution\u00a0?",
+    "right": "Elle est issue de processus évolutifs passés et continuera à changer sous l'effet de mécanismes en cours",
+    "wrong": [
+      "Elle a atteint son état définitif et ne subira plus de modifications évolutives",
+      "Elle est indépendante des interactions entre organismes et de l'environnement",
+      "Elle ne dépend que des événements géologiques anciens et plus des facteurs actuels"
+    ],
+    "comment": "La biodiversité présente résulte de mécanismes évolutifs sur différentes échelles de temps et constitue une étape transitoire d'un processus qui se poursuit."
+  },
+  {
+    "id": "svt-2de-biodiv-evol-0040",
+    "question": "Comment une séparation géographique de deux populations d'une même espèce peut-elle conduire à une spéciation\u00a0?",
+    "right": "En interrompant les échanges entre elles, ce qui permet des évolutions distinctes menant à l'isolement reproducteur",
+    "wrong": [
+      "En obligeant les deux populations à conserver exactement les mêmes fréquences alléliques",
+      "En provoquant immédiatement la mort des individus qui ne migrent pas",
+      "En supprimant la variabilité génétique au sein de chaque sous-population"
+    ],
+    "comment": "Lorsqu'une barrière sépare deux populations, l'évolution divergente (dérive génétique, sélection naturelle, incompatibilités) peut aboutir à l'impossibilité de se reproduire avec descendance fertile."
+  }
+]

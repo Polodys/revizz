@@ -1,0 +1,442 @@
+[
+  {
+    "id": "svt-2de-procrea-sex-humaine-0001",
+    "question": "Sur quelle base biologique repose l'identité sexuée d'un individu\u00a0?",
+    "right": "Sur le sexe chromosomique et génétique qui induit les caractéristiques anatomiques et physiologiques.",
+    "wrong": [
+      "Sur la seule action des hormones hypothalamo-hypophysaires produites à partir de la puberté.",
+      "Sur l'activation du système de récompense cérébral qui détermine l'organisation des gonades.",
+      "Sur la seule sécrétion des hormones sexuelles ovariennes ou testiculaires dès la vie fœtale."
+    ],
+    "comment": "Dans le champ biologique, l'identité sexuée repose sur le sexe chromosomique et génétique, à l'origine des caractéristiques sexuelles anatomiques et physiologiques. Les hormones interviennent ensuite dans la mise en place et le fonctionnement de l'appareil reproducteur."
+  },
+  {
+    "id": "svt-2de-procrea-sex-humaine-0002",
+    "question": "Quelle est la période de mise en place de l'organisation et de la fonctionnalité des appareils sexuels humains\u00a0?",
+    "right": "Une longue période qui s'étend de la fécondation jusqu'à la puberté.",
+    "wrong": [
+      "Une phase brève limitée aux premières semaines qui suivent la fécondation.",
+      "Une période restreinte à l'enfance, avant l'apparition des premières sécrétions hormonales.",
+      "Un processus achevé dès la naissance sans modification notable jusqu'à l'âge adulte."
+    ],
+    "comment": "La mise en place de l'organisation et de la fonctionnalité des appareils sexuels se réalise progressivement de la fécondation à la puberté. La puberté marque une étape clé d'activation et de maturation fonctionnelle."
+  },
+  {
+    "id": "svt-2de-procrea-sex-humaine-0003",
+    "question": "Quel rôle joue le gène SrY dans la différenciation sexuelle telle qu'elle est abordée en Seconde\u00a0?",
+    "right": "Sa présence est liée à la transformation des gonades indifférenciées.",
+    "wrong": [
+      "Il déclenche directement la sécrétion de GnRH par l'hypophyse au moment de la puberté.",
+      "Il assure la maturation des follicules ovariens et la formation du corps jaune.",
+      "Son activation permet le maintien de la muqueuse utérine après l'ovulation."
+    ],
+    "comment": "En Seconde, seul le lien entre la présence du gène SrY et la transformation des gonades indifférenciées est attendu, sans entrer dans le détail des mécanismes moléculaires. Les autres processus relèvent du fonctionnement hormonal ou des cycles."
+  },
+  {
+    "id": "svt-2de-procrea-sex-humaine-0004",
+    "question": "Dans le testicule, où se situent les structures associées à la production des spermatozoïdes et celles associées à la testostérone\u00a0?",
+    "right": "Les tubes séminifères et les cellules interstitielles.",
+    "wrong": [
+      "Les follicules et le corps jaune.",
+      "L'hypothalamus et l'hypophyse.",
+      "Les canaux déférents et les vésicules séminales."
+    ],
+    "comment": "Les tubes séminifères et les cellules interstitielles sont deux notions fondamentales liées à l'anatomie fonctionnelle du testicule. Les follicules et le corps jaune appartiennent à l'ovaire."
+  },
+  {
+    "id": "svt-2de-procrea-sex-humaine-0005",
+    "question": "Quelles structures ovariennes figurent parmi les notions fondamentales du fonctionnement de l'appareil reproducteur féminin en Seconde\u00a0?",
+    "right": "Les follicules et le corps jaune.",
+    "wrong": [
+      "Les tubes séminifères et les cellules interstitielles.",
+      "L'hypothalamus et les neurones à GnRH.",
+      "Les trompes utérines et la muqueuse utérine."
+    ],
+    "comment": "Les follicules et le corps jaune sont des structures clés de l'ovaire étudiées en lien avec les hormones sexuelles (œstrogènes et progestérone). Les tubes séminifères et les cellules interstitielles concernent le testicule."
+  },
+  {
+    "id": "svt-2de-procrea-sex-humaine-0006",
+    "question": "Parmi les propositions suivantes, laquelle regroupe uniquement des hormones sexuelles produites par les gonades (testicules et ovaires)\u00a0?",
+    "right": "Testostérone, progestérone et œstrogènes.",
+    "wrong": [
+      "GnRH, LH et testostérone.",
+      "FSH, progestérone et œstrogènes.",
+      "Œstrogènes, LH et GnRH."
+    ],
+    "comment": "Les trois principales hormones sexuelles sont la testostérone (produite principalement par les testicules), la progestérone et les œstrogènes (produits principalement par les ovaires). À ne pas confondre avec la GnRH (neurohormone produite par l'hypothalamus) ni avec la FSH et la LH (hormones hypophysaires qui stimulent les gonades)."
+  },
+  {
+    "id": "svt-2de-procrea-sex-humaine-0007",
+    "question": "Qu'appelle-t-on un « organe cible » pour une hormone donnée\u00a0?",
+    "right": "Un organe dont le fonctionnement est modifié sous l'action de cette hormone.",
+    "wrong": [
+      "L'organe qui synthétise et libère l'hormone dans la circulation sanguine.",
+      "La glande cérébrale qui déclenche la sécrétion de toutes les hormones.",
+      "Le conduit qui transporte les gamètes vers le lieu de fécondation."
+    ],
+    "comment": "Une hormone agit sur des organes cibles dont elle régule ou modifie l'activité. Il ne faut pas confondre organe producteur (qui sécrète l'hormone) et organe cible (qui reçoit le signal hormonal)."
+  },
+  {
+    "id": "svt-2de-procrea-sex-humaine-0008",
+    "question": "Quel dispositif neuroendocrinien assure le contrôle du fonctionnement de l'appareil reproducteur\u00a0?",
+    "right": "Un dispositif faisant intervenir l'hypothalamus, l'hypophyse et les organes sexuels.",
+    "wrong": [
+      "Un dispositif associant le cerveau, la thyroïde et les glandes surrénales.",
+      "Un dispositif reposant sur le système nerveux périphérique et les gonades.",
+      "Un dispositif liant l'hypophyse et la muqueuse utérine sans l'hypothalamus."
+    ],
+    "comment": "Le fonctionnement de l'appareil reproducteur repose sur l'axe neuroendocrinien associant l'hypothalamus, l'hypophyse et les organes sexuels. Cet ensemble coordonne la reproduction par des messagers chimiques."
+  },
+  {
+    "id": "svt-2de-procrea-sex-humaine-0009",
+    "question": "Quelles sont les hormones et neurohormones hypothalamo-hypophysaires qui contrôlent l'activité des gonades\u00a0?",
+    "right": "La GnRH, la FSH et la LH.",
+    "wrong": [
+      "La GnRH, la testostérone et la progestérone.",
+      "La FSH, la LH et les œstrogènes.",
+      "La GnRH, la FSH et la progestérone."
+    ],
+    "comment": "Le complexe hypothalamo-hypophysaire contrôle l'activité des testicules et des ovaires grâce à trois messagers : la GnRH (neurohormone sécrétée par l'hypothalamus), qui stimule la sécrétion de FSH et de LH (hormones produites par l'hypophyse). La testostérone, la progestérone et les œstrogènes sont quant à elles des hormones sexuelles sécrétées par les gonades."
+  },
+  {
+    "id": "svt-2de-procrea-sex-humaine-0010",
+    "question": "Comment agissent certaines molécules contraceptives de synthèse exogènes sur le système reproducteur\u00a0?",
+    "right": "Elles agissent comme des leurres qui perturbent ou empêchent les processus normaux de la reproduction.",
+    "wrong": [
+      "Elles bloquent définitivement la production de gamètes même après l'arrêt du traitement.",
+      "Elles imitent l'action des hormones naturelles pour favoriser la fécondation.",
+      "Elles modifient directement l'anatomie des voies génitales pour empêcher le passage des gamètes."
+    ],
+    "comment": "Les molécules de synthèse exogènes leurrent le système endocrinien pour, par exemple, empêcher la production de gamètes, désynchroniser le fonctionnement de l'appareil reproducteur féminin ou empêcher le développement de la muqueuse utérine. Leur action est réversible et non destructrice."
+  },
+  {
+    "id": "svt-2de-procrea-sex-humaine-0011",
+    "question": "Parmi les effets suivants, lequel peut résulter de l'action de molécules contraceptives hormonales chez la femme\u00a0?",
+    "right": "Empêcher le développement de la muqueuse utérine ou bloquer la production d'ovocytes.",
+    "wrong": [
+      "Déclencher une ovulation continue dès le début du cycle menstruel.",
+      "Maintenir la muqueuse utérine développée tout au long du cycle sans ovulation.",
+      "Augmenter la sécrétion naturelle de FSH et de LH par l'hypophyse."
+    ],
+    "comment": "Les molécules de synthèse peuvent agir comme des leurres pour empêcher la production d'ovocytes, désynchroniser le fonctionnement de l'appareil reproducteur ou empêcher le développement de la muqueuse utérine. Favoriser l'implantation ou l'ovulation irait à l'inverse de l'effet contraceptif."
+  },
+  {
+    "id": "svt-2de-procrea-sex-humaine-0012",
+    "question": "Quel est l'intérêt spécifique du préservatif par rapport à la pilule contraceptive\u00a0?",
+    "right": "Il permet à la fois une contraception et une protection contre la transmission des IST.",
+    "wrong": [
+      "Il agit comme un leurre hormonal bloquant la sécrétion de FSH et de LH.",
+      "Il offre une efficacité contraceptive supérieure grâce à une action hormonale locale.",
+      "Il permet d'éliminer les agents infectieux présents dans les voies génitales."
+    ],
+    "comment": "Contrairement aux contraceptifs hormonaux qui n'ont pas d'effet barrière contre les agents infectieux, le préservatif protège des infections sexuellement transmissibles (IST) et limite leur propagation. La vaccination constitue un autre moyen de prévention pour certaines IST."
+  },
+  {
+    "id": "svt-2de-procrea-sex-humaine-0013",
+    "question": "Parmi les maladies ou infections suivantes, lesquelles sont des infections sexuellement transmissibles (IST) dont la prévention repose sur le préservatif et/ou la vaccination\u00a0?",
+    "right": "Le VIH/SIDA, l'hépatite B et les infections à papillomavirus (HPV).",
+    "wrong": [
+      "Le paludisme, la dengue et le chikungunya.",
+      "La maladie de Lyme, la toxoplasmose et la grippe.",
+      "Le tétanos, l'hépatite A et la coqueluche."
+    ],
+    "comment": "Le VIH (responsable du SIDA), le virus de l'hépatite B et les papillomavirus humains (HPV) sont des IST majeures : l'utilisation du préservatif permet de bloquer leur transmission lors des rapports sexuels, et la vaccination offre une protection préventive très efficace contre l'hépatite B et les papillomavirus (responsables notamment du cancer du col de l'utérus). Les autres propositions regroupent des maladies vectorielles (paludisme, Lyme) ou transmises par d'autres voies (respiratoire, cutanée)."
+  },
+  {
+    "id": "svt-2de-procrea-sex-humaine-0014",
+    "question": "Dans quel contexte médical recourt-on à l'assistance médicale à la procréation (AMP) ou à des traitements hormonaux de fertilité\u00a0?",
+    "right": "Pour aider à la procréation face à des situations de stérilité ou d'infertilité.",
+    "wrong": [
+      "Pour désynchroniser le fonctionnement ovarien afin d'éviter une grossesse.",
+      "Pour prévenir la transmission des infections sexuellement transmissibles lors d'une grossesse.",
+      "Pour réguler l'activation du système de récompense lié au désir sexuel."
+    ],
+    "comment": "Face à des problèmes de stérilité ou d'infertilité, différentes techniques d'AMP et traitements hormonaux peuvent faciliter la fécondation et/ou la gestation. Le choix de la modalité dépend des causes identifiées."
+  },
+  {
+    "id": "svt-2de-procrea-sex-humaine-0015",
+    "question": "Quel mécanisme cérébral est impliqué dans le plaisir lié à la sexualité chez l'homme et la femme\u00a0?",
+    "right": "L'activation dans le cerveau du système de récompense.",
+    "wrong": [
+      "La diminution de l'activité des zones corticales lors de la stimulation.",
+      "La sécrétion directe de testostérone et d'œstrogènes par les neurones corticaux.",
+      "La mise au repos de l'axe hypothalamo-hypophysaire pendant l'activité sexuelle."
+    ],
+    "comment": "Chez l'homme et la femme, le système nerveux intervient dans la sexualité et le plaisir repose notamment sur l'activation du système de récompense dans le cerveau. Ce système peut d'ailleurs être activé en dehors des activités sexuelles."
+  },
+  {
+    "id": "svt-2de-procrea-sex-humaine-0016",
+    "question": "Quelle limite scientifiquement rigoureuse faut-il garder à l'esprit en étudiant la relation entre sexualité et plaisir en Seconde\u00a0?",
+    "right": "La sexualité humaine ne se réduit pas à sa seule composante biologique et fait aussi intervenir des dimensions psycho-affectives, cognitives et sociales.",
+    "wrong": [
+      "Le plaisir sexuel humain dépend uniquement des hormones sexuelles sans intervention du cerveau.",
+      "Les facteurs affectifs et culturels n'exercent aucune influence sur le comportement sexuel humain.",
+      "Les mécanismes cérébraux du plaisir sexuel sont identiques chez tous les vertébrés."
+    ],
+    "comment": "Il ne faut pas limiter la relation entre sexualité et plaisir à la seule composante biologique : les facteurs affectifs, cognitifs et le contexte culturel jouent un rôle majeur. De plus, les zones du plaisir peuvent être activées hors sexualité."
+  },
+  {
+    "id": "svt-2de-procrea-sex-humaine-0017",
+    "question": "Quelle distinction établit-on entre l'orientation sexuelle et les rôles ou stéréotypes liés aux individus sexués\u00a0?",
+    "right": "L'orientation sexuelle relève de l'intimité des personnes, tandis que les rôles et stéréotypes associés aux sexes relèvent de l'espace social.",
+    "wrong": [
+      "L'orientation sexuelle et les stéréotypes sociaux sont directement déterminés par un gène unique.",
+      "Les rôles associés aux individus sexués relèvent uniquement de l'intimité individuelle.",
+      "L'orientation sexuelle est un rôle social défini dès l'enfance par l'éducation."
+    ],
+    "comment": "La confrontation des données biologiques et des représentations sociales permet de distinguer ce qui relève de l'espace social (identité sexuelle, rôles, stéréotypes) et ce qui relève de l'intimité des personnes (orientation sexuelle). Ces notions ne sont pas réductibles à un déterminisme biologique simple."
+  },
+  {
+    "id": "svt-2de-procrea-sex-humaine-0018",
+    "question": "Un couple consulte en raison de difficultés à concevoir un enfant. Quelle démarche est conforme aux capacités attendues en Seconde\u00a0?",
+    "right": "Relier les causes possibles d'infertilité ou de stérilité au choix d'une technique d'AMP ou d'un traitement hormonal adapté.",
+    "wrong": [
+      "Utiliser des molécules hormonales de synthèse pour mettre l'appareil reproducteur au repos.",
+      "Conclure à une impossibilité définitive de procréer sans rechercher l'origine biologique du trouble.",
+      "Comparer uniquement le comportement sexuel humain à celui d'autres mammifères."
+    ],
+    "comment": "En Seconde, les élèves apprennent à relier les causes de stérilité ou d'infertilité aux modalités de l'AMP ou aux traitements hormonaux visant à faciliter la fécondation ou la gestation. Les molécules contraceptives ont l'effet inverse."
+  },
+  {
+    "id": "svt-2de-procrea-sex-humaine-0019",
+    "question": "Pour quelles raisons historiques et scientifiques les molécules contraceptives de synthèse ont-elles pu être mises au point\u00a0?",
+    "right": "Grâce à une connaissance de plus en plus précise des hormones naturelles endogènes contrôlant la reproduction.",
+    "wrong": [
+      "Grâce à la découverte de molécules végétales sans lien avec les hormones sexuelles.",
+      "Avant la mise en évidence du rôle de l'hypothalamus et de l'hypophyse dans la reproduction.",
+      "En reproduisant les influx nerveux contrôlant les muscles de l'appareil reproducteur."
+    ],
+    "comment": "C'est l'approfondissement des connaissances sur les hormones naturelles endogènes régulant la reproduction qui a permis de concevoir des molécules de synthèse exogènes agissant comme des leurres. Leur mise au point s'est accompagnée d'une réduction progressive des effets secondaires."
+  },
+  {
+    "id": "svt-2de-procrea-sex-humaine-0020",
+    "question": "Quel lien existe entre l'activité sexuelle humaine et les hormones sexuelles\u00a0?",
+    "right": "L'activité sexuelle dans l'espèce humaine dépend à la fois des hormones sexuelles et des zones cérébrales impliquées dans le plaisir.",
+    "wrong": [
+      "Les hormones sexuelles agissent seules, sans lien avec le système nerveux central.",
+      "Les zones cérébrales du plaisir fonctionnent indépendamment de toute influence hormonale ou psycho-affective.",
+      "Les hormones sexuelles n'interviennent que pendant la puberté et n'ont plus d'effet ensuite."
+    ],
+    "comment": "Chez l'être humain, le comportement sexuel n'est pas uniquement dicté par les hormones (contrairement à de nombreux autres mammifères) : il dépend à la fois des hormones sexuelles et de l'activation du système cérébral de récompense (zones du plaisir), tout en étant fortement influencé par des facteurs psycho-affectifs, culturels et sociaux."
+  },
+  {
+    "id": "svt-2de-procrea-sex-humaine-0021",
+    "question": "Quelles sont les trois grandes composantes complémentaires qui caractérisent la sexualité dans l'espèce humaine\u00a0?",
+    "right": "Les composantes biologique, psycho-affective et sociale.",
+    "wrong": [
+      "Les composantes génétique, endocrinienne et immunitaire.",
+      "Les composantes comportementale, hormonale et physiologique.",
+      "Les composantes anatomique, évolutive et démographique."
+    ],
+    "comment": "Chez l'être humain, la sexualité ne se réduit pas à sa seule dimension biologique (anatomie, hormones, reproduction) : elle intègre indissociablement une composante psycho-affective (désir, émotions, attachement, plaisir) et une composante sociale (éducation, normes culturelles, droit)."
+  },
+  {
+    "id": "svt-2de-procrea-sex-humaine-0022",
+    "question": "En quoi consiste l'usage de molécules de synthèse dites « contragestives » dans le cadre d'une IVG médicamenteuse\u00a0?",
+    "right": "À agir comme des molécules exogènes maîtrisant la procréation après fécondation dans un cadre médical et éthique défini.",
+    "wrong": [
+      "À favoriser le maintien de la muqueuse utérine afin de poursuivre la grossesse.",
+      "À empêcher la fécondation en bloquant la rencontre entre gamètes mâle et femelle.",
+      "À stimuler la sécrétion de testostérone pour interrompre le cycle ovarien."
+    ],
+    "comment": "Les hormones contragestives utilisées dans l'IVG médicamenteuse parmi les molécules de synthèse permettant une maîtrise de la procréation. Leur étude s'articule avec les connaissances scientifiques et leur cadre éthique."
+  },
+  {
+    "id": "svt-2de-procrea-sex-humaine-0023",
+    "question": "Quel est le principe d'action d'une contraception hormonale masculine reposant sur des molécules de synthèse exogènes\u00a0?",
+    "right": "Leurrer le système neuroendocrinien pour empêcher la production de spermatozoïdes.",
+    "wrong": [
+      "Bloquer la maturation des gamètes directement dans les voies génitales externes.",
+      "Modifier l'expression des chromosomes sexuels dans les cellules testiculaires.",
+      "Stimuler la sécrétion de testostérone afin d'accélérer la production de gamètes."
+    ],
+    "comment": "Comme chez la femme, des molécules de synthèse exogènes peuvent agir comme des leurres pour empêcher la production des gamètes, ici les spermatozoïdes. Ce mécanisme repose sur le contrôle neuroendocrinien de l'appareil reproducteur."
+  },
+  {
+    "id": "svt-2de-procrea-sex-humaine-0024",
+    "question": "Lorsqu'un médicament contraceptif désynchronise le fonctionnement de l'appareil reproducteur féminin, quelle en est la conséquence fonctionnelle\u00a0?",
+    "right": "Il perturbe l'enchaînement normal des événements physiologiques nécessaires à la reproduction.",
+    "wrong": [
+      "Il accélère le transit de l'ovocyte dans les trompes utérines avant la fécondation.",
+      "Il modifie la différenciation des gonades lors du développement embryonnaire.",
+      "Il empêche l'activation des circuits cérébraux liés aux émotions."
+    ],
+    "comment": "Les molécules exogènes agissant comme des leurres peuvent désynchroniser le fonctionnement de l'appareil reproducteur chez la femme. Cette désynchronisation compromet la survenue coordonnée des étapes menant à une grossesse."
+  },
+  {
+    "id": "svt-2de-procrea-sex-humaine-0025",
+    "question": "Pourquoi compare-t-on parfois les comportements reproducteurs humains à ceux d'autres mammifères\u00a0?",
+    "right": "Pour effectuer des comparaisons évolutives tout en distinguant ce qui relève des mécanismes biologiques communs et des facteurs propres à l'espèce humaine.",
+    "wrong": [
+      "Pour montrer que les comportements sexuels humains sont uniquement dictés par les hormones comme chez d'autres mammifères.",
+      "Pour justifier des normes sociales humaines à partir de l'observation des comportements animaux.",
+      "Pour étudier la reproduction humaine uniquement à partir des caractères génétiques partagés."
+    ],
+    "comment": "Les comparaisons évolutives avec d'autres mammifères montrent que nous partageons les mêmes bases biologiques (hormones sexuelles, cerveau). Cependant, alors que chez de nombreux mammifères l'activité sexuelle est strictement conditionnée par les cycles hormonaux (périodes de chaleurs), elle s'en affranchit largement chez l'être humain au profit du système cérébral de récompense (plaisir) et de facteurs affectifs, cognitifs et culturels."
+  },
+  {
+    "id": "svt-2de-procrea-sex-humaine-0026",
+    "question": "Quelles notions relèvent de l'espace social lorsqu'on confronte données biologiques et représentations sociales\u00a0?",
+    "right": "L'identité sexuelle, les rôles en tant qu'individus sexués et leurs stéréotypes dans la société.",
+    "wrong": [
+      "La présence du gène SrY, les tubes séminifères et la sécrétion de GnRH.",
+      "L'orientation sexuelle, les follicules ovariens et le corps jaune.",
+      "L'activation du système de récompense et l'action des hormones sexuelles."
+    ],
+    "comment": "Dans l'étude de la sexualité humaine, on distingue ce qui relève de l'espace social (identité sexuelle, rôles attribués aux hommes et aux femmes, stéréotypes culturels) et ce qui relève de l'intimité de chacun (l'orientation sexuelle). Les organes, gènes et hormones cités dans les autres propositions relèvent quant à eux strictement du domaine biologique."
+  },
+  {
+    "id": "svt-2de-procrea-sex-humaine-0027",
+    "question": "Comment la contraception d'urgence féminine s'inscrit-elle dans la maîtrise de la procréation étudiée en Seconde\u00a0?",
+    "right": "Elle utilise des molécules de synthèse exogènes qui leurrent le système de régulation de la reproduction.",
+    "wrong": [
+      "Elle constitue une méthode de barrière limitant aussi la transmission des IST.",
+      "Elle agit de manière définitive en bloquant durablement l'activité ovarienne.",
+      "Elle provoque l'expulsion d'une grossesse déjà implantée dans la muqueuse utérine."
+    ],
+    "comment": "La contraception d'urgence féminine figure parmi les usages de molécules de synthèse exogènes agissant sur le système neuroendocrinien de reproduction. Elle ne protège pas des infections sexuellement transmissibles."
+  },
+  {
+    "id": "svt-2de-procrea-sex-humaine-0028",
+    "question": "Quel lien existe entre l'évolution des molécules contraceptives de synthèse et la recherche biomédicale\u00a0?",
+    "right": "Une connaissance plus fine des hormones endogènes a permis des molécules avec de moins en moins d'effets secondaires.",
+    "wrong": [
+      "Les premières molécules de synthèse ont été remplacées par des extraits d'organes sans purification.",
+      "La mise au point de ces molécules a reposé sur l'inhibition permanente de l'hypophyse.",
+      "Les effets secondaires ont augmenté à mesure que l'on identifiait les hormones sexuelles."
+    ],
+    "comment": "La connaissance de plus en plus précise des hormones endogènes a permis de créer des molécules de synthèse entraînant de moins en moins d'effets secondaires. C'est un exemple d'application biotechnologique des savoirs biologiques."
+  },
+  {
+    "id": "svt-2de-procrea-sex-humaine-0029",
+    "question": "Dans une situation d'AMP, quel est le rôle des traitements hormonaux\u00a0?",
+    "right": "Permettre ou faciliter la fécondation et/ou la gestation selon les difficultés rencontrées.",
+    "wrong": [
+      "Bloquer l'ovulation afin de mettre les ovaires au repos pendant la démarche.",
+      "Provoquer une désynchronisation hormonale pour éviter toute grossesse multiple.",
+      "Remplacer la fécondation naturelle par une stimulation uniquement nerveuse."
+    ],
+    "comment": "Selon les problèmes de stérilité ou d'infertilité, des hormones peuvent être utilisées pour permettre ou faciliter la fécondation et/ou la gestation. Elles s'articulent avec les différentes techniques d'assistance médicale à la procréation."
+  },
+  {
+    "id": "svt-2de-procrea-sex-humaine-0030",
+    "question": "À quel moment débute la mise en place de l'organisation des appareils sexuels\u00a0?",
+    "right": "Dès la fécondation, avec l'établissement du sexe chromosomique et génétique.",
+    "wrong": [
+      "Uniquement à la puberté, lors du déclenchement des sécrétions hypothalamiques.",
+      "Au moment de la différenciation des gonades au cours de la vie embryonnaire.",
+      "Seulement après la naissance, sous l'effet des régulations hormonales."
+    ],
+    "comment": "L'identité sexuée biologique repose sur le sexe chromosomique et génétique établi dès la fécondation, et la mise en place de l'appareil reproducteur s'étend jusqu'à la puberté. La puberté active la fonctionnalité pleine et entière."
+  },
+  {
+    "id": "svt-2de-procrea-sex-humaine-0031",
+    "question": "Quel est le statut d'une hormone produite naturellement par l'organisme par rapport à une molécule contraceptive\u00a0?",
+    "right": "C'est une hormone naturelle endogène, tandis que la molécule contraceptive est une molécule de synthèse exogène.",
+    "wrong": [
+      "C'est une molécule exogène, tandis que la pilule contient uniquement des hormones endogènes.",
+      "Les deux termes désignent des molécules produites uniquement par les glandes endocrines.",
+      "L'hormone endogène agit localement sans passer par la circulation sanguine."
+    ],
+    "comment": "Les hormones produites par l'organisme sont endogènes, alors que les molécules médicamenteuses introduites de l'extérieur sont exogènes. Ces dernières peuvent leurer le système endocrinien."
+  },
+  {
+    "id": "svt-2de-procrea-sex-humaine-0032",
+    "question": "Parmi les situations suivantes, laquelle illustre que le système de récompense n'est pas exclusif à la sexualité\u00a0?",
+    "right": "L'activation des zones cérébrales du plaisir peut se produire en dehors des activités sexuelles.",
+    "wrong": [
+      "Les zones cérébrales du plaisir ne sont activées que lors de la puberté.",
+      "Le système de récompense fonctionne uniquement sous l'action des hormones sexuelles.",
+      "La stimulation cérébrale liée au plaisir n'existe que chez l'espèce humaine."
+    ],
+    "comment": "Les zones cérébrales impliquées dans le plaisir peuvent être activées en dehors des activités sexuelles. Cela montre le caractère transversal des circuits cérébraux de récompense."
+  },
+  {
+    "id": "svt-2de-procrea-sex-humaine-0033",
+    "question": "Quelle démarche permet d'analyser scientifiquement la relation entre sexe génétique et caractéristiques sexuelles en Seconde\u00a0?",
+    "right": "Exploiter des documents, réaliser des observations microscopiques ou mener une démarche historique sans détailler les mécanismes moléculaires.",
+    "wrong": [
+      "Détailler les cascades de transcription moléculaire et la régulation génique fine de l'embryon.",
+      "Se limiter à l'observation des comportements sociaux pour en déduire le sexe génétique.",
+      "Étudier de manière exhaustive toutes les anomalies génétiques liées au sexe."
+    ],
+    "comment": "En Seconde, l'élève mobilise des documents, des observations microscopiques ou une démarche historique pour relier sexe génétique et fonctionnement des organes génitaux. Les détails moléculaires et l'exhaustivité des anomalies ne sont pas attendus."
+  },
+  {
+    "id": "svt-2de-procrea-sex-humaine-0034",
+    "question": "Quel est le rôle du préservatif dans la lutte contre la propagation des infections sexuellement transmissibles\u00a0?",
+    "right": "Il constitue un moyen de prévention qui aide à se protéger des IST et à limiter leur propagation.",
+    "wrong": [
+      "Il stimule les défenses immunitaires pour éliminer les agents infectieux après un rapport.",
+      "Il empêche la fécondation afin de réduire les risques de transmission d'IST.",
+      "Il remplace la vaccination contre l'hépatite B ou les papillomavirus."
+    ],
+    "comment": "L'utilisation du préservatif fait partie des moyens de prévention permettant de se protéger des IST et d'éviter leur propagation. Pour certaines IST, la vaccination vient compléter la prévention."
+  },
+  {
+    "id": "svt-2de-procrea-sex-humaine-0035",
+    "question": "En quoi la notion de « leurre » permet-elle d'expliquer le mode d'action d'un contraceptif hormonal\u00a0?",
+    "right": "Elle montre qu'une molécule de synthèse imite ou interfère avec la régulation hormonale naturelle pour empêcher un processus comme l'ovulation.",
+    "wrong": [
+      "Elle signifie que le contraceptif bloque définitivement la sécrétion d'hormones naturelles.",
+      "Elle indique que l'hormone naturelle est remplacée par un signal nerveux hypothalamique.",
+      "Elle explique que la molécule agit uniquement au niveau de la muqueuse utérine."
+    ],
+    "comment": "Un contraceptif hormonal (comme la pilule œstroprogestative) apporte des molécules de synthèse qui ressemblent aux hormones naturelles : elles agissent comme des « leurres » en se fixant sur leurs récepteurs. Elles trompent ainsi le complexe hypothalamo-hypophysaire (en exerçant un rétrocontrôle négatif), ce qui bloque les pics de FSH/LH et empêche l'ovulation (ou la production de spermatozoïdes dans le cas d'une contraception hormonale masculine)."
+  },
+  {
+    "id": "svt-2de-procrea-sex-humaine-0036",
+    "question": "Quel est le point commun entre l'hypothalamus, l'hypophyse et les organes sexuels dans le contrôle de la reproduction\u00a0?",
+    "right": "Ils forment un dispositif neuroendocrinien coordonné qui régule le fonctionnement de l'appareil reproducteur.",
+    "wrong": [
+      "Ils sécrètent tous des hormones sexuelles dès la différenciation embryonnaire.",
+      "Ils agissent chacun de manière indépendante selon les besoins de l'organisme.",
+      "Ils coordonnent l'ensemble des fonctions endocrines de l'organisme."
+    ],
+    "comment": "L'hypothalamus, l'hypophyse et les organes sexuels constituent le dispositif neuroendocrinien assurant le contrôle de la reproduction. Leurs interactions coordonnent la mise en jeu des hormones sexuelles et hypothalamo-hypophysaires."
+  },
+  {
+    "id": "svt-2de-procrea-sex-humaine-0037",
+    "question": "Pourquoi l'étude des techniques d'aide médicale à la procréation (AMP) ou d'IVG médicamenteuse s'accompagne-t-elle d'une réflexion éthique\u00a0?",
+    "right": "Parce que ces techniques médicales soulèvent des enjeux humains, sociaux et moraux liés aux savoirs scientifiques.",
+    "wrong": [
+      "Parce que les mécanismes biologiques de la reproduction restent encore mal connus.",
+      "Parce que le choix éthique détermine à lui seul l'efficacité médicale de ces méthodes.",
+      "Parce que l'IVG médicamenteuse repose uniquement sur un acte chirurgical."
+    ],
+    "comment": "Les techniques de maîtrise de la procréation (contraception, IVG médicamenteuse) et d'aide médicale à la procréation (AMP) reposent sur la compréhension des mécanismes hormonaux et physiologiques de la reproduction. Parce qu'elles touchent au début de la vie et à l'autonomie des personnes, leur usage s'inscrit dans un cadre légal et éthique permettant à chacun d'exercer des choix responsables et éclairés."
+  },
+  {
+    "id": "svt-2de-procrea-sex-humaine-0038",
+    "question": "Quelle distinction est pertinente en SVT lorsqu'on étudie le comportement sexuel humain\u00a0?",
+    "right": "Distinguer les mécanismes biologiques (hormones, cerveau) de l'influence des facteurs affectifs, cognitifs et culturels.",
+    "wrong": [
+      "Considérer que les facteurs culturels modifient l'organisation anatomique des gonades.",
+      "Affirmer que les mécanismes biologiques suffisent à expliquer tous les comportements humains.",
+      "Étudier le système nerveux indépendamment des régulations hormonales."
+    ],
+    "comment": "L'activité sexuelle humaine mobilise à la fois des facteurs biologiques (hormones sexuelles, système nerveux et récompense) et des dimensions affectives, cognitives et culturelles. Croiser ces éclairages évite tout réductionnisme."
+  },
+  {
+    "id": "svt-2de-procrea-sex-humaine-0039",
+    "question": "Lorsqu'on observe des coupes microscopiques d'ovaire et de testicule, quelle relation établit-on entre leur organisation et leur fonctionnement\u00a0?",
+    "right": "On relie ces structures anatomiques aux fonctions de production de gamètes et de sécrétion d'hormones sexuelles.",
+    "wrong": [
+      "On identifie dans l'ovaire des tubes séminifères et dans le testicule des follicules mûrs.",
+      "On conclut que les organes sexuels fonctionnent de manière indépendante du système nerveux.",
+      "On associe la sécrétion d'hormones sexuelles uniquement aux parois des voies génitales."
+    ],
+    "comment": "L'observation de coupes microscopiques permet de relier l'organisation des gonades à leurs deux fonctions : dans le testicule, les tubes séminifères produisent les spermatozoïdes et les cellules interstitielles (cellules de Leydig) sécrètent la testostérone ; dans l'ovaire, les follicules abritent les ovocytes et sécrètent les œstrogènes (puis le corps jaune sécrète la progestérone)."
+  },
+  {
+    "id": "svt-2de-procrea-sex-humaine-0040",
+    "question": "En quoi l'étude scientifique de la procréation et de la sexualité en SVT contribue-t-elle à la santé individuelle et collective\u00a0?",
+    "right": "Elle permet d'ancrer l'éducation à la sexualité sur des savoirs scientifiques fiables pour encourager des choix éclairés et des comportements responsables.",
+    "wrong": [
+      "Elle se limite à l'apprentissage du vocabulaire anatomique sans lien avec la prévention.",
+      "Elle met sur le même plan savoirs biologiques et représentations culturelles.",
+      "Elle vise à uniformiser les comportements affectifs et familiaux au sein d'une société."
+    ],
+    "comment": "L'éducation à la sexualité s'appuie sur des connaissances scientifiques établies (fonctionnement des appareils reproducteurs, régulation hormonale, mécanismes d'action de la contraception et prévention des IST). Elle contribue ainsi à aider chacun à fonder ses choix de santé sur des arguments fiables, dans le respect de soi et d'autrui."
+  }
+]

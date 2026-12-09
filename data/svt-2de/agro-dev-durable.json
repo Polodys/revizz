@@ -1,0 +1,442 @@
+[
+  {
+    "id": "svt-2de-agro-dev-durable-0001",
+    "question": "Qu'est-ce qui caractérise principalement un agrosystème par rapport à un écosystème naturel\u00a0?",
+    "right": "Il est géré par l'être humain pour produire de la biomasse destinée à ses besoins.",
+    "wrong": [
+      "Il présente un réseau trophique autonome dont le fonctionnement dépend principalement des interactions spontanées entre espèces.",
+      "Il assure surtout le recyclage local de la matière, avec une exportation de biomasse limitée.",
+      "Il se maintient grâce aux ressources du milieu, sans objectif de production défini par l'être humain."
+    ],
+    "comment": "Un agrosystème est un système géré par l'humain afin de produire une biomasse utile (alimentation, textile, agrocarburants, etc.). Il reste traversé par des flux de matière et d'énergie."
+  },
+  {
+    "id": "svt-2de-agro-dev-durable-0002",
+    "question": "Parmi les productions suivantes, laquelle relève des finalités d'un agrosystème\u00a0?",
+    "right": "La production de biomasse pour l'alimentation humaine, le textile ou les agrocarburants.",
+    "wrong": [
+      "La régulation des cycles de l'eau et des éléments minéraux à l'échelle d'un bassin versant.",
+      "La préservation des habitats et des espèces sauvages sans récolte organisée de biomasse.",
+      "Le maintien spontané des réseaux trophiques naturels par le recyclage local de la matière organique."
+    ],
+    "comment": "Les agrosystèmes terrestres ou aquatiques sont gérés pour fournir de la biomasse répondant aux besoins humains, notamment alimentaires, textiles, pharmaceutiques ou énergétiques."
+  },
+  {
+    "id": "svt-2de-agro-dev-durable-0003",
+    "question": "Quelle est la principale différence entre le rendement agricole et le rendement écologique\u00a0?",
+    "right": "Le rendement agricole rapporte la production récoltée à la surface cultivée (sur une période donnée), tandis que le rendement écologique rapporte la production d'un niveau trophique à celle du niveau trophique précédent.",
+    "wrong": [
+      "Le rendement agricole rapporte la récolte aux intrants utilisés, tandis que le rendement écologique rapporte la production à la biomasse totale du milieu.",
+      "Le rendement agricole rapporte la biomasse présente à la surface cultivée, tandis que le rendement écologique compare les récoltes de deux parcelles.",
+      "Le rendement agricole mesure la part de biomasse transférée au niveau trophique suivant, tandis que le rendement écologique rapporte la récolte à la surface cultivée."
+    ],
+    "comment": "En agriculture, on parle de rendement agricole (quantité produite/récoltée rapportée à une surface et souvent un temps), distinct du rendement écologique lié aux transferts entre niveaux trophiques."
+  },
+  {
+    "id": "svt-2de-agro-dev-durable-0004",
+    "question": "Pourquoi l'exportation d'une grande partie de la biomasse lors de la récolte conduit-elle souvent à des apports d'intrants fertilisants\u00a0?",
+    "right": "Parce que la récolte retire des éléments minéraux du système qui ne sont plus restitués localement au sol.",
+    "wrong": [
+      "Parce que les éléments minéraux restent dans le sol après la récolte, les plantes ayant exporté principalement du carbone organique.",
+      "Parce que la récolte réduit la photosynthèse des plantes restantes, ce qui diminue directement la quantité d'ions minéraux du sol.",
+      "Parce que les résidus récoltés ne contiennent que de la matière organique, les éléments minéraux étant restitués au sol par les racines."
+    ],
+    "comment": "Lorsque la biomasse récoltée est exportée hors de la parcelle, les éléments minéraux qu'elle contenait ne reviennent pas au sol par décomposition locale, d'où le recours aux engrais pour maintenir la fertilité."
+  },
+  {
+    "id": "svt-2de-agro-dev-durable-0005",
+    "question": "Quel est le rôle des êtres vivants du sol (décomposeurs et réseau trophique) dans la fertilité d'un sol\u00a0?",
+    "right": "Ils consomment localement la biomasse morte et la recyclent en éléments minéraux utilisables par les végétaux.",
+    "wrong": [
+      "Ils transforment la biomasse morte en humus, qui est directement absorbé par les racines sans libération préalable d'ions minéraux.",
+      "Ils consomment les résidus végétaux et incorporent durablement les éléments minéraux dans leur propre biomasse, sans les restituer au sol.",
+      "Ils fragmentent la matière organique morte, mais sa transformation en éléments minéraux dépend uniquement de l'altération des roches."
+    ],
+    "comment": "Les décomposeurs et organismes du sol recyclent la matière organique morte en éléments minéraux, assurant ainsi le cycle de la matière et la fertilité du sol."
+  },
+  {
+    "id": "svt-2de-agro-dev-durable-0006",
+    "question": "Comment se forme un sol en lien avec la biosphère et le sous-sol\u00a0?",
+    "right": "Par l'interaction entre les roches et des êtres vivants (plantes, animaux, microbes), en plus des agents érosifs.",
+    "wrong": [
+      "Par l'altération de la roche mère, les êtres vivants intervenant surtout après la formation du sol pour en assurer la fertilité.",
+      "Par l'accumulation de matière organique en surface, la nature de la roche sous-jacente ayant peu d'influence sur sa composition.",
+      "Par la fragmentation mécanique de la roche, sans transformation chimique ni activité des organismes du sol."
+    ],
+    "comment": "La nature et la composition d'un sol résultent des agents érosifs mais aussi de l'interaction entre les roches du sous-sol et la biosphère (végétaux, animaux, microorganismes)."
+  },
+  {
+    "id": "svt-2de-agro-dev-durable-0007",
+    "question": "À quoi correspond la notion d'intrant dans le fonctionnement d'un agrosystème\u00a0?",
+    "right": "À un élément apporté à l'agrosystème par l'humain, comme les engrais ou les produits phytosanitaires.",
+    "wrong": [
+      "À une ressource naturellement présente dans le milieu et prélevée par les cultures, comme l'eau de pluie ou le dioxyde de carbone.",
+      "À une matière produite sur la parcelle puis restituée au sol, comme les résidus incorporés après la récolte.",
+      "À une opération technique effectuée sur les cultures, comme le désherbage mécanique ou la taille, sans apport extérieur de matière."
+    ],
+    "comment": "Les intrants sont des apports extérieurs introduits dans l'agrosystème par l'agriculteur (engrais minéraux ou organiques, produits phytosanitaires, eau d'irrigation, etc.)."
+  },
+  {
+    "id": "svt-2de-agro-dev-durable-0008",
+    "question": "Quel a été l'intérêt majeur de l'utilisation des intrants en agriculture au cours des dernières décennies\u00a0?",
+    "right": "Aider à couvrir quantitativement les besoins alimentaires d'une population mondiale en augmentation.",
+    "wrong": [
+      "Obtenir des récoltes plus régulières d'une année à l'autre, quelles que soient les variations climatiques.",
+      "Réduire la dépendance des cultures aux ressources minérales et hydriques naturellement présentes dans le milieu.",
+      "Accroître les productions sans nécessiter d'adaptation des pratiques aux caractéristiques locales des sols."
+    ],
+    "comment": "Les engrais et produits phytosanitaires ont permis d'accroître les productions agricoles pour répondre aux besoins quantitatifs d'une population croissante, tout en posant des défis qualitatifs."
+  },
+  {
+    "id": "svt-2de-agro-dev-durable-0009",
+    "question": "Quelle limite ou nuisance peut être associée à un usage excessif ou mal maîtrisé d'intrants agricoles\u00a0?",
+    "right": "Une dégradation de la qualité de l'environnement (sols, eaux) et des impacts potentiels sur la santé.",
+    "wrong": [
+      "Une augmentation durable de la matière organique du sol, car les engrais minéraux se transforment en humus après leur incorporation.",
+      "Une diminution des polluants dans les eaux, les molécules apportées étant toujours retenues par les particules du sol.",
+      "Une hausse de la biodiversité du sol, les produits phytosanitaires éliminant les organismes nuisibles tout en épargnant les autres espèces."
+    ],
+    "comment": "Si les intrants ont soutenu les quantités produites, ils peuvent entraîner des nuisances environnementales (pollution des sols et des eaux, perte de biodiversité) et des enjeux sanitaires."
+  },
+  {
+    "id": "svt-2de-agro-dev-durable-0010",
+    "question": "Que signifie le terme « terroir » lorsqu'on étudie l'organisation d'un agrosystème\u00a0?",
+    "right": "Un ensemble façonné par les choix de l'exploitant en interaction avec les contraintes et caractéristiques du milieu.",
+    "wrong": [
+      "Un ensemble de caractéristiques naturelles du milieu, défini indépendamment des pratiques et des choix de l'exploitant.",
+      "Une unité de production caractérisée par ses techniques agricoles, quels que soient le sol et le climat.",
+      "Une zone agricole délimitée par des frontières administratives, sans lien nécessaire avec les caractéristiques du milieu."
+    ],
+    "comment": "L'organisation d'un agrosystème dépend des choix humains et des caractéristiques du milieu (sol, climat, topographie), ce qui contribue à définir un terroir."
+  },
+  {
+    "id": "svt-2de-agro-dev-durable-0011",
+    "question": "Un élève réalise des cultures de jeunes plants de blé sur un milieu dépourvu d'ions minéraux puis sur un milieu enrichi en engrais minéral, à éclairement et eau identiques. Que cherche-t-il à mettre en évidence\u00a0?",
+    "right": "Le rôle des éléments minéraux du sol dans la production de biomasse végétale.",
+    "wrong": [
+      "Le rôle de la lumière dans la production de biomasse, les apports minéraux étant identiques dans les deux milieux.",
+      "L'effet de la disponibilité en eau sur l'absorption des ions, en maintenant identique la composition du milieu nutritif.",
+      "L'influence de la température du milieu sur la croissance, indépendamment de la quantité d'éléments minéraux disponibles."
+    ],
+    "comment": "En faisant varier uniquement la disponibilité en éléments minéraux (via l'engrais) à éclairement et arrosage constants, on teste l'importance des minéraux dans la croissance et la production de biomasse."
+  },
+  {
+    "id": "svt-2de-agro-dev-durable-0012",
+    "question": "Dans une expérience comparant deux boîtes contenant de la litière végétale humide, l'une maintenue à 20 °C et l'autre stérilisée et maintenue à 20 °C, quelle hypothèse teste-t-on probablement\u00a0?",
+    "right": "Le recyclage de la matière organique morte dépend de l'activité des êtres vivants du sol.",
+    "wrong": [
+      "L'influence de la température sur la vitesse de décomposition de la litière, en maintenant identique la présence des organismes.",
+      "Le rôle de l'humidité dans l'activité des décomposeurs, les deux boîtes étant maintenues dans des conditions hydriques comparables.",
+      "L'effet de l'acidité de la litière sur la vitesse de libération des éléments minéraux, indépendamment de la présence des organismes."
+    ],
+    "comment": "Comparer une litière vivante et une litière stérilisée à température égale permet d'éprouver le rôle des organismes décomposeurs dans la dégradation et le recyclage de la biomasse morte."
+  },
+  {
+    "id": "svt-2de-agro-dev-durable-0013",
+    "question": "Quel facteur naturel du milieu influence directement les choix techniques et l'organisation d'une exploitation agricole\u00a0?",
+    "right": "Les caractéristiques du sol et du climat local, comme la disponibilité en eau ou les températures.",
+    "wrong": [
+      "La distance entre l'exploitation et les principaux marchés de commercialisation.",
+      "La disponibilité de main-d'œuvre et le niveau d'équipement de l'exploitation.",
+      "Les débouchés commerciaux et les habitudes alimentaires de la région."
+    ],
+    "comment": "Les contraintes du milieu (climat, eau, relief, nature des sols) orientent les pratiques agricoles et le choix des espèces cultivées ou élevées."
+  },
+  {
+    "id": "svt-2de-agro-dev-durable-0014",
+    "question": "En quoi diffèrent globalement les modèles agricoles (vivrier, extensif, intensif)\u00a0?",
+    "right": "Par leur organisation, le niveau d'intrants et d'exportation de biomasse, et l'ampleur de leurs impacts environnementaux.",
+    "wrong": [
+      "Par la proportion de surfaces irriguées, qui distingue à elle seule les modèles vivrier, extensif et intensif.",
+      "Par le niveau de mécanisation, sans différence nécessaire dans les quantités d'intrants ou de biomasse exportées.",
+      "Par les débouchés commerciaux, les impacts environnementaux étant comparables entre les différents modèles."
+    ],
+    "comment": "Les modèles agricoles varient selon les objectifs et pratiques (vivrière, extensive, intensive), avec des niveaux différents d'intrants, d'exportation de biomasse et d'effets sur le milieu."
+  },
+  {
+    "id": "svt-2de-agro-dev-durable-0015",
+    "question": "Quelle est la visée principale d'une gestion durable des agrosystèmes\u00a0?",
+    "right": "Répondre aux besoins de l'humanité tout en limitant ou compensant les impacts négatifs sur l'environnement.",
+    "wrong": [
+      "Maintenir la production à un niveau élevé en privilégiant les résultats économiques à court terme.",
+      "Réduire les intrants au minimum, même lorsque cette réduction compromet durablement les volumes produits.",
+      "Préserver les milieux naturels en limitant les cultures, sans intégrer les besoins alimentaires des sociétés."
+    ],
+    "comment": "Le développement durable en agriculture vise à concilier la production de biomasse nécessaire aux sociétés et la préservation des ressources (sols, eau, biodiversité) sur le long terme."
+  },
+  {
+    "id": "svt-2de-agro-dev-durable-0016",
+    "question": "Comment la recherche agronomique contribue-t-elle à une agriculture plus durable\u00a0?",
+    "right": "En s'appuyant sur l'étude des processus biologiques et écologiques pour proposer des pratiques et variétés adaptées.",
+    "wrong": [
+      "En sélectionnant des variétés productives sans étudier leurs besoins en ressources ni leurs effets sur le milieu.",
+      "En testant de nouvelles pratiques en laboratoire, puis en les généralisant sans vérification sur le terrain.",
+      "En évaluant les systèmes principalement à partir des rendements, les interactions écologiques restant secondaires."
+    ],
+    "comment": "La recherche agronomique mobilise la connaissance des mécanismes biologiques et écologiques pour élaborer des solutions techniques et agronomiques réduisant les nuisances."
+  },
+  {
+    "id": "svt-2de-agro-dev-durable-0017",
+    "question": "Sur un versant en pente cultivé avec un sol dénudé entre deux rangs, quel risque environnemental est particulièrement favorisé lors de fortes pluies\u00a0?",
+    "right": "L'érosion des sols et l'entraînement de particules ou d'éléments vers les eaux de ruissellement.",
+    "wrong": [
+      "La formation d'une croûte de battance qui augmente la porosité de surface et favorise l'infiltration des pluies suivantes.",
+      "Le dépôt des particules fines au sommet du versant, qui épaissit la couche arable après les fortes pluies.",
+      "Le tassement de la couche superficielle par les gouttes, qui accroît sa perméabilité et limite le ruissellement."
+    ],
+    "comment": "L'eau est un agent majeur d'érosion : un sol peu couvert sur une pente est davantage exposé au ruissellement, à l'arrachement et au transport de particules et de substances."
+  },
+  {
+    "id": "svt-2de-agro-dev-durable-0018",
+    "question": "Pourquoi l'étude d'un agrosystème à partir d'une visite ou de données de terrain aide-t-elle à comprendre son fonctionnement\u00a0?",
+    "right": "Elle permet d'identifier ses éléments constitutifs, les flux de matière et d'énergie, et les interventions humaines.",
+    "wrong": [
+      "Elle permet d'estimer les rendements annuels à partir de l'aspect des cultures, sans mesurer les récoltes ni les surfaces.",
+      "Elle permet de repérer les intrants utilisés, mais pas de reconstituer les entrées et sorties de matière et d'énergie.",
+      "Elle décrit les caractéristiques du paysage sans relier les pratiques humaines aux propriétés du sol et aux ressources en eau."
+    ],
+    "comment": "L'étude concrète d'un agrosystème permet de repérer les cultures ou élevages, les entrées et sorties (lumière, eau, intrants, récoltes) et les actions de l'exploitant."
+  },
+  {
+    "id": "svt-2de-agro-dev-durable-0019",
+    "question": "Quelle difficulté peut rencontrer l'élaboration ou l'application de solutions pour une agriculture durable\u00a0?",
+    "right": "La complexité des systèmes biologiques et écologiques ainsi que l'existence de contraintes ou d'intérêts parfois divergents.",
+    "wrong": [
+      "La possibilité d'appliquer une solution identique à tous les milieux, les contraintes locales ayant peu d'effet sur son efficacité.",
+      "La mesure indépendante de chaque facteur, qui permettrait de prévoir les effets d'une pratique sans étudier leurs interactions.",
+      "La convergence habituelle des intérêts économiques et environnementaux des acteurs, qui simplifie la prise de décision."
+    ],
+    "comment": "La production et l'application de connaissances face aux enjeux agricoles se heurtent à la complexité des systèmes et parfois à des conflits d'intérêts."
+  },
+  {
+    "id": "svt-2de-agro-dev-durable-0020",
+    "question": "Quelle relation existe entre la croissance démographique mondiale et les enjeux liés aux agrosystèmes\u00a0?",
+    "right": "L'augmentation de la population accentue les besoins quantitatifs et qualitatifs, notamment alimentaires, tout en exigeant de préserver les ressources.",
+    "wrong": [
+      "La croissance démographique ne modifie pas les volumes de biomasse à produire, car les besoins alimentaires restent indépendants du nombre d'habitants.",
+      "La demande accrue peut être satisfaite par l'extension des cultures sans exercer de pression supplémentaire sur les sols et l'eau.",
+      "L'augmentation des rendements suffit à répondre aux besoins, sans qu'il soit nécessaire de préserver la qualité des ressources."
+    ],
+    "comment": "La croissance de la population mondiale impose de produire suffisamment de biomasse en quantité et en qualité tout en préservant durablement les sols et les ressources aquatiques."
+  },
+  {
+    "id": "svt-2de-agro-dev-durable-0021",
+    "question": "Qu'appelle-t-on « production » dans l'étude d'un agrosystème\u00a0?",
+    "right": "La quantité de biomasse formée par un organisme ou un ensemble d'organismes pendant un temps donné.",
+    "wrong": [
+      "La masse totale de biomasse vivante présente sur la parcelle à une date donnée.",
+      "La masse d'éléments minéraux libérés par les décomposeurs lors de la dégradation des résidus végétaux.",
+      "La quantité d'éléments minéraux prélevés par les racines pendant une période donnée."
+    ],
+    "comment": "La production correspond à la biomasse synthétisée pendant une durée donnée, à distinguer de la biomasse présente à un instant donné et du rendement."
+  },
+  {
+    "id": "svt-2de-agro-dev-durable-0022",
+    "question": "Parmi les éléments suivants, lequel constitue une entrée de matière ou d'énergie dans un agrosystème cultivé\u00a0?",
+    "right": "L'énergie lumineuse captée par les végétaux chlorophylliens ou l'eau apportée par la pluie et l'irrigation.",
+    "wrong": [
+      "La biomasse végétale récoltée puis stockée hors de la parcelle.",
+      "Les éléments minéraux absorbés par les racines et transférés dans les tissus végétaux.",
+      "La matière organique issue des résidus de culture et décomposée à l'intérieur de la parcelle."
+    ],
+    "comment": "La lumière, l'eau, les éléments minéraux et les intrants constituent des entrées du système, tandis que la récolte et l'exportation de biomasse en sont des sorties."
+  },
+  {
+    "id": "svt-2de-agro-dev-durable-0023",
+    "question": "Quel exemple relève d'un agrosystème aquatique\u00a0?",
+    "right": "Une exploitation conchylicole ou piscicole gérée pour produire de la biomasse destinée à l'alimentation.",
+    "wrong": [
+      "Une lagune naturelle où les poissons se reproduisent sans activité d'élevage ni gestion de la production.",
+      "Un récif corallien dont la biomasse est suivie dans le cadre d'un programme de conservation.",
+      "Un lac naturel où les populations aquatiques évoluent sans apport alimentaire ni sélection par l'être humain."
+    ],
+    "comment": "Les agrosystèmes ne sont pas uniquement terrestres : des systèmes aquatiques (comme l'aquaculture, la pisciculture ou la conchyliculture) sont gérés pour produire de la biomasse."
+  },
+  {
+    "id": "svt-2de-agro-dev-durable-0024",
+    "question": "Dans une parcelle agricole, comment circule la matière entre le sol, les plantes cultivées et les décomposeurs\u00a0?",
+    "right": "Les plantes prélèvent des minéraux du sol, produisent de la biomasse dont les résidus morts sont recyclés en minéraux par les décomposeurs.",
+    "wrong": [
+      "Les plantes prélèvent des minéraux dans le sol, puis les décomposeurs transforment ces minéraux en matière organique absorbée par les racines.",
+      "Les résidus morts sont transformés en humus, puis directement absorbés par les racines sans libération d'ions minéraux.",
+      "Les éléments minéraux sont incorporés dans les tissus végétaux, puis détruits lors de la décomposition au lieu d'être recyclés."
+    ],
+    "comment": "La matière circule en boucle via le prélèvement minéral par les plantes, la production de biomasse et le recyclage de la biomasse morte en minéraux par les organismes du sol."
+  },
+  {
+    "id": "svt-2de-agro-dev-durable-0025",
+    "question": "Quelle est la différence entre la biomasse et la production d'une culture au cours d'une saison\u00a0?",
+    "right": "La biomasse désigne la masse totale de matière vivante à un moment donné, tandis que la production est la quantité formée sur une période.",
+    "wrong": [
+      "La biomasse désigne la quantité formée au cours de la saison, tandis que la production correspond au stock vivant à une date donnée.",
+      "La biomasse désigne la matière récoltée à la fin de la saison, tandis que la production correspond aux éléments minéraux prélevés par les racines.",
+      "La biomasse s'exprime par unité de temps, tandis que la production représente la masse vivante présente sur une surface à un instant donné."
+    ],
+    "comment": "Il ne faut pas confondre la biomasse (masse de matière vivante) avec la production (quantité de biomasse formée pendant un temps donné)."
+  },
+  {
+    "id": "svt-2de-agro-dev-durable-0026",
+    "question": "Pourquoi l'observation d'un sol local et l'identification des êtres vivants qui y vivent sont-elles utiles en agronomie\u00a0?",
+    "right": "Elles permettent de relier la diversité des organismes du sol, les réseaux trophiques et le recyclage de la matière organique.",
+    "wrong": [
+      "Elles servent à établir un inventaire des espèces, sans permettre d'étudier les relations alimentaires entre elles.",
+      "Elles renseignent sur la présence des décomposeurs, mais pas sur le devenir de la matière organique morte.",
+      "Elles permettent de déterminer les besoins en intrants à partir du seul nombre d'espèces observées."
+    ],
+    "comment": "L'étude des êtres vivants du sol et de leurs relations trophiques aide à comprendre comment la biomasse morte est dégradée et recyclée en éléments minéraux."
+  },
+  {
+    "id": "svt-2de-agro-dev-durable-0027",
+    "question": "Comment la nature du sous-sol peut-elle influencer les caractéristiques d'un sol agricole\u00a0?",
+    "right": "Par les éléments issus de l'altération de la roche et par ses propriétés physiques qui interagissent avec les êtres vivants du sol.",
+    "wrong": [
+      "En déterminant surtout la texture du sol, tandis que sa composition minérale dépend uniquement des apports d'engrais.",
+      "En agissant sur le drainage de l'eau, sans influencer les propriétés chimiques des horizons superficiels.",
+      "En déterminant directement les cultures adaptées, indépendamment du climat et des pratiques de l'exploitant."
+    ],
+    "comment": "Le sol résulte de l'interaction entre les roches du sous-sol et la biosphère, ce qui explique l'influence de la roche mère sur sa nature et sa composition."
+  },
+  {
+    "id": "svt-2de-agro-dev-durable-0028",
+    "question": "Quel rôle jouent les produits phytosanitaires dans un agrosystème et quel enjeu environnemental soulèvent-ils\u00a0?",
+    "right": "Ils visent à limiter certains organismes nuisibles aux cultures, mais peuvent affecter des organismes non ciblés ou polluer les milieux.",
+    "wrong": [
+      "Ils apportent des éléments minéraux aux cultures, tandis que leur risque environnemental dépend surtout des quantités utilisées.",
+      "Ils agissent sur les organismes ciblés, les espèces non ciblées n'étant affectées qu'en cas de surdosage.",
+      "Ils limitent les populations nuisibles, mais leur transfert vers les eaux n'a lieu qu'en période de fortes pluies après traitement."
+    ],
+    "comment": "Les intrants phytosanitaires sont employés pour protéger les cultures, mais leur usage peut entraîner des nuisances pour la biodiversité et la qualité des sols et des eaux."
+  },
+  {
+    "id": "svt-2de-agro-dev-durable-0029",
+    "question": "Un agriculteur constate qu'une parcelle cultivée en monoculture intensive voit sa teneur en matière organique diminuer au fil des années. Quelle hypothèse scientifique permet d'expliquer ce phénomène\u00a0?",
+    "right": "L'exportation répétée de la biomasse et une moindre restitution organique au sol réduisent le stock de matière recyclable.",
+    "wrong": [
+      "Les racines prélèvent directement l'humus du sol pour fabriquer la matière organique des feuilles.",
+      "Les engrais minéraux remplacent le carbone organique exporté et se transforment progressivement en humus stable.",
+      "La matière organique diminue parce que les racines absorbent les ions minéraux, qui constituent l'essentiel de l'humus."
+    ],
+    "comment": "Lorsque la biomasse est fortement exportée et peu restituée, le recyclage local de matière organique diminue, ce qui peut fragiliser la fertilité du sol à long terme."
+  },
+  {
+    "id": "svt-2de-agro-dev-durable-0030",
+    "question": "On compare trois lots identiques de jeunes plantes. Ils reçoivent chacun une solution nutritive de même composition, sauf pour la teneur en ions nitrate, qui est respectivement nulle, faible ou élevée. L'éclairement, la température et les autres conditions sont identiques. Que peut-on conclure si la croissance augmente avec la teneur en nitrates\u00a0?",
+    "right": "Dans les conditions de l'expérience, les nitrates favorisent la croissance et la production de biomasse végétale.",
+    "wrong": [
+      "Les nitrates constituent une source de carbone utilisée par les feuilles pour fabriquer des molécules organiques.",
+      "Les nitrates fournissent l'énergie nécessaire à la photosynthèse lorsque l'éclairement reste identique entre les lots.",
+      "Les nitrates peuvent remplacer les autres ions minéraux lorsque leur concentration augmente dans la solution nutritive."
+    ],
+    "comment": "Les autres paramètres étant maintenus identiques, la teneur en nitrates est le facteur testé. Une croissance plus importante dans les lots qui en reçoivent davantage montre que cet élément minéral favorise la production de biomasse dans les conditions de l'expérience."
+  },
+  {
+    "id": "svt-2de-agro-dev-durable-0031",
+    "question": "Pourquoi deux exploitations agricoles situées dans deux régions différentes peuvent-elles présenter des organisations très contrastées\u00a0?",
+    "right": "Parce que les contraintes du milieu (climat, sol, eau) et les choix de l'exploitant varient d'un lieu à l'autre.",
+    "wrong": [
+      "Parce que les propriétés du sol sont surtout déterminées par les espèces cultivées, indépendamment de la roche et du climat.",
+      "Parce que les pratiques d'une exploitation sont fixées par les caractéristiques naturelles, sans choix de l'exploitant.",
+      "Parce que les contraintes climatiques et pédologiques sont identiques entre régions, seules les décisions humaines variant."
+    ],
+    "comment": "L'organisation d'un agrosystème résulte de l'interaction entre les choix humains et les caractéristiques du milieu, fondant la notion de terroir."
+  },
+  {
+    "id": "svt-2de-agro-dev-durable-0032",
+    "question": "Quel lien peut-on établir entre l'utilisation des intrants et les défis de l'alimentation mondiale\u00a0?",
+    "right": "Les intrants ont contribué à augmenter les rendements pour nourrir une population croissante, mais leur usage intensif pose des défis environnementaux et sanitaires.",
+    "wrong": [
+      "Les intrants ont surtout amélioré la qualité gustative des récoltes, sans jouer de rôle majeur dans les volumes produits.",
+      "Ils ont accru les rendements, mais leur emploi permet d'éviter les effets sur la biodiversité dès que les doses sont adaptées.",
+      "Ils ont principalement réduit les pertes après récolte, sans agir sur la croissance ni sur la protection des cultures."
+    ],
+    "comment": "Les intrants (engrais minéraux, produits phytosanitaires, eau d'irrigation) ont permis d'augmenter fortement la production agricole mondiale pour répondre aux besoins d'une population en croissance. Cependant, utilisés en excès, ils entraînent des pollutions (nitrates, pesticides dans les eaux et les sols) et une érosion de la biodiversité, ce qui impose aujourd'hui une transition vers des pratiques plus durables."
+  },
+  {
+    "id": "svt-2de-agro-dev-durable-0033",
+    "question": "Dans un réseau trophique du sol, quel est le rôle complémentaire des organismes consommateurs et des décomposeurs vis-à-vis de la litière\u00a0?",
+    "right": "Les consommateurs fragmentent et consomment la matière organique morte, puis les décomposeurs la transforment en éléments minéraux réutilisables par les plantes.",
+    "wrong": [
+      "Les décomposeurs fragmentent les feuilles mortes, puis les consommateurs assurent la minéralisation finale de la matière organique.",
+      "Les consommateurs incorporent la litière dans leur biomasse, tandis que les décomposeurs stockent les éléments minéraux sans les libérer.",
+      "Les consommateurs produisent la matière organique par photosynthèse, puis les décomposeurs la transforment en énergie utilisable par les plantes."
+    ],
+    "comment": "Les organismes consommateurs, notamment les détritivores (vers de terre, cloportes...), fragmentent et consomment la litière. Les décomposeurs (bactéries, champignons) assurent ensuite sa dégradation complète et sa minéralisation ; les éléments minéraux libérés peuvent alors être prélevés par les végétaux."
+  },
+  {
+    "id": "svt-2de-agro-dev-durable-0034",
+    "question": "Parmi les pratiques suivantes, laquelle peut être envisagée dans une démarche scientifique visant une gestion durable d'un agrosystème\u00a0?",
+    "right": "Adapter le choix des cultures ou des variétés et raisonner les apports pour limiter la pollution des eaux et l'érosion.",
+    "wrong": [
+      "Choisir une variété à fort rendement et conserver les mêmes doses d'intrants quelles que soient les propriétés du sol.",
+      "Maintenir le sol nu entre deux cultures pour limiter les adventices, y compris sur les parcelles exposées au ruissellement.",
+      "Traiter systématiquement les cultures dès l'apparition de quelques organismes nuisibles, sans évaluer leur abondance."
+    ],
+    "comment": "En s'appuyant sur des arguments scientifiques, on peut envisager des pratiques (choix des cultures, variétés, gestion des sols et des intrants) réduisant les impacts environnementaux."
+  },
+  {
+    "id": "svt-2de-agro-dev-durable-0035",
+    "question": "Comment la couverture végétale d'un sol agricole agit-elle face au risque d'érosion hydrique\u00a0?",
+    "right": "Elle limite l'impact direct des gouttes de pluie et ralentit le ruissellement, réduisant l'arrachement et le transport de particules.",
+    "wrong": [
+      "Elle favorise l'infiltration, mais ne limite pas l'arrachement des particules par les gouttes qui atteignent le sol.",
+      "Elle intercepte les gouttes de pluie, mais augmente la vitesse du ruissellement en surface en freinant l'infiltration.",
+      "Elle ralentit l'eau de ruissellement, mais favorise l'arrachement des particules par l'action mécanique des racines."
+    ],
+    "comment": "La végétation protège le sol contre l'érosion en amortissant l'action de l'eau et en limitant le transport des particules et substances."
+  },
+  {
+    "id": "svt-2de-agro-dev-durable-0036",
+    "question": "Lorsqu'un élève compare le rendement agricole d'une parcelle et le rendement écologique d'un transfert de biomasse, quelle confusion doit-il éviter\u00a0?",
+    "right": "Croire que le rendement agricole mesure l'efficacité énergétique d'un transfert entre niveaux trophiques.",
+    "wrong": [
+      "Exprimer la récolte agricole en quantité produite par unité de surface et de temps.",
+      "Calculer le rendement écologique en comparant la production de deux niveaux trophiques successifs.",
+      "Tenir compte des conditions de culture et de la période étudiée pour comparer des rendements agricoles."
+    ],
+    "comment": "Le rendement agricole relève de la production récoltée en agriculture, tandis que le rendement écologique concerne la relation entre niveaux trophiques."
+  },
+  {
+    "id": "svt-2de-agro-dev-durable-0037",
+    "question": "Quel est l'intérêt de croiser observations de terrain et connaissances scientifiques lors de l'étude d'un agrosystème\u00a0?",
+    "right": "Relier les éléments observés (cultures, sols, pratiques) aux flux de matière et d'énergie et aux impacts environnementaux.",
+    "wrong": [
+      "Déduire l'efficacité des pratiques du seul aspect visuel des cultures, sans mesurer les flux de matière.",
+      "Attribuer une variation du rendement à une seule pratique sans examiner les autres caractéristiques du milieu.",
+      "Généraliser les observations d'une parcelle à toutes les exploitations sans vérifier les conditions locales."
+    ],
+    "comment": "Croiser terrain et connaissances permet d'analyser comment fonctionnent les agrosystèmes et comment leurs pratiques influent sur les sols, l'eau et la biodiversité."
+  },
+  {
+    "id": "svt-2de-agro-dev-durable-0038",
+    "question": "Pourquoi la préservation des ressources aquatiques est-elle explicitement associée à la gestion durable des agrosystèmes\u00a0?",
+    "right": "Parce que les prélèvements d'eau pour l'irrigation peuvent réduire les ressources disponibles, tandis que le ruissellement et l'infiltration peuvent entraîner des polluants vers les eaux de surface ou souterraines.",
+    "wrong": [
+      "Les prélèvements d'irrigation concernent surtout l'eau de pluie stockée, tandis que les polluants sont retenus par la végétation avant tout transfert.",
+      "L'infiltration recharge les nappes, mais empêche systématiquement les substances dissoutes d'atteindre les eaux souterraines.",
+      "Les activités agricoles influencent la disponibilité de l'eau, mais leur effet sur sa qualité concerne uniquement les eaux de surface."
+    ],
+    "comment": "Les prélèvements destinés à l'irrigation peuvent peser sur la disponibilité de l'eau. Par ailleurs, le ruissellement et l'infiltration peuvent transporter des substances issues des pratiques agricoles vers les eaux de surface et les nappes."
+  },
+  {
+    "id": "svt-2de-agro-dev-durable-0039",
+    "question": "Quelle situation illustre le mieux la notion d'« exportation » dans le fonctionnement d'un agrosystème\u00a0?",
+    "right": "Le transport hors de la parcelle des récoltes (grains, fourrage, bois) emportant avec elles de la matière et des éléments minéraux.",
+    "wrong": [
+      "Le transfert des résidus végétaux vers le sol, où ils sont consommés par les organismes décomposeurs sur place.",
+      "Le prélèvement des éléments minéraux du sol par les racines, puis leur incorporation dans les tissus végétaux.",
+      "Le déplacement de biomasse d'un rang cultivé vers un autre au cours d'une intervention mécanique dans la parcelle."
+    ],
+    "comment": "L'exportation correspond au retrait de biomasse hors du système lors de la récolte, ce qui entraîne un départ d'éléments minéraux non recyclés sur place."
+  },
+  {
+    "id": "svt-2de-agro-dev-durable-0040",
+    "question": "En quoi l'étude de ce sous-thème contribue-t-elle à la formation civique des élèves de Seconde\u00a0?",
+    "right": "Elle aide à analyser avec esprit critique les enjeux agricoles et environnementaux pour fonder des choix responsables.",
+    "wrong": [
+      "Elle conduit à évaluer les pratiques agricoles principalement selon leur productivité, sans discuter de leurs effets sur les ressources.",
+      "Elle vise à faire adopter aux élèves des pratiques jugées exemplaires, indépendamment de l'analyse des données scientifiques.",
+      "Elle consiste à comparer les modèles agricoles selon leur rentabilité, sans examiner leurs conséquences environnementales."
+    ],
+    "comment": "Ce thème permet aux futurs citoyens de comprendre les défis alimentaires et environnementaux et d'évaluer des solutions à partir d'arguments scientifiques."
+  }
+]

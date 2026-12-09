@@ -214,10 +214,43 @@ export const quizCatalog = [
     id: "svt-2de",
     label: "Sciences de la Vie et de la Terre - 2de",
     topics: [
+      // La Terre, la vie et l'organisation du vivant
       {
         id: "svt-2de-terre-vie-org-vivant",
         label: "La Terre, la vie et l'organisation du vivant",
         file: dataFile("svt-2de/terre-vie-org-vivant.json"),
+      },
+      {
+        id: "svt-2de-orga-vivant",
+        label: "L'organisation fonctionnelle du vivant",
+        file: dataFile("svt-2de/orga-vivant.json"),
+      },
+      {
+        id: "svt-2de-biodiv-evol",
+        label: "Biodiversité, résultat et étape de l'évolution",
+        file: dataFile("svt-2de/biodiv-evol.json"),
+      },
+      // Les enjeux contemporains de la planète
+      {
+        id: "svt-2de-geosciences-paysages",
+        label: "Géosciences et dynamique des paysages",
+        file: dataFile("svt-2de/geosciences-paysages.json"),
+      },
+      {
+        id: "svt-2de-agro-dev-durable",
+        label: "Agrosystèmes et développement durable",
+        file: dataFile("svt-2de/agro-dev-durable.json"),
+      },
+      // Corps humain et santé
+      {
+        id: "svt-2de-procrea-sex-humaine",
+        label: "Procréation et sexualité humaine",
+        file: dataFile("svt-2de/procrea-sex-humaine.json"),
+      },
+      {
+        id: "svt-2de-microorg-sante",
+        label: "Microorganismes et santé",
+        file: dataFile("svt-2de/microorg-sante.json"),
       },
     ],
   },
