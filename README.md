@@ -1,6 +1,6 @@
 # Revizz
 
-Une application web interactive de quiz pour réviser les cours de Maths (3e et 2de), Physique (3e) et SVT (2de). Développée en JavaScript vanilla, HTML5 et CSS3, elle a été transformée en **Progressive Web App (PWA)** pour pouvoir être installée et utilisée hors ligne. 
+Une application web interactive de quiz pour réviser les cours de Maths (3e et 2de), Physique (3e et 2de) et SVT (2de). Développée en JavaScript vanilla, HTML5 et CSS3, elle a été transformée en **Progressive Web App (PWA)** pour pouvoir être installée et utilisée hors ligne. 
 
 ![License](https://img.shields.io/badge/license-MIT-blue.svg) ![Version](https://img.shields.io/badge/version-1.1.0-green.svg)
 
