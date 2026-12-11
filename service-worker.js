@@ -1,4 +1,4 @@
-const CACHE_NAME = "revizz-v6-2";
+const CACHE_NAME = "revizz-v6-3";
 const CACHE_PREFIX = "revizz-";
 const STATIC_ASSETS = [
   "./",
@@ -43,6 +43,12 @@ const STATIC_ASSETS = [
   "./data/phys-chimie-3e/energie.json",
   "./data/phys-chimie-3e/mvts-et-interactions.json",
   "./data/phys-chimie-3e/org-transfo-matiere.json",
+  "./data/svt-2de/agro-dev-durable.json",
+  "./data/svt-2de/biodiv-evol.json",
+  "./data/svt-2de/geosciences-paysages.json",
+  "./data/svt-2de/microorg-sante.json",
+  "./data/svt-2de/orga-vivant.json",
+  "./data/svt-2de/procrea-sex-humaine.json",
   "./data/svt-2de/terre-vie-org-vivant.json"
 ];
 
